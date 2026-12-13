@@ -60,6 +60,7 @@ pnpm ingest ingest --list-only
 pnpm ingest reparse --event lisbon2026 --date 2026-12-13
 
 # Postgres に入れる（マイグレーションも流す）
+# ローカルで試す場合は pnpm db:upでローカルにデータベースを立てておく
 pnpm ingest load --event lisbon2026
 
 # スポンサー別の受賞数を Markdown で出す
