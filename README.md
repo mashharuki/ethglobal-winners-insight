@@ -39,7 +39,7 @@ cp .env.example .env   # CONTEXT_DEV_API_KEY を入れる
 | 変数                  | 用途                                       |
 | --------------------- | ------------------------------------------ |
 | `CONTEXT_DEV_API_KEY` | Context.dev の API キー（`ingest` で必須） |
-| `DATABASE_URL`        | Postgres の接続文字列（`load` で必須）     |
+| `DATABASE_URL`        | Postgres の接続文字列（`load` で必須）。既定は `pnpm db:up` で立てる開発用 DB |
 | `REQUEST_INTERVAL_MS` | リクエスト間隔。既定・下限とも 2200        |
 
 API キーは `.env`（git 管理外）か環境変数にだけ置いてください。
@@ -59,7 +59,8 @@ pnpm ingest ingest --list-only
 # raw/ に保存済みの生データから解析し直す（通信しない）
 pnpm ingest reparse --event lisbon2026 --date 2026-12-13
 
-# Postgres に入れる（マイグレーションも流す）
+# Postgres に入れる（マイグレーションも流す）。先に pnpm db:up で開発用 DB を立てておく
+pnpm db:up
 pnpm ingest load --event lisbon2026
 
 # スポンサー別の受賞数を Markdown で出す
@@ -87,12 +88,17 @@ pnpm check   # 上の 5 つと pnpm format をまとめて実行
 
 Postgres への投入テストは、使い捨ての DB を `DATABASE_URL_TEST` で渡したときだけ動きます（中のテーブルを作り直します）。`pnpm test` だけなら、このテストは飛ばされます。
 
-テスト用の Postgres は Docker で立てられます（`compose.yaml`）。起動時に `ewi_test` が作られ、手元の 5432 とぶつからないよう 55432 番で公開します。データはコンテナを止めると消えます。
+ローカルの Postgres は Docker で立てます（`compose.yaml`）。手元の 5432 とぶつからないよう、別のポートで公開します。
+
+| サービス        | 用途                    | DB 名               | ポート | データ                      |
+| --------------- | ----------------------- | ------------------- | ------ | --------------------------- |
+| `postgres`      | 開発用（`load` の投入先） | `ethglobal_winners` | 55433  | volume に残る               |
+| `postgres-test` | テスト用（使い捨て）      | `ewi_test`          | 55432  | コンテナを止めると消える    |
 
 ```bash
-pnpm db:up     # テスト用 Postgres を起動（準備ができるまで待つ）
+pnpm db:up     # 両方を起動（準備ができるまで待つ）
 pnpm test:db   # Postgres のテストも含めて全テストを実行
-pnpm db:down   # 停止
+pnpm db:down   # 停止（開発用のデータは残る。消すときは docker compose down -v）
 ```
 
 自分で用意した Postgres を使うときは、接続先を直接渡します。
