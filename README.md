@@ -80,9 +80,9 @@ pnpm ingest summary --event lisbon2026
 pnpm typecheck
 pnpm lint    # Biome
 pnpm knip    # 使われていないファイル・export・依存を探す
-pnpm dup     # jscpd でコードの重複を探す（重複率 3% を超えたら失敗）
+pnpm run jscpd  # コードの重複を探す（重複率 3% を超えたら失敗）
 pnpm test
-pnpm check   # 上の 5 つをまとめて実行
+pnpm check   # 上の 5 つと pnpm format をまとめて実行
 ```
 
 Postgres への投入テストは、使い捨ての DB を `DATABASE_URL_TEST` で渡したときだけ動きます（中のテーブルを作り直します）。

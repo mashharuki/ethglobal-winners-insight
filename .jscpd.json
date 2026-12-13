@@ -12,5 +12,6 @@
     "**/test/fixtures/**"
   ],
   "gitignore": true,
-  "absolute": false
+  "absolute": false,
+  "noTips": true
 }

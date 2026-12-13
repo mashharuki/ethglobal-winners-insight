@@ -28,7 +28,7 @@ jobs:
       - run: pnpm typecheck
       - run: pnpm lint
       - run: pnpm knip
-      - run: pnpm dup
+      - run: pnpm run jscpd
       - run: pnpm test
         env:
           DATABASE_URL_TEST: postgres://postgres@localhost:5432/postgres

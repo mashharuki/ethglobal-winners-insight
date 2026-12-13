@@ -6,11 +6,11 @@ ETHGlobal の受賞作を大会ごとに集めて分析するリポジトリ。�
 
 ```bash
 pnpm install
-pnpm check        # typecheck → lint → knip → dup → test。作業の最後に必ず通す
+pnpm check        # typecheck → lint → format → jscpd → knip → test。作業の最後に必ず通す（format はファイルを書き換える）
 pnpm typecheck    # tsc（全パッケージ）
 pnpm lint         # Biome。整形は pnpm format
 pnpm knip         # 未使用のファイル・export・依存
-pnpm dup          # jscpd。重複率 3% 超で失敗
+pnpm run jscpd    # コードの重複検出。重複率 3% 超で失敗。設定は .jscpd.json（noTips で宣伝表示を抑止）
 pnpm test         # vitest（全パッケージ）
 pnpm --filter @ewi/ingest exec vitest run test/parseDetail.test.ts   # 1 ファイルだけ
 
