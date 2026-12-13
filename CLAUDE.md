@@ -18,13 +18,19 @@ pnpm ingest <ingest|reparse|load|summary> [--event lisbon2026]       # CLI。詳
 ```
 
 Postgres のテストは `DATABASE_URL_TEST` を渡したときだけ動く。中のテーブルを drop するので、使い捨ての DB 以外を渡さないこと。
-ローカルでは Docker の使い捨て Postgres（`compose.yaml`、DB 名 `ewi_test`、ポート 55432、データは tmpfs）を使う。
+ローカルの Postgres は `compose.yaml` の 2 つのコンテナを使う。どちらも 127.0.0.1 だけで公開、パスワードなし。
+
+- `postgres`: 開発用。`load` の投入先。`DATABASE_URL=postgres://postgres@localhost:55433/ethglobal_winners`（.env.example の既定）。データは volume に残る
+- `postgres-test`: テスト用の使い捨て。`ewi_test`、ポート 55432、tmpfs
 
 ```bash
-pnpm db:up     # docker compose up -d --wait
+pnpm db:up     # docker compose up -d --wait（両方）
 pnpm test:db   # DATABASE_URL_TEST=postgres://postgres@localhost:55432/ewi_test で全テスト
-pnpm db:down   # docker compose down
+pnpm ingest load --event lisbon2026   # 開発用 DB に投入（マイグレーションも流れる）
+pnpm db:down   # docker compose down（開発用データは残る。消すときは -v）
 ```
+
+`DATABASE_URL_TEST` に開発用 DB を渡さないこと（テストがテーブルを drop する）。
 
 ## 構成と依存の向き
 
