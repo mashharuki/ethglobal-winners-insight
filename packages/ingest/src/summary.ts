@@ -1,13 +1,13 @@
 import type { ProjectRecord } from "@ewi/shared";
 
-export interface SponsorRow {
+interface SponsorRow {
   sponsor: string;
   prizes: number;
   projects: number;
 }
 
 /** スポンサー別の受賞数（同じ作品が同じスポンサーの賞を 2 つ取ったら prizes は 2、projects は 1）。 */
-export function sponsorRanking(records: ProjectRecord[], includeFinalist = false): SponsorRow[] {
+function sponsorRanking(records: ProjectRecord[], includeFinalist = false): SponsorRow[] {
   const rows = new Map<string, { prizes: number; projects: Set<string> }>();
   for (const r of records) {
     for (const p of r.detail?.prizes ?? []) {

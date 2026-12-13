@@ -10,7 +10,7 @@ export function isWinnerCard(card: ListCard): boolean {
   return card.prizeOrgIds.length > 0;
 }
 
-export function isFinalistCard(card: ListCard): boolean {
+function isFinalistCard(card: ListCard): boolean {
   return card.prizeOrgIds.includes(FINALIST_ORG_ID);
 }
 

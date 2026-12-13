@@ -2,7 +2,6 @@ import { mkdtemp } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
-import { sponsorId } from "../src/db.js";
 import { runIngest } from "../src/ingest.js";
 import { buildListUrl } from "../src/listPages.js";
 import { readDataset, readReport, writeDataset } from "../src/output.js";
@@ -125,14 +124,5 @@ describe("RawStore", () => {
   it("詳細がまだなければ空の Map を返す", async () => {
     const raw = new RawStore(await tmp(), EVENT, "2099-01-01");
     expect((await raw.readDetails()).size).toBe(0);
-  });
-});
-
-describe("sponsorId", () => {
-  it("スポンサー名を ID に正規化する", () => {
-    expect(sponsorId("The Graph")).toBe("the-graph");
-    expect(sponsorId("0G Labs")).toBe("0g-labs");
-    expect(sponsorId("Café  Network!")).toBe("cafe-network");
-    expect(sponsorId("日本")).toMatch(/^sponsor-[0-9a-f]+$/);
   });
 });

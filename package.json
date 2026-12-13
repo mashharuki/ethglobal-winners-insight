@@ -13,11 +13,16 @@
     "test": "pnpm -r run test",
     "typecheck": "pnpm -r run typecheck",
     "lint": "biome check .",
-    "format": "biome format --write ."
+    "format": "biome format --write .",
+    "knip": "knip",
+    "dup": "jscpd .",
+    "check": "pnpm typecheck && pnpm lint && pnpm knip && pnpm dup && pnpm test"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.11",
     "@types/node": "^22.10.0",
+    "jscpd": "^5.4.3",
+    "knip": "^6.55.0",
     "typescript": "^5.7.0"
   },
   "pnpm": {

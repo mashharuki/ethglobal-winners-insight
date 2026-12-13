@@ -1,5 +1,6 @@
-import { readFile } from "node:fs/promises";
+import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 import type { ProjectRecord } from "@ewi/shared";
 import pg from "pg";
 
@@ -13,11 +14,20 @@ export function sponsorId(name: string): string {
   return id || `sponsor-${Buffer.from(name).toString("hex").slice(0, 12)}`;
 }
 
-export async function migrate(client: pg.ClientBase, migrationsDir: string): Promise<string[]> {
-  const { readdir } = await import("node:fs/promises");
-  const files = (await readdir(migrationsDir)).filter((f) => f.endsWith(".sql")).sort();
+/** このパッケージの migrations/ の絶対パス */
+export const migrationsDir = path.resolve(
+  path.dirname(fileURLToPath(import.meta.url)),
+  "../migrations",
+);
+
+/** migrations/ の SQL をファイル名順に流す。各 SQL は何度流しても壊れない形で書く。 */
+export async function migrate(
+  client: pg.ClientBase,
+  dir: string = migrationsDir,
+): Promise<string[]> {
+  const files = (await readdir(dir)).filter((f) => f.endsWith(".sql")).sort();
   for (const f of files) {
-    await client.query(await readFile(path.join(migrationsDir, f), "utf8"));
+    await client.query(await readFile(path.join(dir, f), "utf8"));
   }
   return files;
 }

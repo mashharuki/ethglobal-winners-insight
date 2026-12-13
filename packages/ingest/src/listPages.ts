@@ -4,7 +4,7 @@ import { DEFAULT_MAX_LIST_PAGES, ETHGLOBAL_ORIGIN } from "./config.js";
 import type { PageFetcher, ScrapeResult } from "./fetcher.js";
 
 /** 一覧ページの HTML のうち、カードとページ送りのリンクだけを受け取る。 */
-export const LIST_INCLUDE_SELECTORS = ['a[href^="/showcase/"]', 'a[href*="page="]'];
+const LIST_INCLUDE_SELECTORS = ['a[href^="/showcase/"]', 'a[href*="page="]'];
 
 export function buildListUrl(eventSlug: string, page: number): string {
   const url = new URL("/showcase", ETHGLOBAL_ORIGIN);

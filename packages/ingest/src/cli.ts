@@ -2,8 +2,8 @@ import { existsSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
+import { connect, loadEvent, migrate } from "@ewi/db";
 import { readConfig } from "./config.js";
-import { connect, loadEvent, migrate } from "./db.js";
 import { fetchDetailsBatch } from "./details.js";
 import { ContextDevFetcher } from "./fetcher.js";
 import { runIngest } from "./ingest.js";
@@ -153,7 +153,7 @@ export async function main(argv: string[]): Promise<number> {
       const client = connect(config.databaseUrl);
       await client.connect();
       try {
-        await migrate(client, path.join(ROOT, "db/migrations"));
+        await migrate(client);
         const res = await loadEvent(client, eventSlug, eventName, records);
         console.log(
           `投入: 作品 ${res.projects} 件、賞 ${res.prizes} 件、スポンサー ${res.sponsors} 社`,

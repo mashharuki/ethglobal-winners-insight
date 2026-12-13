@@ -78,8 +78,11 @@ pnpm ingest summary --event lisbon2026
 
 ```bash
 pnpm typecheck
-pnpm lint
+pnpm lint    # Biome
+pnpm knip    # 使われていないファイル・export・依存を探す
+pnpm dup     # jscpd でコードの重複を探す（重複率 3% を超えたら失敗）
 pnpm test
+pnpm check   # 上の 5 つをまとめて実行
 ```
 
 Postgres への投入テストは、使い捨ての DB を `DATABASE_URL_TEST` で渡したときだけ動きます（中のテーブルを作り直します）。
@@ -93,8 +96,8 @@ DATABASE_URL_TEST=postgres://localhost:5432/ewi_test pnpm test
 ```
 packages/
   shared/     型と Zod スキーマ
-  ingest/     取り込み（一覧・詳細の取得、解析、保存、DB 投入、集計）
-db/migrations/  Postgres のスキーマ
+  db/         Postgres のスキーマ（migrations/）と投入処理
+  ingest/     取り込み（一覧・詳細の取得、解析、保存、集計）と CLI
 docs/         調査メモと記事の下書き
 ```
 
