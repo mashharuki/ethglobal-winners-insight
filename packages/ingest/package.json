@@ -1,0 +1,22 @@
+{
+  "name": "@ewi/ingest",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "cli": "tsx src/cli.ts",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@ewi/db": "workspace:*",
+    "@ewi/shared": "workspace:*",
+    "cheerio": "^1.1.0",
+    "context.dev": "^3.36.0",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "vitest": "^3.2.0"
+  }
+}

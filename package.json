@@ -1,0 +1,33 @@
+{
+  "name": "ethglobal-winners-insight",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Context.dev で ETHGlobal の受賞作を集めて分析するダッシュボード",
+  "type": "module",
+  "packageManager": "pnpm@10.28.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "ingest": "pnpm --filter @ewi/ingest run cli",
+    "test": "pnpm -r run test",
+    "typecheck": "pnpm -r run typecheck",
+    "lint": "biome check .",
+    "format": "biome format --write .",
+    "knip": "knip",
+    "jscpd": "jscpd .",
+    "check": "pnpm typecheck && pnpm format && pnpm lint && pnpm run jscpd && pnpm knip && pnpm test"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.11",
+    "@types/node": "^22.10.0",
+    "jscpd": "^5.4.3",
+    "knip": "^6.55.0",
+    "typescript": "^5.7.0"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
+  }
+}
