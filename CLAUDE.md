@@ -6,7 +6,7 @@ ETHGlobal の受賞作を大会ごとに集めて分析するリポジトリ。�
 
 ```bash
 pnpm install
-pnpm check        # typecheck → lint → format → jscpd → knip → test。作業の最後に必ず通す（format はファイルを書き換える）
+pnpm check        # typecheck → format → lint → jscpd → knip → test。作業の最後に必ず通す（format はファイルを書き換える）
 pnpm typecheck    # tsc（全パッケージ）
 pnpm lint         # Biome。整形は pnpm format
 pnpm knip         # 未使用のファイル・export・依存

@@ -16,7 +16,7 @@
     "format": "biome format --write .",
     "knip": "knip",
     "jscpd": "jscpd .",
-    "check": "pnpm typecheck && pnpm lint && pnpm format && pnpm run jscpd && pnpm knip && pnpm test"
+    "check": "pnpm typecheck && pnpm format && pnpm lint && pnpm run jscpd && pnpm knip && pnpm test"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.11",
