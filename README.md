@@ -85,10 +85,20 @@ pnpm test
 pnpm check   # 上の 5 つと pnpm format をまとめて実行
 ```
 
-Postgres への投入テストは、使い捨ての DB を `DATABASE_URL_TEST` で渡したときだけ動きます（中のテーブルを作り直します）。
+Postgres への投入テストは、使い捨ての DB を `DATABASE_URL_TEST` で渡したときだけ動きます（中のテーブルを作り直します）。`pnpm test` だけなら、このテストは飛ばされます。
+
+テスト用の Postgres は Docker で立てられます（`compose.yaml`）。起動時に `ewi_test` が作られ、手元の 5432 とぶつからないよう 55432 番で公開します。データはコンテナを止めると消えます。
 
 ```bash
-DATABASE_URL_TEST=postgres://localhost:5432/ewi_test pnpm test
+pnpm db:up     # テスト用 Postgres を起動（準備ができるまで待つ）
+pnpm test:db   # Postgres のテストも含めて全テストを実行
+pnpm db:down   # 停止
+```
+
+自分で用意した Postgres を使うときは、接続先を直接渡します。
+
+```bash
+DATABASE_URL_TEST=postgres://localhost:5432/<使い捨てのDB名> pnpm test
 ```
 
 ## 構成
