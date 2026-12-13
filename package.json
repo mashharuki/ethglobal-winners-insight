@@ -11,6 +11,9 @@
   "scripts": {
     "ingest": "pnpm --filter @ewi/ingest run cli",
     "test": "pnpm -r run test",
+    "test:db": "DATABASE_URL_TEST=postgres://postgres@localhost:55432/ewi_test pnpm -r run test",
+    "db:up": "docker compose up -d --wait",
+    "db:down": "docker compose down",
     "typecheck": "pnpm -r run typecheck",
     "lint": "biome check .",
     "format": "biome format --write .",

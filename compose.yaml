@@ -1,0 +1,23 @@
+# ローカルテスト用の使い捨て Postgres。
+# テストはテーブルを作り直すので、データはコンテナを止めると消える（tmpfs）。
+#   pnpm db:up    起動（ewi_test を作って、準備ができるまで待つ）
+#   pnpm test:db  Postgres のテストも含めて全テストを実行
+#   pnpm db:down  停止
+services:
+  postgres-test:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: ewi_test
+      POSTGRES_USER: postgres
+      # 手元のマシンからだけつなぐ使い捨ての DB なので、パスワードなしで受け付ける
+      POSTGRES_HOST_AUTH_METHOD: trust
+    ports:
+      # 手元で動いている Postgres（5432）とぶつからないよう 55432 で公開する
+      - "127.0.0.1:55432:5432"
+    tmpfs:
+      - /var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U postgres -d ewi_test"]
+      interval: 2s
+      timeout: 3s
+      retries: 15
