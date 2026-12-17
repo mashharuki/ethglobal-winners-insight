@@ -2,7 +2,7 @@
 
 ETHGlobal の受賞作を大会ごとに集め、「どのスポンサーの賞を、どんな作品が取っているか」を分析するためのリポジトリです。
 
-このリポジトリはマイルストーン 1 の段階で、**直近 1 大会の取り込み**までを実装しています。ダッシュボード（`apps/web/`）やタグ付け（M2）、類似検索（拡張）は後のマイルストーンで追加します。
+大会単位の取り込みに加えて、登録済みの大会の一括取得と中断後の再開に対応しています。ダッシュボード（`apps/web/`）やタグ付け（M2）、類似検索（拡張）は後のマイルストーンで追加します。
 
 データ出典: [ETHGlobal Showcase](https://ethglobal.com/showcase)
 
@@ -15,7 +15,7 @@ ETHGlobal Showcase ──(Context.dev Scrape)──▶ raw/<日付>/<大会>/  �
 ```
 
 1. 大会の一覧ページ（`/showcase?events=<slug>&page=N`）を 1 ページ目から順に取り、作品カードを読みます。カードに賞ロゴ（`img[alt="prize"]`）が付いていれば受賞作です。
-2. **受賞作の詳細ページだけ**を取り、「Winner of」の各行をスポンサー・賞名・順位に分けます。
+2. 既定では受賞作の詳細ページを取り、「Winner of」の各行をスポンサー・賞名・順位に分けます。
 3. 生データは `raw/`、解析結果は `data/` に保存します。どちらも `.gitignore` 済みです。
 4. `load` で Postgres に入れ、`summary` でスポンサー別の受賞数などを集計します。
 
@@ -23,7 +23,7 @@ ETHGlobal Showcase ──(Context.dev Scrape)──▶ raw/<日付>/<大会>/  �
 
 - ETHGlobal へのアクセスはすべて [Context.dev](https://context.dev) の Scrape API 経由です。直接 HTTP で取りにいきません。
 - リクエストの間隔は **2.2 秒以上**あけます（`REQUEST_INTERVAL_MS`、下限 2200。これより短い値は切り上げます）。
-- 詳細ページは受賞作の分だけ取ります。非受賞作の詳細は取りません。
+- 非受賞作も含めて詳細を取るには `--all-projects` を明示します。作品ごとに追加のリクエストが発生します。
 - Context.dev のキャッシュ（既定 3 日）を使い、同じページを何度も取りにいかないようにしています。
 - **取得した生データ（`raw/`）と説明文の全文を含む解析結果（`data/`）は公開しません。** このリポジトリに入るのはコード・集計結果・元ページへのリンクだけです。テストのフィクスチャはすべて架空のデータです。
 
@@ -70,6 +70,31 @@ pnpm ingest summary --event lisbon2026
 `ingest` は最後に取り込みレポートを出します。賞の行のうち何割をスポンサー・賞名に分けられたか（`prizeParseRate`）、Context.dev のクレジット消費量、キャッシュに当たった回数などが入っています。
 
 詳細ページの取得は既定で 1 件ずつ（`--detail-mode sequential`）です。`--detail-mode batch` を付けると Context.dev の Batch API でまとめて取りますが、並列度が Context.dev 側で決まり 2.2 秒間隔を保証できないため、明示したときだけ使うようにしています。
+
+### 全大会の一括取得
+
+[大会一覧](packages/ingest/src/events.ts) に登録した72大会を順番に処理します。新しい大会は Showcase の slug を一覧に追加してください。以下は目的別のコマンドです。
+
+```bash
+# 全大会の作品一覧だけ
+pnpm ingest ingest --all-events --list-only
+
+# 全大会の一覧と受賞作の詳細
+pnpm ingest ingest --all-events
+
+# 全大会の一覧と全作品の詳細（大量のクレジットを使用）
+pnpm ingest ingest --all-events --all-projects
+
+# 全作品の取得を再開。初回にも使用可能
+pnpm ingest ingest --all-events --all-projects --resume
+```
+
+- まず1大会で試す場合は `pnpm ingest ingest --event lisbon2026 --all-projects --limit-details 3`。件数とページ数の上限は大会ごとに適用します。`--event` と `--all-events`、`--list-only` と `--all-projects` はそれぞれ併用できません。
+- `--resume` は大会ごとに一覧の先頭ページがある最新の UTC 日付の raw/ を使います。保存済みの一覧と対象の詳細は再取得しません。途中で止まった場合は同じオプションに `--resume` を追加してください。受賞発表後などに一覧を更新する場合は `--resume` を外します。
+- 一覧で新しい作品が0件ならキャッシュを使わず1回再試行します。重複が続く大会や一覧取得エラーは未完了として報告します。既定上限の40ページに到達しても次がある場合は `--max-pages` を増やして再開してください。明示した上限では部分取得になります。
+- 全大会の処理後に未完了があれば終了コードは 3 です。通信例外や保存先の異常などで処理全体が停止した場合も、保存済みのファイルから再開できます。
+- 一覧のみの取得や再開でも `data/<大会>/` の結果とレポートは上書きします。別に保存するには `--out data/trial --raw raw/trial` を指定し、再開時も同じパスを使ってください。DB 投入は従来どおり大会ごとの `load` で行います。
+- `detailsRequested` は今回の詳細リクエスト対象数、`detailsFetched` は再利用を含む詳細件数、`creditsConsumed` は今回の大会別消費量です。中断前の消費量は合算しません。
 
 ### 対象の大会について
 

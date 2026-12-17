@@ -43,11 +43,11 @@ export async function fetchDetailsSequential(
       result.creditsConsumed += res.creditsConsumed;
       if (res.creditsRemaining !== null) result.creditsRemaining = res.creditsRemaining;
       if (res.cacheHit) result.cacheHits++;
-      if (res.content === null) {
-        result.failed.push({ id: card.id, url: card.url, error: res.error ?? "unknown" });
+      if (!res.content?.trim()) {
+        result.failed.push({ id: card.id, url: card.url, error: res.error ?? "詳細が空です" });
       } else {
-        result.markdown.set(card.id, res.content);
         await opts.onDetail?.(card.id, res.content);
+        result.markdown.set(card.id, res.content);
       }
     } catch (err) {
       result.failed.push({ id: card.id, url: card.url, error: String(err) });
@@ -131,7 +131,7 @@ export async function fetchDetailsBatch(
         result.creditsConsumed += item.credits_used ?? 0;
         if (item.result.cache_metadata?.status === "hit") result.cacheHits++;
         const md = item.result.markdown;
-        if (md?.success && typeof md.data === "string") {
+        if (md?.success && typeof md.data === "string" && md.data.trim()) {
           result.markdown.set(id, md.data);
           await opts.onDetail?.(id, md.data);
           continue;

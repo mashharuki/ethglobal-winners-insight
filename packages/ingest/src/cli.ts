@@ -5,8 +5,10 @@ import { parseArgs } from "node:util";
 import { connect, loadEvent, migrate } from "@ewi/db";
 import { readConfig } from "./config.js";
 import { fetchDetailsBatch } from "./details.js";
+import { EVENTS } from "./events.js";
 import { ContextDevFetcher } from "./fetcher.js";
 import { runIngest } from "./ingest.js";
+import { ListPageError } from "./listPages.js";
 import { readDataset, writeDataset } from "./output.js";
 import { buildRecords, buildReport, isWinnerCard, reparse } from "./pipeline.js";
 import { RawStore } from "./rawStore.js";
@@ -21,13 +23,16 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../../.
 const USAGE = `使い方: pnpm ingest <command> [options]
 
 commands:
-  ingest    一覧と受賞作の詳細を取り、raw/ と data/ に保存する
+  ingest    一覧と詳細（既定は受賞作）を取り、raw/ と data/ に保存する
   reparse   raw/ に保存済みの生データから data/ を作り直す（通信しない）
   load      data/ の内容を Postgres（DATABASE_URL）に入れる
   summary   data/ から集計（スポンサー別の受賞数など）を Markdown で出す
 
 options:
   --event <slug>          大会 slug（既定: ${DEFAULT_EVENT}）
+  --all-events            登録済みの全 ${EVENTS.length} 大会を順に取得（ingest 専用）
+  --all-projects          非受賞作も含めて詳細を取得（ingest 専用）
+  --resume                大会ごとの最新の raw を再利用（ingest 専用）
   --date <YYYY-MM-DD>     reparse で使う raw/ の日付（既定: 今日）
   --detail-mode <mode>    sequential（既定・2.2 秒間隔）| batch
   --max-pages <n>         一覧を最大何ページまで取るか
@@ -54,7 +59,10 @@ export async function main(argv: string[]): Promise<number> {
     args: argv,
     allowPositionals: true,
     options: {
-      event: { type: "string", default: DEFAULT_EVENT },
+      event: { type: "string" },
+      "all-events": { type: "boolean" },
+      "all-projects": { type: "boolean" },
+      resume: { type: "boolean" },
       date: { type: "string" },
       "detail-mode": { type: "string", default: "sequential" },
       "max-pages": { type: "string" },
@@ -71,11 +79,19 @@ export async function main(argv: string[]): Promise<number> {
     return command || values.help ? 0 : 1;
   }
 
+  if (command !== "ingest" && (values["all-events"] || values["all-projects"] || values.resume)) {
+    throw new Error("--all-events / --all-projects / --resume は ingest 専用です");
+  }
+  if (values["all-events"] && values.event !== undefined)
+    throw new Error("--event と --all-events は併用できません");
+  if (values["all-projects"] && values["list-only"])
+    throw new Error("--all-projects と --list-only は併用できません");
+
   // リポジトリ直下の .env があれば読む（キーはここにだけ置く）
   const envFile = path.join(ROOT, ".env");
   if (existsSync(envFile)) process.loadEnvFile(envFile);
   const config = readConfig();
-  const eventSlug = values.event;
+  const eventSlug = values.event ?? DEFAULT_EVENT;
   const rawRoot = path.resolve(ROOT, values.raw);
   const dataDir = path.resolve(ROOT, values.out);
 
@@ -92,31 +108,56 @@ export async function main(argv: string[]): Promise<number> {
         throw new Error(`--detail-mode は sequential か batch です: ${mode}`);
       }
       const apiKey = config.apiKey;
-      const raw = new RawStore(rawRoot, eventSlug, today());
+      const maxPages = positiveInt("max-pages", values["max-pages"]);
+      const limitDetails = positiveInt("limit-details", values["limit-details"]);
       const fetcher = new ContextDevFetcher(apiKey, new Throttle(config.requestIntervalMs));
-      console.log(`対象: ${eventSlug}（間隔 ${config.requestIntervalMs}ms、詳細 ${mode}）`);
-      const out = await runIngest({
-        eventSlug,
-        fetcher,
-        raw,
-        maxPages: positiveInt("max-pages", values["max-pages"]),
-        limitDetails: positiveInt("limit-details", values["limit-details"]),
-        listOnly: values["list-only"],
-        fetchDetails:
-          mode === "batch"
-            ? (cards) =>
-                fetchDetailsBatch(apiKey, cards, {
-                  onDetail: (id, md) => raw.saveDetail(id, md),
-                  onProgress: (done, total) => console.log(`詳細 ${done}/${total}`),
-                })
-            : undefined,
-        log: (m) => console.log(m),
-      });
-      const dir = await writeDataset(dataDir, eventSlug, out.records, out.report);
-      for (const f of out.failed) console.warn(`詳細の取得に失敗: ${f.url}（${f.error}）`);
-      console.log(JSON.stringify(out.report, null, 2));
-      console.log(`保存先: ${path.relative(ROOT, raw.dir)} / ${path.relative(ROOT, dir)}`);
-      return out.failed.length > 0 ? 3 : 0;
+      const events = values["all-events"] ? EVENTS : [eventSlug];
+      const date = today();
+      const failures: string[] = [];
+      const scope = values["list-only"]
+        ? "一覧のみ"
+        : values["all-projects"]
+          ? "全作品詳細"
+          : "受賞作詳細";
+      console.log(`${events.length} 大会、${scope}（間隔 ${config.requestIntervalMs}ms、${mode}）`);
+      for (const [index, slug] of events.entries()) {
+        console.log(`[${index + 1}/${events.length}] ${slug}`);
+        try {
+          const raw = values.resume
+            ? await RawStore.latest(rawRoot, slug, date)
+            : new RawStore(rawRoot, slug, date);
+          const out = await runIngest({
+            eventSlug: slug,
+            fetcher,
+            raw,
+            maxPages,
+            limitDetails,
+            listOnly: values["list-only"],
+            allProjects: values["all-projects"],
+            resume: values.resume,
+            fetchDetails:
+              mode === "batch"
+                ? (cards) =>
+                    fetchDetailsBatch(apiKey, cards, {
+                      onDetail: (id, md) => raw.saveDetail(id, md),
+                      onProgress: (done, total) => console.log(`詳細 ${done}/${total}`),
+                    })
+                : undefined,
+            log: (m) => console.log(m),
+          });
+          const dir = await writeDataset(dataDir, slug, out.records, out.report);
+          for (const f of out.failed) console.warn(`詳細の取得に失敗: ${f.url}（${f.error}）`);
+          console.log(JSON.stringify(out.report, null, 2));
+          console.log(`保存先: ${path.relative(ROOT, raw.dir)} / ${path.relative(ROOT, dir)}`);
+          if (out.failed.length) failures.push(slug);
+        } catch (err) {
+          if (!values["all-events"] || !(err instanceof ListPageError)) throw err;
+          failures.push(slug);
+          console.error(`${slug}: ${err.message}`);
+        }
+      }
+      if (failures.length) console.error(`未完了（--resume で再開）: ${failures.join(", ")}`);
+      return failures.length ? 3 : 0;
     }
 
     case "reparse": {
@@ -135,9 +176,9 @@ export async function main(argv: string[]): Promise<number> {
         winners,
         details,
         detailFetch: null,
+        detailsRequested: 0,
       });
       report.listPages = listPages.length;
-      report.detailsFetched = details.size;
       await writeDataset(dataDir, eventSlug, records, report);
       console.log(JSON.stringify(report, null, 2));
       return 0;

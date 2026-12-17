@@ -8,6 +8,7 @@ export interface ScrapeRequest {
   /** HTML を返す範囲を CSS セレクタで絞る（転送量と保存量を減らす） */
   includeSelectors?: string[];
   mainContentOnly?: boolean;
+  fresh?: boolean;
 }
 
 export interface ScrapeResult {
@@ -46,7 +47,7 @@ export class ContextDevFetcher implements PageFetcher {
     const res = await this.client.web.scrape({
       url: req.url,
       formats: req.format === "html" ? { html: true } : { markdown: true },
-      maxAgeMs: this.maxAgeMs,
+      maxAgeMs: req.fresh ? 0 : this.maxAgeMs,
       sharedParams,
       tags: ["ethglobal-winners-insight"],
     });

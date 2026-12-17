@@ -16,6 +16,8 @@ export interface IngestOptions {
   limitDetails?: number;
   /** true なら一覧だけ取り、詳細ページは取らない */
   listOnly?: boolean;
+  allProjects?: boolean;
+  resume?: boolean;
   /** 詳細の取り方を差し替える（Batch を使うとき） */
   fetchDetails?: (
     cards: Parameters<typeof fetchDetailsSequential>[1],
@@ -33,7 +35,7 @@ export interface IngestOutput {
 /**
  * 1 大会分を取り込む。
  * 1. 一覧ページを全部取り、賞ロゴの付いたカード（受賞作）を選ぶ
- * 2. 受賞作の詳細ページだけを取る（非受賞作の詳細は取らない）
+ * 2. 既定は受賞作のみ、明示指定時は全作品の詳細を取る（非受賞作の詳細は取らない）
  * 3. 生データを raw/ に保存し、解析結果をレコードにまとめる
  */
 export async function runIngest(opts: IngestOptions): Promise<IngestOutput> {
@@ -43,6 +45,7 @@ export async function runIngest(opts: IngestOptions): Promise<IngestOutput> {
 
   const list = await crawlEventList(opts.fetcher, opts.eventSlug, {
     maxPages: opts.maxPages,
+    readPage: opts.resume ? (page) => opts.raw.readPage(page) : undefined,
     onPage: async (page, result) => {
       if (result.content !== null) await opts.raw.saveListPage(page, result.content);
       log(`一覧 ${page} ページ目を取得${result.cacheHit ? "（キャッシュ）" : ""}`);
@@ -54,8 +57,18 @@ export async function runIngest(opts: IngestOptions): Promise<IngestOutput> {
 
   let detailFetch: DetailFetchResult | null = null;
   const details = new Map<string, ProjectDetail>();
-  if (!opts.listOnly && winners.length > 0) {
-    const targets = opts.limitDetails !== undefined ? winners.slice(0, opts.limitDetails) : winners;
+  const candidates = opts.allProjects ? list.cards : winners;
+  const selected = opts.listOnly ? [] : candidates.slice(0, opts.limitDetails);
+  const saved =
+    opts.resume && selected.length ? await opts.raw.readDetails() : new Map<string, string>();
+  const targets = selected.filter((card) => {
+    const md = saved.get(card.id);
+    if (!md?.trim()) return true;
+    details.set(card.id, parseDetailMarkdown(md));
+    return false;
+  });
+  if (opts.resume) log(`詳細を ${details.size} 件再利用、残り ${targets.length} 件`);
+  if (targets.length) {
     const fetchDetails =
       opts.fetchDetails ??
       ((cards) =>
@@ -78,6 +91,7 @@ export async function runIngest(opts: IngestOptions): Promise<IngestOutput> {
     winners,
     details,
     detailFetch,
+    detailsRequested: targets.length,
   });
   return { records, report, failed: detailFetch?.failed ?? [] };
 }

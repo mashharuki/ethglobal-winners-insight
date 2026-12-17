@@ -48,6 +48,7 @@ export function buildReport(input: {
   winners: ListCard[];
   details: Map<string, ProjectDetail>;
   detailFetch: DetailFetchResult | null;
+  detailsRequested: number;
 }): IngestReport {
   let prizeLines = 0;
   let prizeLinesParsed = 0;
@@ -69,8 +70,8 @@ export function buildReport(input: {
     cards: input.cards.length,
     winnerCards: input.winners.length,
     finalistCards: input.cards.filter(isFinalistCard).length,
-    detailsRequested: input.winners.length,
-    detailsFetched: input.detailFetch?.markdown.size ?? 0,
+    detailsRequested: input.detailsRequested,
+    detailsFetched: input.details.size,
     detailsFailed: input.detailFetch?.failed.length ?? 0,
     prizeLines,
     prizeLinesParsed,
