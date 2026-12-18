@@ -1,3 +1,4 @@
+import * as cheerio from "cheerio";
 import ContextDev from "context.dev";
 import { DEFAULT_MAX_AGE_MS } from "./config.js";
 import type { Throttle } from "./throttle.js";
@@ -5,7 +6,7 @@ import type { Throttle } from "./throttle.js";
 export interface ScrapeRequest {
   url: string;
   format: "html" | "markdown";
-  /** HTML を返す範囲を CSS セレクタで絞る（転送量と保存量を減らす） */
+  /** HTML を返す範囲を CSS セレクタで絞る（保存量を減らす） */
   includeSelectors?: string[];
   mainContentOnly?: boolean;
   fresh?: boolean;
@@ -40,24 +41,34 @@ export class ContextDevFetcher implements PageFetcher {
 
   async scrape(req: ScrapeRequest): Promise<ScrapeResult> {
     await this.throttle.wait();
-    const sharedParams: { includeSelectors?: string[]; mainContentOnly?: boolean } = {};
-    if (req.includeSelectors?.length) sharedParams.includeSelectors = req.includeSelectors;
-    if (req.mainContentOnly) sharedParams.mainContentOnly = true;
-
+    // Showcase はブラウザ描画時に page が消えることがある。元の HTTP 応答を使う。
+    const list = req.format === "html";
     const res = await this.client.web.scrape({
       url: req.url,
-      formats: req.format === "html" ? { html: true } : { markdown: true },
+      formats: list ? { bytes: true } : { markdown: true },
       maxAgeMs: req.fresh ? 0 : this.maxAgeMs,
-      sharedParams,
+      sharedParams: req.mainContentOnly ? { mainContentOnly: true } : {},
       tags: ["ethglobal-winners-insight"],
     });
 
-    const output = req.format === "html" ? res.html : res.markdown;
-    const ok = Boolean(output?.success) && typeof output?.data === "string";
+    const output = list ? res.bytes : res.markdown;
+    let content: string | null = null;
+    if (list && res.bytes?.success && res.bytes.data?.base64) {
+      const html = Buffer.from(res.bytes.data.base64, "base64").toString("utf8");
+      if (req.includeSelectors?.length) {
+        // bytes はサーバー側の includeSelectors が効かないため、保存前に絞る。
+        const $ = cheerio.load(html);
+        content = $.html($(req.includeSelectors.join(",")));
+      } else {
+        content = html;
+      }
+    } else if (!list && res.markdown?.success && typeof res.markdown.data === "string") {
+      content = res.markdown.data;
+    }
     return {
       url: req.url,
-      content: ok ? (output.data as string) : null,
-      error: ok ? null : describeFailure(output),
+      content,
+      error: content === null ? describeFailure(output) : null,
       creditsConsumed: res.key_metadata?.credits_consumed ?? 0,
       creditsRemaining: res.key_metadata?.credits_remaining ?? null,
       cacheHit: res.cache_metadata?.status === "hit",
