@@ -3,7 +3,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import type { ProjectRecord } from "@ewi/shared";
 import pg from "pg";
-import { sql } from "./query.js";
+import { sql } from "./load-queries.js";
 
 /** スポンサー名を ID にする。"The Graph" → "the-graph"、"0G" → "0g" */
 export function sponsorId(name: string): string {
