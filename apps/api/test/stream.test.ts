@@ -1,6 +1,6 @@
 import { once } from "node:events";
 import { expect, it } from "vitest";
-import { readAnswer } from "../../frontend/src/stream.js";
+import { readAnswer } from "../../frontend/src/utils/stream.js";
 import { createApiServer } from "../src/server.js";
 
 it("日本語を逐次表示し、配信後のエラーを確定回答にしない", async () => {
