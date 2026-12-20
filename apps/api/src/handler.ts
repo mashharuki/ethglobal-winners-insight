@@ -1,7 +1,7 @@
 import type { ApiError } from "@ewi/openapi";
 import type { APIGatewayProxyEventV2 } from "aws-lambda";
 import { type Analyst, ask } from "./chat.js";
-import { getSummary, queries } from "./database.js";
+import { getSummary, queries } from "./db/queries.js";
 
 function json(statusCode: number, body: unknown) {
   return {

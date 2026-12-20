@@ -1,6 +1,6 @@
 import type { Research, research } from "@ewi/analysis/chat";
 import type { ChatAnswer, ChatChart, ChatRow } from "@ewi/openapi";
-import { getSummary, queries } from "./database.js";
+import { getSummary, queries } from "./db/queries.js";
 
 import { type Language, messages } from "./messages.js";
 

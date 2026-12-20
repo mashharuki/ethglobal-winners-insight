@@ -3,7 +3,7 @@ import { type EventDataset, loadEvents, migrate } from "@ewi/db";
 import { readQuery } from "@ewi/db/query";
 import { ProjectRecordSchema } from "@ewi/shared";
 import pg from "pg";
-import { connection, credentials } from "./connection.js";
+import { connection, credentials } from "./db/connection.js";
 
 /** 公開用スナップショットを全件検証してから一括投入する。HTTP ルートには接続しない。 */
 export async function handler() {

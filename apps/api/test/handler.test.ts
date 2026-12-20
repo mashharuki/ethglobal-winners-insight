@@ -1,9 +1,9 @@
 import { expect, it, vi } from "vitest";
-import { getSummary } from "../src/database.js";
+import { getSummary } from "../src/db/queries.js";
 import { handler } from "../src/handler.js";
 
 // DB の応答を固定し、入力検証と HTTP ステータスの判定を単独で検証する。
-vi.mock("../src/database.js", () => ({ getSummary: vi.fn() }));
+vi.mock("../src/db/queries.js", () => ({ getSummary: vi.fn() }));
 it.each([undefined, "", "../abc", "a".repeat(101), "a' or true"])(
   "不正な slug %s は DB に渡さない",
   async (eventSlug) => {
