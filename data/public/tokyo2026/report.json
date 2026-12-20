@@ -1,0 +1,18 @@
+{
+  "eventSlug": "tokyo2026",
+  "startedAt": "2026-12-20T04:46:46.609Z",
+  "finishedAt": "2026-12-20T04:46:46.703Z",
+  "listPages": 8,
+  "cards": 254,
+  "winnerCards": 28,
+  "finalistCards": 8,
+  "detailsRequested": 0,
+  "detailsFetched": 254,
+  "detailsFailed": 0,
+  "prizeLines": 40,
+  "prizeLinesParsed": 40,
+  "prizeParseRate": 1,
+  "creditsConsumed": 0,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}

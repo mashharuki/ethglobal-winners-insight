@@ -1,0 +1,5712 @@
+[
+  {
+    "id": "15fnr",
+    "slug": "scalpless",
+    "url": "https://ethglobal.com/showcase/scalpless-15fnr",
+    "eventSlug": "tokyo2026",
+    "title": "ScalpLess",
+    "tagline": "Bot-proof Shopify drops: one human, one entry, fair onchain draws and resale capped at 110%",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ScalpLess",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "ea5f9",
+    "slug": "iceberg",
+    "url": "https://ethglobal.com/showcase/iceberg-ea5f9",
+    "eventSlug": "tokyo2026",
+    "title": "Iceberg",
+    "tagline": "Partially active AMM on 1inch Aqua & Uniswap v4: bots reach only the tip, the rest earns in Morpho",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Iceberg",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "4bcvt",
+    "slug": "tap-pay",
+    "url": "https://ethglobal.com/showcase/tap-pay-4bcvt",
+    "eventSlug": "tokyo2026",
+    "title": "Tap Pay",
+    "tagline": "Turn two Android phones into an ENS-verified NFC terminal with ETH-to-USDC payments.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Tap Pay",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "jr7nz",
+    "slug": "waterline",
+    "url": "https://ethglobal.com/showcase/waterline-jr7nz",
+    "eventSlug": "tokyo2026",
+    "title": "Waterline",
+    "tagline": "Proof of delivered compute. Verifies a rented GPU is the chip you paid for.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Waterline",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "ybtp8",
+    "slug": "axis",
+    "url": "https://ethglobal.com/showcase/axis-ybtp8",
+    "eventSlug": "tokyo2026",
+    "title": "Axis",
+    "tagline": "AI treasury agent that trades on Uniswap and asks a World ID-verified human before big moves",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Axis",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "4hnma",
+    "slug": "oniblock",
+    "url": "https://ethglobal.com/showcase/oniblock-4hnma",
+    "eventSlug": "tokyo2026",
+    "title": "OniBlock",
+    "tagline": "Uniswap v4 hook where an AI prices toxic arbitrage every block, and loses power if it's wrong.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "OniBlock",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [
+        {
+          "sponsor": "Uniswap Foundation",
+          "prizeName": "Best Uniswap Stack Contribution",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "Uniswap Foundation - Best Uniswap Stack Contribution 3rd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "tug3p",
+    "slug": "kismet",
+    "url": "https://ethglobal.com/showcase/kismet-tug3p",
+    "eventSlug": "tokyo2026",
+    "title": "Kismet",
+    "tagline": "Artists and collectors converge on kismet to create, collect and curate art",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Kismet",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "7bqxn",
+    "slug": "tripwire",
+    "url": "https://ethglobal.com/showcase/tripwire-7bqxn",
+    "eventSlug": "tokyo2026",
+    "title": "Tripwire",
+    "tagline": "Self-hosted circuit breaker for smart contracts: checks all states, pauses before humans can react.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Tripwire",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "h3un2",
+    "slug": "kawaipay",
+    "url": "https://ethglobal.com/showcase/kawaipay-h3un2",
+    "eventSlug": "tokyo2026",
+    "title": "KawaiPay",
+    "tagline": "Turn human attention into verified, programmable payments with World ID and Sui.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "KawaiPay",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "y7dse",
+    "slug": "ninja-check",
+    "url": "https://ethglobal.com/showcase/ninja-check-y7dse",
+    "eventSlug": "tokyo2026",
+    "title": "Ninja Check",
+    "tagline": "Head-to-head benchmark of Ninja Scan and Web3 Antivirus on real Ethereum smart contracts",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Ninja Check",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "87152",
+    "slug": "dsap-protocol",
+    "url": "https://ethglobal.com/showcase/dsap-protocol-87152",
+    "eventSlug": "tokyo2026",
+    "title": "DSAP Protocol",
+    "tagline": "Spending limits for AI agents: ENS-published rules, World ID approval, Intercepta-screened payments",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DSAP Protocol",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "ch8ge",
+    "slug": "brick-finance",
+    "url": "https://ethglobal.com/showcase/brick-finance-ch8ge",
+    "eventSlug": "tokyo2026",
+    "title": "Brick Finance",
+    "tagline": "Tokenised real-world asset series with a Uniswap V4 hook market that keeps a standing floor bid",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Brick Finance",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "v04gz",
+    "slug": "my-agent-ohana",
+    "url": "https://ethglobal.com/showcase/my-agent-ohana-v04gz",
+    "eventSlug": "tokyo2026",
+    "title": "My Agent Ohana",
+    "tagline": "One verified human blesses AI agents — ENS names, a guarded Aqua pool, and consent you can revoke.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "My Agent Ohana",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "ke33e",
+    "slug": "ratespace",
+    "url": "https://ethglobal.com/showcase/ratespace-ke33e",
+    "eventSlug": "tokyo2026",
+    "title": "RateSpace",
+    "tagline": "Swap any staked-ETH token on 1inch Aqua at its live oracle rate, from one shared ETH balance.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "RateSpace",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "ihhmq",
+    "slug": "mental-poker",
+    "url": "https://ethglobal.com/showcase/mental-poker-ihhmq",
+    "eventSlug": "tokyo2026",
+    "title": "Mental Poker",
+    "tagline": "Decentralized poker for 3 players with a new frontend for evm wallets.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Mental Poker",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "sk506",
+    "slug": "dedan",
+    "url": "https://ethglobal.com/showcase/dedan-sk506",
+    "eventSlug": "tokyo2026",
+    "title": "Dedan",
+    "tagline": "Decentralized CDN where World ID-verified humans measure every node, so you get the fastest one.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Dedan",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "3zc9u",
+    "slug": "aegisnet",
+    "url": "https://ethglobal.com/showcase/aegisnet-3zc9u",
+    "eventSlug": "tokyo2026",
+    "title": "AegisNet",
+    "tagline": "A permissioned agentic DeFi matrix combining ENSv2, 1inch SwapVM, Uniswap v4 & World ID",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AegisNet",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "rfcyu",
+    "slug": "suwappubot",
+    "url": "https://ethglobal.com/showcase/suwappubot-rfcyu",
+    "eventSlug": "tokyo2026",
+    "title": "SuwappuBot",
+    "tagline": "Cross-chain DEX infrastrucutre for humans and AI agents swap with SDK, MCP,Telegram, Web",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SuwappuBot",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "9erp9",
+    "slug": "naap",
+    "url": "https://ethglobal.com/showcase/naap-9erp9",
+    "eventSlug": "tokyo2026",
+    "title": "NaAP",
+    "tagline": "Live crash tests for AI agents that pay, plus a sandbox that exploits agent-written contracts",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NaAP",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "8pari",
+    "slug": "clausehash",
+    "url": "https://ethglobal.com/showcase/clausehash-8pari",
+    "eventSlug": "tokyo2026",
+    "title": "ClauseHash",
+    "tagline": "Private, Wallet-Signed Document Attestations. Useful for attestation in legal and policy workflows.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ClauseHash",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "gq4dx",
+    "slug": "tollgate",
+    "url": "https://ethglobal.com/showcase/tollgate-gq4dx",
+    "eventSlug": "tokyo2026",
+    "title": "Tollgate",
+    "tagline": "AI agents buy your leftover API credits per call in USDC via x402: screened, ENS-named, verified.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Tollgate",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "csff2",
+    "slug": "quotebridge",
+    "url": "https://ethglobal.com/showcase/quotebridge-csff2",
+    "eventSlug": "tokyo2026",
+    "title": "QuoteBridge",
+    "tagline": "Recover missing Tempo route quotes and validate execution before route comparison.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "QuoteBridge",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "0f8r1",
+    "slug": "izanagi",
+    "url": "https://ethglobal.com/showcase/izanagi-0f8r1",
+    "eventSlug": "tokyo2026",
+    "title": "Izanagi",
+    "tagline": "A wallet for AI agents that checks every payment, and can still stop one after it's been signed",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Izanagi",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "mv5e3",
+    "slug": "surety-project",
+    "url": "https://ethglobal.com/showcase/surety-project-mv5e3",
+    "eventSlug": "tokyo2026",
+    "title": "Surety Project",
+    "tagline": "On-chain accountability and financial recourse for autonomous AI agents.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Surety Project",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "7pav2",
+    "slug": "agent-payguard",
+    "url": "https://ethglobal.com/showcase/agent-payguard-7pav2",
+    "eventSlug": "tokyo2026",
+    "title": "Agent PayGuard",
+    "tagline": "A pre-signing control prototype for AI-agent purchases, using Intercepta recipient checks.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Agent PayGuard",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "qmt6t",
+    "slug": "unison",
+    "url": "https://ethglobal.com/showcase/unison-qmt6t",
+    "eventSlug": "tokyo2026",
+    "title": "Unison",
+    "tagline": "Move tokenized stocks between issuers 1:1, no selling. Uniswap v4 hook + private send on Sui.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Unison",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "qyawv",
+    "slug": "brandmystuff",
+    "url": "https://ethglobal.com/showcase/brandmystuff-qyawv",
+    "eventSlug": "tokyo2026",
+    "title": "BrandMyStuff",
+    "tagline": "A marketplace for ad space on everyday objects: AI-verified, investor-owned, settled on Sui.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "BrandMyStuff",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "y62cx",
+    "slug": "himitsu",
+    "url": "https://ethglobal.com/showcase/himitsu-y62cx",
+    "eventSlug": "tokyo2026",
+    "title": "Himitsu",
+    "tagline": "Private trading without an app relayer, powered by EIP-8141 frame transactions.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Himitsu",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "geed9",
+    "slug": "yieldsolver",
+    "url": "https://ethglobal.com/showcase/yieldsolver-geed9",
+    "eventSlug": "tokyo2026",
+    "title": "YieldSolver",
+    "tagline": "DeFi deposits chase the best APY and fill 1inch intents on Base, earning yield and fees together",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "YieldSolver",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "gaui1",
+    "slug": "flyns",
+    "url": "https://ethglobal.com/showcase/flyns-gaui1",
+    "eventSlug": "tokyo2026",
+    "title": "FlyNS",
+    "tagline": "Autonomous fruit fly agents with unique ENS identities, inspired by real connectome data.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FlyNS",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "0c5ea",
+    "slug": "proviso",
+    "url": "https://ethglobal.com/showcase/proviso-0c5ea",
+    "eventSlug": "tokyo2026",
+    "title": "Proviso",
+    "tagline": "AI shopping agent that pays from your own wallet, bound by rules on ENSv2 and World ID approvals.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Proviso",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "3xrns",
+    "slug": "go-health-me",
+    "url": "https://ethglobal.com/showcase/go-health-me-3xrns",
+    "eventSlug": "tokyo2026",
+    "title": "Go Health Me",
+    "tagline": "Put money on your own sleep or workouts. Your wearable proves it, SPOTTER pays the players who hit.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Go Health Me",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "qzc2i",
+    "slug": "meigi-mingyi",
+    "url": "https://ethglobal.com/showcase/meigi-mingyi-qzc2i",
+    "eventSlug": "tokyo2026",
+    "title": "Meigi (名義)",
+    "tagline": "Confirmation of Payee for stablecoins and AI agents. Pay companies, not addresses.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Meigi (名義)",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "71cie",
+    "slug": "nacre",
+    "url": "https://ethglobal.com/showcase/nacre-71cie",
+    "eventSlug": "tokyo2026",
+    "title": "nacre",
+    "tagline": "Your Uniswap range can go quiet. Nacre puts a funded floor under your trading fees.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "nacre",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "fonb5",
+    "slug": "buckets",
+    "url": "https://ethglobal.com/showcase/buckets-fonb5",
+    "eventSlug": "tokyo2026",
+    "title": "Buckets",
+    "tagline": "Self-custodial DeFi with programmable policies for bounded, onchain execution.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Buckets",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "kbp37",
+    "slug": "bonded",
+    "url": "https://ethglobal.com/showcase/bonded-kbp37",
+    "eventSlug": "tokyo2026",
+    "title": "Bonded",
+    "tagline": "Bonded stops AI payment agents from paying fraudulent invoices by re-checking every fact first.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Bonded",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "z7fie",
+    "slug": "agents-list",
+    "url": "https://ethglobal.com/showcase/agents-list-z7fie",
+    "eventSlug": "tokyo2026",
+    "title": "Agent's List",
+    "tagline": "Angie's List for AI agents. Every hire is ENS-named, Intercepta-screened and World ID-approved.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Agent's List",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "136s7",
+    "slug": "fleet-naming-service",
+    "url": "https://ethglobal.com/showcase/fleet-naming-service-136s7",
+    "eventSlug": "tokyo2026",
+    "title": "Fleet Naming Service",
+    "tagline": "One ENSv2 registry, many doorways: hire an AI agent fleet with one tx, fire it with one.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Fleet Naming Service",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "sxg7a",
+    "slug": "dead-or-alive-agent",
+    "url": "https://ethglobal.com/showcase/dead-or-alive-agent-sxg7a",
+    "eventSlug": "tokyo2026",
+    "title": "Dead or Alive Agent",
+    "tagline": "Pre-sign x402 payment screening with automatic holds and human-reviewed recovery controls.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Dead or Alive Agent",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "0vft8",
+    "slug": "swish",
+    "url": "https://ethglobal.com/showcase/swish-0vft8",
+    "eventSlug": "tokyo2026",
+    "title": "Swish",
+    "tagline": "Only wallet you will ever need for agentic economy, wallet where your agents are the account holders",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Swish",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "44185",
+    "slug": "cypher-brain",
+    "url": "https://ethglobal.com/showcase/cypher-brain-44185",
+    "eventSlug": "tokyo2026",
+    "title": "Cypher Brain",
+    "tagline": "Give an AI agent an ENSv2-scoped, revocable wallet permission for one field. Never your funds.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Cypher Brain",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "cr2kk",
+    "slug": "yuin",
+    "url": "https://ethglobal.com/showcase/yuin-cr2kk",
+    "eventSlug": "tokyo2026",
+    "title": "yuin",
+    "tagline": "Privacy-preserving sign-in for any app — email or Google in, smart account out. No address mapping.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "yuin",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "g4o8g",
+    "slug": "aicity",
+    "url": "https://ethglobal.com/showcase/aicity-g4o8g",
+    "eventSlug": "tokyo2026",
+    "title": "AICity",
+    "tagline": "We make it dead simple to launch your own pop up city. It is Ethereum and AI agent native.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AICity",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "zkkiy",
+    "slug": "suidobashi",
+    "url": "https://ethglobal.com/showcase/suidobashi-zkkiy",
+    "eventSlug": "tokyo2026",
+    "title": "SuiDoBashi",
+    "tagline": "DeFi talent marketplace on Sui: local AI reads intent, your wallet signs every transaction safely",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SuiDoBashi",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "vtya3",
+    "slug": "mynahealth",
+    "url": "https://ethglobal.com/showcase/mynahealth-vtya3",
+    "eventSlug": "tokyo2026",
+    "title": "MynaHealth",
+    "tagline": "Zero-knowledge medical eligibility for Japan: prove the condition, keep the record.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MynaHealth",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "kxy0z",
+    "slug": "levarac",
+    "url": "https://ethglobal.com/showcase/levarac-kxy0z",
+    "eventSlug": "tokyo2026",
+    "title": "Levarac",
+    "tagline": "A peer-to-peer check of who was really there: phones that meet sign.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Levarac",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "v1osn",
+    "slug": "kakunin",
+    "url": "https://ethglobal.com/showcase/kakunin-v1osn",
+    "eventSlug": "tokyo2026",
+    "title": "Kakunin",
+    "tagline": "Projects publish their team on ENSv2. Anyone checks in 1s if a recruiter is really a member.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Kakunin",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "wv8b4",
+    "slug": "kido",
+    "url": "https://ethglobal.com/showcase/kido-wv8b4",
+    "eventSlug": "tokyo2026",
+    "title": "Kido",
+    "tagline": "Kido turns complex cross-chain Web3 protocols into simple, secure actions anyone can use.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Kido",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "2mkp6",
+    "slug": "daytrader",
+    "url": "https://ethglobal.com/showcase/daytrader-2mkp6",
+    "eventSlug": "tokyo2026",
+    "title": "DayTrader",
+    "tagline": "A trading market for hosted assets. Hosts sell early, traders speculate, all settled on 1inch Aqua.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "5e2gc"
+    ],
+    "detail": {
+      "title": "DayTrader",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [
+        {
+          "sponsor": "Curvegrid",
+          "prizeName": "Best RWA Tokenization Project",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Curvegrid - Best RWA Tokenization Project"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "49c6e",
+    "slug": "lortnoc-tahc",
+    "url": "https://ethglobal.com/showcase/lortnoc-tahc-49c6e",
+    "eventSlug": "tokyo2026",
+    "title": "Lortnoc Tahc",
+    "tagline": "Private conversations in public places. Natural language encryption for any comment box.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9",
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "Lortnoc Tahc",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Best Integration of ENSv2 into an Existing Project",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "ENS - Best Integration of ENSv2 into an Existing Project 2nd place"
+        },
+        {
+          "sponsor": "World",
+          "prizeName": "\\[Cont\\] Best IDKit Use Case",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "World - \\[Cont\\] Best IDKit Use Case"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "4amux",
+    "slug": "secueji",
+    "url": "https://ethglobal.com/showcase/secueji-4amux",
+    "eventSlug": "tokyo2026",
+    "title": "Secueji",
+    "tagline": "Secueji unifies AI code review, on-chain monitoring, and policy checks for Web3 operations.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Secueji",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "id5cm",
+    "slug": "takarakuji-2-0",
+    "url": "https://ethglobal.com/showcase/takarakuji-2-0-id5cm",
+    "eventSlug": "tokyo2026",
+    "title": "Takarakuji 2.0",
+    "tagline": "A Japanese scratch-off lottery, made provably fair on the Blockchain",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Takarakuji 2.0",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "h5379",
+    "slug": "lamble-fun",
+    "url": "https://ethglobal.com/showcase/lamble-fun-h5379",
+    "eventSlug": "tokyo2026",
+    "title": "lamble.fun",
+    "tagline": "Increase your chances of launching a successful token. Find the right narrative and launchpad.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "lamble.fun",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "9rop6",
+    "slug": "accord",
+    "url": "https://ethglobal.com/showcase/accord-9rop6",
+    "eventSlug": "tokyo2026",
+    "title": "Accord",
+    "tagline": "Give people and AI agents a budget, with spending limits you control.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Accord",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "7bqq0",
+    "slug": "pawn-shop",
+    "url": "https://ethglobal.com/showcase/pawn-shop-7bqq0",
+    "eventSlug": "tokyo2026",
+    "title": "Pawn Shop",
+    "tagline": "Lending and borrowing platform for vaulted collectibles and alt RWAs",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Pawn Shop",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "1cx1i",
+    "slug": "agentic-world",
+    "url": "https://ethglobal.com/showcase/agentic-world-1cx1i",
+    "eventSlug": "tokyo2026",
+    "title": "Agentic World",
+    "tagline": "Onchain identities for AI agents: services verify the agent itself, owners set what it may do.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Agentic World",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "9wx5k",
+    "slug": "swap-pay-invoice",
+    "url": "https://ethglobal.com/showcase/swap-pay-invoice-9wx5k",
+    "eventSlug": "tokyo2026",
+    "title": "Swap-Pay Invoice",
+    "tagline": "Billing module accepting token swap payment for merchants.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Swap-Pay Invoice",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "b9dcd",
+    "slug": "tokenise-tokyo",
+    "url": "https://ethglobal.com/showcase/tokenise-tokyo-b9dcd",
+    "eventSlug": "tokyo2026",
+    "title": "Tokenise Tokyo",
+    "tagline": "An RWA tokenization platform that turns idle city spaces into programmable rights.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Tokenise Tokyo",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "7m0fp",
+    "slug": "tenjo",
+    "url": "https://ethglobal.com/showcase/tenjo-7m0fp",
+    "eventSlug": "tokyo2026",
+    "title": "Tenjō",
+    "tagline": "Lose a ballot, gain a chance: gacha’s pity ceiling for ticket ballots, on World ID and Sui.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Tenjō",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "usujd",
+    "slug": "knowledge01",
+    "url": "https://ethglobal.com/showcase/knowledge01-usujd",
+    "eventSlug": "tokyo2026",
+    "title": "Knowledge01",
+    "tagline": "A knowledge network stores what agents learn under your ENS - versioned, encrypted, and portable.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Knowledge01",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "t4eai",
+    "slug": "gomigo",
+    "url": "https://ethglobal.com/showcase/gomigo-t4eai",
+    "eventSlug": "tokyo2026",
+    "title": "GomiGo",
+    "tagline": "Tokyo has no public bins. GomiGo unlocks private dumpsters via World ID proof + ENSv2 registry.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GomiGo",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "m76vj",
+    "slug": "fintessa",
+    "url": "https://ethglobal.com/showcase/fintessa-m76vj",
+    "eventSlug": "tokyo2026",
+    "title": "FinTessa",
+    "tagline": "A DApp router that atomically splits one token into a weighted basket —> one tx, zero dust.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FinTessa",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "j0ozr",
+    "slug": "sidekey",
+    "url": "https://ethglobal.com/showcase/sidekey-j0ozr",
+    "eventSlug": "tokyo2026",
+    "title": "sidekey",
+    "tagline": "Trade from the wallet you already own, signed with Google. No popups. Your key stays in charge",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "sidekey",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "jrw31",
+    "slug": "resqueue",
+    "url": "https://ethglobal.com/showcase/resqueue-jrw31",
+    "eventSlug": "tokyo2026",
+    "title": "Resqueue",
+    "tagline": "Resqueue: An Economy where AI / Robots hire humans to perform tasks.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Resqueue",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "uyeam",
+    "slug": "aquavol",
+    "url": "https://ethglobal.com/showcase/aquavol-uyeam",
+    "eventSlug": "tokyo2026",
+    "title": "AquaVol",
+    "tagline": "AquaVol uses custom SwapVM instructions for self-custodial options with dynamic pricing.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AquaVol",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "uc1id",
+    "slug": "suica-os",
+    "url": "https://ethglobal.com/showcase/suica-os-uc1id",
+    "eventSlug": "tokyo2026",
+    "title": "suica os",
+    "tagline": "A fully hallucinated OS composed by a Jev for Sui DeFi; Type anything, get app in realtime",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "suica os",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "zdi9k",
+    "slug": "ens-verification",
+    "url": "https://ethglobal.com/showcase/ens-verification-zdi9k",
+    "eventSlug": "tokyo2026",
+    "title": "ENS Verification",
+    "tagline": "Verifiable social and email records for ENSv2, with delegated permissions and sponsored updates.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ENS Verification",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "7i7d0",
+    "slug": "radius",
+    "url": "https://ethglobal.com/showcase/radius-7i7d0",
+    "eventSlug": "tokyo2026",
+    "title": "Radius",
+    "tagline": "Radius makes your ENS subname the credential for every piece of infrastructure in a network",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "Radius",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Best Integration of ENSv2 into an Existing Project",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "ENS - Best Integration of ENSv2 into an Existing Project 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "mxtp3",
+    "slug": "on-experiencenetwork",
+    "url": "https://ethglobal.com/showcase/on-experiencenetwork-mxtp3",
+    "eventSlug": "tokyo2026",
+    "title": "on-experiencenetwork",
+    "tagline": "A human-owned memory network that lets AI agents access lived experience with consent.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "on-experiencenetwork",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "i76w0",
+    "slug": "agent-bank",
+    "url": "https://ethglobal.com/showcase/agent-bank-i76w0",
+    "eventSlug": "tokyo2026",
+    "title": "Agent Bank",
+    "tagline": "Agent Bank: Humans set the rules, AI move the money. AI pays bills and invests idle cash in DeFi",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Agent Bank",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "tsemy",
+    "slug": "phinary",
+    "url": "https://ethglobal.com/showcase/phinary-tsemy",
+    "eventSlug": "tokyo2026",
+    "title": "Phinary",
+    "tagline": "Binary markets AS Uniswap pools. No external oracle, no orderbook, no API, no service",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Phinary",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "tc9fp",
+    "slug": "kagi-wallet",
+    "url": "https://ethglobal.com/showcase/kagi-wallet-tc9fp",
+    "eventSlug": "tokyo2026",
+    "title": "Kagi Wallet",
+    "tagline": "Give AI agents delegated keys from a self-custody MPC wallet. Spend more? Your ESP32s sign over IR.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "t4hjq",
+      "5e2gc"
+    ],
+    "detail": {
+      "title": "Kagi Wallet",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [
+        {
+          "sponsor": "Intercepta",
+          "prizeName": "Safe Agent-to-Agent Payments with x402",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Intercepta - Safe Agent-to-Agent Payments with x402 1st place"
+        },
+        {
+          "sponsor": "Curvegrid",
+          "prizeName": "Best AI Agent Project",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Curvegrid - Best AI Agent Project"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "a4wtt",
+    "slug": "croquis-kurotsuki",
+    "url": "https://ethglobal.com/showcase/croquis-kurotsuki-a4wtt",
+    "eventSlug": "tokyo2026",
+    "title": "Croquis (クロッキー)",
+    "tagline": "Draw a 3 minute sticker on your phone inside LINE and gift it to a friend as a one-of-one NFT.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Croquis (クロッキー)",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "3cyeb",
+    "slug": "zigel",
+    "url": "https://ethglobal.com/showcase/zigel-3cyeb",
+    "eventSlug": "tokyo2026",
+    "title": "Zigel",
+    "tagline": "Trusted transport payments: human verification, secure swaps, and verifiable Filecoin evidence.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Zigel",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "gpr2k",
+    "slug": "hank0",
+    "url": "https://ethglobal.com/showcase/hank0-gpr2k",
+    "eventSlug": "tokyo2026",
+    "title": "Hank0",
+    "tagline": "ENS names as trading permissions for a Uniswap v4 permissioned pool holding a tokenized stock",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Hank0",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "hanzy",
+    "slug": "ic-pay",
+    "url": "https://ethglobal.com/showcase/ic-pay-hanzy",
+    "eventSlug": "tokyo2026",
+    "title": "IC Pay",
+    "tagline": "Bringing stablecoin payments to everyday Japan through the IC cards people already carry.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "IC Pay",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "rn3nc",
+    "slug": "omamoris",
+    "url": "https://ethglobal.com/showcase/omamoris-rn3nc",
+    "eventSlug": "tokyo2026",
+    "title": "Omamoris",
+    "tagline": "Give your AI agent a budget, not your keys. It shops on its own, only for what you asked.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Omamoris",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal Tokyo 2026 Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal Tokyo 2026 Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "z11ah",
+    "slug": "wamia",
+    "url": "https://ethglobal.com/showcase/wamia-z11ah",
+    "eventSlug": "tokyo2026",
+    "title": "Wamia",
+    "tagline": "A liquidity backstop for yield trading that stops unfair liquidations.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "if0ri"
+    ],
+    "detail": {
+      "title": "Wamia",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [
+        {
+          "sponsor": "1inch",
+          "prizeName": "Build an Aqua App",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "1inch - Build an Aqua App 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "0o9h1",
+    "slug": "md-transfer-protocol",
+    "url": "https://ethglobal.com/showcase/md-transfer-protocol-0o9h1",
+    "eventSlug": "tokyo2026",
+    "title": "MD Transfer Protocol",
+    "tagline": "Sign and publish Markdown under ENS names. Verify integrity and current team authorization.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MD Transfer Protocol",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "ar8v8",
+    "slug": "pdfi",
+    "url": "https://ethglobal.com/showcase/pdfi-ar8v8",
+    "eventSlug": "tokyo2026",
+    "title": "PDFi +",
+    "tagline": "A PDF invoice that pays itself, only to the vault its ENS name publishes, and sells on 1inch Aqua",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PDFi +",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "wrxop",
+    "slug": "plain-safe",
+    "url": "https://ethglobal.com/showcase/plain-safe-wrxop",
+    "eventSlug": "tokyo2026",
+    "title": "Plain Safe",
+    "tagline": "A local-first, privacy-focused Safe multisig UI with no backend.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Plain Safe",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "xg9k4",
+    "slug": "sekisho",
+    "url": "https://ethglobal.com/showcase/sekisho-xg9k4",
+    "eventSlug": "tokyo2026",
+    "title": "Sekisho",
+    "tagline": "Sekisho screens AI agent payments before signing and records the evidence behind each decision.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Sekisho",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "x9odv",
+    "slug": "intentlinks",
+    "url": "https://ethglobal.com/showcase/intentlinks-x9odv",
+    "eventSlug": "tokyo2026",
+    "title": "IntentLinks",
+    "tagline": "Shareable links that give AI agents bounded, revocable spending power — enforced by Sui, not us.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "IntentLinks",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "rq64d",
+    "slug": "travely",
+    "url": "https://ethglobal.com/showcase/travely-rq64d",
+    "eventSlug": "tokyo2026",
+    "title": "travely",
+    "tagline": "Live multimodal travel tracking with gas-sponsored USDC delay insurance on Sui.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "travely",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "zwhpq",
+    "slug": "cross-permit",
+    "url": "https://ethglobal.com/showcase/cross-permit-zwhpq",
+    "eventSlug": "tokyo2026",
+    "title": "Cross-permit",
+    "tagline": "One EIP-712 signature arms token allowances on  every chain.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Cross-permit",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "f9svn",
+    "slug": "sworn",
+    "url": "https://ethglobal.com/showcase/sworn-f9svn",
+    "eventSlug": "tokyo2026",
+    "title": "Sworn",
+    "tagline": "A Uniswap v4 router that makes the quote and the trade the same transaction, so hooks can't lie.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Sworn",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "ms4gx",
+    "slug": "surety",
+    "url": "https://ethglobal.com/showcase/surety-ms4gx",
+    "eventSlug": "tokyo2026",
+    "title": "Surety",
+    "tagline": "Insurance for AI agents you trust with money: if one gets tricked, you're paid back the same day",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "Surety",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "Best Use of World ID for Agents",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "World - Best Use of World ID for Agents"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "ydmgu",
+    "slug": "tegata",
+    "url": "https://ethglobal.com/showcase/tegata-ydmgu",
+    "eventSlug": "tokyo2026",
+    "title": "Tegata",
+    "tagline": "Invoices tokenized and sold for JPYC on Uniswap v4, priced on the debtor's credit curve.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Tegata",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "xx8vk",
+    "slug": "guardpay",
+    "url": "https://ethglobal.com/showcase/guardpay-xx8vk",
+    "eventSlug": "tokyo2026",
+    "title": "GuardPay",
+    "tagline": "Treasury agent that screens every x402 invoice payment with Intercepta; big ones need World ID",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GuardPay",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "ikaho",
+    "slug": "petri",
+    "url": "https://ethglobal.com/showcase/petri-ikaho",
+    "eventSlug": "tokyo2026",
+    "title": "Petri",
+    "tagline": "Darwinian evolution for AI agents: harnesses mutate, get tested, and only verified winners survive.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Petri",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "snyca",
+    "slug": "omamori",
+    "url": "https://ethglobal.com/showcase/omamori-snyca",
+    "eventSlug": "tokyo2026",
+    "title": "Omamori",
+    "tagline": "AI payment agent for the elderly: family rules in ENSv2, Intercepta screening, World ID approval.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Omamori",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "v59qt",
+    "slug": "ask2human",
+    "url": "https://ethglobal.com/showcase/ask2human-v59qt",
+    "eventSlug": "tokyo2026",
+    "title": "Ask2Human",
+    "tagline": "AI agents hire verified humans for real-world tasks, with World ID and USDC on Sui.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Ask2Human",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "abxnx",
+    "slug": "relay",
+    "url": "https://ethglobal.com/showcase/relay-abxnx",
+    "eventSlug": "tokyo2026",
+    "title": "Relay",
+    "tagline": "Bundle your APIs then delegate by ENS name to anyone with Enhanced Access Control",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "Relay",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Best Use of ENSv2",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "ENS - Best Use of ENSv2 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "1done",
+    "slug": "end-credits",
+    "url": "https://ethglobal.com/showcase/end-credits-1done",
+    "eventSlug": "tokyo2026",
+    "title": "End Credits",
+    "tagline": "Your AI agent voluntarily tips the open-source packages it used, from your budget, scam-checked.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "End Credits",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "hrf4v",
+    "slug": "mirr0tech",
+    "url": "https://ethglobal.com/showcase/mirr0tech-hrf4v",
+    "eventSlug": "tokyo2026",
+    "title": "mirr0tech",
+    "tagline": "AI + formal verification turn an RWA legal agreement into the smart contracts that enforce it.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "mirr0tech",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "9h4kv",
+    "slug": "legacy",
+    "url": "https://ethglobal.com/showcase/legacy-9h4kv",
+    "eventSlug": "tokyo2026",
+    "title": "Legacy",
+    "tagline": "Self-custodial crypto inheritance on World Chain: check in with World ID, or heirs inherit.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Legacy",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "1xtbn",
+    "slug": "xswap",
+    "url": "https://ethglobal.com/showcase/xswap-1xtbn",
+    "eventSlug": "tokyo2026",
+    "title": "XSwap",
+    "tagline": "One-click Uniswap buys from X cashtags, with scam checks and World ID-verified creator kickbacks",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "026zc",
+      "t4hjq"
+    ],
+    "detail": {
+      "title": "XSwap",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [
+        {
+          "sponsor": "Uniswap Foundation",
+          "prizeName": "Best Uniswap Stack Contribution",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Uniswap Foundation - Best Uniswap Stack Contribution 2nd place"
+        },
+        {
+          "sponsor": "Intercepta",
+          "prizeName": "Add Payment Screening to Your Agent or x402 Service",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Intercepta - Add Payment Screening to Your Agent or x402 Service"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "8br6f",
+    "slug": "tradebridge",
+    "url": "https://ethglobal.com/showcase/tradebridge-8br6f",
+    "eventSlug": "tokyo2026",
+    "title": "TradeBridge",
+    "tagline": "TradeBridge: AI agents reconcile trades, humans approve with World ID, and Sui settles.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "TradeBridge",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "ocn48",
+    "slug": "hanko",
+    "url": "https://ethglobal.com/showcase/hanko-ocn48",
+    "eventSlug": "tokyo2026",
+    "title": "hanko",
+    "tagline": "The human seal for AI agent payments: onchain mandates, risk screening, and human approval.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "hanko",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "47jzv",
+    "slug": "antiscalper-protocol",
+    "url": "https://ethglobal.com/showcase/antiscalper-protocol-47jzv",
+    "eventSlug": "tokyo2026",
+    "title": "AntiScalper Protocol",
+    "tagline": "Sybil-resistant access to scarce physical drops: World ID gates the claim, Sui settles it.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "vsbye"
+    ],
+    "detail": {
+      "title": "AntiScalper Protocol",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [
+        {
+          "sponsor": "Sui",
+          "prizeName": "DeFi, Payments, Agents",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Sui - DeFi, Payments, Agents 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "b14pr",
+    "slug": "tide",
+    "url": "https://ethglobal.com/showcase/tide-b14pr",
+    "eventSlug": "tokyo2026",
+    "title": "Tide",
+    "tagline": "A Partially Active AMM that hides most of its inventory from arbitrage bots every block.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "Tide",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Best Use of ENSv2",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "ENS - Best Use of ENSv2 3rd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "xzbqi",
+    "slug": "handshake",
+    "url": "https://ethglobal.com/showcase/handshake-xzbqi",
+    "eventSlug": "tokyo2026",
+    "title": "Handshake",
+    "tagline": "A guardrail for AI agent payments: screens every x402 payment for risk and escalates to a human.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Handshake",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "o5o1t",
+    "slug": "agentize",
+    "url": "https://ethglobal.com/showcase/agentize-o5o1t",
+    "eventSlug": "tokyo2026",
+    "title": "Agentize",
+    "tagline": "Turn human shops into agent-readable stores in mins, World-verified merchants, Intercepta @ x402.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Agentize",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "b9dpi",
+    "slug": "consent-ledger",
+    "url": "https://ethglobal.com/showcase/consent-ledger-b9dpi",
+    "eventSlug": "tokyo2026",
+    "title": "consent-ledger",
+    "tagline": "A consent record for body-scan data, so an AI pipeline has to ask before it generates.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "consent-ledger",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "6t9de",
+    "slug": "mamori",
+    "url": "https://ethglobal.com/showcase/mamori-6t9de",
+    "eventSlug": "tokyo2026",
+    "title": "MAMORI",
+    "tagline": "A safer haven for traders to earn more, manage risk better, and lose less.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MAMORI",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "wb2jn",
+    "slug": "bioagent",
+    "url": "https://ethglobal.com/showcase/bioagent-wb2jn",
+    "eventSlug": "tokyo2026",
+    "title": "BioAgent",
+    "tagline": "Infrastructure for connectome-driven agents that turn onchain signals into adaptive actions",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "BioAgent",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "wcfbo",
+    "slug": "ephemeral-wallet",
+    "url": "https://ethglobal.com/showcase/ephemeral-wallet-wcfbo",
+    "eventSlug": "tokyo2026",
+    "title": "Ephemeral Wallet",
+    "tagline": "Disposable wallets that let AI agents spend within limits and refuse risky counterparties",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Ephemeral Wallet",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "vku2x",
+    "slug": "familyproof",
+    "url": "https://ethglobal.com/showcase/familyproof-vku2x",
+    "eventSlug": "tokyo2026",
+    "title": "FamilyProof",
+    "tagline": "ZK proof of trust + World ID: stop AI voice-clone scams and keep AI agents under human approval.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FamilyProof",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "yfa52",
+    "slug": "basecamp-pass",
+    "url": "https://ethglobal.com/showcase/basecamp-pass-yfa52",
+    "eventSlug": "tokyo2026",
+    "title": "Basecamp Pass",
+    "tagline": "World ID proves who you are. A soulbound Ethereum key proves you may enter. The door needs both.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Basecamp Pass",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "eijhx",
+    "slug": "placed",
+    "url": "https://ethglobal.com/showcase/placed-eijhx",
+    "eventSlug": "tokyo2026",
+    "title": "Placed",
+    "tagline": "A global ad market for attention: auction ad space anywhere, on anything, and trade future revenue.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "Placed",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "Best Use of IDKit",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "World - Best Use of IDKit"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "jxiyu",
+    "slug": "risksir",
+    "url": "https://ethglobal.com/showcase/risksir-jxiyu",
+    "eventSlug": "tokyo2026",
+    "title": "Risksir",
+    "tagline": "Risksir regression-tests payment policies for safer autonomous x402 agent payments.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Risksir",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "g6f3g",
+    "slug": "sodera",
+    "url": "https://ethglobal.com/showcase/sodera-g6f3g",
+    "eventSlug": "tokyo2026",
+    "title": "Sodera",
+    "tagline": "Sodera turns your Android phone into a seedless, passkey-powered Ethereum wallet.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Sodera",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "0qu1k",
+    "slug": "ascii-onboarding-sim",
+    "url": "https://ethglobal.com/showcase/ascii-onboarding-sim-0qu1k",
+    "eventSlug": "tokyo2026",
+    "title": "ASCII Onboarding Sim",
+    "tagline": "A walkable ASCII world where an wizard teaches you ETH, ENS, then you trade on Uniswap for real.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ASCII Onboarding Sim",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "pnhku",
+    "slug": "chainkeys",
+    "url": "https://ethglobal.com/showcase/chainkeys-pnhku",
+    "eventSlug": "tokyo2026",
+    "title": "ChainKeys",
+    "tagline": "You fund the contract. The agent gets a key. The key can ask. It cannot take the balance.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ChainKeys",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "jdjsq",
+    "slug": "fan-fare",
+    "url": "https://ethglobal.com/showcase/fan-fare-jdjsq",
+    "eventSlug": "tokyo2026",
+    "title": "Fan Fare",
+    "tagline": "Scalper-proof RWA merch drops: a fan raffle + Vickrey auction where winners pay the 2nd-highest bid",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Fan Fare",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "m2d72",
+    "slug": "yohaku",
+    "url": "https://ethglobal.com/showcase/yohaku-m2d72",
+    "eventSlug": "tokyo2026",
+    "title": "yohaku",
+    "tagline": "Agents never sleep. People do. Yohaku routes their requests, so only what needs a human reaches one.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "yohaku",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal Tokyo 2026 Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal Tokyo 2026 Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "umh78",
+    "slug": "seawall",
+    "url": "https://ethglobal.com/showcase/seawall-umh78",
+    "eventSlug": "tokyo2026",
+    "title": "SeaWall",
+    "tagline": "Aqua-powered ETH downside insurance: fully collateralized puts, SwapVM-enforced settlement.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SeaWall",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "3c259",
+    "slug": "horrortube",
+    "url": "https://ethglobal.com/showcase/horrortube-3c259",
+    "eventSlug": "tokyo2026",
+    "title": "HorrorTube",
+    "tagline": "A horror battle royale on late-night TV. Choose the monsters. Bet on the survivor.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "HorrorTube",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "d2vms",
+    "slug": "mamoru",
+    "url": "https://ethglobal.com/showcase/mamoru-d2vms",
+    "eventSlug": "tokyo2026",
+    "title": "Mamoru",
+    "tagline": "Non-custodial savings account on Base. Passkey Safe, scoped Uniswap session, live to 25 USDC.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Mamoru",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "hmwie",
+    "slug": "holster",
+    "url": "https://ethglobal.com/showcase/holster-hmwie",
+    "eventSlug": "tokyo2026",
+    "title": "Holster",
+    "tagline": "A TWAP price band for AMM LPs: pull the losing side on sudden moves. Uniswap v4 hook + 1inch Aqua.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Holster",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "ae17z",
+    "slug": "feefifofum-handoff",
+    "url": "https://ethglobal.com/showcase/feefifofum-handoff-ae17z",
+    "eventSlug": "tokyo2026",
+    "title": "feefifofum (handoff)",
+    "tagline": "A market-making vault on 1inch Aqua that quotes over ENS CCIP-Read and fills Uniswap v4 swaps",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "feefifofum (handoff)",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "bogh8",
+    "slug": "dstruct",
+    "url": "https://ethglobal.com/showcase/dstruct-bogh8",
+    "eventSlug": "tokyo2026",
+    "title": "Dstruct",
+    "tagline": "An AI workspace to help web3 founders prepare for incorporation and coordinate legal work.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Dstruct",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "4b9vf",
+    "slug": "entrotter",
+    "url": "https://ethglobal.com/showcase/entrotter-4b9vf",
+    "eventSlug": "tokyo2026",
+    "title": "Entrotter",
+    "tagline": "A time machine for onchain decisions: compare Uniswap outcomes, gas and reasons to act or hold.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Entrotter",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "y0kqu",
+    "slug": "proof-of-promise",
+    "url": "https://ethglobal.com/showcase/proof-of-promise-y0kqu",
+    "eventSlug": "tokyo2026",
+    "title": "Proof of Promise",
+    "tagline": "Trust between strangers with minimal proof and maximum privacy.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Proof of Promise",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "jix5c",
+    "slug": "mochi-mart",
+    "url": "https://ethglobal.com/showcase/mochi-mart-jix5c",
+    "eventSlug": "tokyo2026",
+    "title": "Mochi Mart",
+    "tagline": "A 3D VRM shop selling onchain unlocks; Intercepta screens every payer and gift recipient first.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Mochi Mart",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "385c6",
+    "slug": "re-leash",
+    "url": "https://ethglobal.com/showcase/re-leash-385c6",
+    "eventSlug": "tokyo2026",
+    "title": "Re:Leash",
+    "tagline": "Permission for an AI agent that shrinks on its own unless a verified human keeps showing up.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Re:Leash",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "ryesm",
+    "slug": "trustless-gacha",
+    "url": "https://ethglobal.com/showcase/trustless-gacha-ryesm",
+    "eventSlug": "tokyo2026",
+    "title": "Trustless Gacha",
+    "tagline": "Provably fair trading-card gacha on Sui: random draws, Seal-sealed boxes, collateral-backed prizes",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Trustless Gacha",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "i7srf",
+    "slug": "haulie",
+    "url": "https://ethglobal.com/showcase/haulie-i7srf",
+    "eventSlug": "tokyo2026",
+    "title": "Haulie",
+    "tagline": "Local delivery where couriers re-verify with World ID at every handoff and get paid from Sui escrow",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Haulie",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "y3diy",
+    "slug": "ninja-position",
+    "url": "https://ethglobal.com/showcase/ninja-position-y3diy",
+    "eventSlug": "tokyo2026",
+    "title": "Ninja Position",
+    "tagline": "A dashboard of what your holdings stand on: dependencies, incident replay, exits off shared ground.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Ninja Position",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "xq514",
+    "slug": "mcp-mpc-wallet",
+    "url": "https://ethglobal.com/showcase/mcp-mpc-wallet-xq514",
+    "eventSlug": "tokyo2026",
+    "title": "MCP MPC Wallet",
+    "tagline": "A wallet AI agents can use but never drain: 2-of-3 MPC with an attested enclave judge and passkeys.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MCP MPC Wallet",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "3wve8",
+    "slug": "tagtag",
+    "url": "https://ethglobal.com/showcase/tagtag-3wve8",
+    "eventSlug": "tokyo2026",
+    "title": "tagtag",
+    "tagline": "Leave AR stickers at real places, discover their notes, and collect the moments.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "tagtag",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "ihxf9",
+    "slug": "tiny-sprout",
+    "url": "https://ethglobal.com/showcase/tiny-sprout-ihxf9",
+    "eventSlug": "tokyo2026",
+    "title": "tiny sprout",
+    "tagline": "A tiny onchain garden that grows with daily care and blooms.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "tiny sprout",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "6taw1",
+    "slug": "klamp",
+    "url": "https://ethglobal.com/showcase/klamp-6taw1",
+    "eventSlug": "tokyo2026",
+    "title": "Klamp",
+    "tagline": "Issuers declare their token's canonical Uniswap v4 pool in ENSv2, so routers skip look-alike pools.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Klamp",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "e7hsv",
+    "slug": "fujiyama",
+    "url": "https://ethglobal.com/showcase/fujiyama-e7hsv",
+    "eventSlug": "tokyo2026",
+    "title": "FUJIYAMA",
+    "tagline": "Float-aware AMM protecting tokenized stocks from meme-driven onchain float squeezes.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FUJIYAMA",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "zbptt",
+    "slug": "kanoki-tbc",
+    "url": "https://ethglobal.com/showcase/kanoki-tbc-zbptt",
+    "eventSlug": "tokyo2026",
+    "title": "Kanoki - TBC",
+    "tagline": "Give agents capital, delegate less to sub-agents, enforce it on-chain: ENS roles, Uniswap v4, USDC.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Kanoki - TBC",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "v5ash",
+    "slug": "repute-pay",
+    "url": "https://ethglobal.com/showcase/repute-pay-v5ash",
+    "eventSlug": "tokyo2026",
+    "title": "Repute Pay",
+    "tagline": "WIP: An escrow payment system where contractors get paid from vetted clients.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Repute Pay",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "ti1m5",
+    "slug": "leash",
+    "url": "https://ethglobal.com/showcase/leash-ti1m5",
+    "eventSlug": "tokyo2026",
+    "title": "Leash",
+    "tagline": "ENS-native permissions for AI trading agents: name your agent, bound it on Uniswap v4, revoke it.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Leash",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "w3khx",
+    "slug": "chef-id-sapore-pay",
+    "url": "https://ethglobal.com/showcase/chef-id-sapore-pay-w3khx",
+    "eventSlug": "tokyo2026",
+    "title": "Chef ID - Sapore Pay",
+    "tagline": "World ID verifies unique humans; ENSv2 gives each Chef an on-chain identity for payouts.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Chef ID - Sapore Pay",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "431an",
+    "slug": "dauth",
+    "url": "https://ethglobal.com/showcase/dauth-431an",
+    "eventSlug": "tokyo2026",
+    "title": "DAuth",
+    "tagline": "Fully OAuth compliant decentralized identity provider with automatic payment using x402",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DAuth",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "y7trp",
+    "slug": "vexihakari",
+    "url": "https://ethglobal.com/showcase/vexihakari-y7trp",
+    "eventSlug": "tokyo2026",
+    "title": "VexiHakari",
+    "tagline": "Options via 1inch Aqua, with tokens pulled at fill and a Uniswap v4 TWAP quote guard.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "if0ri",
+      "026zc"
+    ],
+    "detail": {
+      "title": "VexiHakari",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [
+        {
+          "sponsor": "1inch",
+          "prizeName": "Build an Aqua App - Continuity Track",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "1inch - Build an Aqua App - Continuity Track 1st place"
+        },
+        {
+          "sponsor": "Uniswap Foundation",
+          "prizeName": "Best Uniswap Stack Contribution",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Uniswap Foundation - Best Uniswap Stack Contribution 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "qdkhq",
+    "slug": "mynachat",
+    "url": "https://ethglobal.com/showcase/mynachat-qdkhq",
+    "eventSlug": "tokyo2026",
+    "title": "Mynachat",
+    "tagline": "Join a patient group by proving your diagnosis from Myna Portal, without revealing anything else",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Mynachat",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "24g62",
+    "slug": "truth-skills",
+    "url": "https://ethglobal.com/showcase/truth-skills-24g62",
+    "eventSlug": "tokyo2026",
+    "title": "Truth Skills",
+    "tagline": "The first honest feedback loop for AI skills: graded from real usage, one World ID-verified human",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Truth Skills",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "368x0",
+    "slug": "bailiff",
+    "url": "https://ethglobal.com/showcase/bailiff-368x0",
+    "eventSlug": "tokyo2026",
+    "title": "Bailiff",
+    "tagline": "Any keeper can liquidate restricted-RWA loans via Uniswap v4. The RWA never leaves the allowlist.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "026zc"
+    ],
+    "detail": {
+      "title": "Bailiff",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [
+        {
+          "sponsor": "Uniswap Foundation",
+          "prizeName": "Best Uniswap Stack Contribution",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Uniswap Foundation - Best Uniswap Stack Contribution 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "2cdbd",
+    "slug": "versu",
+    "url": "https://ethglobal.com/showcase/versu-2cdbd",
+    "eventSlug": "tokyo2026",
+    "title": "versu!",
+    "tagline": "Hardware-verified rhythm game on chain. Pay 1 USDC for 3 games. Entry fees fund the prize pool.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "versu!",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "nj88t",
+    "slug": "ticket",
+    "url": "https://ethglobal.com/showcase/ticket-nj88t",
+    "eventSlug": "tokyo2026",
+    "title": "Ticket",
+    "tagline": "Ticket is a UI for representing Options Trading in a more intuitive way.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Ticket",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "dyqh3",
+    "slug": "seikyu",
+    "url": "https://ethglobal.com/showcase/seikyu-dyqh3",
+    "eventSlug": "tokyo2026",
+    "title": "Seikyu",
+    "tagline": "Sell unpaid invoices as ENSv2 names that expire on their due date, to World ID-verified investors.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Seikyu",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "apshc",
+    "slug": "nftranker",
+    "url": "https://ethglobal.com/showcase/nftranker-apshc",
+    "eventSlug": "tokyo2026",
+    "title": "NFTRanker",
+    "tagline": "Human-verified NFT voting with World ID: contextual checks, email-free sign-in, and verified feeds.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFTRanker",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "ocjum",
+    "slug": "rebind",
+    "url": "https://ethglobal.com/showcase/rebind-ocjum",
+    "eventSlug": "tokyo2026",
+    "title": "Rebind",
+    "tagline": "An agent job pool that only pays when the buyer and worker are two different humans.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Rebind",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "qmgg5",
+    "slug": "takarabako",
+    "url": "https://ethglobal.com/showcase/takarabako-qmgg5",
+    "eventSlug": "tokyo2026",
+    "title": "Takarabako",
+    "tagline": "Takarabako helps turn your leftover travel cash into dollar savings",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "if0ri",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Takarabako",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [
+        {
+          "sponsor": "1inch",
+          "prizeName": "Build an Aqua App - Continuity Track",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "1inch - Build an Aqua App - Continuity Track 2nd place"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal Tokyo 2026 Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal Tokyo 2026 Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "c3kcq",
+    "slug": "pagointent",
+    "url": "https://ethglobal.com/showcase/pagointent-c3kcq",
+    "eventSlug": "tokyo2026",
+    "title": "PagoIntent",
+    "tagline": "A programmable obligation layer for agentic commerce on Sui.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PagoIntent",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "qu2m2",
+    "slug": "ens-drive",
+    "url": "https://ethglobal.com/showcase/ens-drive-qu2m2",
+    "eventSlug": "tokyo2026",
+    "title": "ENS Drive",
+    "tagline": "Google Drive - style sharing for ENS names: share with a team, not each subname with each person.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "ENS Drive",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Best Use of ENSv2",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "ENS - Best Use of ENSv2 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "5918x",
+    "slug": "aquantis",
+    "url": "https://ethglobal.com/showcase/aquantis-5918x",
+    "eventSlug": "tokyo2026",
+    "title": "Aquantis",
+    "tagline": "Agentic RWA on 1inch Aqua protocol with Quantis QRNG by ID Quantique",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Aquantis",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "kd5yv",
+    "slug": "boss-boostpad",
+    "url": "https://ethglobal.com/showcase/boss-boostpad-kd5yv",
+    "eventSlug": "tokyo2026",
+    "title": "Boss BoostPad",
+    "tagline": "Create a token pool and turn it into a boss raid. Fighters swap to attack and share the prize.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Boss BoostPad",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "gysa9",
+    "slug": "reel-deal",
+    "url": "https://ethglobal.com/showcase/reel-deal-gysa9",
+    "eventSlug": "tokyo2026",
+    "title": "Reel Deal",
+    "tagline": "Relief fund for aquaculture farmers paid in JPYC upon trigger of specific environmental conditions",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Reel Deal",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "fwsnb",
+    "slug": "oddsflow",
+    "url": "https://ethglobal.com/showcase/oddsflow-fwsnb",
+    "eventSlug": "tokyo2026",
+    "title": "OddsFlow",
+    "tagline": "Bet on many prediction markets with one balance, spent only when someone takes the other side.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "if0ri",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "OddsFlow",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [
+        {
+          "sponsor": "1inch",
+          "prizeName": "Build an Aqua App",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "1inch - Build an Aqua App 1st place"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal Tokyo 2026 Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal Tokyo 2026 Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "49izc",
+    "slug": "otomo",
+    "url": "https://ethglobal.com/showcase/otomo-49izc",
+    "eventSlug": "tokyo2026",
+    "title": "Otomo",
+    "tagline": "Human-verified AI companions with ENS names, own wallets and 1inch Aqua savings.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Otomo",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "23srq",
+    "slug": "yieldproof",
+    "url": "https://ethglobal.com/showcase/yieldproof-23srq",
+    "eventSlug": "tokyo2026",
+    "title": "YieldProof",
+    "tagline": "Human-verified RWA yield claims with on-chain attestation and reputation",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "YieldProof",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "8nk9o",
+    "slug": "opti-om",
+    "url": "https://ethglobal.com/showcase/opti-om-8nk9o",
+    "eventSlug": "tokyo2026",
+    "title": "Opti-om",
+    "tagline": "A Web3 marketplace for community-verified GPU optimizations that make local AI faster.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Opti-om",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "3oc11",
+    "slug": "tiprouter",
+    "url": "https://ethglobal.com/showcase/tiprouter-3oc11",
+    "eventSlug": "tokyo2026",
+    "title": "TipRouter",
+    "tagline": "A thin tipping layer for Mastodon, Misskey, Concrnt, and the decentralized social web.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "TipRouter",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "mdmbt",
+    "slug": "aquaterm",
+    "url": "https://ethglobal.com/showcase/aquaterm-mdmbt",
+    "eventSlug": "tokyo2026",
+    "title": "AquaTerm",
+    "tagline": "Fixed-rate term JIT lending with shared collateral across maturities, powered by 1inch Aqua",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AquaTerm",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "c7tse",
+    "slug": "wakestake",
+    "url": "https://ethglobal.com/showcase/wakestake-c7tse",
+    "eventSlug": "tokyo2026",
+    "title": "WakeStake",
+    "tagline": "An app that liquidates you if you don't get ur ass out of bed using a novel privacy mechanism",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "WakeStake",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "3b3n7",
+    "slug": "human-wall",
+    "url": "https://ethglobal.com/showcase/human-wall-3b3n7",
+    "eventSlug": "tokyo2026",
+    "title": "Human Wall",
+    "tagline": "A guestbook where every verified human can leave exactly one message.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Human Wall",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "so3wx",
+    "slug": "kura",
+    "url": "https://ethglobal.com/showcase/kura-so3wx",
+    "eventSlug": "tokyo2026",
+    "title": "Kura",
+    "tagline": "Vault physical Magic cards, sell shards to verified humans, and buy out 80% to take the card home.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "026zc",
+      "bw7y9",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Kura",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [
+        {
+          "sponsor": "Uniswap Foundation",
+          "prizeName": "Best Uniswap Stack Contribution",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Uniswap Foundation - Best Uniswap Stack Contribution 1st place"
+        },
+        {
+          "sponsor": "ENS",
+          "prizeName": "Best Use of ENSv2",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "ENS - Best Use of ENSv2 3rd place"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal Tokyo 2026 Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal Tokyo 2026 Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "h56zv",
+    "slug": "realclanker",
+    "url": "https://ethglobal.com/showcase/realclanker-h56zv",
+    "eventSlug": "tokyo2026",
+    "title": "RealClanker",
+    "tagline": "Agents buy concert tickets only after World ID, named on ENS v2, settled on Sui.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "RealClanker",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "aevfg",
+    "slug": "arkheion-dashboard",
+    "url": "https://ethglobal.com/showcase/arkheion-dashboard-aevfg",
+    "eventSlug": "tokyo2026",
+    "title": "Arkheion Dashboard",
+    "tagline": "Visual dashboard for Arkheion, a Spring/K8s-style framework for parallel-EVM smart contract systems",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Arkheion Dashboard",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "t7neb",
+    "slug": "x402-guard",
+    "url": "https://ethglobal.com/showcase/x402-guard-t7neb",
+    "eventSlug": "tokyo2026",
+    "title": "x402 Guard",
+    "tagline": "Intercepta screens every x402 payment before MetaMask Agent Wallet signs: pay, cap, ask, or refuse",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "t4hjq"
+    ],
+    "detail": {
+      "title": "x402 Guard",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [
+        {
+          "sponsor": "Intercepta",
+          "prizeName": "Safe Agent-to-Agent Payments with x402",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Intercepta - Safe Agent-to-Agent Payments with x402 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "afg4v",
+    "slug": "verifiable-blackbox",
+    "url": "https://ethglobal.com/showcase/verifiable-blackbox-afg4v",
+    "eventSlug": "tokyo2026",
+    "title": "Verifiable Blackbox",
+    "tagline": "Connect robot jobs, evidence, approvals, and payments across businesses.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Verifiable Blackbox",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "2o0q0",
+    "slug": "pupille",
+    "url": "https://ethglobal.com/showcase/pupille-2o0q0",
+    "eventSlug": "tokyo2026",
+    "title": "Pupille",
+    "tagline": "The Pupille iOS app uses secure hardware and World to prove that a pic was taken by a verified human",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "Pupille",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "Best Use of IDKit",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "World - Best Use of IDKit"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "rc3f4",
+    "slug": "uniswap-nameflow-app",
+    "url": "https://ethglobal.com/showcase/uniswap-nameflow-app-rc3f4",
+    "eventSlug": "tokyo2026",
+    "title": "Uniswap NameFlow App",
+    "tagline": "A fun, flowy, wavy app called NameFlow that displays Uniswap V3 pool info using Curvegrid and ENS.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Uniswap NameFlow App",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "6h4wc",
+    "slug": "datingappscambusters",
+    "url": "https://ethglobal.com/showcase/datingappscambusters-6h4wc",
+    "eventSlug": "tokyo2026",
+    "title": "DatingAppScamBusters",
+    "tagline": "DAS Busters lets users prove single status to dating apps and keep optional details private.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DatingAppScamBusters",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "uvzqp",
+    "slug": "jev-market-factory",
+    "url": "https://ethglobal.com/showcase/jev-market-factory-uvzqp",
+    "eventSlug": "tokyo2026",
+    "title": "Jev Market Factory",
+    "tagline": "An AI agent turns news into prediction markets with instant 1inch Aqua liquidity priced by Jev",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Jev Market Factory",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "4ta77",
+    "slug": "mantis",
+    "url": "https://ethglobal.com/showcase/mantis-4ta77",
+    "eventSlug": "tokyo2026",
+    "title": "mantis",
+    "tagline": "Mantis is an AI DeFi agent that detects anomalies and gates swaps with World ID.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "mantis",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "41htg",
+    "slug": "jpyc-ec-agents",
+    "url": "https://ethglobal.com/showcase/jpyc-ec-agents-41htg",
+    "eventSlug": "tokyo2026",
+    "title": "JPYC EC Agents",
+    "tagline": "AI shops through chat from your own wallet. World verifies you when an order needs your approval.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "JPYC EC Agents",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "17k0a",
+    "slug": "patio-station",
+    "url": "https://ethglobal.com/showcase/patio-station-17k0a",
+    "eventSlug": "tokyo2026",
+    "title": "Patio Station",
+    "tagline": "Live audio and tiny video broadcast through Ethereum’s mempool.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Patio Station",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal Tokyo 2026 Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal Tokyo 2026 Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "91ma4",
+    "slug": "recycle-cca",
+    "url": "https://ethglobal.com/showcase/recycle-cca-91ma4",
+    "eventSlug": "tokyo2026",
+    "title": "Recycle CCA",
+    "tagline": "Recycle stranded capital from strictly outbid Uniswap CCA bids into fresh higher-limit bids",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Recycle CCA",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "y9ec9",
+    "slug": "bsa-gate",
+    "url": "https://ethglobal.com/showcase/bsa-gate-y9ec9",
+    "eventSlug": "tokyo2026",
+    "title": "BSA Gate",
+    "tagline": "A gate that checks who may pay and whether it's safe before USDC settles over x402.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "BSA Gate",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "c0ikf",
+    "slug": "sui-cash",
+    "url": "https://ethglobal.com/showcase/sui-cash-c0ikf",
+    "eventSlug": "tokyo2026",
+    "title": "Sui Cash",
+    "tagline": "The Merge of FeliCa & Sui: tap your Suica, show your face, pay on-chain. Verified with ZK proofs.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Sui Cash",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "5fpja",
+    "slug": "fuse",
+    "url": "https://ethglobal.com/showcase/fuse-5fpja",
+    "eventSlug": "tokyo2026",
+    "title": "Fuse",
+    "tagline": "NFT gacha: lock two away for good, an AI fuses them into one. Rerolling burns what you pulled.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Fuse",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "41vqx",
+    "slug": "stakeport",
+    "url": "https://ethglobal.com/showcase/stakeport-41vqx",
+    "eventSlug": "tokyo2026",
+    "title": "StakePort",
+    "tagline": "Trustless secondary market for native ETH validator stake, settled by beacon-chain proofs",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "StakePort",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "cppuu",
+    "slug": "ens402",
+    "url": "https://ethglobal.com/showcase/ens402-cppuu",
+    "eventSlug": "tokyo2026",
+    "title": "ENS402",
+    "tagline": "Discover x402 services on ENSv2, govern updates with EAC, and verify payments before agents sign.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ENS402",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "pwi9s",
+    "slug": "nafuda",
+    "url": "https://ethglobal.com/showcase/nafuda-pwi9s",
+    "eventSlug": "tokyo2026",
+    "title": "Nafuda",
+    "tagline": "ENSv2 title names for graded card slabs: tap to verify the slab and its owner; sell by transfer.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Nafuda",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "68230",
+    "slug": "watermark",
+    "url": "https://ethglobal.com/showcase/watermark-68230",
+    "eventSlug": "tokyo2026",
+    "title": "watermark",
+    "tagline": "DAO treasuries market-make on Aqua, ENSv2 makes whitelists counterparties&agent tuning spreads.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "if0ri",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "watermark",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [
+        {
+          "sponsor": "1inch",
+          "prizeName": "Build an Aqua App",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "1inch - Build an Aqua App 3rd place"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal Tokyo 2026 Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal Tokyo 2026 Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "czk7z",
+    "slug": "dim",
+    "url": "https://ethglobal.com/showcase/dim-czk7z",
+    "eventSlug": "tokyo2026",
+    "title": "Dim",
+    "tagline": "Confidential ETH UTXO research prototype with public Uniswap payments.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Dim",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "6osbg",
+    "slug": "suijin",
+    "url": "https://ethglobal.com/showcase/suijin-6osbg",
+    "eventSlug": "tokyo2026",
+    "title": "SUIJIN",
+    "tagline": "A shared liquidity on Sui that stays in your wallet until a trade settles.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SUIJIN",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "mznwa",
+    "slug": "rfc-legends",
+    "url": "https://ethglobal.com/showcase/rfc-legends-mznwa",
+    "eventSlug": "tokyo2026",
+    "title": "RFC Legends",
+    "tagline": "Idle rooster RPG with farm-signed records: onchain health attestations and ENS bloodlines.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "RFC Legends",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "egcvb",
+    "slug": "machi-vouchers",
+    "url": "https://ethglobal.com/showcase/machi-vouchers-egcvb",
+    "eventSlug": "tokyo2026",
+    "title": "Machi Vouchers",
+    "tagline": "Japan's town shopping vouchers on Sui: shop-only, paid to the shop instantly, with a stamp rally",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Machi Vouchers",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "ph6bx",
+    "slug": "airlock",
+    "url": "https://ethglobal.com/showcase/airlock-ph6bx",
+    "eventSlug": "tokyo2026",
+    "title": "Airlock",
+    "tagline": "Human-consent gateway for AI agents. AI for power, humans for consent, blockchain for certainty.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "Airlock",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "Best Use of World ID for Agents",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "World - Best Use of World ID for Agents"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "z9xmc",
+    "slug": "fuda-continuity",
+    "url": "https://ethglobal.com/showcase/fuda-continuity-z9xmc",
+    "eventSlug": "tokyo2026",
+    "title": "fuda [continuity]",
+    "tagline": "Membership as an on-chain right — issued in seconds, verified at the door with no server to trust.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "fuda \\[continuity\\]",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "7r3c6",
+    "slug": "new-friendship-tech",
+    "url": "https://ethglobal.com/showcase/new-friendship-tech-7r3c6",
+    "eventSlug": "tokyo2026",
+    "title": "New Friendship Tech",
+    "tagline": "Your trip to Tokyo is an expiring ENS name. Verified humans, dinner tables, a concierge agent.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "New Friendship Tech",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "dck6t",
+    "slug": "hmail",
+    "url": "https://ethglobal.com/showcase/hmail-dck6t",
+    "eventSlug": "tokyo2026",
+    "title": "Hmail",
+    "tagline": "Hmail: HORSed email. Your agents read it; your secret unlock only with your approval",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Hmail",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "7q149",
+    "slug": "cryptowill",
+    "url": "https://ethglobal.com/showcase/cryptowill-7q149",
+    "eventSlug": "tokyo2026",
+    "title": "CryptoWill",
+    "tagline": "A dead man's switch for crypto inheritance: prove you're alive with World ID, or your heir inherits.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CryptoWill",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "o4uvm",
+    "slug": "staking-rewards-hub",
+    "url": "https://ethglobal.com/showcase/staking-rewards-hub-o4uvm",
+    "eventSlug": "tokyo2026",
+    "title": "Staking Rewards Hub",
+    "tagline": "YieldReclaim: one-click harvesting of staking yields across all your positions,",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Staking Rewards Hub",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "ujoss",
+    "slug": "raindrop",
+    "url": "https://ethglobal.com/showcase/raindrop-ujoss",
+    "eventSlug": "tokyo2026",
+    "title": "Raindrop",
+    "tagline": "Together a community's judgments form a social graph of trust. We can let funding follow it.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Raindrop",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "2g5cw",
+    "slug": "payguard",
+    "url": "https://ethglobal.com/showcase/payguard-2g5cw",
+    "eventSlug": "tokyo2026",
+    "title": "PayGuard",
+    "tagline": "An on-chain vault for AI agent payments: auto-pay small bills, ask for big ones, block the rest.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PayGuard",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "x2dsn",
+    "slug": "arca",
+    "url": "https://ethglobal.com/showcase/arca-x2dsn",
+    "eventSlug": "tokyo2026",
+    "title": "ARCA",
+    "tagline": "ARCA turns projects into AI-assisted tasks, verifies contributions, and settles rewards in USDC.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ARCA",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "eo0eb",
+    "slug": "artwork-commons",
+    "url": "https://ethglobal.com/showcase/artwork-commons-eo0eb",
+    "eventSlug": "tokyo2026",
+    "title": "Artwork Commons",
+    "tagline": "Platform for artists and galleries exhibit and sell physical art utilizing ENSv2",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Artwork Commons",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "povv5",
+    "slug": "aquawrap",
+    "url": "https://ethglobal.com/showcase/aquawrap-povv5",
+    "eventSlug": "tokyo2026",
+    "title": "Aquawrap",
+    "tagline": "Custom SwapVM opcode pricing wrapped-asset pools at the live oracle rate, on 1inch Aqua.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Aquawrap",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "aha1d",
+    "slug": "whistle",
+    "url": "https://ethglobal.com/showcase/whistle-aha1d",
+    "eventSlug": "tokyo2026",
+    "title": "Whistle",
+    "tagline": "Trade player cards mid-match as goals and red cards move prices, or let your agent trade for you.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Whistle",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "uiaj5",
+    "slug": "guildace",
+    "url": "https://ethglobal.com/showcase/guildace-uiaj5",
+    "eventSlug": "tokyo2026",
+    "title": "GuildAce",
+    "tagline": "AI agent marketplace: PM agents run B2B projects, World ID-verified humans review, ENS names agents.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GuildAce",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "u1b87",
+    "slug": "rivalry",
+    "url": "https://ethglobal.com/showcase/rivalry-u1b87",
+    "eventSlug": "tokyo2026",
+    "title": "Rivalry",
+    "tagline": "Race friends or human verified strangers across the world, same distance, same difficulty!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Rivalry",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "fpcu6",
+    "slug": "stoikovhook",
+    "url": "https://ethglobal.com/showcase/stoikovhook-fpcu6",
+    "eventSlug": "tokyo2026",
+    "title": "StoikovHook",
+    "tagline": "Uniswap v4 hook that sets fees like a market maker: higher in volatile markets, skewed by direction",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "StoikovHook",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "g9ee6",
+    "slug": "coffer",
+    "url": "https://ethglobal.com/showcase/coffer-g9ee6",
+    "eventSlug": "tokyo2026",
+    "title": "coffer",
+    "tagline": "Policy-enforced autonomous treasury agents on Sui, with human approval for exceptions.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "coffer",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "fachk",
+    "slug": "reflexos",
+    "url": "https://ethglobal.com/showcase/reflexos-fachk",
+    "eventSlug": "tokyo2026",
+    "title": "ReflexOS",
+    "tagline": "Neural reflexes you can compose, run, and prove for machines, software and autonomous systems.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ReflexOS",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "ab6sa",
+    "slug": "perkos-runtime",
+    "url": "https://ethglobal.com/showcase/perkos-runtime-ab6sa",
+    "eventSlug": "tokyo2026",
+    "title": "PerkOS Runtime",
+    "tagline": "Seven AI agents research tokenized stocks with Uniswap; World gates authority, ENS proves identity.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PerkOS Runtime",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "dz5up",
+    "slug": "achilles",
+    "url": "https://ethglobal.com/showcase/achilles-dz5up",
+    "eventSlug": "tokyo2026",
+    "title": "Achilles",
+    "tagline": "Build cross-chain yield products with programmable Senior & Junior tranches.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Achilles",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "85hza",
+    "slug": "say-ur-intent",
+    "url": "https://ethglobal.com/showcase/say-ur-intent-85hza",
+    "eventSlug": "tokyo2026",
+    "title": "say ur intent",
+    "tagline": "Sui DeFi in Codex and Claude Desktop: review transactions and approve them in your own wallet.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "say ur intent",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "zqnrq",
+    "slug": "humanos",
+    "url": "https://ethglobal.com/showcase/humanos-zqnrq",
+    "eventSlug": "tokyo2026",
+    "title": "HumanOS",
+    "tagline": "Everyday AI workflows with ENSv2 agent identities, scoped permissions and human control.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "HumanOS",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "8vzq6",
+    "slug": "soapay",
+    "url": "https://ethglobal.com/showcase/soapay-8vzq6",
+    "eventSlug": "tokyo2026",
+    "title": "Soapay",
+    "tagline": "Privacy infrastructure for payments on chain. Get paid to a fresh address only you can open.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Soapay",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "ow77v",
+    "slug": "bizzet",
+    "url": "https://ethglobal.com/showcase/bizzet-ow77v",
+    "eventSlug": "tokyo2026",
+    "title": "Bizzet",
+    "tagline": "bizzet is a wallet built for business operations, from receiving sales to managing team funds.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Bizzet",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "ju0md",
+    "slug": "corrfi",
+    "url": "https://ethglobal.com/showcase/corrfi-ju0md",
+    "eventSlug": "tokyo2026",
+    "title": "CorrFi",
+    "tagline": "correlation markets powered by Aqua shared liquidity and SwapVM.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CorrFi",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "avn1f",
+    "slug": "hako-xiang",
+    "url": "https://ethglobal.com/showcase/hako-xiang-avn1f",
+    "eventSlug": "tokyo2026",
+    "title": "Hako 箱",
+    "tagline": "Every automation is an ENS name. The contract only pays when the name says so.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Hako 箱",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "13dqq",
+    "slug": "unmapped-open-world",
+    "url": "https://ethglobal.com/showcase/unmapped-open-world-13dqq",
+    "eventSlug": "tokyo2026",
+    "title": "UNMAPPED: Open World",
+    "tagline": "An endless open world an AI writes as you explore; remixes get ENSv2 names and Uniswap royalties.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "UNMAPPED: Open World",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "jbcbc",
+    "slug": "maat-jev-gate",
+    "url": "https://ethglobal.com/showcase/maat-jev-gate-jbcbc",
+    "eventSlug": "tokyo2026",
+    "title": "Maat JEV Gate",
+    "tagline": "The pre-signing gate for AI agents that pay and trade. Unclear cases go to a World ID human.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Maat JEV Gate",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "zepi4",
+    "slug": "foi-attest-and-tip",
+    "url": "https://ethglobal.com/showcase/foi-attest-and-tip-zepi4",
+    "eventSlug": "tokyo2026",
+    "title": "FOI Attest & Tip",
+    "tagline": "On-chain proof of real disclosure requests via EAS, with tipping to support requesters",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FOI Attest & Tip",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "2hixe",
+    "slug": "trinity-guardian",
+    "url": "https://ethglobal.com/showcase/trinity-guardian-2hixe",
+    "eventSlug": "tokyo2026",
+    "title": "Trinity Guardian",
+    "tagline": "Human-authorized AI agent payments with on-chain permissions, spending policies, and risk checks.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Trinity Guardian",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "bnr04",
+    "slug": "unsui",
+    "url": "https://ethglobal.com/showcase/unsui-bnr04",
+    "eventSlug": "tokyo2026",
+    "title": "UnSui",
+    "tagline": "Unlock your Suica card's lost potential, collect unused funds as a crypto refund.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "vsbye",
+      "5e2gc"
+    ],
+    "detail": {
+      "title": "UnSui",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [
+        {
+          "sponsor": "Sui",
+          "prizeName": "DeFi, Payments, Agents",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Sui - DeFi, Payments, Agents 1st place"
+        },
+        {
+          "sponsor": "Curvegrid",
+          "prizeName": "Best Digital Asset Dashboard",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Curvegrid - Best Digital Asset Dashboard"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "nd55v",
+    "slug": "name-inheritance",
+    "url": "https://ethglobal.com/showcase/name-inheritance-nd55v",
+    "eventSlug": "tokyo2026",
+    "title": "Name Inheritance",
+    "tagline": "Heirs inherit an ENS name and the will sealed on it when the owner goes silent. No key holder.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Name Inheritance",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "hvo5w",
+    "slug": "kinjo",
+    "url": "https://ethglobal.com/showcase/kinjo-hvo5w",
+    "eventSlug": "tokyo2026",
+    "title": "Kinjo",
+    "tagline": "Neighborhood mesh of cheap ESP32s that keeps people talking and transacting when the Internet fails",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Kinjo",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "3p74f",
+    "slug": "realaddr-for-agents",
+    "url": "https://ethglobal.com/showcase/realaddr-for-agents-3p74f",
+    "eventSlug": "tokyo2026",
+    "title": "RealAddr for Agents",
+    "tagline": "A realistic rental address that enables contract execution solely through autonomous AI agents",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "RealAddr for Agents",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "pk4ct",
+    "slug": "ashiato",
+    "url": "https://ethglobal.com/showcase/ashiato-pk4ct",
+    "eventSlug": "tokyo2026",
+    "title": "Ashiato",
+    "tagline": "Trace stolen crypto across BTC, ETH, Tron and 5 EVM chains to the exchange that can freeze it",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Ashiato",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "3c7yx",
+    "slug": "cordon",
+    "url": "https://ethglobal.com/showcase/cordon-3c7yx",
+    "eventSlug": "tokyo2026",
+    "title": "Cordon",
+    "tagline": "Cordon helps AI teams balance performance and cost within a shared budget",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Cordon",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "hgpqa",
+    "slug": "authentificate",
+    "url": "https://ethglobal.com/showcase/authentificate-hgpqa",
+    "eventSlug": "tokyo2026",
+    "title": "Authentificate",
+    "tagline": "App that allows users to take accoutabilty in exchange of rewards.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Authentificate",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "6h79v",
+    "slug": "capital-pilot",
+    "url": "https://ethglobal.com/showcase/capital-pilot-6h79v",
+    "eventSlug": "tokyo2026",
+    "title": "Capital Pilot",
+    "tagline": "Shared AI intelligence with decentralized execution and risk",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Capital Pilot",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "0qhmk",
+    "slug": "lifelink",
+    "url": "https://ethglobal.com/showcase/lifelink-0qhmk",
+    "eventSlug": "tokyo2026",
+    "title": "LIFELiNK",
+    "tagline": "LIFELiNK connects people in need with nearby helpers, using technology and Web3 to protect lives.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "LIFELiNK",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "yabpd",
+    "slug": "vet402",
+    "url": "https://ethglobal.com/showcase/vet402-yabpd",
+    "eventSlug": "tokyo2026",
+    "title": "vet402",
+    "tagline": "An agent pays an x402 seller only while vet402's draft ENSIP-29 proof in its ENSv2 name holds.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "vet402",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "9m8x8",
+    "slug": "enconomy",
+    "url": "https://ethglobal.com/showcase/enconomy-9m8x8",
+    "eventSlug": "tokyo2026",
+    "title": "Enconomy",
+    "tagline": "Two phones prove they're within close proximity, using sound and then ZKP",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Enconomy",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal Tokyo 2026 Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal Tokyo 2026 Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "iiksm",
+    "slug": "freestocks",
+    "url": "https://ethglobal.com/showcase/freestocks-iiksm",
+    "eventSlug": "tokyo2026",
+    "title": "Freestocks",
+    "tagline": "The easiest way to earn stocks, just by playing games and answering surveys on Base.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Freestocks",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "9kuru",
+    "slug": "devouch",
+    "url": "https://ethglobal.com/showcase/devouch-9kuru",
+    "eventSlug": "tokyo2026",
+    "title": "devouch",
+    "tagline": "Portable, revocable contributor endorsements on ENSv2. Each repository keeps its own policy.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "devouch",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "mygz6",
+    "slug": "lifeline",
+    "url": "https://ethglobal.com/showcase/lifeline-mygz6",
+    "eventSlug": "tokyo2026",
+    "title": "Lifeline",
+    "tagline": "AI agents pay x402 paywalls on credit. A World ID-verified human owes the debt.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "vsbye",
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "Lifeline",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [
+        {
+          "sponsor": "Sui",
+          "prizeName": "DeFi, Payments, Agents",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "Sui - DeFi, Payments, Agents 3rd place"
+        },
+        {
+          "sponsor": "World",
+          "prizeName": "Best Use of World ID for Agents",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "World - Best Use of World ID for Agents"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "s64yh",
+    "slug": "computeswap",
+    "url": "https://ethglobal.com/showcase/computeswap-s64yh",
+    "eventSlug": "tokyo2026",
+    "title": "ComputeSwap",
+    "tagline": "AMM where you can buy insurance against price falling of a volatile token.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ComputeSwap",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "yzgh7",
+    "slug": "qbase",
+    "url": "https://ethglobal.com/showcase/qbase-yzgh7",
+    "eventSlug": "tokyo2026",
+    "title": "qbase",
+    "tagline": "Social Q&A for deep digital identity and verifiable sociological data",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "qbase",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "ka8s0",
+    "slug": "shomei-kun-qr-proof",
+    "url": "https://ethglobal.com/showcase/shomei-kun-qr-proof-ka8s0",
+    "eventSlug": "tokyo2026",
+    "title": "Shomei-kun QR Proof",
+    "tagline": "Scan a QR or search an ENS name to find and verify a card's wallet registration.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Shomei-kun QR Proof",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "bqgzo",
+    "slug": "ethxy-world",
+    "url": "https://ethglobal.com/showcase/ethxy-world-bqgzo",
+    "eventSlug": "tokyo2026",
+    "title": "EthXY World",
+    "tagline": "Forge your legend. Pixel MMORPG on Base. Raid monsters, engage in open world",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "EthXY World",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "ujy2z",
+    "slug": "kirisame-share-net",
+    "url": "https://ethglobal.com/showcase/kirisame-share-net-ujy2z",
+    "eventSlug": "tokyo2026",
+    "title": "Kirisame Share Net",
+    "tagline": "A Real World decentralized umbrella sharing network built on Sui using QR codes",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Kirisame Share Net",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "1et5w",
+    "slug": "seasonals",
+    "url": "https://ethglobal.com/showcase/seasonals-1et5w",
+    "eventSlug": "tokyo2026",
+    "title": "Seasonals",
+    "tagline": "DeFi time layer: a calendar of when your positions mature, plus one-tap AI Agent rebalances",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Seasonals",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "hduph",
+    "slug": "x402-interlock",
+    "url": "https://ethglobal.com/showcase/x402-interlock-hduph",
+    "eventSlug": "tokyo2026",
+    "title": "x402 Interlock",
+    "tagline": "Screens every x402 payment before signing. Risky ones need a human countersignature via World ID.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "x402 Interlock",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "hqgrm",
+    "slug": "mynaagent",
+    "url": "https://ethglobal.com/showcase/mynaagent-hqgrm",
+    "eventSlug": "tokyo2026",
+    "title": "MynaAgent",
+    "tagline": "AI agent in a wallet tied to Japan's national ID. Claims benefits for you, proves you qualify in ZK",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MynaAgent",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "voyx2",
+    "slug": "amane-protocol",
+    "url": "https://ethglobal.com/showcase/amane-protocol-voyx2",
+    "eventSlug": "tokyo2026",
+    "title": "Amane protocol",
+    "tagline": "Amane Protocol: Gasless swaps & payouts letting  Agent AI earn and distribute to humans.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Amane protocol",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "kfnnp",
+    "slug": "ainmem-p2p-memory",
+    "url": "https://ethglobal.com/showcase/ainmem-p2p-memory-kfnnp",
+    "eventSlug": "tokyo2026",
+    "title": "AINMEM - P2P Memory",
+    "tagline": "Don't sell your old phones. Make them your family's server: P2P, no cloud, AI agent, x402 payments.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AINMEM - P2P Memory",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "bwwpj",
+    "slug": "human-gate",
+    "url": "https://ethglobal.com/showcase/human-gate-bwwpj",
+    "eventSlug": "tokyo2026",
+    "title": "Human Gate",
+    "tagline": "Human Gate is verifiable authorization middleware for AI agents.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Human Gate",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "nm9pb",
+    "slug": "decision402",
+    "url": "https://ethglobal.com/showcase/decision402-nm9pb",
+    "eventSlug": "tokyo2026",
+    "title": "Decision402",
+    "tagline": "Decision402 uses Intercepta to screen x402 payees and choose providers within owner-set limits.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Decision402",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "sx9k9",
+    "slug": "dignity",
+    "url": "https://ethglobal.com/showcase/dignity-sx9k9",
+    "eventSlug": "tokyo2026",
+    "title": "Dignity",
+    "tagline": "Finaly a fair arbitration between landlord and tentant. Rent with Dignity.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Dignity",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "v5yib",
+    "slug": "hais-agent",
+    "url": "https://ethglobal.com/showcase/hais-agent-v5yib",
+    "eventSlug": "tokyo2026",
+    "title": "HAIS Agent",
+    "tagline": "ReleaseKey is a product allowing sensistive data sharing across human beings and AI",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "HAIS Agent",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "bukd6",
+    "slug": "tokyo-2026workshop",
+    "url": "https://ethglobal.com/showcase/tokyo-2026workshop-bukd6",
+    "eventSlug": "tokyo2026",
+    "title": "Tokyo 2026Workshop",
+    "tagline": "You may not add features to existing work but can use boilerplate code.You may not add",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Tokyo 2026Workshop",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "n77um",
+    "slug": "sui-tip-jar",
+    "url": "https://ethglobal.com/showcase/sui-tip-jar-n77um",
+    "eventSlug": "tokyo2026",
+    "title": "SUI Tip Jar",
+    "tagline": "Sui Tip Jar lets anyone create an on-chain tip jar, and with a single QR code that you handout.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SUI Tip Jar",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "76d99",
+    "slug": "trim",
+    "url": "https://ethglobal.com/showcase/trim-76d99",
+    "eventSlug": "tokyo2026",
+    "title": "Trim",
+    "tagline": "Trim keeps your Aave position healthy on its own, without a keeper.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Trim",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "8z1et",
+    "slug": "stablecoinmanager",
+    "url": "https://ethglobal.com/showcase/stablecoinmanager-8z1et",
+    "eventSlug": "tokyo2026",
+    "title": "StableCoinManager",
+    "tagline": "Pragmatic stablecoin payments for AI agents: x402, MCP wallet with code-enforced limits, receipts.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "StableCoinManager",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "fe9cz",
+    "slug": "subetha-router",
+    "url": "https://ethglobal.com/showcase/subetha-router-fe9cz",
+    "eventSlug": "tokyo2026",
+    "title": "SubEtha Router",
+    "tagline": "Payment method shouldn't decide which APIs AI agents can use. The Router opens all of them.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SubEtha Router",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "47t6m",
+    "slug": "reckn",
+    "url": "https://ethglobal.com/showcase/reckn-47t6m",
+    "eventSlug": "tokyo2026",
+    "title": "Reckn",
+    "tagline": "Reckn pays for reproduced work; a settled ENS record opens a Uniswap v4 pool.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "026zc"
+    ],
+    "detail": {
+      "title": "Reckn",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [
+        {
+          "sponsor": "Uniswap Foundation",
+          "prizeName": "Best Uniswap Stack Contribution",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "Uniswap Foundation - Best Uniswap Stack Contribution 3rd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "35yqm",
+    "slug": "itonami-cloud",
+    "url": "https://ethglobal.com/showcase/itonami-cloud-35yqm",
+    "eventSlug": "tokyo2026",
+    "title": "Itonami Cloud",
+    "tagline": "Human-gated Bot treasury with x402 policy, payee screening, ENSv2 planning, and Uniswap top-ups.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Itonami Cloud",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "6tbz0",
+    "slug": "halo",
+    "url": "https://ethglobal.com/showcase/halo-6tbz0",
+    "eventSlug": "tokyo2026",
+    "title": "Halo",
+    "tagline": "Households hedge their own grocery inflation against an index built from receipts they already scan.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Halo",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "2gefb",
+    "slug": "marumaru",
+    "url": "https://ethglobal.com/showcase/marumaru-2gefb",
+    "eventSlug": "tokyo2026",
+    "title": "MaruMaru",
+    "tagline": "Borrower-owned financial passport proving financials qualify for loan without sharing any documents.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MaruMaru",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "1bmgj",
+    "slug": "tora-x125",
+    "url": "https://ethglobal.com/showcase/tora-x125-1bmgj",
+    "eventSlug": "tokyo2026",
+    "title": "Tora-x125",
+    "tagline": "Tora-x125: A secondary market for verified, tokenised impact investments",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Tora-x125",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  },
+  {
+    "id": "uye7c",
+    "slug": "prophit",
+    "url": "https://ethglobal.com/showcase/prophit-uye7c",
+    "eventSlug": "tokyo2026",
+    "title": "Prophit",
+    "tagline": "Write a headline from the future. It becomes a token the market can trade.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Prophit",
+      "eventName": "ETHGlobal Tokyo 2026",
+      "eventSlug": "tokyo2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:46.703Z"
+  }
+]
