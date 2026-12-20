@@ -1,4 +1,5 @@
 import type { ChatAnswer, ChatRow } from "@ewi/openapi";
+import { comparisonGroups } from "../db/insights.js";
 import { queries } from "../db/queries.js";
 import type { messages } from "./messages.js";
 
@@ -37,7 +38,7 @@ async function compare(topic: "difficulty" | "originality", m: Copy) {
     : (data.find((x) => x.metric === "originalityCoverage")?.sample ?? 0);
   const basis = m.basis(coverage?.sample ?? 0, coverage?.positive ?? 0, count, tech);
   // ごく少数の事例をランキングにしない。個別のスコアや審査本文も返さない。
-  const usable = groups.filter((x) => x.sample >= 5);
+  const usable = comparisonGroups(data, topic);
   if (usable.length < 2)
     return reply(
       tech ? m.needDifficulty : m.needOriginality,

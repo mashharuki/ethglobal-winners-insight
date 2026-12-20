@@ -1,5 +1,6 @@
 import type { ApiError } from "@ewi/openapi";
 import { type Analyst, ask } from "./chat/service.js";
+import { insights } from "./db/insights.js";
 import { getSummary, queries } from "./db/queries.js";
 import {
   type ApiEvent,
@@ -46,13 +47,17 @@ export async function handleRequest(
         const summary = await getSummary(eventSlug);
         return summary ? json(200, summary) : error(404, "EVENT_NOT_FOUND", "大会が見つかりません");
       }
-      case "GET /v1/dashboard/summary":
-        return json(
-          200,
-          analyst
-            ? { ...(await queries.dashboard()), agentEnabled: true }
-            : await queries.dashboard(),
-        );
+      case "GET /v1/dashboard/summary": {
+        const include = event.queryStringParameters?.includeInsights;
+        if (include !== undefined && include !== "true" && include !== "false") return invalid();
+        // 通常のトップ表示では追加集計を行わない。採点済みの集計にモデル呼び出しは不要。
+        const summary = await queries.dashboard();
+        return json(200, {
+          ...summary,
+          ...(analyst ? { agentEnabled: true } : {}),
+          ...(include === "true" ? { insights: await insights() } : {}),
+        });
+      }
       case "GET /v1/events":
         return json(200, await queries.events());
       case "GET /v1/projects": {
