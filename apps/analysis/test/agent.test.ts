@@ -124,3 +124,16 @@ it.skipIf(!url)(
     }
   },
 );
+
+it("比較用の採点は明示した場合だけ受け入れ、資料不足の項目は null のまま残す", () => {
+  const scored = (n: number) =>
+    JSON.stringify({
+      ...output,
+      review: { ...review, scores: { technicality: n, originality: null } },
+    });
+  expect(parseOutput(scored(4), true, true).review?.scores?.originality).toBeNull();
+  expect(() => parseOutput(scored(0), true, true)).toThrow();
+  expect(() => parseOutput(scored(4), true)).toThrow();
+  expect(() => parseOutput(JSON.stringify(output), true, true)).toThrow();
+  expect(instructions(true, true)).toContain("scores");
+});

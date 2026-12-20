@@ -20,6 +20,7 @@ async function main() {
       limit: str,
       "all-events": flag,
       judge: flag,
+      score: flag,
       public: flag,
       bedrock: flag,
       "save-db": flag,
@@ -29,7 +30,7 @@ async function main() {
   });
   if (v.help) {
     console.log(
-      "pnpm analyze (--event <slug> | --all-events) [--project <id>] [--limit <件数>] [--public] [--bedrock | --cache-only] [--judge] [--save-db]",
+      "pnpm analyze (--event <slug> | --all-events) [--project <id>] [--limit <件数>] [--public] [--bedrock | --cache-only] [--judge [--score]] [--save-db]",
     );
     return;
   }
@@ -52,6 +53,7 @@ async function main() {
     !Number.isSafeInteger(limit) ||
     limit < 1 ||
     (v.project !== undefined && (!v.event || !/^[a-z0-9]{5}$/.test(v.project))) ||
+    (v.score && !v.judge) ||
     (v.judge && !ai) ||
     (v.public && ai) ||
     (v.bedrock && v["cache-only"])
@@ -99,6 +101,7 @@ async function main() {
               Boolean(v.judge),
               undefined,
               v["cache-only"],
+              v.score,
             )
           : undefined;
         if (result) {

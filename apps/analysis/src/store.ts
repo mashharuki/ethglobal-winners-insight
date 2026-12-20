@@ -29,7 +29,7 @@ export async function save(db: pg.Client, record: ProjectRecord, report?: Report
     if (report)
       await db.query(sql.insight, [
         record.id,
-        report.insight.review ? "judge" : "summary",
+        report.insight.review?.scores ? "score" : report.insight.review ? "judge" : "summary",
         report.fingerprint,
         report.modelId,
         report.insight.summaryJa,

@@ -38,16 +38,18 @@ export async function analyze(
   judge: boolean,
   run = infer,
   cacheOnly = false,
+  score = false,
 ) {
   const context = contextFor(record);
   if (!context.description && !context.howItsMade)
     throw new Error("作品の詳細がありません。公開版ではなく詳細取得済みのデータが必要です");
   const { id: projectId, eventSlug } = record;
   // 取得日時や受賞情報だけの変更で再推論しないよう、実際にモデルへ渡す内容を使う。
-  const key = JSON.stringify([modelId, region, instructions(judge), context]);
+  const key = JSON.stringify([modelId, region, instructions(judge, score), context]);
   const fingerprint = createHash("sha256").update(key).digest("hex");
   const folder = join(dir, eventSlug);
-  const file = join(folder, `${projectId}-${judge ? "judge" : "summary"}.json`);
+  // 採点付きの再実行で、以前の定性レビューを上書きしない。
+  const file = join(folder, `${projectId}-${score ? "score" : judge ? "judge" : "summary"}.json`);
   try {
     const saved = Result.parse(JSON.parse(await readFile(file, "utf8")));
     if (
@@ -64,7 +66,7 @@ export async function analyze(
   }
   if (cacheOnly) throw new Error("一致する保存済みの分析がありません");
   await mkdir(folder, { recursive: true });
-  const result = await run(context, judge);
+  const result = await run(context, judge, score);
   const report = Result.parse({
     projectId,
     eventSlug,

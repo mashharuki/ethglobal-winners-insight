@@ -35,8 +35,11 @@ export const kinds = ["tech", "theme"] as const;
 export const vocabulary = { tech: Object.keys(rules.tech), theme: Object.keys(rules.theme) };
 
 const text = z.string().trim().min(1).max(700);
+const score = z.number().int().min(1).max(5).nullable();
 const Review = z
   .object({
+    // 旧形式の文章だけのメモには点数を補わない。根拠不足の項目は null。
+    scores: z.object({ technicality: score, originality: score }).strict().optional(),
     technicality: text,
     originality: text,
     practicality: text,
