@@ -1,0 +1,18 @@
+{
+  "eventSlug": "ethonline2021",
+  "startedAt": "2026-12-20T04:47:05.439Z",
+  "finishedAt": "2026-12-20T04:47:05.498Z",
+  "listPages": 7,
+  "cards": 202,
+  "winnerCards": 111,
+  "finalistCards": 15,
+  "detailsRequested": 0,
+  "detailsFetched": 202,
+  "detailsFailed": 0,
+  "prizeLines": 283,
+  "prizeLinesParsed": 65,
+  "prizeParseRate": 0.22968197879858657,
+  "creditsConsumed": 0,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}

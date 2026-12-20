@@ -1,0 +1,5447 @@
+[
+  {
+    "id": "0t8x1",
+    "slug": "poap-gg",
+    "url": "https://ethglobal.com/showcase/poap-gg-0t8x1",
+    "eventSlug": "ethonline2021",
+    "title": "POAP.gg",
+    "tagline": "POAP.gg is creating exclusive fan experiences through limited edition NFTs by your favorite streamers",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "POAP.gg",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "POAP",
+          "prizeName": "Best use",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "POAP - Best use"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "njdpi",
+    "slug": "gamerspro-io",
+    "url": "https://ethglobal.com/showcase/gamerspro-io-njdpi",
+    "eventSlug": "ethonline2021",
+    "title": "Gamerspro.io",
+    "tagline": "We are creating the #1 NFT Marketplace for Gamers and Esports League",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Gamerspro.io",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "xerrk",
+    "slug": "fin-financially-intelligent-nfts",
+    "url": "https://ethglobal.com/showcase/fin-financially-intelligent-nfts-xerrk",
+    "eventSlug": "ethonline2021",
+    "title": "FIN - Financially Intelligent NFTs",
+    "tagline": "\"Eventual\" swaps for ERC-20s using the power of custom NFTs.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FIN - Financially Intelligent NFTs",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "Best use of Moralis",
+          "prizeName": "2nd Place",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Best use of Moralis - 2nd Place"
+        },
+        {
+          "sponsor": "Uniswap Grants Program",
+          "prizeName": "Honorable Mention",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Uniswap Grants Program - Honorable Mention"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "Chainlink Pool Prize",
+        "Skynet Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "1q04c",
+    "slug": "workcd",
+    "url": "https://ethglobal.com/showcase/workcd-1q04c",
+    "eventSlug": "ethonline2021",
+    "title": "WorkCD",
+    "tagline": "Smart contracts for smart contractors. Making sure contractors get paid.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "WorkCD",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Superfluid Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "m7bp8",
+    "slug": "rblkc-random-black-card",
+    "url": "https://ethglobal.com/showcase/rblkc-random-black-card-m7bp8",
+    "eventSlug": "ethonline2021",
+    "title": "rBLKc (Random Black Card)",
+    "tagline": "rBLKc (Random Black Card) is an experiment in achieving fairness through randomised ownership using DeFi and NFTs.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "rBLKc (Random Black Card)",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "y86u4",
+    "slug": "nft-metadata-explorer",
+    "url": "https://ethglobal.com/showcase/nft-metadata-explorer-y86u4",
+    "eventSlug": "ethonline2021",
+    "title": "NFT Metadata Explorer",
+    "tagline": "I built an NFT Metadata Explorer Site Generator. Give me an address for a collection that's been revealed and I'll deploy a custom metadata explorer for your project in the time it takes to do an EthGlobal live demo.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFT Metadata Explorer",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "⭐️ ETHOnline 2021 Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "tqtku",
+    "slug": "dapp-members",
+    "url": "https://ethglobal.com/showcase/dapp-members-tqtku",
+    "eventSlug": "ethonline2021",
+    "title": "Dapp Members",
+    "tagline": "A decentralized application acting as a composable lego brick for on-chain community membership management.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Dapp Members",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Skynet Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "jm0u0",
+    "slug": "fae-workspace",
+    "url": "https://ethglobal.com/showcase/fae-workspace-jm0u0",
+    "eventSlug": "ethonline2021",
+    "title": "Fae WorkSpace",
+    "tagline": "Discover new tokens, NFTs, news, games, and even new blockchains on Fae Workspace. With social interactions, statistics, a built in portfolio manager, music player, gaming hub, and even a messenger, you'll be on top of the world of crypto in just a matter of time.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Fae WorkSpace",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Covalent Prize Pool",
+        "Livepeer Pool Prize",
+        "Compound Grants General Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "c9ban",
+    "slug": "sticker-shock",
+    "url": "https://ethglobal.com/showcase/sticker-shock-c9ban",
+    "eventSlug": "ethonline2021",
+    "title": "Sticker Shock",
+    "tagline": "A tool for hopping between addresses to view the fiat cost of transacations and related gas fees",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Sticker Shock",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Covalent Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "e8tsm",
+    "slug": "essential-eth",
+    "url": "https://ethglobal.com/showcase/essential-eth-e8tsm",
+    "eventSlug": "ethonline2021",
+    "title": "Essential Eth",
+    "tagline": "Replacing ethers.js and web3.js with code 25x smaller. Web3 must be faster for the whole world to use it!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Essential Eth",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "tk299",
+    "slug": "nft-bridge",
+    "url": "https://ethglobal.com/showcase/nft-bridge-tk299",
+    "eventSlug": "ethonline2021",
+    "title": "Nft Bridge",
+    "tagline": "The direct smartcontract-to-smartcontract NFT Bridge Using Decentralized Oracles.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Nft Bridge",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Chainlink Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "aey30",
+    "slug": "lisky-decentralized-live-streaming",
+    "url": "https://ethglobal.com/showcase/lisky-decentralized-live-streaming-aey30",
+    "eventSlug": "ethonline2021",
+    "title": "Lisky",
+    "tagline": "Decentralized live-streaming with live chat. Powered by Livepeer and Skynet.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Lisky",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Livepeer Pool Prize",
+        "Skynet Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "9ifyc",
+    "slug": "ethblockart-fee-splitting",
+    "url": "https://ethglobal.com/showcase/ethblockart-fee-splitting-9ifyc",
+    "eventSlug": "ethonline2021",
+    "title": "EthBlockArt Fee Splitting",
+    "tagline": "A Humble Bundle-style fee splitting mechanism for EthBlockArt to let users decide how proceeds from minting are allocated (between the platform, artists and charity)",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "EthBlockArt Fee Splitting",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "EthBlockArt",
+          "prizeName": "Best Use",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "EthBlockArt - Best Use"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "jk0bk",
+    "slug": "esg-food-stars",
+    "url": "https://ethglobal.com/showcase/esg-food-stars-jk0bk",
+    "eventSlug": "ethonline2021",
+    "title": "ESG Food Stars",
+    "tagline": "Solves the problem to reframe The Michelin Guide by including ESG criteria to assess value, managed by blockchain technology.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ESG Food Stars",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "sndg8",
+    "slug": "carnival",
+    "url": "https://ethglobal.com/showcase/carnival-sndg8",
+    "eventSlug": "ethonline2021",
+    "title": "Carnival",
+    "tagline": "A decentralized movie streaming platform  with fractional ownership feature and much more",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Carnival",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Biconomy Pool Prize",
+        "Chainlink Pool Prize",
+        "🏊‍♂️ Harmony Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "r5ahx",
+    "slug": "nftoodle",
+    "url": "https://ethglobal.com/showcase/nftoodle-r5ahx",
+    "eventSlug": "ethonline2021",
+    "title": "NFToodle",
+    "tagline": "Doodle/scribble together, have fun and sell your collaborative doodle/scribble as NFT",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFToodle",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "NFTPort Prize Pool",
+        "Pocket Network Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "ek131",
+    "slug": "sharedtools-org",
+    "url": "https://ethglobal.com/showcase/sharedtools-org-ek131",
+    "eventSlug": "ethonline2021",
+    "title": "Sharedtools.org",
+    "tagline": "SharedTools.org - Powertools for protocol creators, UI based launcher for NFT, vote-escrow, mining, stableswap",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Sharedtools.org",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Best use of Alchemy"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "qkwea",
+    "slug": "chris-buren",
+    "url": "https://ethglobal.com/showcase/chris-buren-qkwea",
+    "eventSlug": "ethonline2021",
+    "title": "Chris Buren",
+    "tagline": "Practice on creating objects that could become NFTs with certain traits.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Chris Buren",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "y98na",
+    "slug": "pinyottas",
+    "url": "https://ethglobal.com/showcase/pinyottas-y98na",
+    "eventSlug": "ethonline2021",
+    "title": "Pinyottas",
+    "tagline": "Pinyottas are generative art NFTs loaded up with ERC-20 tokens",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Pinyottas",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Reflexer Labs Pool Prize",
+        "Compound Grants General Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "w8ru4",
+    "slug": "nifty-pixels",
+    "url": "https://ethglobal.com/showcase/nifty-pixels-w8ru4",
+    "eventSlug": "ethonline2021",
+    "title": "Nifty Pixels",
+    "tagline": "Nifty Pixels is an NFT marketplace where you can create, buy, and sell pixel art NFTs",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Nifty Pixels",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "⭐️ ETHOnline 2021 Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "uhwnx",
+    "slug": "guilds-of-gods-battles",
+    "url": "https://ethglobal.com/showcase/guilds-of-gods-battles-uhwnx",
+    "eventSlug": "ethonline2021",
+    "title": "Guilds of Gods Battles",
+    "tagline": "A trading, battle & savings card card. NFT cards backed by Defi savings.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Guilds of Gods Battles",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "Best use of Aave",
+          "prizeName": "1st Place",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Best use of Aave - 1st Place"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "Skynet Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "2gek7",
+    "slug": "fancybee-nft",
+    "url": "https://ethglobal.com/showcase/fancybee-nft-2gek7",
+    "eventSlug": "ethonline2021",
+    "title": "FancyBee NFT",
+    "tagline": "FancyBee is a charity-focused customizable NFT meant to fight climate change and show how bees can save the world.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FancyBee NFT",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "x6g9z",
+    "slug": "waifu-hunters",
+    "url": "https://ethglobal.com/showcase/waifu-hunters-x6g9z",
+    "eventSlug": "ethonline2021",
+    "title": "Waifu Hunters",
+    "tagline": "Improving the user experience of the Uniswap platform for first-time-ever users.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Waifu Hunters",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "fbpwo",
+    "slug": "dynamic-nft",
+    "url": "https://ethglobal.com/showcase/dynamic-nft-fbpwo",
+    "eventSlug": "ethonline2021",
+    "title": "Dynamic NFT",
+    "tagline": "NFTs are good and they can exchange the property of an underlying asset, but what if they can become dynamic? What if every NFT could have a story to tell? A concept for future development of digital ownership! Every object has a story, more than ever in the digital metaverse!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Dynamic NFT",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "sv5oe",
+    "slug": "credspot",
+    "url": "https://ethglobal.com/showcase/credspot-sv5oe",
+    "eventSlug": "ethonline2021",
+    "title": "credspot",
+    "tagline": "It is to SourceCred what GitHub is to git. CredSpot allows people to pay for public goods and directly reward everyone who participated in the making.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s91kj",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "credspot",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Conjure Finance Pool Prize",
+        "Superfluid Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "w8mc2",
+    "slug": "wagmi",
+    "url": "https://ethglobal.com/showcase/wagmi-w8mc2",
+    "eventSlug": "ethonline2021",
+    "title": "WAGMI",
+    "tagline": "WAGMI.ai is an all-in-one NFT analytics tool, for everyone. Tracks new mints, trending projects, and statistics for every Ethereum-based NFT.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "WAGMI",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "⭐️ ETHOnline 2021 Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "t19gh",
+    "slug": "andsub",
+    "url": "https://ethglobal.com/showcase/andsub-t19gh",
+    "eventSlug": "ethonline2021",
+    "title": "Andsub",
+    "tagline": "On-chain subscriptions as NFTs paid in ERC20 tokens",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "i90pd",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Andsub",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "NFTPort Prize Pool",
+        "⭐️ ETHOnline 2021 Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "k9ixf",
+    "slug": "gpt-loot",
+    "url": "https://ethglobal.com/showcase/gpt-loot-k9ixf",
+    "eventSlug": "ethonline2021",
+    "title": "GPT-Loot",
+    "tagline": "GPT-Loot is an On Chain AI Loot Generation Platform. Generate loot from any theme - prehistoric to cyberpunk. With your loot you can deploy NFTs, share your loot with others and earn fees when you users mint your loot.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f8ku2"
+    ],
+    "detail": {
+      "title": "GPT-Loot",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Chainlink Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "gm00f",
+    "slug": "ally",
+    "url": "https://ethglobal.com/showcase/ally-gm00f",
+    "eventSlug": "ethonline2021",
+    "title": "ALLY",
+    "tagline": "An All-Inclusive Competitive League Match Based Investment Portal",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f8ku2"
+    ],
+    "detail": {
+      "title": "ALLY",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Chainlink Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "7511i",
+    "slug": "lucy-goosey",
+    "url": "https://ethglobal.com/showcase/lucy-goosey-7511i",
+    "eventSlug": "ethonline2021",
+    "title": "Lucy Goosey",
+    "tagline": "Goose Hunt Game with Generative GooseCoin NFTs ($GOO): Replacing Humans as the dominant species on the planet",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Lucy Goosey",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "ti2rm",
+    "slug": "socksoff",
+    "url": "https://ethglobal.com/showcase/socksoff-ti2rm",
+    "eventSlug": "ethonline2021",
+    "title": "SocksOff",
+    "tagline": "An AI-Generative NFT project that will knock your socks off. The AI is tuned to produce psychedelic art based on token parameters determined at mint.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f8ku2"
+    ],
+    "detail": {
+      "title": "SocksOff",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Chainlink Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "6d63h",
+    "slug": "videoflowonline",
+    "url": "https://ethglobal.com/showcase/videoflowonline-6d63h",
+    "eventSlug": "ethonline2021",
+    "title": "VideoFlowOnline",
+    "tagline": "We would like to provide you a platform for people to view live videos online and pay tokens in real-time.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "mdb6w",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "VideoFlowOnline",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Livepeer Pool Prize",
+        "Superfluid Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "nvivq",
+    "slug": "paperfax",
+    "url": "https://ethglobal.com/showcase/paperfax-nvivq",
+    "eventSlug": "ethonline2021",
+    "title": "Paperfax",
+    "tagline": "Paperfax was created to solve the inefficiency problem of peer review system of academic journals. We allow people to openly and transparently give non-gating audits to whatever research is in the most need of vetting.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x6m3m",
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "Paperfax",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "Tellor",
+          "prizeName": "Best Use",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Tellor - Best Use"
+        },
+        {
+          "sponsor": "Best use of Web3.Storage",
+          "prizeName": "2nd Place",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Best use of Web3.Storage - 2nd Place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "xuwkz",
+    "slug": "wen-passive-income-nft-protocol",
+    "url": "https://ethglobal.com/showcase/wen-passive-income-nft-protocol-xuwkz",
+    "eventSlug": "ethonline2021",
+    "title": "Wen Passive Income? NFT Protocol",
+    "tagline": "WenPassiveIncome (WPI) NFT protocol adds passive income flows to an existing NFT collection through staking, lending, and earning interest",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "j5u2x"
+    ],
+    "detail": {
+      "title": "Wen Passive Income? NFT Protocol",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Compound Grants Supply Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "s0v4f",
+    "slug": "degen-dogs",
+    "url": "https://ethglobal.com/showcase/degen-dogs-s0v4f",
+    "eventSlug": "ethonline2021",
+    "title": "Degen Dogs",
+    "tagline": "An NFT series that invests in DeFI and streams money to owners. DeFi meets NFTs.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "f2so0",
+      "f7o0p",
+      "f8ku2",
+      "x59d1",
+      "2zqzn",
+      "j5u2x",
+      "xdat5",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "Degen Dogs",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "Superfluid",
+          "prizeName": "Top Project",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Superfluid - Top Project"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "Zora Prize Pool",
+        "Covalent Prize Pool",
+        "Chainlink Pool Prize",
+        "Superfluid Pool Prize",
+        "Skynet Pool Prize",
+        "Compound Grants Supply Pool",
+        "⭐️ ETHOnline 2021 Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "x7sk2",
+    "slug": "tobias-canavesi",
+    "url": "https://ethglobal.com/showcase/tobias-canavesi-x7sk2",
+    "eventSlug": "ethonline2021",
+    "title": "Dynamic NFT Art",
+    "tagline": "Create a dynamic nft where art and mathematics play an important role and that it is updated by the different transactions we make with our wallets.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Dynamic NFT Art",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "qy8ze",
+    "slug": "arbr",
+    "url": "https://ethglobal.com/showcase/arbr-qy8ze",
+    "eventSlug": "ethonline2021",
+    "title": "Arbr",
+    "tagline": "terraform API totems for 1/1 Earth. have your computer. use the door.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "eov0f"
+    ],
+    "detail": {
+      "title": "Arbr",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "NFTPort Prize Pool",
+        "Textile Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "x0knz",
+    "slug": "raftel",
+    "url": "https://ethglobal.com/showcase/raftel-x0knz",
+    "eventSlug": "ethonline2021",
+    "title": "Raftel",
+    "tagline": "We are building a simple crypto payroll management solution for first time founders who raised money through crypto",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Raftel",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "vacd3",
+    "slug": "helpmedev",
+    "url": "https://ethglobal.com/showcase/helpmedev-vacd3",
+    "eventSlug": "ethonline2021",
+    "title": "HelpMeDev",
+    "tagline": "Think of all the side projects you have worked on and maybe put it to the side or never finished because of a technical snag or a frustrating bug. HelpMeDev is a global & decentralized ecosystem where developers can help developers finish their side projects and side hustles.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "t5on2"
+    ],
+    "detail": {
+      "title": "HelpMeDev",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "SKALE Denali Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "avt2q",
+    "slug": "sugar-borrow",
+    "url": "https://ethglobal.com/showcase/sugar-borrow-avt2q",
+    "eventSlug": "ethonline2021",
+    "title": "Sugar Borrow",
+    "tagline": "A set of contracts and Hardhat scripts for giving/receiving credit delegations",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Sugar Borrow",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "xozjn",
+    "slug": "inchi",
+    "url": "https://ethglobal.com/showcase/inchi-xozjn",
+    "eventSlug": "ethonline2021",
+    "title": "Inchi",
+    "tagline": "A set of tools for Aave users based on 1inch limit order protocol",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "if0ri"
+    ],
+    "detail": {
+      "title": "Inchi",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "1inch Network",
+          "prizeName": "Open Track",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "1inch Network - Open Track"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "0b97r",
+    "slug": "loyfin",
+    "url": "https://ethglobal.com/showcase/loyfin-0b97r",
+    "eventSlug": "ethonline2021",
+    "title": "LoyFin",
+    "tagline": "Companies provide loyalty tokens to the customer as their strategic investment. Only 40% get benefitted. Mainly due to the low redemption rate & Non-uniformity of tokens. LoyFin solves both.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "LoyFin",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "buzqr",
+    "slug": "fluidvideo",
+    "url": "https://ethglobal.com/showcase/fluidvideo-buzqr",
+    "eventSlug": "ethonline2021",
+    "title": "FluidVideo",
+    "tagline": "A patreon decentralized streaming platform where streamers receive tips and funds through a money stream",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "mdb6w",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "FluidVideo",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Livepeer Pool Prize",
+        "Superfluid Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "z9733",
+    "slug": "passbird",
+    "url": "https://ethglobal.com/showcase/passbird-z9733",
+    "eventSlug": "ethonline2021",
+    "title": "passbird",
+    "tagline": "Passbird is a metamask fork that lets users sign into dApps using a magic link.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "passbird",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "7jjhx",
+    "slug": "namdae-car-market-ncm",
+    "url": "https://ethglobal.com/showcase/namdae-car-market-ncm-7jjhx",
+    "eventSlug": "ethonline2021",
+    "title": "NAMDAE Car Market",
+    "tagline": "Marketplace for  Car Buyers and Seller Escrow  Polygon MATIC scaling of Ethereum",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NAMDAE Car Market",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "gyo9q",
+    "slug": "proxy-poster",
+    "url": "https://ethglobal.com/showcase/proxy-poster-gyo9q",
+    "eventSlug": "ethonline2021",
+    "title": "Proxy Poster",
+    "tagline": "A general purpose decentralized social network using Biconomy's gas relayer for free post submissions.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "ke9sy",
+      "vr4u8",
+      "vr4u8"
+    ],
+    "detail": {
+      "title": "Proxy Poster",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "Pocket Network",
+          "prizeName": "Most creative",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Pocket Network - Most creative 1st Place"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "Biconomy Pool Prize",
+        "Pocket Network Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "nvgh1",
+    "slug": "eth-connect",
+    "url": "https://ethglobal.com/showcase/eth-connect-nvgh1",
+    "eventSlug": "ethonline2021",
+    "title": "Eth-Connect",
+    "tagline": "A protocol for anyone with an Ethereum address/Wallet to publish contact info so others can reach out to them and establish contact in this complex blockchain world.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Eth-Connect",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "k3rii",
+    "slug": "jokingon-dynamic-revenue-generating-nfts",
+    "url": "https://ethglobal.com/showcase/jokingon-dynamic-revenue-generating-nfts-k3rii",
+    "eventSlug": "ethonline2021",
+    "title": "JokingOn",
+    "tagline": "A platform for which comedians can upload their content and create NFTs of their jokes",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "vr4u8"
+    ],
+    "detail": {
+      "title": "JokingOn",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Pocket Network Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "fiyj7",
+    "slug": "survey-dapp",
+    "url": "https://ethglobal.com/showcase/survey-dapp-fiyj7",
+    "eventSlug": "ethonline2021",
+    "title": "Survey DAPP",
+    "tagline": "This app is a decentralised and improvised version of Google Forms.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x59d1"
+    ],
+    "detail": {
+      "title": "Survey DAPP",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Superfluid Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "450un",
+    "slug": "nft-tools",
+    "url": "https://ethglobal.com/showcase/nft-tools-450un",
+    "eventSlug": "ethonline2021",
+    "title": "NFT Tools",
+    "tagline": "NFT Tools consists of various NFT related tools for experimentation and learning.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f8ku2"
+    ],
+    "detail": {
+      "title": "NFT Tools",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Chainlink Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "3rp11",
+    "slug": "simple-nft",
+    "url": "https://ethglobal.com/showcase/simple-nft-3rp11",
+    "eventSlug": "ethonline2021",
+    "title": "Simple NFT",
+    "tagline": "Easily build NFT collections, for community leaders and builders",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd"
+    ],
+    "detail": {
+      "title": "Simple NFT",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "NFTPort Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "120ui",
+    "slug": "shreyas-papinwar",
+    "url": "https://ethglobal.com/showcase/shreyas-papinwar-120ui",
+    "eventSlug": "ethonline2021",
+    "title": "Evolve NFT",
+    "tagline": "A NFT based game where each owned NFT gets evolved and has some powers.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Evolve NFT",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "q4az3",
+    "slug": "private-lossless-prediction-market",
+    "url": "https://ethglobal.com/showcase/private-lossless-prediction-market-q4az3",
+    "eventSlug": "ethonline2021",
+    "title": "Private Lossless Prediction Market",
+    "tagline": "Predict outcomes, win interest on pooled funds - combining money legos",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f8ku2",
+      "j5u2x"
+    ],
+    "detail": {
+      "title": "Private Lossless Prediction Market",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Chainlink Pool Prize",
+        "Compound Grants Supply Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "hgzqy",
+    "slug": "cuperfluid",
+    "url": "https://ethglobal.com/showcase/cuperfluid-hgzqy",
+    "eventSlug": "ethonline2021",
+    "title": "Cuperfluid",
+    "tagline": "A customised version of the superfluid protocol using a checkpointing mechanism",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "ke9sy",
+      "f8ku2",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "Cuperfluid",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Biconomy Pool Prize",
+        "Chainlink Pool Prize",
+        "Superfluid Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "rv1so",
+    "slug": "storage-retrieval-payment-app",
+    "url": "https://ethglobal.com/showcase/storage-retrieval-payment-app-rv1so",
+    "eventSlug": "ethonline2021",
+    "title": "Storage Retrieval Payment App",
+    "tagline": "Payment app to retrieve audio or video files from IPFS/Filecoin",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Storage Retrieval Payment App",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "t7h7x",
+    "slug": "resa-aqrobby",
+    "url": "https://ethglobal.com/showcase/resa-aqrobby-t7h7x",
+    "eventSlug": "ethonline2021",
+    "title": "Proof of Accomplishment Generator",
+    "tagline": "Proof of Accomplishment Generator, for education & task related stuff",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "2zqzn"
+    ],
+    "detail": {
+      "title": "Proof of Accomplishment Generator",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "NFTPort Prize Pool",
+        "Skynet Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "03zmu",
+    "slug": "gameland",
+    "url": "https://ethglobal.com/showcase/gameland-03zmu",
+    "eventSlug": "ethonline2021",
+    "title": "Gameland",
+    "tagline": "Gameland is a  blockchain game rental platform, building open scholarship community",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Gameland",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "4q4yz",
+    "slug": "spect",
+    "url": "https://ethglobal.com/showcase/spect-4q4yz",
+    "eventSlug": "ethonline2021",
+    "title": "Spect",
+    "tagline": "Spect is a decentralized gig economy that requires minimal trust between a client and a freelancer.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Spect",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "dsxc9",
+    "slug": "blocktimefi",
+    "url": "https://ethglobal.com/showcase/blocktimefi-dsxc9",
+    "eventSlug": "ethonline2021",
+    "title": "BlockTimeFi",
+    "tagline": "Tokenize your time via social token embedded with bonding curve. Every time is unique in itself and turned into NFT",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "BlockTimeFi",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "xv17s",
+    "slug": "call-meta",
+    "url": "https://ethglobal.com/showcase/call-meta-xv17s",
+    "eventSlug": "ethonline2021",
+    "title": "Call Meta",
+    "tagline": "Create detailed metadata about pair programming sessions and calls as an input to SourceCred, to track progress, and as a source of truth for skills attestations.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Call Meta",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "7na5w",
+    "slug": "liquidity",
+    "url": "https://ethglobal.com/showcase/liquidity-7na5w",
+    "eventSlug": "ethonline2021",
+    "title": "Liquidity",
+    "tagline": "we will implement a model that automatically determines the price by fractionalizing NFT and linking it to Uniswap's liquidity.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd"
+    ],
+    "detail": {
+      "title": "Liquidity",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "NFTPort Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "r1gts",
+    "slug": "rightoken",
+    "url": "https://ethglobal.com/showcase/rightoken-r1gts",
+    "eventSlug": "ethonline2021",
+    "title": "Rightoken",
+    "tagline": "Rightoken is giving the music industry to artists by building a stock market for artists and allowing them to manage this platform collectively",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "2zqzn"
+    ],
+    "detail": {
+      "title": "Rightoken",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Skynet Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "qfig0",
+    "slug": "mix-and-match-nft",
+    "url": "https://ethglobal.com/showcase/mix-and-match-nft-qfig0",
+    "eventSlug": "ethonline2021",
+    "title": "Mix and Match NFT",
+    "tagline": "Mix and Match lets you wrap multiple ERC-721 tokens in a single NFT.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Mix and Match NFT",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "c4px0",
+    "slug": "streamroll",
+    "url": "https://ethglobal.com/showcase/streamroll-c4px0",
+    "eventSlug": "ethonline2021",
+    "title": "StreamRoll",
+    "tagline": "We're a payroll management solution. We help DAOs pay their employees through superfluid streams that build trust. And we help them borrow streams to pay their employees with less interest than borrowing a lump sum of money.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f8ku2",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "StreamRoll",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Chainlink Pool Prize",
+        "Superfluid Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "cubez",
+    "slug": "hapi-finance",
+    "url": "https://ethglobal.com/showcase/hapi-finance-cubez",
+    "eventSlug": "ethonline2021",
+    "title": "Hapi Finance",
+    "tagline": "Ethereum estate management and inheritance using smart contracts",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Hapi Finance",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "uozhh",
+    "slug": "beehive",
+    "url": "https://ethglobal.com/showcase/beehive-uozhh",
+    "eventSlug": "ethonline2021",
+    "title": "BeeHive",
+    "tagline": "BeeHive is a community based on self-ownership, incentives and game theory to reward for public good.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "pfyco",
+      "f8ku2",
+      "x59d1",
+      "j5u2x"
+    ],
+    "detail": {
+      "title": "BeeHive",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "The Graph",
+          "prizeName": "Best use of an existing subgraph",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "The Graph - Best use of an existing subgraph"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "Chainlink Pool Prize",
+        "Superfluid Pool Prize",
+        "Compound Grants Supply Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "32bdy",
+    "slug": "multicryptobot",
+    "url": "https://ethglobal.com/showcase/multicryptobot-32bdy",
+    "eventSlug": "ethonline2021",
+    "title": "MultiCryptoBOT",
+    "tagline": "Discord MultiCrypto Bot  - An experimental integration  of ETH APIs",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "vr4u8",
+      "2zqzn"
+    ],
+    "detail": {
+      "title": "MultiCryptoBOT",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Pocket Network Pool Prize",
+        "Skynet Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "d0xr6",
+    "slug": "blockhead-the-window-to-the-web3-metaverse",
+    "url": "https://ethglobal.com/showcase/blockhead-the-window-to-the-web3-metaverse-d0xr6",
+    "eventSlug": "ethonline2021",
+    "title": "Blockhead: The Window to the Web3 Metaverse",
+    "tagline": "Blockhead is a user-friendly Web 3.0 browser/metaverse explorer for Ethereum, Polygon, DeFi, NFTs, dApps, DAOs, decentralized identities and everything in between! Pick data providers, browse transactions/metadata, and curate your corner of the metaverse - all from one interface!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "pfyco",
+      "vr4u8",
+      "j5u2x",
+      "vdiyd",
+      "5dgqn",
+      "vr4u8",
+      "gs0z1"
+    ],
+    "detail": {
+      "title": "Blockhead: The Window to the Web3 Metaverse",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "The Graph",
+          "prizeName": "Best use of an existing subgraph",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "The Graph - Best use of an existing subgraph"
+        },
+        {
+          "sponsor": "BitGo",
+          "prizeName": "WBTC Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "BitGo - WBTC Prize"
+        },
+        {
+          "sponsor": "Pocket Network",
+          "prizeName": "Best hack with RPC endpoint",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Pocket Network - Best hack with RPC endpoint 2nd Place"
+        },
+        {
+          "sponsor": "Best use of ParaSwap",
+          "prizeName": "3rd place",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Best use of ParaSwap - 3rd place"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "Pocket Network Pool Prize",
+        "Compound Grants General Pool",
+        "Best use of Alchemy runner up"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "83ui8",
+    "slug": "360-nft",
+    "url": "https://ethglobal.com/showcase/360-nft-83ui8",
+    "eventSlug": "ethonline2021",
+    "title": "360 NFT",
+    "tagline": "Video NFT with Livepeer. This project aims to create an NFT out of a livestream.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "360 NFT",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "tr1uq",
+    "slug": "somethingventured",
+    "url": "https://ethglobal.com/showcase/somethingventured-tr1uq",
+    "eventSlug": "ethonline2021",
+    "title": "SomethingVentured",
+    "tagline": "Crowdfunding / IDO platform incorporating Defi, NFTs and Governance",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "2zqzn"
+    ],
+    "detail": {
+      "title": "SomethingVentured",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Skynet Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "bow5m",
+    "slug": "metaworth",
+    "url": "https://ethglobal.com/showcase/metaworth-bow5m",
+    "eventSlug": "ethonline2021",
+    "title": "Metaworth",
+    "tagline": "A no-code platform for meta creators to batch minting and tracking their NFT assets, and launch social tokens all-in-one place.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "ke9sy",
+      "vr4u8",
+      "2zqzn",
+      "eov0f"
+    ],
+    "detail": {
+      "title": "Metaworth",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "NFTPort Prize Pool",
+        "Biconomy Pool Prize",
+        "Pocket Network Pool Prize",
+        "Skynet Pool Prize",
+        "Textile Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "hukf2",
+    "slug": "variety-finance-by-team-god-save-the-lps",
+    "url": "https://ethglobal.com/showcase/variety-finance-by-team-god-save-the-lps-hukf2",
+    "eventSlug": "ethonline2021",
+    "title": "Variety.Finance",
+    "tagline": "Introducing Variety.Finance! We defend the interest of  Liquidity Providers (LPs) by developing LP Protection features for UniswapV2-like protocols and channeling savings into a treasury fund for LPs. In this way LPs benefit from the long term to offset impermanent loss.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "qy8m3",
+      "xdat5",
+      "026zc"
+    ],
+    "detail": {
+      "title": "Variety.Finance",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "Polygon",
+          "prizeName": "Best DeFi Application",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Polygon - Best DeFi Application"
+        },
+        {
+          "sponsor": "Uniswap Grants Program",
+          "prizeName": "Runner up",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Uniswap Grants Program - Runner up"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "⭐️ ETHOnline 2021 Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "ff96a",
+    "slug": "delgado",
+    "url": "https://ethglobal.com/showcase/delgado-ff96a",
+    "eventSlug": "ethonline2021",
+    "title": "Delgado",
+    "tagline": "Delgado is a the place you go to find DeFi deals and execute them well",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "2zqzn",
+      "j5u2x"
+    ],
+    "detail": {
+      "title": "Delgado",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Skynet Pool Prize",
+        "Compound Grants General Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "rdpuv",
+    "slug": "shrey-paharia",
+    "url": "https://ethglobal.com/showcase/shrey-paharia-rdpuv",
+    "eventSlug": "ethonline2021",
+    "title": "Margin Trading System",
+    "tagline": "An easy way for traders and liquidity providers to take leverage.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Margin Trading System",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "zugai",
+    "slug": "community-garden",
+    "url": "https://ethglobal.com/showcase/community-garden-zugai",
+    "eventSlug": "ethonline2021",
+    "title": "Community Garden",
+    "tagline": "Community garden is a social dApp build from the community to everyone who loves parks, flowers, and plants.  Community garden is an NFT platform where creators and makers can sell NFTs, set up a profile, and receive tips from the community.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "vr4u8",
+      "2zqzn",
+      "eov0f",
+      "t5on2"
+    ],
+    "detail": {
+      "title": "Community Garden",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "NFTPort Prize Pool",
+        "Pocket Network Pool Prize",
+        "Skynet Pool Prize",
+        "Textile Pool Prize",
+        "SKALE NFT Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "uawae",
+    "slug": "tevil",
+    "url": "https://ethglobal.com/showcase/tevil-uawae",
+    "eventSlug": "ethonline2021",
+    "title": "Tevil",
+    "tagline": "Tevill is a DEX with NFT rewards for successful transactions",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "2zqzn"
+    ],
+    "detail": {
+      "title": "Tevil",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "NFTPort Prize Pool",
+        "Skynet Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "nmq1n",
+    "slug": "upside-competitions",
+    "url": "https://ethglobal.com/showcase/upside-competitions-nmq1n",
+    "eventSlug": "ethonline2021",
+    "title": "Upside Competitions",
+    "tagline": "#upsidecomp is a launchpad that provides brands the opportunity to monetise the launch of their NFT product through no-loss giveaways",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Upside Competitions",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "9isio",
+    "slug": "dbeats-decentralised-creators-community",
+    "url": "https://ethglobal.com/showcase/dbeats-decentralised-creators-community-9isio",
+    "eventSlug": "ethonline2021",
+    "title": "DBeats - Decentralised Creators Community",
+    "tagline": "DBeats - Decentralised Video, Music Streaming & NFTs Marketplace",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "mdb6w",
+      "mdb6w"
+    ],
+    "detail": {
+      "title": "DBeats - Decentralised Creators Community",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "Livepeer",
+          "prizeName": "2nd Place",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Livepeer - 2nd Place"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "Livepeer Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "f3uwv",
+    "slug": "balancer-chat",
+    "url": "https://ethglobal.com/showcase/balancer-chat-f3uwv",
+    "eventSlug": "ethonline2021",
+    "title": "Balancer Chat",
+    "tagline": "Join a chat group about a pool on Balancer V2, share NFT assets, and have fun",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "jcyjn",
+      "i90pd",
+      "f7o0p",
+      "pfyco",
+      "vr4u8",
+      "mdb6w",
+      "2zqzn",
+      "9ysqe",
+      "vr4u8"
+    ],
+    "detail": {
+      "title": "Balancer Chat",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "The Graph",
+          "prizeName": "Best use of an existing subgraph",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "The Graph - Best use of an existing subgraph"
+        },
+        {
+          "sponsor": "Pocket Network",
+          "prizeName": "Most creative",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "Pocket Network - Most creative 3rd Place"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "Status Pool Prize",
+        "NFTPort Prize Pool",
+        "Covalent Prize Pool",
+        "Pocket Network Pool Prize",
+        "Livepeer Pool Prize",
+        "Skynet Pool Prize",
+        "Best use of Balancer runner up"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "v9zjz",
+    "slug": "andrii-skrypchenko",
+    "url": "https://ethglobal.com/showcase/andrii-skrypchenko-v9zjz",
+    "eventSlug": "ethonline2021",
+    "title": "Upgradable Universal NFT",
+    "tagline": "Upgradable Universal NFT  that serves for creating the economy and hierarchy for the games within the metaverse",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Upgradable Universal NFT",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "w0g54",
+    "slug": "emi-eth-market-index",
+    "url": "https://ethglobal.com/showcase/emi-eth-market-index-w0g54",
+    "eventSlug": "ethonline2021",
+    "title": "EMI - Eth Market Index",
+    "tagline": "EMI is the first true whole market index built on Ethereum. It is as a passive investment instrument for lazy investors and a benchmark for traders and analysts to beat.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "EMI - Eth Market Index",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "x1uij",
+    "slug": "myso",
+    "url": "https://ethglobal.com/showcase/myso-x1uij",
+    "eventSlug": "ethonline2021",
+    "title": "Myso",
+    "tagline": "Zero-Liquidation Loans: building DeFi's first loan option that spares borrowers from liquidations!",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "0tx58",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Myso",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Reflexer Labs Pool Prize",
+        "⭐️ ETHOnline 2021 Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "eti7f",
+    "slug": "nftbulls",
+    "url": "https://ethglobal.com/showcase/nftbulls-eti7f",
+    "eventSlug": "ethonline2021",
+    "title": "NFTBulls",
+    "tagline": "Enabling reliable and risk free renting of NFTs immune to high volatility",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "24ige"
+    ],
+    "detail": {
+      "title": "NFTBulls",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Best use of Sublime"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "0c6zf",
+    "slug": "heroicloot",
+    "url": "https://ethglobal.com/showcase/heroicloot-0c6zf",
+    "eventSlug": "ethonline2021",
+    "title": "HeroicLoot",
+    "tagline": "HeroicLoot is a top-down 3D rpg game, leveraging Loot NFT's as free starting characters.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "HeroicLoot",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "ivpb3",
+    "slug": "nft-on-demand",
+    "url": "https://ethglobal.com/showcase/nft-on-demand-ivpb3",
+    "eventSlug": "ethonline2021",
+    "title": "NFT on Demand",
+    "tagline": "NFT on Demand is a marketplace that connects users witht their favorite NFT artist, paying for the content you, as a user, want to have. NFT on Demand provides tools to help NFT artist to stay close to their top tier fans.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFT on Demand",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "209en",
+    "slug": "personalised-nfts",
+    "url": "https://ethglobal.com/showcase/personalised-nfts-209en",
+    "eventSlug": "ethonline2021",
+    "title": "Personalised NFTs",
+    "tagline": "This project aim to generate NFTs based on user's personality:)",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd"
+    ],
+    "detail": {
+      "title": "Personalised NFTs",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "NFTPort Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "y4b5x",
+    "slug": "layer-2-alpha-strategy",
+    "url": "https://ethglobal.com/showcase/layer-2-alpha-strategy-y4b5x",
+    "eventSlug": "ethonline2021",
+    "title": "Layer 2 Alpha Strategy",
+    "tagline": "We develop a staking arbitrage cross-layer (layer 2) alpha strategy showcasing the need for and use of seamless cross-layer bridging and liquidity transfers",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Layer 2 Alpha Strategy",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "oxjki",
+    "slug": "phantasm-finance",
+    "url": "https://ethglobal.com/showcase/phantasm-finance-oxjki",
+    "eventSlug": "ethonline2021",
+    "title": "Phantasm Finance",
+    "tagline": "Phantasm Finance allows leveraged long and short positions that are insulated against spikes in lending APR through 88mph's Yield Tokens",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "jkorc"
+    ],
+    "detail": {
+      "title": "Phantasm Finance",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Best use of 88mph"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "9ynd0",
+    "slug": "rainbow",
+    "url": "https://ethglobal.com/showcase/rainbow-9ynd0",
+    "eventSlug": "ethonline2021",
+    "title": "Rainbow",
+    "tagline": "Rainbow is a dashboard for Decentralized Finance Options trading.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "pfyco",
+      "8un5e"
+    ],
+    "detail": {
+      "title": "Rainbow",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "The Graph",
+          "prizeName": "Best use of an existing subgraph",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "The Graph - Best use of an existing subgraph"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "Best use case of 0x API in DeFi"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "o2pp6",
+    "slug": "99bottles-nft",
+    "url": "https://ethglobal.com/showcase/99bottles-nft-o2pp6",
+    "eventSlug": "ethonline2021",
+    "title": "99bottles.nft",
+    "tagline": "99 Bottles is an NFT experiment in collaborative artwork and digital scarcity.  Combining cross-chain capability and interactive .SVGs for a unique NFT experience.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "99bottles.nft",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "wxksb",
+    "slug": "linkens",
+    "url": "https://ethglobal.com/showcase/linkens-wxksb",
+    "eventSlug": "ethonline2021",
+    "title": "LinkENS",
+    "tagline": "A dapp for creators to deploy their own link aggregator website, backed by ENS.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9",
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "LinkENS",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Best use",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Best use"
+        },
+        {
+          "sponsor": "Best use of Web3.Storage",
+          "prizeName": "3rd Place",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Best use of Web3.Storage - 3rd Place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "ibx7t",
+    "slug": "decentralized-learn-earn",
+    "url": "https://ethglobal.com/showcase/decentralized-learn-earn-ibx7t",
+    "eventSlug": "ethonline2021",
+    "title": "Decentralized Learn & Earn",
+    "tagline": "Only decentralized, permissionless application on the Ethereum network to broadcast educational information about any token and get people incentivized while learning about it.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "vr4u8",
+      "f8ku2",
+      "j5u2x"
+    ],
+    "detail": {
+      "title": "Decentralized Learn & Earn",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Pocket Network Pool Prize",
+        "Chainlink Pool Prize",
+        "Compound Grants General Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "t4b5z",
+    "slug": "instanft",
+    "url": "https://ethglobal.com/showcase/instanft-t4b5z",
+    "eventSlug": "ethonline2021",
+    "title": "InstaNFT",
+    "tagline": "Multichain NFT social network based around curation and likes.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd"
+    ],
+    "detail": {
+      "title": "InstaNFT",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "NFTPort Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "hqt6a",
+    "slug": "moka",
+    "url": "https://ethglobal.com/showcase/moka-hqt6a",
+    "eventSlug": "ethonline2021",
+    "title": "Moka",
+    "tagline": "Social media game where users earn tokens by sharing quality content!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "pfyco"
+    ],
+    "detail": {
+      "title": "Moka",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "The Graph",
+          "prizeName": "Best new subgraph",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "The Graph - Best new subgraph"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "3ew64",
+    "slug": "orange-wallet",
+    "url": "https://ethglobal.com/showcase/orange-wallet-3ew64",
+    "eventSlug": "ethonline2021",
+    "title": "Orange Wallet",
+    "tagline": "Our mission is to give access to faster cross-chain DeFi and a seemless NFT experience on mobile.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Orange Wallet",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "kiuce",
+    "slug": "soundly",
+    "url": "https://ethglobal.com/showcase/soundly-kiuce",
+    "eventSlug": "ethonline2021",
+    "title": "Soundly",
+    "tagline": "Streaming platform that pays in real time and stream analytics",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x59d1",
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "Soundly",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "Best use of Web3.Storage",
+          "prizeName": "1st Place",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Best use of Web3.Storage - 1st Place"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "Superfluid Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "440em",
+    "slug": "cryptoperks",
+    "url": "https://ethglobal.com/showcase/cryptoperks-440em",
+    "eventSlug": "ethonline2021",
+    "title": "CryptoPerks",
+    "tagline": "Crypto rewards and achievements for your employees using interest-bearing crypto accounts.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "0tx58",
+      "vr4u8",
+      "5dgqn",
+      "2zqzn",
+      "s0vuq",
+      "vr4u8"
+    ],
+    "detail": {
+      "title": "CryptoPerks",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "BitGo",
+          "prizeName": "Best use of SDK",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "BitGo - Best use of SDK"
+        },
+        {
+          "sponsor": "Best use of NFT.Storage",
+          "prizeName": "2nd Place",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Best use of NFT.Storage - 2nd Place"
+        },
+        {
+          "sponsor": "Pocket Network",
+          "prizeName": "Best hack with RPC endpoint",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "Pocket Network - Best hack with RPC endpoint 3rd Place"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "Reflexer Labs Pool Prize",
+        "Pocket Network Pool Prize",
+        "Skynet Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "ncjzx",
+    "slug": "just-some-geeks",
+    "url": "https://ethglobal.com/showcase/just-some-geeks-ncjzx",
+    "eventSlug": "ethonline2021",
+    "title": "just some geeks",
+    "tagline": "Bridging Enzyme and Balancer Protocols with Panache!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "vr4u8",
+      "mwuyw",
+      "f8ku2",
+      "9ysqe"
+    ],
+    "detail": {
+      "title": "just some geeks",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "Enzyme",
+          "prizeName": "1st Place",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Enzyme - 1st Place"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "Pocket Network Pool Prize",
+        "Chainlink Pool Prize",
+        "Best use of Balancer"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "v306h",
+    "slug": "gear-terminal",
+    "url": "https://ethglobal.com/showcase/gear-terminal-v306h",
+    "eventSlug": "ethonline2021",
+    "title": "Gear Terminal",
+    "tagline": "Send and receive terminal transmissions between GΞAR NFTs. Communicate with other GΞAR NFTs, share secrets, clues",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Gear Terminal",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "mz63z",
+    "slug": "ddiary",
+    "url": "https://ethglobal.com/showcase/ddiary-mz63z",
+    "eventSlug": "ethonline2021",
+    "title": "DDiary",
+    "tagline": "Want to save notes to your transactions and keep them safe? Use DDiary, the decentralised diary!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DDiary",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "k9km0",
+    "slug": "dao-treasury-management-through-discord",
+    "url": "https://ethglobal.com/showcase/dao-treasury-management-through-discord-k9km0",
+    "eventSlug": "ethonline2021",
+    "title": "DAO Treasury Management through Discord",
+    "tagline": "A Serverless Discord bot for DAO treasury management. The funds are managed using Enzyme's infrastructure.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "mwuyw"
+    ],
+    "detail": {
+      "title": "DAO Treasury Management through Discord",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "Enzyme",
+          "prizeName": "2nd Place",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Enzyme - 2nd Place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "mmneu",
+    "slug": "vayam",
+    "url": "https://ethglobal.com/showcase/vayam-mmneu",
+    "eventSlug": "ethonline2021",
+    "title": "VaYam",
+    "tagline": "A platform for offerring services like web development, or patreon like funding, featuring monthly streaming payments.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x59d1"
+    ],
+    "detail": {
+      "title": "VaYam",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Superfluid Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "bam64",
+    "slug": "unit",
+    "url": "https://ethglobal.com/showcase/unit-bam64",
+    "eventSlug": "ethonline2021",
+    "title": "Unit",
+    "tagline": "unit is a new Open Source General Purpose Visual Programming Language, ideal for programming comprehensive Smart Contracts that are easy to build and deploy on Ethereum, directly from the Web.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Unit",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "ityo2",
+    "slug": "nft-gallery-3d",
+    "url": "https://ethglobal.com/showcase/nft-gallery-3d-ityo2",
+    "eventSlug": "ethonline2021",
+    "title": "NFT Gallery 3D",
+    "tagline": "I built an interactive NFT gallery where users can walk around in a 3D world and hang their NFTs up on the walls.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "2zqzn"
+    ],
+    "detail": {
+      "title": "NFT Gallery 3D",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Skynet Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "outs6",
+    "slug": "nft-platform",
+    "url": "https://ethglobal.com/showcase/nft-platform-outs6",
+    "eventSlug": "ethonline2021",
+    "title": "NFT Platform",
+    "tagline": "NFT creation, visualization, purchasing, and sharing platform.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFT Platform",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "mtyoe",
+    "slug": "floorwars",
+    "url": "https://ethglobal.com/showcase/floorwars-mtyoe",
+    "eventSlug": "ethonline2021",
+    "title": "FloorWars",
+    "tagline": "FloorWars Synthetics - USD vs CryptoPunks Decile Floor Covered Call Options",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "fp1x1"
+    ],
+    "detail": {
+      "title": "FloorWars",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "UMA Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "w9tmq",
+    "slug": "vialend",
+    "url": "https://ethglobal.com/showcase/vialend-w9tmq",
+    "eventSlug": "ethonline2021",
+    "title": "Vialend",
+    "tagline": "A Uniswap V3 automated liquidity management tool that uses a unique vault design combining lending and V3 pools.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "026zc",
+      "j5u2x",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Vialend",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "Uniswap Grants Program",
+          "prizeName": "Best use",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Uniswap Grants Program - Best use"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "Compound Grants Supply Pool",
+        "⭐️ ETHOnline 2021 Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "16hpw",
+    "slug": "block-monsters",
+    "url": "https://ethglobal.com/showcase/block-monsters-16hpw",
+    "eventSlug": "ethonline2021",
+    "title": "Block Monsters",
+    "tagline": "An NFT card game where all cards are designed by the players and cards change based on player skill",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Block Monsters",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "0m6nt",
+    "slug": "fluid-miners",
+    "url": "https://ethglobal.com/showcase/fluid-miners-0m6nt",
+    "eventSlug": "ethonline2021",
+    "title": "Fluid Miners",
+    "tagline": "A Superfluid gamified coin offering, bonus distribution, using DAI as energy resource.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x59d1",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "Fluid Miners",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "Superfluid",
+          "prizeName": "Most Gamified Experience",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Superfluid - Most Gamified Experience"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "Superfluid Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "33vor",
+    "slug": "skynet-converter",
+    "url": "https://ethglobal.com/showcase/skynet-converter-33vor",
+    "eventSlug": "ethonline2021",
+    "title": "Skynet Converter",
+    "tagline": "Convert your files easily  from Image To PDF, JPG To PNG etc...",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "vr4u8",
+      "2zqzn"
+    ],
+    "detail": {
+      "title": "Skynet Converter",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Pocket Network Pool Prize",
+        "Skynet Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "5icsp",
+    "slug": "musicshares",
+    "url": "https://ethglobal.com/showcase/musicshares-5icsp",
+    "eventSlug": "ethonline2021",
+    "title": "MusicShares",
+    "tagline": "A decentralized platform to create, collab, commission, buy and sell NFT music for the new era",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "yrwii"
+    ],
+    "detail": {
+      "title": "MusicShares",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "Best use of Moralis",
+          "prizeName": "3rd Place",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Best use of Moralis - 3rd Place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "ms6g7",
+    "slug": "supergum",
+    "url": "https://ethglobal.com/showcase/supergum-ms6g7",
+    "eventSlug": "ethonline2021",
+    "title": "SuperGUM",
+    "tagline": "A censorship-resistant subscription-based content sharing platform",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x59d1"
+    ],
+    "detail": {
+      "title": "SuperGUM",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Superfluid Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "ndos1",
+    "slug": "pay-for-nfts-while-you-re-broke",
+    "url": "https://ethglobal.com/showcase/pay-for-nfts-while-you-re-broke-ndos1",
+    "eventSlug": "ethonline2021",
+    "title": "Project Broke",
+    "tagline": "Project Broke is built on top of Superfluid to allow people to buy stuff, for example NFTs, using streams. Effectively allowing the user to pay off the token over a set amount of time instead of paying everything upfront",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x59d1"
+    ],
+    "detail": {
+      "title": "Project Broke",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Superfluid Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "u75az",
+    "slug": "buildship-js",
+    "url": "https://ethglobal.com/showcase/buildship-js-u75az",
+    "eventSlug": "ethonline2021",
+    "title": "Buildship.js",
+    "tagline": "No-code builder for NFT collections. We make deploy 10x cheaper",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Buildship.js",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "1p2z2",
+    "slug": "stream-platform",
+    "url": "https://ethglobal.com/showcase/stream-platform-1p2z2",
+    "eventSlug": "ethonline2021",
+    "title": "Stream Platform",
+    "tagline": "Dollar Cost Averaging: - Users stream DAI into a pooling contract (Superfluid’s constant flow agreement contract) - At periodic intervals, the pooled/accumulated DAI is used to buy ETH - The bought ETH is been distributed back to the users according to their shares .",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x59d1"
+    ],
+    "detail": {
+      "title": "Stream Platform",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Superfluid Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "h4o3w",
+    "slug": "uloan",
+    "url": "https://ethglobal.com/showcase/uloan-h4o3w",
+    "eventSlug": "ethonline2021",
+    "title": "uLoan",
+    "tagline": "ULoan is an uncollateralized marketplace where lenders provide funds to borrowers, risk is mitigated by a credit score system.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "uLoan",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "svdra",
+    "slug": "dechess",
+    "url": "https://ethglobal.com/showcase/dechess-svdra",
+    "eventSlug": "ethonline2021",
+    "title": "deChess",
+    "tagline": "A decentralized platform to play and watch games of chess through secure peer-to-peer channels, featuring collectible and tradeable NFT pieces to show off when you play.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "2zqzn"
+    ],
+    "detail": {
+      "title": "deChess",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "NFTPort Prize Pool",
+        "Skynet Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "ygkgj",
+    "slug": "streaming-collateral",
+    "url": "https://ethglobal.com/showcase/streaming-collateral-ygkgj",
+    "eventSlug": "ethonline2021",
+    "title": "Streaming Collateral",
+    "tagline": "A Dapp providing loans using advanced collateral types such as a Salary NFT. The NFT acts as an anchor for streaming tokens and can be used to secure a loan.  After receiving the NFT the loan contract sends the principal to the borrower and manages the streams until settlement.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f8ku2",
+      "x59d1",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "Streaming Collateral",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "Superfluid",
+          "prizeName": "Most Futuristic Hack",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Superfluid - Most Futuristic Hack"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "Chainlink Pool Prize",
+        "Superfluid Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "tjhr2",
+    "slug": "just-mint",
+    "url": "https://ethglobal.com/showcase/just-mint-tjhr2",
+    "eventSlug": "ethonline2021",
+    "title": "Just Mint",
+    "tagline": "A batch based system to mint and distribute NFTs powered by ChainLink VRF.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Just Mint",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "⭐️ ETHOnline 2021 Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "8qn90",
+    "slug": "ethrtainment-live",
+    "url": "https://ethglobal.com/showcase/ethrtainment-live-8qn90",
+    "eventSlug": "ethonline2021",
+    "title": "Ethrtainment Live",
+    "tagline": "A decentralized platform to view live streams by purchasing a NFT",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "mdb6w"
+    ],
+    "detail": {
+      "title": "Ethrtainment Live",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Livepeer Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "htxfh",
+    "slug": "greeting-nft-airdrop",
+    "url": "https://ethglobal.com/showcase/greeting-nft-airdrop-htxfh",
+    "eventSlug": "ethonline2021",
+    "title": "Greeting NFT Airdrop",
+    "tagline": "A dapp where users can send a NFT of Greeting Card to someone via email",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "f7o0p",
+      "vr4u8",
+      "2zqzn",
+      "eov0f"
+    ],
+    "detail": {
+      "title": "Greeting NFT Airdrop",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "NFTPort Prize Pool",
+        "Covalent Prize Pool",
+        "Pocket Network Pool Prize",
+        "Skynet Pool Prize",
+        "Textile Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "z00co",
+    "slug": "blockhook",
+    "url": "https://ethglobal.com/showcase/blockhook-z00co",
+    "eventSlug": "ethonline2021",
+    "title": "Blockhook",
+    "tagline": "Block Hook is a mircoservice to trigger custom webhooks based on onchain contract events!",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "vr4u8",
+      "2zqzn",
+      "xdat5",
+      "vr4u8"
+    ],
+    "detail": {
+      "title": "Blockhook",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "Pocket Network",
+          "prizeName": "Best hack with RPC endpoint",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Pocket Network - Best hack with RPC endpoint 1st Place"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "Pocket Network Pool Prize",
+        "Skynet Pool Prize",
+        "⭐️ ETHOnline 2021 Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "dzc68",
+    "slug": "splice",
+    "url": "https://ethglobal.com/showcase/splice-dzc68",
+    "eventSlug": "ethonline2021",
+    "title": "Splice",
+    "tagline": "A generative art project that renders deterministic, validated header images for existing NFTs",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "i90pd",
+      "f7o0p",
+      "f8ku2",
+      "xdat5",
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "Splice",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "Best use of NFT.Storage",
+          "prizeName": "3rd Place",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Best use of NFT.Storage - 3rd Place"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "NFTPort Prize Pool",
+        "Covalent Prize Pool",
+        "Chainlink Pool Prize",
+        "⭐️ ETHOnline 2021 Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "8u3pc",
+    "slug": "buyonchain",
+    "url": "https://ethglobal.com/showcase/buyonchain-8u3pc",
+    "eventSlug": "ethonline2021",
+    "title": "BuyOnChain",
+    "tagline": "BuyOnChain is a decentralised marketplace that permits people to buy and sell real-world products. It will use an escrow system and oracles to prevent frauds. Unique ERC1155 NFTs which everyone can own to give ratings and reviews about products and services.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "BuyOnChain",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "5fkiu",
+    "slug": "nft-gifts",
+    "url": "https://ethglobal.com/showcase/nft-gifts-5fkiu",
+    "eventSlug": "ethonline2021",
+    "title": "NFT.gifts",
+    "tagline": "An easy way to get NFT as a gift (even if you have not wallet)",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFT.gifts",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "4k4zw",
+    "slug": "proof-of-experience-p-o-e-",
+    "url": "https://ethglobal.com/showcase/proof-of-experience-p-o-e--4k4zw",
+    "eventSlug": "ethonline2021",
+    "title": "Proof Of Experience (P.O.E.)",
+    "tagline": "Proof of Experience solves the problem  of authenticating and verifying real experiences. POE is a Dapp for demonstrating the practical application of non-fungible tokens in verifying educational credentials.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Proof Of Experience (P.O.E.)",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "j14n6",
+    "slug": "tradewave",
+    "url": "https://ethglobal.com/showcase/tradewave-j14n6",
+    "eventSlug": "ethonline2021",
+    "title": "TradeWave",
+    "tagline": "We are building a smart contract escrow to facilitate B2B trade payments.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "TradeWave",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "2qem0",
+    "slug": "africanft",
+    "url": "https://ethglobal.com/showcase/africanft-2qem0",
+    "eventSlug": "ethonline2021",
+    "title": "AfricaNFT",
+    "tagline": "Africa Focus NFT Marketplace. A platform to showcase African arts and artists",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AfricaNFT",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "2h941",
+    "slug": "daorectory",
+    "url": "https://ethglobal.com/showcase/daorectory-2h941",
+    "eventSlug": "ethonline2021",
+    "title": "DAOrectory",
+    "tagline": "We are building a directory of DAOs that will issue decentralized identities to DAOs and their members, allowing the members to build up a resume of verifiable claims of their contributions.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DAOrectory",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "mwvbs",
+    "slug": "boutique",
+    "url": "https://ethglobal.com/showcase/boutique-mwvbs",
+    "eventSlug": "ethonline2021",
+    "title": "Boutique",
+    "tagline": "UpHop is a BAAS (Blockchain As A Service) platform for online food ordering.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Boutique",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "910yc",
+    "slug": "samudai",
+    "url": "https://ethglobal.com/showcase/samudai-910yc",
+    "eventSlug": "ethonline2021",
+    "title": "Samudai",
+    "tagline": "Samudai – Token Community Management (for Discord). Analyse, Manage and Reward your Community Members by leveraging blockchain.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Samudai",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "z45g8",
+    "slug": "atlantis",
+    "url": "https://ethglobal.com/showcase/atlantis-z45g8",
+    "eventSlug": "ethonline2021",
+    "title": "Atlantis",
+    "tagline": "An un-opinionated modular DAO framework geared towards cascading sub-DAOs and cross-DAO composability.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Atlantis",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "v4nog",
+    "slug": "orange",
+    "url": "https://ethglobal.com/showcase/orange-v4nog",
+    "eventSlug": "ethonline2021",
+    "title": "Orange",
+    "tagline": "Run your application on the decentralised cloud, or provide your idle compute power to create a massive pool of endless compute.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "7z88g",
+      "x59d1",
+      "pfyco"
+    ],
+    "detail": {
+      "title": "Orange",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "NuCypher",
+          "prizeName": "Best Use",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "NuCypher - Best Use"
+        },
+        {
+          "sponsor": "The Graph",
+          "prizeName": "Best new subgraph runner up",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "The Graph - Best new subgraph runner up"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "Superfluid Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "ppmnr",
+    "slug": "chess-wager",
+    "url": "https://ethglobal.com/showcase/chess-wager-ppmnr",
+    "eventSlug": "ethonline2021",
+    "title": "Chess Wager",
+    "tagline": "Chess, but like with a non-binary, continuous, distributive outcome.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "2zqzn"
+    ],
+    "detail": {
+      "title": "Chess Wager",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Skynet Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "fdi88",
+    "slug": "stream-a-buy",
+    "url": "https://ethglobal.com/showcase/stream-a-buy-fdi88",
+    "eventSlug": "ethonline2021",
+    "title": "Stream-a-buy",
+    "tagline": "Stream-a-buy is a protocol for selling/buying products using token streams.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "jcyjn",
+      "ke9sy",
+      "mdb6w",
+      "f8ku2",
+      "x59d1",
+      "2zqzn"
+    ],
+    "detail": {
+      "title": "Stream-a-buy",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Status Pool Prize",
+        "Biconomy Pool Prize",
+        "Livepeer Pool Prize",
+        "Chainlink Pool Prize",
+        "Superfluid Pool Prize",
+        "Skynet Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "s0yu6",
+    "slug": "battle-knights",
+    "url": "https://ethglobal.com/showcase/battle-knights-s0yu6",
+    "eventSlug": "ethonline2021",
+    "title": "Battle Knights",
+    "tagline": "A crypto-native auto battler game that lives entirely on the blockchain - from knight creation to tournament simulation. Using Chainlink VRF to provide verifiable randomness to the blockchain we can ensure fairness for all.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f8ku2"
+    ],
+    "detail": {
+      "title": "Battle Knights",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Chainlink Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "3pnpi",
+    "slug": "weinvest-dao-cross-chain-implementation",
+    "url": "https://ethglobal.com/showcase/weinvest-dao-cross-chain-implementation-3pnpi",
+    "eventSlug": "ethonline2021",
+    "title": "WeInvest DAO Cross-chain Implementation",
+    "tagline": "WeInvest tokens now available on L2s and sidechains, with support for BSC and Polygon.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "WeInvest DAO Cross-chain Implementation",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "eau4x",
+    "slug": "citizen-dao",
+    "url": "https://ethglobal.com/showcase/citizen-dao-eau4x",
+    "eventSlug": "ethonline2021",
+    "title": "Citizen DAO",
+    "tagline": "Funding public benefits prospectively & retrospectively using Social Impact Bonds",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "2zqzn",
+      "j5u2x"
+    ],
+    "detail": {
+      "title": "Citizen DAO",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Skynet Pool Prize",
+        "Compound Grants Supply Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "gfv7h",
+    "slug": "3deth",
+    "url": "https://ethglobal.com/showcase/3deth-gfv7h",
+    "eventSlug": "ethonline2021",
+    "title": "3dETH",
+    "tagline": "3dETH is a decentralized marketplace offering 3d printing services via Ethereum and Smart Contracts",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "3dETH",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "gattn",
+    "slug": "lcsa",
+    "url": "https://ethglobal.com/showcase/lcsa-gattn",
+    "eventSlug": "ethonline2021",
+    "title": "LCSA",
+    "tagline": "A desktop app for displaying and interacting with your generative art NFTs",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "LCSA",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "z022s",
+    "slug": "huddle01",
+    "url": "https://ethglobal.com/showcase/huddle01-z022s",
+    "eventSlug": "ethonline2021",
+    "title": "Huddle 01",
+    "tagline": "We are building web3 agonstic video conferencing platform ensuring privacy and supporting creator economy.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "jcyjn",
+      "i90pd",
+      "ke9sy",
+      "mdb6w",
+      "f8ku2",
+      "mdb6w"
+    ],
+    "detail": {
+      "title": "Huddle 01",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "Livepeer",
+          "prizeName": "1st Place",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Livepeer - 1st Place"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "Status Pool Prize",
+        "NFTPort Prize Pool",
+        "Biconomy Pool Prize",
+        "Livepeer Pool Prize",
+        "Chainlink Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "t9ctn",
+    "slug": "p2p-betting",
+    "url": "https://ethglobal.com/showcase/p2p-betting-t9ctn",
+    "eventSlug": "ethonline2021",
+    "title": "P2P Betting",
+    "tagline": "What if you could convert your bet into an NFT: like a Uniswap LP Token. Bob, converts his bet to an NFT on Footy Oracle.  Alice, with higher risk appetite can purchase the NFT associated with the bet.  Bob may have to sell his bet at a lower value than his original payment.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f8ku2",
+      "yrwii"
+    ],
+    "detail": {
+      "title": "P2P Betting",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "Best use of Moralis",
+          "prizeName": "1st Place",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Best use of Moralis - 1st Place"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "Chainlink Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "7iapm",
+    "slug": "disguisefy",
+    "url": "https://ethglobal.com/showcase/disguisefy-7iapm",
+    "eventSlug": "ethonline2021",
+    "title": "Disguisefy",
+    "tagline": "Share your defi portfolio without revealing your address or your net worth",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "2zqzn"
+    ],
+    "detail": {
+      "title": "Disguisefy",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Skynet Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "w5sx1",
+    "slug": "leverage",
+    "url": "https://ethglobal.com/showcase/leverage-w5sx1",
+    "eventSlug": "ethonline2021",
+    "title": "Leverage",
+    "tagline": "On click margin trading built on existing DeFi infrastructure",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "026zc"
+    ],
+    "detail": {
+      "title": "Leverage",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "Uniswap Grants Program",
+          "prizeName": "Honorable Mention",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Uniswap Grants Program - Honorable Mention"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "g7qua",
+    "slug": "zoduid-zodiac-superfluid-enzyme",
+    "url": "https://ethglobal.com/showcase/zoduid-zodiac-superfluid-enzyme-g7qua",
+    "eventSlug": "ethonline2021",
+    "title": "Zoduid - Zodiac Superfluid Enzyme",
+    "tagline": "A module for Zodiac the Gnosis DAO extension that can be used in conjunction with enzyme vault and superfluid for distribution of funds.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x59d1",
+      "mwuyw"
+    ],
+    "detail": {
+      "title": "Zoduid - Zodiac Superfluid Enzyme",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "Enzyme",
+          "prizeName": "3rd Place",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Enzyme - 3rd Place"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "Superfluid Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "w92wp",
+    "slug": "popp",
+    "url": "https://ethglobal.com/showcase/popp-w92wp",
+    "eventSlug": "ethonline2021",
+    "title": "POPP",
+    "tagline": "POPP unifies rewards and loyalty programs on the Blockchain.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f8ku2",
+      "mym1p"
+    ],
+    "detail": {
+      "title": "POPP",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "Umbrella",
+          "prizeName": "Best use",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Umbrella - Best use"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "Chainlink Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "5cgvn",
+    "slug": "bibimbeat",
+    "url": "https://ethglobal.com/showcase/bibimbeat-5cgvn",
+    "eventSlug": "ethonline2021",
+    "title": "Bibimbeat",
+    "tagline": "Bibimbeat is a NFT marketplace where anyone can mint, buy, sell and play music NFTs.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Bibimbeat",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "pch5a",
+    "slug": "neftify",
+    "url": "https://ethglobal.com/showcase/neftify-pch5a",
+    "eventSlug": "ethonline2021",
+    "title": "Neftify",
+    "tagline": "Lend players your game NFTs and earn a share of their play-to-earn rewards",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Neftify",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "bpv84",
+    "slug": "atlantic",
+    "url": "https://ethglobal.com/showcase/atlantic-bpv84",
+    "eventSlug": "ethonline2021",
+    "title": "Atlantic",
+    "tagline": "A Message transmitter and protocol for performing Method calls cross-chain.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f8ku2"
+    ],
+    "detail": {
+      "title": "Atlantic",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Chainlink Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "9760x",
+    "slug": "mona-museum-of-nifty-art",
+    "url": "https://ethglobal.com/showcase/mona-museum-of-nifty-art-9760x",
+    "eventSlug": "ethonline2021",
+    "title": "MoNA (Museum of Nifty Art)",
+    "tagline": "NFT Social Media platform melding DeFi/Cryptoeconomics to quadratically rate NFTs",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "t4tb4"
+    ],
+    "detail": {
+      "title": "MoNA (Museum of Nifty Art)",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "MakerDAO",
+          "prizeName": "Runner Up",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "MakerDAO - Runner Up"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "z68dp",
+    "slug": "shrine-house",
+    "url": "https://ethglobal.com/showcase/shrine-house-z68dp",
+    "eventSlug": "ethonline2021",
+    "title": "Shrine House",
+    "tagline": "Shrine House is the first decentralized, community governed record label. We are a project utilizing the power of blockchain to disrupt the music industry. We seek to empower artists to create a post-pandemic art renaissance.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f8ku2",
+      "2zqzn"
+    ],
+    "detail": {
+      "title": "Shrine House",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Chainlink Pool Prize",
+        "Skynet Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "mgum4",
+    "slug": "heart-drops",
+    "url": "https://ethglobal.com/showcase/heart-drops-mgum4",
+    "eventSlug": "ethonline2021",
+    "title": "Heart Drops",
+    "tagline": "Heart Drops is an NFT fractionalization platform that inspires a community to donate art, share art ownership, and raise funds for charities.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Heart Drops",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "c9mr4",
+    "slug": "zero-to-infinity",
+    "url": "https://ethglobal.com/showcase/zero-to-infinity-c9mr4",
+    "eventSlug": "ethonline2021",
+    "title": "Zero to Infinity",
+    "tagline": "The user connects their wallet and chooses to mint the artwork for the next number up in a communal count from zero to infinity.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Zero to Infinity",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "hpqjm",
+    "slug": "nft-svg-designer",
+    "url": "https://ethglobal.com/showcase/nft-svg-designer-hpqjm",
+    "eventSlug": "ethonline2021",
+    "title": "NFT SVG Designer",
+    "tagline": "Tools for building interactive NFTs, including a deployed library and two smart contracts.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFT SVG Designer",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "u31hx",
+    "slug": "quaiota",
+    "url": "https://ethglobal.com/showcase/quaiota-u31hx",
+    "eventSlug": "ethonline2021",
+    "title": "Quaiota",
+    "tagline": "Decentralized non-fungible web3 profile where users can connect to apps and systems that enables everyone to build wealth on the internet.  Built on the Etheruem Blockchain.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Quaiota",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "fi7no",
+    "slug": "humble-farmer-lighthouse",
+    "url": "https://ethglobal.com/showcase/humble-farmer-lighthouse-fi7no",
+    "eventSlug": "ethonline2021",
+    "title": "Humble Farmer LightHouse",
+    "tagline": "Humble Farmer Lighthouse is a fun game to help learn about yield farming",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Humble Farmer LightHouse",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "o8eb6",
+    "slug": "innovatract",
+    "url": "https://ethglobal.com/showcase/innovatract-o8eb6",
+    "eventSlug": "ethonline2021",
+    "title": "Innovatract",
+    "tagline": "Allows users to bind contracts with themselves to get a task done on time without procrastination",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "mdb6w"
+    ],
+    "detail": {
+      "title": "Innovatract",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Livepeer Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "u9wmq",
+    "slug": "future-prizes",
+    "url": "https://ethglobal.com/showcase/future-prizes-u9wmq",
+    "eventSlug": "ethonline2021",
+    "title": "Future Prizes",
+    "tagline": "Hindsight is 20/20: Retroactive Funding Mechanism Using Pooled Prizes",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Future Prizes",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "kz5ra",
+    "slug": "osmotic-funding",
+    "url": "https://ethglobal.com/showcase/osmotic-funding-kz5ra",
+    "eventSlug": "ethonline2021",
+    "title": "Osmotic Funding",
+    "tagline": "Protocol built on top of Superfluid Finance and Conviction Voting to create and regulate project funding streams based on the interest a community has in them. Community preference is revealed continuously, since tokenholders are able to change their stake at any moment.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "t4tb4",
+      "x59d1",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "Osmotic Funding",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "MakerDAO",
+          "prizeName": "1st Place",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "MakerDAO - 1st Place"
+        },
+        {
+          "sponsor": "Superfluid",
+          "prizeName": "Best Coordination Mechanics",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Superfluid - Best Coordination Mechanics"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "Superfluid Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "4o6e6",
+    "slug": "qros",
+    "url": "https://ethglobal.com/showcase/qros-4o6e6",
+    "eventSlug": "ethonline2021",
+    "title": "Qros",
+    "tagline": "Your save file  for the Queretaro City DAO gamified interactions.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Qros",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "7wssw",
+    "slug": "kiez-dao",
+    "url": "https://ethglobal.com/showcase/kiez-dao-7wssw",
+    "eventSlug": "ethonline2021",
+    "title": "Kiez DAO",
+    "tagline": "A new form of DAO. Users can vote from a Discord server and trigger Gnosis Safe transactions.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Kiez DAO",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "rjthy",
+    "slug": "dexter",
+    "url": "https://ethglobal.com/showcase/dexter-rjthy",
+    "eventSlug": "ethonline2021",
+    "title": "Dexter",
+    "tagline": "Dexter is a DeFi dashboard that allows you to create, import and export dashboard layouts to share with your friends.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f2so0",
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "Dexter",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "Best use of NFT.Storage",
+          "prizeName": "1st Place",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Best use of NFT.Storage - 1st Place"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "Zora Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "vbt1h",
+    "slug": "mazury",
+    "url": "https://ethglobal.com/showcase/mazury-vbt1h",
+    "eventSlug": "ethonline2021",
+    "title": "Mazury",
+    "tagline": "Freelancer platform allowing users to recommend & receive on chain referrals. The referrals are used to calculate a competency score, eg",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Mazury",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "f16j5",
+    "slug": "doxx-network",
+    "url": "https://ethglobal.com/showcase/doxx-network-f16j5",
+    "eventSlug": "ethonline2021",
+    "title": "doxx.network",
+    "tagline": "Unlock protocol for your eth address details. Powered by Superfluid and Polygon. Live today at www.doxx.network.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "x59d1",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "doxx.network",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Superfluid Pool Prize",
+        "⭐️ ETHOnline 2021 Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "jmnxw",
+    "slug": "auction-house",
+    "url": "https://ethglobal.com/showcase/auction-house-jmnxw",
+    "eventSlug": "ethonline2021",
+    "title": "Auction House",
+    "tagline": "Community driven Auction House, where community decides which NFT would go for Live Auction and gets opportunity to earn rare NFTs available for limited period of time",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "2zqzn"
+    ],
+    "detail": {
+      "title": "Auction House",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Skynet Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "e474x",
+    "slug": "deposit-together-with-wido",
+    "url": "https://ethglobal.com/showcase/deposit-together-with-wido-e474x",
+    "eventSlug": "ethonline2021",
+    "title": "Deposit Together with Wido",
+    "tagline": "Deposit Together with others on Wido to save up to 80% on gas fees! Starting with yearn.finance",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f7o0p",
+      "zhkg5"
+    ],
+    "detail": {
+      "title": "Deposit Together with Wido",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "Yearn",
+          "prizeName": "Best use",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Yearn - Best use"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "Covalent Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "pg616",
+    "slug": "openvessel-health-insurance-defi-jubilant-market",
+    "url": "https://ethglobal.com/showcase/openvessel-health-insurance-defi-jubilant-market-pg616",
+    "eventSlug": "ethonline2021",
+    "title": "OpenVessel - Health Insurance & DeFi Jubilant-Market",
+    "tagline": "Leveraging Blockchain Technologies to cover any out-pocket medical cost.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "OpenVessel - Health Insurance & DeFi Jubilant-Market",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "88g5z",
+    "slug": "passpet-verifiable-and-private-pet-records-for-international-travel",
+    "url": "https://ethglobal.com/showcase/passpet-verifiable-and-private-pet-records-for-international-travel-88g5z",
+    "eventSlug": "ethonline2021",
+    "title": "PassPet - Verifiable and Private Pet Records for International Travel",
+    "tagline": "EU-compliant \"Pet Passport\" - stored privately on-chain, and verifiable by anyone, to make international travel easier!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "2zqzn",
+      "t5on2"
+    ],
+    "detail": {
+      "title": "PassPet - Verifiable and Private Pet Records for International Travel",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Skynet Pool Prize",
+        "SKALE Kilimanjaro Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "f38t2",
+    "slug": "celestial",
+    "url": "https://ethglobal.com/showcase/celestial-f38t2",
+    "eventSlug": "ethonline2021",
+    "title": "Celestial",
+    "tagline": "Celestial is a platform for deploying, buying, selling, and trading futures contracts. It is the only DAO-settled futures platform out there.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Celestial",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "11v1e",
+    "slug": "silo-finance",
+    "url": "https://ethglobal.com/showcase/silo-finance-11v1e",
+    "eventSlug": "ethonline2021",
+    "title": "Silo Finance",
+    "tagline": "Silo Finance aims to be the safest and easiest way to borrow and lend any crypto asset. With our unique deposit strategies, users get the highest interest rate on their ETH deposits adjusted for their risk tolerance.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "0tx58",
+      "f8ku2",
+      "xdat5",
+      "f8ku2"
+    ],
+    "detail": {
+      "title": "Silo Finance",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "Chainlink",
+          "prizeName": "1st Place",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Chainlink - 1st Place"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "Reflexer Labs Pool Prize",
+        "Chainlink Pool Prize",
+        "⭐️ ETHOnline 2021 Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "qeudq",
+    "slug": "banner-studio-nft-minter",
+    "url": "https://ethglobal.com/showcase/banner-studio-nft-minter-qeudq",
+    "eventSlug": "ethonline2021",
+    "title": "Banner Studio NFT Minter",
+    "tagline": "Design and generate a unique Twitter banner and mint it as an NFT",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Banner Studio NFT Minter",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "iicym",
+    "slug": "tea-time",
+    "url": "https://ethglobal.com/showcase/tea-time-iicym",
+    "eventSlug": "ethonline2021",
+    "title": "Tea Time",
+    "tagline": "Fair-drop lossless NFT auctions on Layer 2. Randomized lottery system with lossless ticket costs alà pool together",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Tea Time",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "cam1z",
+    "slug": "li-finance-bridge-analytics",
+    "url": "https://ethglobal.com/showcase/li-finance-bridge-analytics-cam1z",
+    "eventSlug": "ethonline2021",
+    "title": "Li.Finance",
+    "tagline": "We analyse different bridges / cross-chain protocols to be able to compare them",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "ke9sy",
+      "pfyco",
+      "vr4u8",
+      "vr4u8"
+    ],
+    "detail": {
+      "title": "Li.Finance",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "The Graph",
+          "prizeName": "Best use of an existing subgraph",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "The Graph - Best use of an existing subgraph"
+        },
+        {
+          "sponsor": "Pocket Network",
+          "prizeName": "Most creative",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Pocket Network - Most creative 2nd Place"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "Biconomy Pool Prize",
+        "Pocket Network Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "dgbe8",
+    "slug": "supaheroes",
+    "url": "https://ethglobal.com/showcase/supaheroes-dgbe8",
+    "eventSlug": "ethonline2021",
+    "title": "Supaheroes",
+    "tagline": "Do crowdfunding without the middle-man through our protocol",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "2zqzn",
+      "2zqzn"
+    ],
+    "detail": {
+      "title": "Supaheroes",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "NFTPort Prize Pool",
+        "Skynet Pool Prize",
+        "Skynet Best Homescreen Build"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "k6qq2",
+    "slug": "neptune",
+    "url": "https://ethglobal.com/showcase/neptune-k6qq2",
+    "eventSlug": "ethonline2021",
+    "title": "Neptune",
+    "tagline": "Neptune creates a financial layer on top of StackOverflow for protocols to incentivise its developer community to answer questions and help build its documentation.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Neptune",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "⭐️ ETHOnline 2021 Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "y1qbb",
+    "slug": "colorpixels",
+    "url": "https://ethglobal.com/showcase/colorpixels-y1qbb",
+    "eventSlug": "ethonline2021",
+    "title": "ColorPixels",
+    "tagline": "Decentralized Live Streaming platform with NFT clips. This helps Streamers & Artists generate new revenue streams with NFT royalties.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "mdb6w",
+      "k3j5f",
+      "mdb6w"
+    ],
+    "detail": {
+      "title": "ColorPixels",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "Livepeer",
+          "prizeName": "3rd Place",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Livepeer - 3rd Place"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "Livepeer Pool Prize",
+        "Best use of Rarible Protocol"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "gb08e",
+    "slug": "enepti-network",
+    "url": "https://ethglobal.com/showcase/enepti-network-gb08e",
+    "eventSlug": "ethonline2021",
+    "title": "Enepti Network",
+    "tagline": "Grow-and-Earn Social Metaverse 🎨  NFT Social Tokens with On-Chain Generative Art 🔒 Licensable Social Games & Rooms with Token-Gated Access 🌟 Shared Creator Revenue for Community Contribution",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Enepti Network",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "2ccn0",
+    "slug": "sharetoshi",
+    "url": "https://ethglobal.com/showcase/sharetoshi-2ccn0",
+    "eventSlug": "ethonline2021",
+    "title": "ShareToshi",
+    "tagline": "ShareToshi brings POCM to ETH.  Donate, Support and Crowdfund your projects and receive your stakes back.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x59d1"
+    ],
+    "detail": {
+      "title": "ShareToshi",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Superfluid Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "3pmxk",
+    "slug": "risedle",
+    "url": "https://ethglobal.com/showcase/risedle-3pmxk",
+    "eventSlug": "ethonline2021",
+    "title": "Risedle",
+    "tagline": "Risedle is a decentralized Crypto Leveraged ETFs market protocol",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "f8ku2",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Risedle",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Chainlink Pool Prize",
+        "⭐️ ETHOnline 2021 Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "hvb88",
+    "slug": "super-card-game",
+    "url": "https://ethglobal.com/showcase/super-card-game-hvb88",
+    "eventSlug": "ethonline2021",
+    "title": "Super Card Game",
+    "tagline": "NFT Trading Card Game with online matchmaking and exciting action",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "jcyjn",
+      "2zqzn"
+    ],
+    "detail": {
+      "title": "Super Card Game",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Status Pool Prize",
+        "Skynet Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "w7nau",
+    "slug": "pearlzz",
+    "url": "https://ethglobal.com/showcase/pearlzz-w7nau",
+    "eventSlug": "ethonline2021",
+    "title": "PearlZZ",
+    "tagline": "Disintermediation of Loyalty Points and Rewards Ecosystem, not only for (C2C) exchange of value, but also the B2B Alliances marketplace for Loyalty Issuer brands and businesses",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PearlZZ",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "meqrv",
+    "slug": "ens-gallery",
+    "url": "https://ethglobal.com/showcase/ens-gallery-meqrv",
+    "eventSlug": "ethonline2021",
+    "title": "ENS Gallery",
+    "tagline": "An NFT gallery connected to your ENS domain. Proudly display the NFTs you own!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "2zqzn",
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "ENS Gallery",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Best use runner up",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Best use runner up"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "NFTPort Prize Pool",
+        "Skynet Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "f514m",
+    "slug": "eyeln-play-to-yield-nft-game",
+    "url": "https://ethglobal.com/showcase/eyeln-play-to-yield-nft-game-f514m",
+    "eventSlug": "ethonline2021",
+    "title": "EYELN - Play To Yield NFT Game",
+    "tagline": "A Play to Yield NFT Crypto Game. Own and claim your EYELN Tokens.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "vr4u8",
+      "2zqzn",
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "EYELN - Play To Yield NFT Game",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "Polygon",
+          "prizeName": "Best NFT/Gaming Application",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Polygon - Best NFT/Gaming Application"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "Pocket Network Pool Prize",
+        "Skynet Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "9890d",
+    "slug": "thin-mint",
+    "url": "https://ethglobal.com/showcase/thin-mint-9890d",
+    "eventSlug": "ethonline2021",
+    "title": "Thin Mint",
+    "tagline": "A protocol for creating alternative visualization to ERC721 NFTs",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Thin Mint",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "6ikex",
+    "slug": "argoapp-protocol",
+    "url": "https://ethglobal.com/showcase/argoapp-protocol-6ikex",
+    "eventSlug": "ethonline2021",
+    "title": "ArGoApp Protocol",
+    "tagline": "ArGoApp Protocol is a deployment aggregator protocol for decentralized cloud protocols",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "ke9sy",
+      "2zqzn",
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "ArGoApp Protocol",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Best use runner up",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Best use runner up"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "Biconomy Pool Prize",
+        "Skynet Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "vxfeo",
+    "slug": "la-vie",
+    "url": "https://ethglobal.com/showcase/la-vie-vxfeo",
+    "eventSlug": "ethonline2021",
+    "title": "La Vie",
+    "tagline": "A DeFi/NFT game. Stake to Play Yield Farm. Accounts & Items are NFTs.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "jcyjn",
+      "f8ku2",
+      "x59d1",
+      "2zqzn",
+      "j5u2x",
+      "eov0f"
+    ],
+    "detail": {
+      "title": "La Vie",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Status Pool Prize",
+        "Chainlink Pool Prize",
+        "Superfluid Pool Prize",
+        "Skynet Pool Prize",
+        "Compound Grants Supply Pool",
+        "Textile Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "udqac",
+    "slug": "osu-project-",
+    "url": "https://ethglobal.com/showcase/osu-project--udqac",
+    "eventSlug": "ethonline2021",
+    "title": "Osu!Project!",
+    "tagline": "Build a token economy on an already existing open-source game",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Osu!Project!",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "3x2ah",
+    "slug": "metaverse-ads-dao",
+    "url": "https://ethglobal.com/showcase/metaverse-ads-dao-3x2ah",
+    "eventSlug": "ethonline2021",
+    "title": "Metaverse Ads DAO",
+    "tagline": "Metaverse Ads DAO (MAD) is a decentralized organization dedicated to creating real business value in Metaverse, maximizing the benefits of all the community's properties and sharing the profits with its members.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "pfyco"
+    ],
+    "detail": {
+      "title": "Metaverse Ads DAO",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "The Graph",
+          "prizeName": "Best new subgraph runner up",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "The Graph - Best new subgraph runner up"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "0n2p8",
+    "slug": "d-a-m-p-",
+    "url": "https://ethglobal.com/showcase/d-a-m-p--0n2p8",
+    "eventSlug": "ethonline2021",
+    "title": "D.A.M.P.",
+    "tagline": "Stream tokens to any DeFi protocol ! Completely on-chain  automated.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x59d1"
+    ],
+    "detail": {
+      "title": "D.A.M.P.",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Superfluid Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "eyrvu",
+    "slug": "unstoppable-streams",
+    "url": "https://ethglobal.com/showcase/unstoppable-streams-eyrvu",
+    "eventSlug": "ethonline2021",
+    "title": "Unstoppable Streams",
+    "tagline": "Unstoppable Streams. Decentralized Live Streaming. NFT tickets, NFT video Clips.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "ke9sy",
+      "mdb6w",
+      "f8ku2",
+      "x59d1",
+      "2zqzn",
+      "f8ku2",
+      "t4tb4"
+    ],
+    "detail": {
+      "title": "Unstoppable Streams",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "Chainlink",
+          "prizeName": "3rd Place",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Chainlink - 3rd Place"
+        },
+        {
+          "sponsor": "MakerDAO",
+          "prizeName": "Runner Up",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "MakerDAO - Runner Up"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "Biconomy Pool Prize",
+        "Livepeer Pool Prize",
+        "Chainlink Pool Prize",
+        "Superfluid Pool Prize",
+        "Skynet Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "3m4ub",
+    "slug": "project-vinland",
+    "url": "https://ethglobal.com/showcase/project-vinland-3m4ub",
+    "eventSlug": "ethonline2021",
+    "title": "Project Vinland",
+    "tagline": "A metaverse to onboard next wave of users into crypto and DeFi",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "oiv32"
+    ],
+    "detail": {
+      "title": "Project Vinland",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "Best use of Aave",
+          "prizeName": "3rd Place",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Best use of Aave - 3rd Place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "tkdoq",
+    "slug": "ethmoji",
+    "url": "https://ethglobal.com/showcase/ethmoji-tkdoq",
+    "eventSlug": "ethonline2021",
+    "title": "ethmoji",
+    "tagline": "Kaomoji NFT minted from a dao proposal and auctioned to the community",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f2so0",
+      "gs0z1"
+    ],
+    "detail": {
+      "title": "ethmoji",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "Best use of ParaSwap",
+          "prizeName": "2nd place",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Best use of ParaSwap - 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "Zora Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "f9sjw",
+    "slug": "degenmugen",
+    "url": "https://ethglobal.com/showcase/degenmugen-f9sjw",
+    "eventSlug": "ethonline2021",
+    "title": "DegenMugen",
+    "tagline": "DegenMugen is an NFT betting game based on an open source 2D fight engine ikemen go",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DegenMugen",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "vbzvn",
+    "slug": "meed",
+    "url": "https://ethglobal.com/showcase/meed-vbzvn",
+    "eventSlug": "ethonline2021",
+    "title": "Meed",
+    "tagline": "Making it easy to create, approve and settle bounties on Ethereum.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Meed",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "0rekz",
+    "slug": "usa-wallet",
+    "url": "https://ethglobal.com/showcase/usa-wallet-0rekz",
+    "eventSlug": "ethonline2021",
+    "title": "USA Wallet",
+    "tagline": "A localized mobile wallet built for on-boarding and ease of use, with an associated utility token.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "USA Wallet",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "grucs",
+    "slug": "strangers-united",
+    "url": "https://ethglobal.com/showcase/strangers-united-grucs",
+    "eventSlug": "ethonline2021",
+    "title": "Strangers United",
+    "tagline": "Probability of Liquidation demo dapp - Data pipeline to create historical price volatility distributions,  oracle for uncertainty (partially done)",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f7o0p",
+      "s91kj",
+      "f8ku2"
+    ],
+    "detail": {
+      "title": "Strangers United",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Covalent Prize Pool",
+        "Conjure Finance Pool Prize",
+        "Chainlink Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "kzf5r",
+    "slug": "rhada",
+    "url": "https://ethglobal.com/showcase/rhada-kzf5r",
+    "eventSlug": "ethonline2021",
+    "title": "Rhada",
+    "tagline": "Community-driven salaries using voting and superfluid streams",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x59d1"
+    ],
+    "detail": {
+      "title": "Rhada",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Superfluid Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "ttt1t",
+    "slug": "lonesomeshark",
+    "url": "https://ethglobal.com/showcase/lonesomeshark-ttt1t",
+    "eventSlug": "ethonline2021",
+    "title": "LonesomeShark",
+    "tagline": "Using flash loans as a source for good to offer liquidation protection to DeFi borrowers by giving them a simple, friendly, and easy to use UI to monitor their health factor and minimise collateral losses before it's too late. Subscribe to our platform today.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "f8ku2",
+      "2zqzn",
+      "xdat5",
+      "oiv32",
+      "f8ku2"
+    ],
+    "detail": {
+      "title": "LonesomeShark",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "Best use of Aave",
+          "prizeName": "2nd Place",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Best use of Aave - 2nd Place"
+        },
+        {
+          "sponsor": "Chainlink",
+          "prizeName": "2nd Place",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Chainlink - 2nd Place"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "Chainlink Pool Prize",
+        "Skynet Pool Prize",
+        "⭐️ ETHOnline 2021 Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "8one3",
+    "slug": "milliondollartokenpage-mdtp",
+    "url": "https://ethglobal.com/showcase/milliondollartokenpage-mdtp-8one3",
+    "eventSlug": "ethonline2021",
+    "title": "MillionDollarTokenPage (MDTP)",
+    "tagline": "Milliondollartokenpage is milliondollarhomepage in the crypto Ξra. Show off & share NFTs, and own a piece of crypto history! http://discord.gg/bUeQjW4KSN",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "2zqzn"
+    ],
+    "detail": {
+      "title": "MillionDollarTokenPage (MDTP)",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Skynet Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "47rew",
+    "slug": "paymagic",
+    "url": "https://ethglobal.com/showcase/paymagic-47rew",
+    "eventSlug": "ethonline2021",
+    "title": "Paymagic",
+    "tagline": "Paymagic is a payment tool for DAOs and crypto teams. Send batch transfers, airdrops, vesting schedules, streaming payments, and more all from one easy to use app.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "x59d1",
+      "xdat5",
+      "x59d1",
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "Paymagic",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "Superfluid",
+          "prizeName": "Best Financial Innovation",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Superfluid - Best Financial Innovation"
+        },
+        {
+          "sponsor": "Polygon",
+          "prizeName": "Open Track",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Polygon - Open Track"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "Superfluid Pool Prize",
+        "⭐️ ETHOnline 2021 Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "1zz24",
+    "slug": "twallet",
+    "url": "https://ethglobal.com/showcase/twallet-1zz24",
+    "eventSlug": "ethonline2021",
+    "title": "TWallet",
+    "tagline": "Trading Wallet  Simple Trading Wallet made with Moralis and ParaSwap SDK to show user ERC20 balances and swap  Works in ropsten ethereum testnet",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "gs0z1"
+    ],
+    "detail": {
+      "title": "TWallet",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [
+        {
+          "sponsor": "Best use of ParaSwap",
+          "prizeName": "1st place",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Best use of ParaSwap - 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  },
+  {
+    "id": "0q2fh",
+    "slug": "typebeat",
+    "url": "https://ethglobal.com/showcase/typebeat-0q2fh",
+    "eventSlug": "ethonline2021",
+    "title": "TypeBeat",
+    "tagline": "Decentralized NFT Marketplace for music stem and sample creators",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "2zqzn"
+    ],
+    "detail": {
+      "title": "TypeBeat",
+      "eventName": "ETHOnline 2021",
+      "eventSlug": "ethonline2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Skynet Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.498Z"
+  }
+]
