@@ -1,0 +1,18 @@
+{
+  "eventSlug": "lfgrow",
+  "startedAt": "2026-12-20T04:47:05.128Z",
+  "finishedAt": "2026-12-20T04:47:05.161Z",
+  "listPages": 4,
+  "cards": 123,
+  "winnerCards": 42,
+  "finalistCards": 10,
+  "detailsRequested": 0,
+  "detailsFetched": 123,
+  "detailsFailed": 0,
+  "prizeLines": 67,
+  "prizeLinesParsed": 2,
+  "prizeParseRate": 0.029850746268656716,
+  "creditsConsumed": 0,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}
