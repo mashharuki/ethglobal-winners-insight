@@ -1,8 +1,10 @@
 import type { ChatChart } from "@ewi/openapi";
 import { useState } from "react";
+import { useTranslation } from "react-i18next";
 
-const fmt = (n: number) => n.toLocaleString("ja-JP");
 export function Chart({ chart }: { chart: ChatChart }) {
+  const { t, i18n } = useTranslation();
+  const fmt = (n: number) => n.toLocaleString(i18n.language);
   // 初期表示はToolが選び、同じ集計を再推論なしで表とグラフに切り替える。
   const [display, setDisplay] = useState(chart.display);
   const bars = display === "bar";
@@ -11,15 +13,15 @@ export function Chart({ chart }: { chart: ChatChart }) {
       <figcaption>
         {chart.title}
         <button type="button" onClick={() => setDisplay(bars ? "table" : "bar")}>
-          {bars ? "表で見る" : "グラフで見る"}
+          {t(bars ? "table" : "chart")}
         </button>
       </figcaption>
       <table>
         <thead>
           <tr>
-            <th scope="col">対象</th>
-            <th scope="col">受賞 / 提出</th>
-            <th scope="col">受賞率</th>
+            <th scope="col">{t("group")}</th>
+            <th scope="col">{t("counts")}</th>
+            <th scope="col">{t("rate")}</th>
           </tr>
         </thead>
         <tbody>
@@ -50,11 +52,7 @@ export function Chart({ chart }: { chart: ChatChart }) {
           })}
         </tbody>
       </table>
-      {chart.title.includes("キーワード") && (
-        <p>
-          受賞記録のある大会が対象です。題名・紹介文の英単語で集計し、複数の行に同じ作品を含む場合があります。5件未満は参考値です。
-        </p>
-      )}
+      {chart.kind === "topics" && <p>{t("caveat")}</p>}
     </figure>
   );
 }
