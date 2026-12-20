@@ -1,0 +1,18 @@
+{
+  "eventSlug": "ethindia2022",
+  "startedAt": "2026-12-20T04:47:04.435Z",
+  "finishedAt": "2026-12-20T04:47:04.563Z",
+  "listPages": 15,
+  "cards": 460,
+  "winnerCards": 253,
+  "finalistCards": 12,
+  "detailsRequested": 0,
+  "detailsFetched": 460,
+  "detailsFailed": 0,
+  "prizeLines": 556,
+  "prizeLinesParsed": 0,
+  "prizeParseRate": 0,
+  "creditsConsumed": 0,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}
