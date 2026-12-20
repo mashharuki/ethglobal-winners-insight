@@ -1,0 +1,18 @@
+{
+  "eventSlug": "unite",
+  "startedAt": "2026-12-20T04:46:48.065Z",
+  "finishedAt": "2026-12-20T04:46:48.166Z",
+  "listPages": 13,
+  "cards": 400,
+  "winnerCards": 47,
+  "finalistCards": 7,
+  "detailsRequested": 0,
+  "detailsFetched": 400,
+  "detailsFailed": 0,
+  "prizeLines": 60,
+  "prizeLinesParsed": 60,
+  "prizeParseRate": 1,
+  "creditsConsumed": 0,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}
