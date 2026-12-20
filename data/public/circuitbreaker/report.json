@@ -1,0 +1,18 @@
+{
+  "eventSlug": "circuitbreaker",
+  "startedAt": "2026-12-20T04:47:03.103Z",
+  "finishedAt": "2026-12-20T04:47:03.126Z",
+  "listPages": 4,
+  "cards": 109,
+  "winnerCards": 19,
+  "finalistCards": 6,
+  "detailsRequested": 0,
+  "detailsFetched": 109,
+  "detailsFailed": 0,
+  "prizeLines": 29,
+  "prizeLinesParsed": 29,
+  "prizeParseRate": 1,
+  "creditsConsumed": 0,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}

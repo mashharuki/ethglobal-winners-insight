@@ -1,0 +1,2561 @@
+[
+  {
+    "id": "aqsny",
+    "slug": "futuristic-zk-dao",
+    "url": "https://ethglobal.com/showcase/futuristic-zk-dao-aqsny",
+    "eventSlug": "circuitbreaker",
+    "title": "Futuristic-zk-DAO",
+    "tagline": "Community and privacy are at the heart of web3 ecosystem. So, I have built a zero knowledge dao application where users can join and create daos and find people according to their interests.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Futuristic-zk-DAO",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "ozyp6",
+    "slug": "ironpay-with-sdk",
+    "url": "https://ethglobal.com/showcase/ironpay-with-sdk-ozyp6",
+    "eventSlug": "circuitbreaker",
+    "title": "IronPay (with SDK)",
+    "tagline": "\"IronPay: Empowering merchants with seamless integrations! Create a payment gateway with IronfishButton, effortlessly manage their online store, and gain insights into product sales and revenue. Seamlessly bridge between Sepolia and Ironfish testnet for secure transactions.\"",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "IronPay (with SDK)",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [
+        {
+          "sponsor": "Iron Fish",
+          "prizeName": "Best use of the Iron Fish protocol with interaction from an EVM chain",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Iron Fish - Best use of the Iron Fish protocol with interaction from an EVM chain"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "ks1zb",
+    "slug": "voter",
+    "url": "https://ethglobal.com/showcase/voter-ks1zb",
+    "eventSlug": "circuitbreaker",
+    "title": "Voter",
+    "tagline": "Smart Wallet  with the help of which we can deposit, send and withdraw the asset",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Voter",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "f66kv",
+    "slug": "juice",
+    "url": "https://ethglobal.com/showcase/juice-f66kv",
+    "eventSlug": "circuitbreaker",
+    "title": "Juice",
+    "tagline": "Juice is a evm rollapp created using Dymension. Juice also uses Avail as a Data Availability layer",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Juice",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "n775q",
+    "slug": "omnigovern-dao",
+    "url": "https://ethglobal.com/showcase/omnigovern-dao-n775q",
+    "eventSlug": "circuitbreaker",
+    "title": "OmniGovern-DAO",
+    "tagline": "OmniGovern is on a mission to erase the complications intrinsic to managing multi-chain DAOs. It aspires to be a one-stop platform where users can effortlessly propose, debate, and vote on decisions, irrespective of their operational blockchain network.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "OmniGovern-DAO",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "fqbpu",
+    "slug": "cfp",
+    "url": "https://ethglobal.com/showcase/cfp-fqbpu",
+    "eventSlug": "circuitbreaker",
+    "title": "CFP",
+    "tagline": "\"Crowdfunding Smart Contract on Ethereum - A decentralized fundraising solution enabling contributors to support projects. Secure, transparent, and automated. Set goals, track contributions, and ensure refunds if goals aren't met. #Blockchain #SmartContracts #Crowdfunding\"",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CFP",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "0w9py",
+    "slug": "whitelist-factory",
+    "url": "https://ethglobal.com/showcase/whitelist-factory-0w9py",
+    "eventSlug": "circuitbreaker",
+    "title": "Whitelist Factory",
+    "tagline": "whitelist smart contract for subscription without revealing users address or collections",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Whitelist Factory",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "gp8nf",
+    "slug": "chaum-pedersen",
+    "url": "https://ethglobal.com/showcase/chaum-pedersen-gp8nf",
+    "eventSlug": "circuitbreaker",
+    "title": "chaum pedersen",
+    "tagline": "The Chaum-Pedersen protocol is a cryptographic method ensuring verifiable and confidential electronic voting.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "chaum pedersen",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "6jor6",
+    "slug": "daoconnect",
+    "url": "https://ethglobal.com/showcase/daoconnect-6jor6",
+    "eventSlug": "circuitbreaker",
+    "title": "DAOConnect",
+    "tagline": "Introducing DAOConnect: Simplifying DAO creation & management with seamless governance and transparent tokenomics. Join Bandada groups securely. Redefining decentralized collaboration.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DAOConnect",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [
+        {
+          "sponsor": "Privacy + Scaling Explorations",
+          "prizeName": "Bandada",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Privacy + Scaling Explorations - Bandada"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "rr64u",
+    "slug": "zkfil",
+    "url": "https://ethglobal.com/showcase/zkfil-rr64u",
+    "eventSlug": "circuitbreaker",
+    "title": "zkFil",
+    "tagline": "zkFil, utilizing Zero Knowledge Proofs, fortifies service provider identities for any DataDAO.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "zkFil",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "ohoh3",
+    "slug": "privchainex",
+    "url": "https://ethglobal.com/showcase/privchainex-ohoh3",
+    "eventSlug": "circuitbreaker",
+    "title": "PrivChainEx",
+    "tagline": "Our platform facilitates trading between tokenized assets using interoperable private chains with a ZK bridge, paving the way for a new era of secure and efficient financial transactions.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PrivChainEx",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [
+        {
+          "sponsor": "Avail",
+          "prizeName": "Build with Avail",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Avail - Build with Avail"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "ikrgt",
+    "slug": "myriad",
+    "url": "https://ethglobal.com/showcase/myriad-ikrgt",
+    "eventSlug": "circuitbreaker",
+    "title": "Myriad",
+    "tagline": "Myriad is a new approach towards having actual fun with DAOs. It is a platform that allows you to create and participate in DAOs and also take them to Farcaster Frames which add a new layer of fun and excitement to the DAO experience.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Myriad",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "Circuit Breaker Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 Circuit Breaker Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "fnnz6",
+    "slug": "wavecoin",
+    "url": "https://ethglobal.com/showcase/wavecoin-fnnz6",
+    "eventSlug": "circuitbreaker",
+    "title": "Wavecoin",
+    "tagline": "WaveCoin stands as an exemplary ERC20-based DeFi coin, offering an extensive array of utilities designed to empower its users and foster financial inclusivity.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Wavecoin",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "jnyxg",
+    "slug": "edith-distance-noir",
+    "url": "https://ethglobal.com/showcase/edith-distance-noir-jnyxg",
+    "eventSlug": "circuitbreaker",
+    "title": "Edith Distance Noir",
+    "tagline": "Zero Knowledge Circuit in Noir to Calculate Edith Distance between 2 strings",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Edith Distance Noir",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "8rwnu",
+    "slug": "zkauctisphere",
+    "url": "https://ethglobal.com/showcase/zkauctisphere-8rwnu",
+    "eventSlug": "circuitbreaker",
+    "title": "ZkAuctiSphere",
+    "tagline": "ZkAuctiSphere revolutionizes auctions with zkSync's fast, cheap transactions, combining web3 security with web2 simplicity, and features like stablecoin fees, multicalls, and one-click buys.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ZkAuctiSphere",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "7rn5g",
+    "slug": "frenzie-fun",
+    "url": "https://ethglobal.com/showcase/frenzie-fun-7rn5g",
+    "eventSlug": "circuitbreaker",
+    "title": "Frenzie.fun",
+    "tagline": "At events, scanning QRs can be cumbersome with varying apps. Imagine a unified platform for connections, offering optional Web3 logs for interactions. Plus, commemorate meetings with attestations, NFTs, or permanent records.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Frenzie.fun",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "mbb4r",
+    "slug": "prezkription",
+    "url": "https://ethglobal.com/showcase/prezkription-mbb4r",
+    "eventSlug": "circuitbreaker",
+    "title": "prezkription",
+    "tagline": "Privacy-first healthcare web app for verifiable international prescriptions",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "prezkription",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "qfnhb",
+    "slug": "discovery-donar",
+    "url": "https://ethglobal.com/showcase/discovery-donar-qfnhb",
+    "eventSlug": "circuitbreaker",
+    "title": "Discovery Donar",
+    "tagline": "Empowering academic funding via email-based transactions. Easily allocate funds to authors and contributors of research papers. Secure, transparent, and accessible. 🎓💸",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Discovery Donar",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "s2hmm",
+    "slug": "zk-med",
+    "url": "https://ethglobal.com/showcase/zk-med-s2hmm",
+    "eventSlug": "circuitbreaker",
+    "title": "ZK-Med",
+    "tagline": "Ensure trust in online medicine purchases with our ZKP-powered solution, verifying the authenticity of prescriptions for safer, reliable healthcare.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ZK-Med",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "rswd9",
+    "slug": "platformdao",
+    "url": "https://ethglobal.com/showcase/platformdao-rswd9",
+    "eventSlug": "circuitbreaker",
+    "title": "PlatformDAO",
+    "tagline": "PlatformDAO redefines subscriptions, letting users vote on service features for platforms like Twitter, YouTube, and Twitch; gaining advantages over what they pay.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PlatformDAO",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "y23bm",
+    "slug": "decentralbraind",
+    "url": "https://ethglobal.com/showcase/decentralbraind-y23bm",
+    "eventSlug": "circuitbreaker",
+    "title": "DecentralBraind",
+    "tagline": "DecentralBrain is Kahoot-like quiz game on blockchain that provides you to create your quiz contracts and share it with your friends.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DecentralBraind",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "nuw0y",
+    "slug": "zerobin",
+    "url": "https://ethglobal.com/showcase/zerobin-nuw0y",
+    "eventSlug": "circuitbreaker",
+    "title": "ZeroBin",
+    "tagline": "A sybil account checker that preserves the privacy of the user",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ZeroBin",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "dcnky",
+    "slug": "minapolis",
+    "url": "https://ethglobal.com/showcase/minapolis-dcnky",
+    "eventSlug": "circuitbreaker",
+    "title": "MINAPolis",
+    "tagline": "he city-building arcade game on the MINA blockchain that brings strategic gameplay to new heights. Prepare to embark on an adventure where every move you make shapes the destiny of your burgeoning city—all while preserving your privacy with zero-knowledge proofs.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MINAPolis",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "sbbcd",
+    "slug": "annon-aadhaar",
+    "url": "https://ethglobal.com/showcase/annon-aadhaar-sbbcd",
+    "eventSlug": "circuitbreaker",
+    "title": "Annon Aadhaar",
+    "tagline": "A simple example of Anon Aadhar for using vote, review and many more.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Annon Aadhaar",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "p8fqr",
+    "slug": "framava",
+    "url": "https://ethglobal.com/showcase/framava-p8fqr",
+    "eventSlug": "circuitbreaker",
+    "title": "framava",
+    "tagline": "A simple fun use case: Farcaster frame your ethereum attested strava activity.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "framava",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "94vgb",
+    "slug": "nothing",
+    "url": "https://ethglobal.com/showcase/nothing-94vgb",
+    "eventSlug": "circuitbreaker",
+    "title": "Nothing",
+    "tagline": "Something cool idea we are working on and will be in field of UX",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Nothing",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "z6vh8",
+    "slug": "evmtrace",
+    "url": "https://ethglobal.com/showcase/evmtrace-z6vh8",
+    "eventSlug": "circuitbreaker",
+    "title": "EVMTrace",
+    "tagline": "EVMtrace aims to shed light on adopting cryptography on chains. Collecting data with techniques like tracing, tracking precompiles, pattern recognition, and manual works. EVMtrace provides a user-friendly dashboard and etherscan-like tools.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "EVMTrace",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "Circuit Breaker Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 Circuit Breaker Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "jv0wh",
+    "slug": "wasmsnark",
+    "url": "https://ethglobal.com/showcase/wasmsnark-jv0wh",
+    "eventSlug": "circuitbreaker",
+    "title": "wasmSNARK",
+    "tagline": "A IVC SNARK implementation based on the Fold scheme, capable of running insde a browser based p2p network, support continuation and parallelization.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "wasmSNARK",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "kaj5w",
+    "slug": "your-data",
+    "url": "https://ethglobal.com/showcase/your-data-kaj5w",
+    "eventSlug": "circuitbreaker",
+    "title": "your-data",
+    "tagline": "Scroll Sepolia Testnet - ERC20 staking app. This app will allow users to stake a token and earn a reward token in return",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "your-data",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "tx1mh",
+    "slug": "3bd",
+    "url": "https://ethglobal.com/showcase/3bd-tx1mh",
+    "eventSlug": "circuitbreaker",
+    "title": "3BD",
+    "tagline": "3BD is a markeplace protocol for blind sided deeds which enable the user to colaterlize thwir assets without revealing what their assets are",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "3BD",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "5rfdt",
+    "slug": "zk-geo",
+    "url": "https://ethglobal.com/showcase/zk-geo-5rfdt",
+    "eventSlug": "circuitbreaker",
+    "title": "zk-geo",
+    "tagline": "Introducing zk-Geo: A privacy-first solution leveraging zero-knowledge proofs to verify your location without revealing exact coordinates. Perfect for secure check-ins and geo-based services, ensuring privacy and trust.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "zk-geo",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "goghr",
+    "slug": "breakercircuit",
+    "url": "https://ethglobal.com/showcase/breakercircuit-goghr",
+    "eventSlug": "circuitbreaker",
+    "title": "BreakerCircuit",
+    "tagline": "Project Submission for Circuit Breaker Hackathon by ETH GLOBAL",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "BreakerCircuit",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "89h7c",
+    "slug": "maci-subgraph",
+    "url": "https://ethglobal.com/showcase/maci-subgraph-89h7c",
+    "eventSlug": "circuitbreaker",
+    "title": "maci-subgraph",
+    "tagline": "A subgraph to index data from MACI protocol to serve as data layer for frontend integration",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "pxs8d"
+    ],
+    "detail": {
+      "title": "maci-subgraph",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [
+        {
+          "sponsor": "Privacy + Scaling Explorations",
+          "prizeName": "MACI",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Privacy + Scaling Explorations - MACI"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "1m4ra",
+    "slug": "zk-medical-billing",
+    "url": "https://ethglobal.com/showcase/zk-medical-billing-1m4ra",
+    "eventSlug": "circuitbreaker",
+    "title": "ZK Medical Billing",
+    "tagline": "Track, trace and record work orders, invoices and receipts for medical diagnostic labs using zero knowledge proofs on Polygon zkEVM and Scroll, analytics and validation tools on Bandada and Sindri , custom rollapps on Avail, ZK email wallet and Web3 ecosystem tools on Aztech.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "910t9"
+    ],
+    "detail": {
+      "title": "ZK Medical Billing",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [
+        {
+          "sponsor": "Avail",
+          "prizeName": "Build with Avail",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Avail - Build with Avail"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "8k9ph",
+    "slug": "poap-manager",
+    "url": "https://ethglobal.com/showcase/poap-manager-8k9ph",
+    "eventSlug": "circuitbreaker",
+    "title": "POAP Manager",
+    "tagline": "The POAP Manager DApp, powered by Bandada, simplifies POAP token and group management",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "POAP Manager",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "azng8",
+    "slug": "luna",
+    "url": "https://ethglobal.com/showcase/luna-azng8",
+    "eventSlug": "circuitbreaker",
+    "title": "Luna",
+    "tagline": "Luna is an On-Chain Non-custodial Wallet that even your grandma can use it",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Luna",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "bd8xg",
+    "slug": "anonubi",
+    "url": "https://ethglobal.com/showcase/anonubi-bd8xg",
+    "eventSlug": "circuitbreaker",
+    "title": "AnonUBI",
+    "tagline": "Introducing Anon UBI: A revolutionary platform leveraging Scroll & Anon Aadhaar for secure, privacy-first Universal Basic Income distribution. Claim your ETH anonymously, fostering financial inclusion & privacy. #BlockchainForGood #Privacy #UBI",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AnonUBI",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "e24oc",
+    "slug": "unknown-finance",
+    "url": "https://ethglobal.com/showcase/unknown-finance-e24oc",
+    "eventSlug": "circuitbreaker",
+    "title": "Unknown Finance",
+    "tagline": "Checking your credit score using your email to allow credit delegation from your peers",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "yip67"
+    ],
+    "detail": {
+      "title": "Unknown Finance",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [
+        {
+          "sponsor": "Scroll",
+          "prizeName": "Best ZK Usage for Scalability on Scroll Runner-Up",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Scroll - Best ZK Usage for Scalability on Scroll Runner-Up"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "h2sp0",
+    "slug": "coffe-monsters",
+    "url": "https://ethglobal.com/showcase/coffe-monsters-h2sp0",
+    "eventSlug": "circuitbreaker",
+    "title": "Coffe Monsters",
+    "tagline": "Hey there, caffeine junkies and crypto enthusiasts! Buckle up, because we're about to launch the most exhilarating event of the year on the Starknet blockchain: \"Coffee Crisis\" Forget your usual coffee run; this is where the real buzz is at!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Coffe Monsters",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "s58p5",
+    "slug": "project-maya",
+    "url": "https://ethglobal.com/showcase/project-maya-s58p5",
+    "eventSlug": "circuitbreaker",
+    "title": "Project Maya",
+    "tagline": "Command line tool to generate and verify correct image transformations",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Project Maya",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "d0vor",
+    "slug": "urban-odyssey",
+    "url": "https://ethglobal.com/showcase/urban-odyssey-d0vor",
+    "eventSlug": "circuitbreaker",
+    "title": "Urban Odyssey",
+    "tagline": "An immersive, collaborative play-to-earn game invites players to step into the roles of two visionary factions: the EcoGuardians,  and the TechnoMads, pioneers of advanced digital infrastructure and smart city solutions.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "yip67"
+    ],
+    "detail": {
+      "title": "Urban Odyssey",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [
+        {
+          "sponsor": "Scroll",
+          "prizeName": "Best ZK Usage for Privacy on Scroll Runner-Up",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Scroll - Best ZK Usage for Privacy on Scroll Runner-Up"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "jv6je",
+    "slug": "da-defi",
+    "url": "https://ethglobal.com/showcase/da-defi-jv6je",
+    "eventSlug": "circuitbreaker",
+    "title": "DA-DeFi",
+    "tagline": "A zk-rollup DeFi Dapp seamlessly integrated into the appchain",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "910t9"
+    ],
+    "detail": {
+      "title": "DA-DeFi",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [
+        {
+          "sponsor": "Avail",
+          "prizeName": "Build with Avail",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Avail - Build with Avail"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "84fxd",
+    "slug": "zk-timeline",
+    "url": "https://ethglobal.com/showcase/zk-timeline-84fxd",
+    "eventSlug": "circuitbreaker",
+    "title": "ZK Timeline",
+    "tagline": "This project ensures your social media feed is personalized by verified AI rankers, not government-controlled. Using Scroll, we deploy these rankers, tailoring timelines to individual user traits.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ZK Timeline",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "5rk77",
+    "slug": "covenant",
+    "url": "https://ethglobal.com/showcase/covenant-5rk77",
+    "eventSlug": "circuitbreaker",
+    "title": "Covenant",
+    "tagline": "A platform for onchain agreement and policy management with private and public verifiable cryptographic proofs",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Covenant",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "n4e42",
+    "slug": "proven",
+    "url": "https://ethglobal.com/showcase/proven-n4e42",
+    "eventSlug": "circuitbreaker",
+    "title": "Proven",
+    "tagline": "Prove characteristics of test environments such as the latest fork version",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Proven",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "um0wm",
+    "slug": "zkfl",
+    "url": "https://ethglobal.com/showcase/zkfl-um0wm",
+    "eventSlug": "circuitbreaker",
+    "title": "zkFL",
+    "tagline": "An interprise product aimed to solve the data issue while training models in industry where data is highly sensitive.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "h0nyy"
+    ],
+    "detail": {
+      "title": "zkFL",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [
+        {
+          "sponsor": "Sindri",
+          "prizeName": "Best use of Sindri in a ML x Web3 context",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Sindri - Best use of Sindri in a ML x Web3 context 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "27ybo",
+    "slug": "aav",
+    "url": "https://ethglobal.com/showcase/aav-27ybo",
+    "eventSlug": "circuitbreaker",
+    "title": "AAV",
+    "tagline": "application-specific chain using Karnot/Madara and use Avail DA",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AAV",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "ghssr",
+    "slug": "zk-zero-income",
+    "url": "https://ethglobal.com/showcase/zk-zero-income-ghssr",
+    "eventSlug": "circuitbreaker",
+    "title": "ZK ≠ Zero Income",
+    "tagline": "A on-chain proof of income utilizing Zero Knowledge to not divulgate the exact income",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ZK ≠ Zero Income",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "t9oa9",
+    "slug": "azmath",
+    "url": "https://ethglobal.com/showcase/azmath-t9oa9",
+    "eventSlug": "circuitbreaker",
+    "title": "AzMath",
+    "tagline": "A complex math library with fast fourier transform and some trigonometric functions, along with concerned circuits in Noir.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AzMath",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "7z8kj",
+    "slug": "zkupid",
+    "url": "https://ethglobal.com/showcase/zkupid-7z8kj",
+    "eventSlug": "circuitbreaker",
+    "title": "ZKupid",
+    "tagline": "ZKupid: An anonymous rose exchange on the blockchain using zero-knowledge proofs for Valentine's Day.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ZKupid",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "xcjqp",
+    "slug": "bankwim",
+    "url": "https://ethglobal.com/showcase/bankwim-xcjqp",
+    "eventSlug": "circuitbreaker",
+    "title": "BankWim",
+    "tagline": "Stake your NFTs as collateral, a complete NFT utility platform",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "BankWim",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "rwkvx",
+    "slug": "activis",
+    "url": "https://ethglobal.com/showcase/activis-rwkvx",
+    "eventSlug": "circuitbreaker",
+    "title": "Activis",
+    "tagline": "A zk Dapp for individuals or groups to organize, collaborate, and advocate for social or political causes in a secure, censorship-resistant manner",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Activis",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "95y28",
+    "slug": "zero-to-hero",
+    "url": "https://ethglobal.com/showcase/zero-to-hero-95y28",
+    "eventSlug": "circuitbreaker",
+    "title": "Zero to Hero",
+    "tagline": "Zero to Hero is a revolutionary hiring platform. A trust-less system where peer to peer reviewing dynamics are introduced to give peace of mind to both employers and freelancers, the platform uses the best of Zero Knowledge and DeFi, creating a fair system for all participants.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Zero to Hero",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "zeffz",
+    "slug": "blind-spot-auction",
+    "url": "https://ethglobal.com/showcase/blind-spot-auction-zeffz",
+    "eventSlug": "circuitbreaker",
+    "title": "Blind Spot Auction",
+    "tagline": "The Blind Auction of NFT Art on the Blockchain project is redefining standards in the NFT world, with a focus on addressing two critical issues: unwanted price gouging and biased valuation of digital artworks. It is ZK proof-based.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Blind Spot Auction",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "hqgid",
+    "slug": "twister",
+    "url": "https://ethglobal.com/showcase/twister-hqgid",
+    "eventSlug": "circuitbreaker",
+    "title": "Twister",
+    "tagline": "Transfer tokens privately from 0.001 eth with no maximum limit to one or more accounts.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Twister",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "q6ifs",
+    "slug": "zk-brm",
+    "url": "https://ethglobal.com/showcase/zk-brm-q6ifs",
+    "eventSlug": "circuitbreaker",
+    "title": "ZK BRM",
+    "tagline": "Voting system deployed on Scroll ZK-EVM Blockchain in order to preserve the privacy of voters",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ZK BRM",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "diog1",
+    "slug": "anonfund",
+    "url": "https://ethglobal.com/showcase/anonfund-diog1",
+    "eventSlug": "circuitbreaker",
+    "title": "AnonFund",
+    "tagline": "Platform for (1) anonymous (2) regulatory-friendly (3) cryptocurrency donations",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "cycii"
+    ],
+    "detail": {
+      "title": "AnonFund",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [
+        {
+          "sponsor": "Iron Fish",
+          "prizeName": "Best use of the Iron Fish protocol with interaction from an EVM chain",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Iron Fish - Best use of the Iron Fish protocol with interaction from an EVM chain"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "7e0ef",
+    "slug": "zkbiometrics",
+    "url": "https://ethglobal.com/showcase/zkbiometrics-7e0ef",
+    "eventSlug": "circuitbreaker",
+    "title": "ZKBiometrics",
+    "tagline": "ZK powered Biometrics SDK and wallet that makes use of Zero knowledge proofs to grant absolute privacy to signatures and identity.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ZKBiometrics",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "d2d1b",
+    "slug": "datamine",
+    "url": "https://ethglobal.com/showcase/datamine-d2d1b",
+    "eventSlug": "circuitbreaker",
+    "title": "DataMine",
+    "tagline": "decentralized data marketplace project that empowers individuals to take control of their data ownership and customers can buy zero custody data",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DataMine",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "fcao5",
+    "slug": "zkcreditscore",
+    "url": "https://ethglobal.com/showcase/zkcreditscore-fcao5",
+    "eventSlug": "circuitbreaker",
+    "title": "zkCreditScore",
+    "tagline": "zkCreditScore lets you prove your credit worthiness using zk proofs.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "zkCreditScore",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "pfkeo",
+    "slug": "z-gamer",
+    "url": "https://ethglobal.com/showcase/z-gamer-pfkeo",
+    "eventSlug": "circuitbreaker",
+    "title": "Z-gamer",
+    "tagline": "here is the game where we use random number coming dice roll game where we use qrng random numbers",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Z-gamer",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "rgt7t",
+    "slug": "zk-op",
+    "url": "https://ethglobal.com/showcase/zk-op-rgt7t",
+    "eventSlug": "circuitbreaker",
+    "title": "Zk Op",
+    "tagline": "Zero Knowledge OP is a DAPP that collects polls from subject while maintaining subject anonymity and automatically, register a likely vote based on the poll questions.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Zk Op",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "9af3e",
+    "slug": "zkgitperks",
+    "url": "https://ethglobal.com/showcase/zkgitperks-9af3e",
+    "eventSlug": "circuitbreaker",
+    "title": "zkGitPerks",
+    "tagline": "zkGitPerks allows GitHub contributors to anonymously enjoy various perks and claim reimbursements on event tickets, travel expenses, and much more",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "pxs8d",
+      "pxs8d"
+    ],
+    "detail": {
+      "title": "zkGitPerks",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [
+        {
+          "sponsor": "Privacy + Scaling Explorations",
+          "prizeName": "Proof of Email",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Privacy + Scaling Explorations - Proof of Email"
+        },
+        {
+          "sponsor": "Privacy + Scaling Explorations",
+          "prizeName": "Semaphore",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Privacy + Scaling Explorations - Semaphore"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "5zop4",
+    "slug": "rps-extended",
+    "url": "https://ethglobal.com/showcase/rps-extended-5zop4",
+    "eventSlug": "circuitbreaker",
+    "title": "RPS (Extended)",
+    "tagline": "Creating a rock-paper-scissors game with zero-knowledge proofs! Players privately choose their moves, prove their choice's validity cryptographically, then reveal to determine the winner.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "RPS (Extended)",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "qsf5f",
+    "slug": "zk-desci",
+    "url": "https://ethglobal.com/showcase/zk-desci-qsf5f",
+    "eventSlug": "circuitbreaker",
+    "title": "zk-DeSci",
+    "tagline": "ZK + DeSci = Revolutionize scientific research by ensuring participation and privacy",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "zk-DeSci",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "c9ksj",
+    "slug": "anoninsight",
+    "url": "https://ethglobal.com/showcase/anoninsight-c9ksj",
+    "eventSlug": "circuitbreaker",
+    "title": "AnonInsight",
+    "tagline": "Conduct rating surveys or polls anonymously on any web3/web2 app using our widget. Protect user privacy while gathering valuable insights!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AnonInsight",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "jnie4",
+    "slug": "legatus",
+    "url": "https://ethglobal.com/showcase/legatus-jnie4",
+    "eventSlug": "circuitbreaker",
+    "title": "Legatus",
+    "tagline": "A regulatory-friendly privacy-preserving layer for DeFi protocols like Aave",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "h0nyy",
+      "nhs1x"
+    ],
+    "detail": {
+      "title": "Legatus",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [
+        {
+          "sponsor": "Sindri",
+          "prizeName": "Most unique use of Sindri Runner-up",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Sindri - Most unique use of Sindri Runner-up"
+        },
+        {
+          "sponsor": "Aztec",
+          "prizeName": "Best Noir App",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "Aztec - Best Noir App 3rd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "atdw9",
+    "slug": "semaphore-relay-bot",
+    "url": "https://ethglobal.com/showcase/semaphore-relay-bot-atdw9",
+    "eventSlug": "circuitbreaker",
+    "title": "Semaphore Relay Bot",
+    "tagline": "A relay bot which could help in relaying transaction through semaphore network",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "h0nyy",
+      "cycii"
+    ],
+    "detail": {
+      "title": "Semaphore Relay Bot",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [
+        {
+          "sponsor": "Sindri",
+          "prizeName": "Most unique use of Sindri",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Sindri - Most unique use of Sindri 1st place"
+        },
+        {
+          "sponsor": "Iron Fish",
+          "prizeName": "Best use of the Iron Fish protocol with interaction from an EVM chain",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Iron Fish - Best use of the Iron Fish protocol with interaction from an EVM chain"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "07v6p",
+    "slug": "zkaptcha",
+    "url": "https://ethglobal.com/showcase/zkaptcha-07v6p",
+    "eventSlug": "circuitbreaker",
+    "title": "ZKaptcha",
+    "tagline": "Zkaptcha is the first ever Web3 captcha, designed to operate on the Mina Protocol. It utilizes zero-knowledge proofs and merkle proofs for on-chain reputation and secure captcha verification.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ZKaptcha",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "8ovfp",
+    "slug": "ezkclaim",
+    "url": "https://ethglobal.com/showcase/ezkclaim-8ovfp",
+    "eventSlug": "circuitbreaker",
+    "title": "eZKclaim",
+    "tagline": "Leveraging zero knowledge proofs to make on-chain payments using email as identifier for origin and destination",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "eZKclaim",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "gxvty",
+    "slug": "shadow-warfare",
+    "url": "https://ethglobal.com/showcase/shadow-warfare-gxvty",
+    "eventSlug": "circuitbreaker",
+    "title": "Shadow Warfare",
+    "tagline": "\"Shadow Warfare: City under Siege\" is an autobattler game with hidden states (uses zk-snarks)",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "yip67"
+    ],
+    "detail": {
+      "title": "Shadow Warfare",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [
+        {
+          "sponsor": "Scroll",
+          "prizeName": "Best ZK Usage for Scalability on Scroll Winner",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Scroll - Best ZK Usage for Scalability on Scroll Winner"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "ty0ir",
+    "slug": "zkblind",
+    "url": "https://ethglobal.com/showcase/zkblind-ty0ir",
+    "eventSlug": "circuitbreaker",
+    "title": "zkblind",
+    "tagline": "Making the platform blind.com, actually blind. Verifying the emails belonging to the actual employees without needing for an email from blind, i.e the current format.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "zkblind",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "kpbu2",
+    "slug": "zk-gas",
+    "url": "https://ethglobal.com/showcase/zk-gas-kpbu2",
+    "eventSlug": "circuitbreaker",
+    "title": "Zk-Gas",
+    "tagline": "A zero-knowledge based social media application built using Noir ZK Suite",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Zk-Gas",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "ogi13",
+    "slug": "anylens",
+    "url": "https://ethglobal.com/showcase/anylens-ogi13",
+    "eventSlug": "circuitbreaker",
+    "title": "AnyLens",
+    "tagline": "a dapp that allows lens users to post annonymously on lens.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AnyLens",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "0z053",
+    "slug": "creditverifier",
+    "url": "https://ethglobal.com/showcase/creditverifier-0z053",
+    "eventSlug": "circuitbreaker",
+    "title": "CreditVerifier",
+    "tagline": "A pre-approval credit tool that verifies a bank loan application.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CreditVerifier",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "zictt",
+    "slug": "cil-private-dao",
+    "url": "https://ethglobal.com/showcase/cil-private-dao-zictt",
+    "eventSlug": "circuitbreaker",
+    "title": "CIL Private DAO",
+    "tagline": "Elevate DAO governance with a Zero Knowledge framework, enabling any member to add new members while maintaining vote anonymity with Solidity.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CIL Private DAO",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "mpdex",
+    "slug": "zk-dapp-templates",
+    "url": "https://ethglobal.com/showcase/zk-dapp-templates-mpdex",
+    "eventSlug": "circuitbreaker",
+    "title": "ZK-Dapp-Templates",
+    "tagline": "I created two repos that can be used by developers as scaffolding templates to get their zk-dapp up an running very fast.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ZK-Dapp-Templates",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "8zwte",
+    "slug": "anom-me",
+    "url": "https://ethglobal.com/showcase/anom-me-8zwte",
+    "eventSlug": "circuitbreaker",
+    "title": "anom-me",
+    "tagline": "Community platform where people can join into the exclusive groups , verifying their identites using Anon aadhar . Groups are meant to share data between the users anonymously but with authenticated trust.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "anom-me",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "vd8kx",
+    "slug": "zk-open-banking",
+    "url": "https://ethglobal.com/showcase/zk-open-banking-vd8kx",
+    "eventSlug": "circuitbreaker",
+    "title": "ZK open banking",
+    "tagline": "A fully private open banking protocol powered by aztec network",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "ZK open banking",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "Circuit Breaker Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 Circuit Breaker Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "z33gh",
+    "slug": "zkcv",
+    "url": "https://ethglobal.com/showcase/zkcv-z33gh",
+    "eventSlug": "circuitbreaker",
+    "title": "zkCV",
+    "tagline": "Anonymous, until not. Side stepping unconscious bias with blockchain thorough an anonymous CV application process",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "zkCV",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "1geq9",
+    "slug": "noir-secret-sharing",
+    "url": "https://ethglobal.com/showcase/noir-secret-sharing-1geq9",
+    "eventSlug": "circuitbreaker",
+    "title": "Noir Secret Sharing",
+    "tagline": "Verifiable secret sharing amongst various clients. The ZKP that accompanies the share proves the share is valid.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nhs1x"
+    ],
+    "detail": {
+      "title": "Noir Secret Sharing",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [
+        {
+          "sponsor": "Aztec",
+          "prizeName": "Best Noir App",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Aztec - Best Noir App 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "g93zi",
+    "slug": "lottery",
+    "url": "https://ethglobal.com/showcase/lottery-g93zi",
+    "eventSlug": "circuitbreaker",
+    "title": "Lottery",
+    "tagline": "Sample Lottery App on Aztec network Written in Noir, with pseudo randomness",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Lottery",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "qz1tw",
+    "slug": "crowdzero",
+    "url": "https://ethglobal.com/showcase/crowdzero-qz1tw",
+    "eventSlug": "circuitbreaker",
+    "title": "Crowdzero",
+    "tagline": "A decentralized crowdfunding platform with ZK features uses blockchain for secure, anonymous fundraising. It enables transparent, private transactions without intermediaries, enhancing user trust and privacy in digital fundraising",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Crowdzero",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "bkuct",
+    "slug": "beetray",
+    "url": "https://ethglobal.com/showcase/beetray-bkuct",
+    "eventSlug": "circuitbreaker",
+    "title": "Beetray",
+    "tagline": "Beetray is a social deduction game where players are assigned roles",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Beetray",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "5w3qt",
+    "slug": "zk-auth",
+    "url": "https://ethglobal.com/showcase/zk-auth-5w3qt",
+    "eventSlug": "circuitbreaker",
+    "title": "ZK Auth",
+    "tagline": "Investigating ZK compression with the ability to deploy them on the blockchain.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ZK Auth",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "s7ja9",
+    "slug": "semaphore-wallet",
+    "url": "https://ethglobal.com/showcase/semaphore-wallet-s7ja9",
+    "eventSlug": "circuitbreaker",
+    "title": "Semaphore Wallet",
+    "tagline": "It's a privacy-focused ERC-4337 (a.k.a. AA) wallet using Semaphore",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Semaphore Wallet",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "hndf1",
+    "slug": "ezelection",
+    "url": "https://ethglobal.com/showcase/ezelection-hndf1",
+    "eventSlug": "circuitbreaker",
+    "title": "ezElection",
+    "tagline": "A application to help private organization in election process",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ezElection",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "rpg3w",
+    "slug": "mail-list",
+    "url": "https://ethglobal.com/showcase/mail-list-rpg3w",
+    "eventSlug": "circuitbreaker",
+    "title": "Mail List",
+    "tagline": "MailList is a user-friendly email management tool designed to streamline communication and enhance productivity.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Mail List",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "exr2q",
+    "slug": "zkcovid",
+    "url": "https://ethglobal.com/showcase/zkcovid-exr2q",
+    "eventSlug": "circuitbreaker",
+    "title": "zkCOVID",
+    "tagline": "A zero-knowledge machine learning project, trained on COVID patient data from Kaggle, designed to categorise patients into risk categories",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "zkCOVID",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "uchay",
+    "slug": "ethtls",
+    "url": "https://ethglobal.com/showcase/ethtls-uchay",
+    "eventSlug": "circuitbreaker",
+    "title": "ethTLS",
+    "tagline": "ethtls is a network of tls notaries. These notaries use eigenlayer for restaking and run the notary server from the tls notary project. The project's mission is to trustlessly bring web data on chain.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ethTLS",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "mqrbo",
+    "slug": "0xshadows",
+    "url": "https://ethglobal.com/showcase/0xshadows-mqrbo",
+    "eventSlug": "circuitbreaker",
+    "title": "0xShadows",
+    "tagline": "A multi-signature wallet where owners can anonymously submit / approve / reject transactions.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "0xShadows",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "Circuit Breaker Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 Circuit Breaker Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "67s4q",
+    "slug": "breakcircuit",
+    "url": "https://ethglobal.com/showcase/breakcircuit-67s4q",
+    "eventSlug": "circuitbreaker",
+    "title": "BreakCircuit",
+    "tagline": "An app that uses the new Observable framework to show some data about Iron Fish.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "BreakCircuit",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "ja2jw",
+    "slug": "challenger",
+    "url": "https://ethglobal.com/showcase/challenger-ja2jw",
+    "eventSlug": "circuitbreaker",
+    "title": "Challenger",
+    "tagline": "Why New Year Resolution doesn't work? Create a task and challenge yourself. Donation and getting rewards!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Challenger",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "zvh0y",
+    "slug": "zkdl",
+    "url": "https://ethglobal.com/showcase/zkdl-zvh0y",
+    "eventSlug": "circuitbreaker",
+    "title": "zkDL",
+    "tagline": "zkDL is a proof of personhood project that leverages Zero Knowledge proofs to preserve user privacy.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "zkDL",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "Circuit Breaker Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 Circuit Breaker Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "2cjgi",
+    "slug": "zero-explorer",
+    "url": "https://ethglobal.com/showcase/zero-explorer-2cjgi",
+    "eventSlug": "circuitbreaker",
+    "title": "Zero explorer",
+    "tagline": "Discover, verify & interact with Zero-Knowledge (ZK) transactions effortlessly. View proofs, smart contract code, & transaction history. Privacy-focused blockchain explorer.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Zero explorer",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "kqbsh",
+    "slug": "zk-whistle",
+    "url": "https://ethglobal.com/showcase/zk-whistle-kqbsh",
+    "eventSlug": "circuitbreaker",
+    "title": "ZK-Whistle",
+    "tagline": "A dApp that that leverages the Zero Knowledge to preserve the identity of Whistle blowers who can reveal important and vital information that can help nations building.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ZK-Whistle",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "sozqd",
+    "slug": "banganoir",
+    "url": "https://ethglobal.com/showcase/banganoir-sozqd",
+    "eventSlug": "circuitbreaker",
+    "title": "Banganoir",
+    "tagline": "Banganoir is an ERC4337 Wallet controlled by your Aadhaar identity, which integrates NoirOTP, a trustless zkOTP system, to provide an additional layer of security for your funds.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "pxs8d"
+    ],
+    "detail": {
+      "title": "Banganoir",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [
+        {
+          "sponsor": "Privacy + Scaling Explorations",
+          "prizeName": "Anon Aadhaar",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Privacy + Scaling Explorations - Anon Aadhaar"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "q3a5h",
+    "slug": "decentralizedtwitter",
+    "url": "https://ethglobal.com/showcase/decentralizedtwitter-q3a5h",
+    "eventSlug": "circuitbreaker",
+    "title": "DecentralizedTwitter",
+    "tagline": "This project is an demonstration of where social media will be in a couple of years and how it can impact our society with a decentralized networking system.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DecentralizedTwitter",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "z43wg",
+    "slug": "zkhorus",
+    "url": "https://ethglobal.com/showcase/zkhorus-z43wg",
+    "eventSlug": "circuitbreaker",
+    "title": "zKhorus",
+    "tagline": "Tired of inactive DAOs? ZKhorus uses AI & zero-knowledge proofs to guarantee quorum & ensure your voice is heard, even if you miss a vote while being absolutely anonymous.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "zKhorus",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "6qpb6",
+    "slug": "veribot",
+    "url": "https://ethglobal.com/showcase/veribot-6qpb6",
+    "eventSlug": "circuitbreaker",
+    "title": "VeriBot",
+    "tagline": "Using zkML to prove the absence of vulnerabilities in (closed-) source code.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "h0nyy",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "VeriBot",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [
+        {
+          "sponsor": "Sindri",
+          "prizeName": "Best use of Sindri in a ML x Web3 context",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Sindri - Best use of Sindri in a ML x Web3 context 1st place"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "Circuit Breaker Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 Circuit Breaker Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "yfk7g",
+    "slug": "zk-linkhub",
+    "url": "https://ethglobal.com/showcase/zk-linkhub-yfk7g",
+    "eventSlug": "circuitbreaker",
+    "title": "ZK-LinkHub",
+    "tagline": "Unlock online potential with ZK email: Unique email, website, and collaboration tools for seamless digital experiences.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ZK-LinkHub",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "06upk",
+    "slug": "zkcert",
+    "url": "https://ethglobal.com/showcase/zkcert-06upk",
+    "eventSlug": "circuitbreaker",
+    "title": "zkCert",
+    "tagline": "A platform for anonymous comments on scientific articles that allows for anonymous academic credential verification",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "zkCert",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "hzitq",
+    "slug": "priv-cast",
+    "url": "https://ethglobal.com/showcase/priv-cast-hzitq",
+    "eventSlug": "circuitbreaker",
+    "title": "priv.cast",
+    "tagline": "Sybil Resistant and Private Voting Application built with Farcaster Frames using Noir.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "yip67",
+      "nhs1x",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "priv.cast",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [
+        {
+          "sponsor": "Scroll",
+          "prizeName": "Best ZK Usage for Privacy on Scroll Winner",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Scroll - Best ZK Usage for Privacy on Scroll Winner"
+        },
+        {
+          "sponsor": "Aztec",
+          "prizeName": "Best Noir App",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Aztec - Best Noir App 1st place"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "Circuit Breaker Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 Circuit Breaker Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "p7woy",
+    "slug": "trusted-score",
+    "url": "https://ethglobal.com/showcase/trusted-score-p7woy",
+    "eventSlug": "circuitbreaker",
+    "title": "Trusted Score",
+    "tagline": "Trusted Score allows you to own a score of how trusted you are and you can prove how trusted you are without revealing your score.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Trusted Score",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "3aq0q",
+    "slug": "projectniels",
+    "url": "https://ethglobal.com/showcase/projectniels-3aq0q",
+    "eventSlug": "circuitbreaker",
+    "title": "ProjectNiels",
+    "tagline": "The Niels Project is a web3 dapp Create a decentralized social networking platform where users can interact and share content without revealing their true identities. Zero-knowledge proofs can be used to verify certain attributes without exposing personal details.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ProjectNiels",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "mf550",
+    "slug": "mosaic",
+    "url": "https://ethglobal.com/showcase/mosaic-mf550",
+    "eventSlug": "circuitbreaker",
+    "title": "Mosaic",
+    "tagline": "A trust score network, where users' network is never revealed.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Mosaic",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "rped8",
+    "slug": "inro",
+    "url": "https://ethglobal.com/showcase/inro-rped8",
+    "eventSlug": "circuitbreaker",
+    "title": "Inro",
+    "tagline": "A privacy-first, decentralized ID verification system using Sindri. Prove your age without revealing personal info, ideal for bars and rental shops. Simple QR code scans for age verification",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Inro",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "4o1m2",
+    "slug": "patient-analyticszkp",
+    "url": "https://ethglobal.com/showcase/patient-analyticszkp-4o1m2",
+    "eventSlug": "circuitbreaker",
+    "title": "Patient AnalyticsZKP",
+    "tagline": "Analytical research using ZKP on Private Patient Healthcare Records potentially to be stored on the Blockchain.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Patient AnalyticsZKP",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  },
+  {
+    "id": "3bp43",
+    "slug": "tandem-string",
+    "url": "https://ethglobal.com/showcase/tandem-string-3bp43",
+    "eventSlug": "circuitbreaker",
+    "title": "Tandem String",
+    "tagline": "Two goals of using barcodes with blockchain technology; 1: Eliminate counterfeit identifications through a unique key verification system. 2: Use tracking and traceability aspects of the blockchain to track and monitor products throughout their life-cycle.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Tandem String",
+      "eventName": "Circuit Breaker",
+      "eventSlug": "circuitbreaker",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.126Z"
+  }
+]
