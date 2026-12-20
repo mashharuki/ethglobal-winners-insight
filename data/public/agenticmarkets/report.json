@@ -1,0 +1,18 @@
+{
+  "eventSlug": "agenticmarkets",
+  "startedAt": "2026-12-20T04:46:46.139Z",
+  "finishedAt": "2026-12-20T04:46:46.358Z",
+  "listPages": 19,
+  "cards": 595,
+  "winnerCards": 25,
+  "finalistCards": 0,
+  "detailsRequested": 0,
+  "detailsFetched": 595,
+  "detailsFailed": 0,
+  "prizeLines": 26,
+  "prizeLinesParsed": 26,
+  "prizeParseRate": 1,
+  "creditsConsumed": 0,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}
