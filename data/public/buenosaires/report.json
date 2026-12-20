@@ -1,0 +1,18 @@
+{
+  "eventSlug": "buenosaires",
+  "startedAt": "2026-12-20T04:46:47.467Z",
+  "finishedAt": "2026-12-20T04:46:47.583Z",
+  "listPages": 15,
+  "cards": 473,
+  "winnerCards": 193,
+  "finalistCards": 9,
+  "detailsRequested": 0,
+  "detailsFetched": 473,
+  "detailsFailed": 0,
+  "prizeLines": 280,
+  "prizeLinesParsed": 276,
+  "prizeParseRate": 0.9857142857142858,
+  "creditsConsumed": 0,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}
