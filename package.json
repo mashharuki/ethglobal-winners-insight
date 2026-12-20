@@ -9,6 +9,7 @@
     "node": ">=22"
   },
   "scripts": {
+    "analyze": "pnpm --filter @ewi/analysis cli",
     "ingest": "pnpm --filter @ewi/ingest run cli",
     "test": "pnpm -r run test",
     "test:db": "DATABASE_URL_TEST=postgres://postgres@localhost:55432/ewi_test pnpm -r run test",
