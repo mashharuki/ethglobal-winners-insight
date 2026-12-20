@@ -1,32 +1,10 @@
-header,
-.brand,
 .actions,
 .actions span {
   display: flex;
   align-items: center;
 }
-header,
 .actions {
   justify-content: space-between;
-}
-header {
-  padding: 0 4%;
-  height: 76px;
-  background: white;
-  border-bottom: 1px solid #e5e6f0;
-}
-.brand {
-  font-weight: 750;
-  font-size: 19px;
-  letter-spacing: -0.6px;
-  gap: 5px;
-}
-.brand img {
-  margin-right: 5px;
-}
-.brand b {
-  font-weight: 500;
-  color: #646579;
 }
 .new {
   font-size: 13px;
@@ -40,7 +18,8 @@ header {
   width: 17px;
   height: 17px;
 }
-main {
+.conversation,
+.welcome {
   width: min(760px, 92%);
   margin: auto;
 }
@@ -51,7 +30,7 @@ main {
 .chart {
   width: 202px;
 }
-h1 {
+.welcome h1 {
   font-size: clamp(26px, 4vw, 36px);
   letter-spacing: 0.01em;
   margin: 17px 0 11px;
@@ -121,7 +100,7 @@ textarea::placeholder {
   gap: 12px;
   grid-template-columns: 1fr 1fr;
 }
-h2 {
+.suggestions h2 {
   font-size: 13px;
   color: #62657d;
   grid-column: 1 / -1;
@@ -237,20 +216,6 @@ small {
   background: #f8f9fd;
 }
 @media (max-width: 760px) {
-  header {
-    height: 64px;
-  }
-  .brand {
-    font-size: 16px;
-    gap: 3px;
-  }
-  .brand img {
-    width: 29px;
-    margin: 0;
-  }
-  .brand b {
-    font-size: 14px;
-  }
   .new {
     padding: 7px;
     font-size: 12px;
@@ -304,12 +269,6 @@ small {
     padding-bottom: 12px;
   }
 }
-@media (max-width: 380px) {
-  .brand b {
-    display: none;
-  }
-}
-
 .markdown {
   line-height: 1.8;
   overflow-wrap: anywhere;
@@ -423,25 +382,6 @@ small {
   }
 }
 
-#root {
-  min-height: 100dvh;
-  display: flex;
-  flex-direction: column;
-}
-.controls {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-.controls select {
-  font: inherit;
-  font-size: 13px;
-  color: #454064;
-  border: 1px solid #dbdeeb;
-  background: white;
-  border-radius: 10px;
-  padding: 9px;
-}
 footer {
   display: flex;
   flex-wrap: wrap;
@@ -462,22 +402,4 @@ footer a {
 .intro {
   text-wrap: balance;
   line-break: strict;
-}
-@media (max-width: 560px) {
-  .brand b {
-    display: none;
-  }
-  .controls {
-    gap: 6px;
-  }
-  .controls select {
-    font-size: 12px;
-    padding: 6px 3px;
-  }
-}
-@media (max-width: 370px) {
-  .brand {
-    font-size: 0;
-    gap: 0;
-  }
 }

@@ -16,10 +16,9 @@ function initialLanguage(): Language {
   return navigator.language.toLowerCase().startsWith("en") ? "en" : "ja";
 }
 
-// 初期表示と切り替えの両方で、読み上げ用の言語とタブのタイトルも更新する。
+// 初期表示と切り替えの両方で、読み上げ用の言語を更新する。
 i18n.on("languageChanged", (lng) => {
   document.documentElement.lang = lng;
-  document.title = `${i18n.t("title")} | ETHGlobal Winners Insight`;
 });
 void i18n.use(initReactI18next).init({
   resources: { ja: { translation: ja }, en: { translation: en } },

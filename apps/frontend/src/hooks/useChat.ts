@@ -1,26 +1,16 @@
 import type { ChatAnswer, ChatQuestion, DashboardSummary } from "@ewi/openapi";
-import { useEffect, useRef, useState } from "react";
+import { useRef, useState } from "react";
+import { base } from "../api/dashboard";
 import type { Language } from "../i18n";
 import { readAnswer } from "../utils/stream";
-
-const base = (import.meta.env.VITE_API_BASE_URL ?? "").replace(/\/+$/, "");
 export type Turn = { id: number; question: string; result?: ChatAnswer; error?: boolean };
-export function useChat(language: Language) {
-  const [summary, setSummary] = useState<DashboardSummary>();
+export function useChat(language: Language, summary?: DashboardSummary) {
   const [turns, setTurns] = useState<Turn[]>([]);
   const [partial, setPartial] = useState("");
   const [draft, setDraft] = useState("");
   const pending = turns.some((t) => !t.result && !t.error);
   const input = useRef<HTMLTextAreaElement>(null);
 
-  useEffect(() => {
-    const controller = new AbortController();
-    fetch(`${base}/v1/dashboard/summary`, { signal: controller.signal })
-      .then((r) => (r.ok ? r.json() : undefined))
-      .then(setSummary)
-      .catch(() => {});
-    return () => controller.abort();
-  }, []);
   async function ask(value: string) {
     const question = value.trim();
     if (pending || !question) return;

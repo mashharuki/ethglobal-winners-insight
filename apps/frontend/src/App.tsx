@@ -1,35 +1,68 @@
+import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { Composer } from "./components/Composer";
-import { Footer } from "./components/Footer";
-import { Header } from "./components/Header";
+import { Dashboard } from "./components/dashboard/Dashboard";
+import { Layout } from "./components/Layout";
 import { Thread } from "./components/Thread";
 import { Welcome } from "./components/Welcome";
 import { useChat } from "./hooks/useChat";
+import { useDashboard } from "./hooks/useDashboard";
+import { currentPage } from "./utils/navigation";
 import "./css/App.css";
+import "./css/dashboard.css";
 
 export default function App() {
-  const { i18n } = useTranslation();
+  const { t, i18n } = useTranslation();
+  const [page, setPage] = useState(currentPage);
+  useEffect(() => {
+    // ブラウザーの戻る・進む操作でもメニューと表示内容を同期する。
+    const navigate = () => {
+      window.scrollTo(0, 0);
+      setPage(currentPage());
+    };
+    window.addEventListener("hashchange", navigate);
+    return () => window.removeEventListener("hashchange", navigate);
+  }, []);
+  const { data, error, snapshot, retry } = useDashboard();
+  // 会話と入力中の下書きは、ダッシュボードを見に行っても保持する。
   const { turns, partial, agent, ask, pending, reset, ...input } = useChat(
     i18n.language === "en" ? "en" : "ja",
+    data?.summary,
   );
-  // 入力欄は最初の質問を送ると画面下部へ移る。下書きと送信状態は親の useChat で維持する。
   const composer = <Composer {...input} ask={ask} pending={pending} />;
+  const chat = page === "chat";
   return (
-    <>
-      <Header pending={pending} onReset={reset} />
-      <main className={turns.length ? "conversation" : "welcome"}>
-        {turns.length ? (
-          <>
-            <Thread turns={turns} partial={partial} agent={agent} pending={pending} ask={ask} />
-            <div className="bottom">{composer}</div>
-          </>
-        ) : (
-          <Welcome agent={agent} ask={ask}>
-            {composer}
-          </Welcome>
-        )}
-      </main>
-      <Footer agent={agent} />
-    </>
+    <Layout page={page} pending={pending} agent={agent} reset={reset}>
+      {error || snapshot ? (
+        <div className="notice" role="status">
+          {t(error ? "unavailable" : chat ? "offlineChat" : "saved")}
+          <button type="button" onClick={retry}>
+            {t("retry")}
+          </button>
+        </div>
+      ) : null}
+      {!data ? (
+        !error && <main className="loading" aria-label={t("loadData")} aria-busy="true" />
+      ) : !chat ? (
+        <main className="dashboard">
+          <Dashboard data={data} page={page} />
+        </main>
+      ) : (
+        !snapshot && (
+          <main className={turns.length ? "conversation" : "welcome"}>
+            {turns.length ? (
+              <>
+                <Thread turns={turns} partial={partial} agent={agent} pending={pending} ask={ask} />
+                <div className="bottom">{composer}</div>
+              </>
+            ) : (
+              <Welcome agent={agent} ask={ask}>
+                {composer}
+              </Welcome>
+            )}
+          </main>
+        )
+      )}
+    </Layout>
   );
 }
