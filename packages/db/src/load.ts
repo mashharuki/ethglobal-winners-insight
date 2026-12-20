@@ -3,6 +3,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import type { ProjectRecord } from "@ewi/shared";
 import pg from "pg";
+import { eventDates } from "./event-dates.js";
 import { sql } from "./load-queries.js";
 
 /** スポンサー名を ID にする。"The Graph" → "the-graph"、"0G" → "0g" */
@@ -88,7 +89,7 @@ async function writeEvent(
   sponsors: Set<string>,
 ): Promise<number> {
   let prizes = 0;
-  await client.query(sql.upsertEvent, [eventSlug, eventName]);
+  await client.query(sql.upsertEvent, [eventSlug, eventName, eventDates.get(eventSlug) ?? null]);
 
   for (const r of records) {
     const project = await client.query(sql.upsertProject, [
