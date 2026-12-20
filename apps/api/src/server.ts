@@ -1,16 +1,26 @@
 import { createServer } from "node:http";
+import spec from "../../../packages/openapi/openapi.json" with { type: "json" };
 import type { handler } from "./handler.js";
 
-/** 開発時はソースのハンドラー、結合テストでは配布用にビルドしたハンドラーを受け取る。 */
+// ローカルでも OpenAPI のパスから API Gateway と同じイベントを組み立てる。
+const routes = Object.keys(spec.paths).map((path) => ({
+  routeKey: `GET ${path}`,
+  pattern: new RegExp(`^${path.replace(/\{(\w+)\}/g, "(?<$1>[^/]+)")}$`),
+}));
 export function createApiServer(invoke: typeof handler) {
   return createServer(async (req, res) => {
-    const match = /^\/v1\/events\/([^/]+)\/summary$/.exec(req.url?.split("?")[0] ?? "");
-    if (req.method !== "GET" || !match?.[1]) {
-      res.writeHead(404).end();
+    const [path, query] = (req.url ?? "").split("?");
+    for (const { routeKey, pattern } of routes) {
+      const match = pattern.exec(path ?? "");
+      if (req.method !== "GET" || !match) continue;
+      const result = await invoke({
+        routeKey,
+        pathParameters: match.groups,
+        queryStringParameters: Object.fromEntries(new URLSearchParams(query)),
+      });
+      res.writeHead(result.statusCode, result.headers).end(result.body);
       return;
     }
-    // API Gateway が渡すイベントのうち、ハンドラーが参照するパスパラメーターを再現する。
-    const result = await invoke({ pathParameters: { eventSlug: match[1] } });
-    res.writeHead(result.statusCode, result.headers).end(result.body);
+    res.writeHead(404).end();
   });
 }

@@ -23,7 +23,7 @@ it.skipIf(!url)(
     vi.stubEnv("DATABASE_SECRET_ARN", undefined);
     vi.stubEnv("DATABASE_URL", url);
     // 配布物から直接読み込み、集計 SQL の同梱漏れやパスのずれも検出する。
-    const bundle = "../dist/src/index.mjs";
+    const bundle = "../dist/api/src/index.mjs";
     const { handler } = await import(/* @vite-ignore */ bundle);
     const server = createApiServer(handler);
     try {
@@ -50,7 +50,43 @@ it.skipIf(!url)(
         multiPrizeWinners: 0,
         sponsors: [],
       });
-      // API_BASE_URL を指定して、Newman のリクエストを起動中のテストサーバーに向ける。
+      const get = (url: string) => fetch(`${baseUrl}/v1/${url}`);
+      const search = await get(
+        "projects?eventSlug=api2099&sponsorId=api-lab&isWinner=true&q=API0&limit=1",
+      );
+      expect(await search.json()).toMatchObject({ total: 1, items: [{ id: "api01" }] });
+      const page = await get("projects?eventSlug=api2099&limit=1&offset=3");
+      expect(await page.json()).toEqual({ total: 3, limit: 1, offset: 3, items: [] });
+      const finalist = await get("projects?eventSlug=api2099&isFinalist=true");
+      expect(await finalist.json()).toMatchObject({ total: 1, items: [{ id: "api02" }] });
+      const detail = await get("projects/api01");
+      expect(await detail.json()).toMatchObject({
+        id: "api01",
+        prizes: [{ prizeName: "A" }, { prizeName: "B" }],
+      });
+      const sponsor = await get("sponsors/api-lab/summary");
+      expect(await sponsor.json()).toMatchObject({ prizes: 2, projects: 1, events: 1 });
+      for (const path of ["projects/xxxxx", "sponsors/missing-id/summary"]) {
+        expect((await get(path)).status).toBe(404);
+      }
+      for (const filter of [
+        "limit=101",
+        "offset=-1",
+        "q=%20",
+        "isWinner=yes",
+        "sponsorId=!",
+        "limit=1.5",
+      ]) {
+        expect((await get(`projects?${filter}`)).status).toBe(400);
+      }
+      const tagged = await get("projects?tag=infra&eventSlug=api2099");
+      expect(await tagged.json()).toMatchObject({ total: 1, items: [{ id: "api01" }] });
+      expect(await (await get("tags")).json()).toContainEqual({
+        kind: "tech",
+        tag: "infra",
+        projects: 1,
+      });
+      // API_BASE_URL で Newman の接続先を起動中のテストサーバーに切り替える。
       await promisify(execFile)("pnpm", ["--filter", "@ewi/openapi", "test"], {
         env: { ...process.env, API_BASE_URL: baseUrl, API_EVENT_SLUG: "api2099" },
         timeout: 20000,

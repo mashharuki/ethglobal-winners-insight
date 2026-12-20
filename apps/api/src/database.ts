@@ -1,32 +1,40 @@
-import { GetSecretValueCommand, SecretsManagerClient } from "@aws-sdk/client-secrets-manager";
 import { readQuery } from "@ewi/db/query";
-import type { EventSummary } from "@ewi/openapi";
+import type {
+  AnnualTrend,
+  DashboardSummary,
+  EventRow,
+  EventSummary,
+  ProjectDetail,
+  ProjectPage,
+  Sponsor,
+  SponsorSummary,
+  TagCount,
+} from "@ewi/openapi";
 import pg from "pg";
+import { connection } from "./connection.js";
 
-const query = readQuery("event-summary");
+// ファイル名は固定し、リクエストの値はプレースホルダーにだけ渡す。
+const sql = {
+  dashboard: readQuery("api/dashboard"),
+  events: readQuery("api/events"),
+  summary: readQuery("api/event-summary"),
+  projects: readQuery("api/projects"),
+  project: readQuery("api/project"),
+  sponsors: readQuery("api/sponsors"),
+  sponsor: readQuery("api/sponsor"),
+  trends: readQuery("api/trends"),
+  tags: readQuery("api/tags"),
+};
 let pool: pg.Pool | undefined;
 
-/** ARN 指定時は SecretString 全体を接続 URL として扱う。未指定時はローカル用の環境変数を使う。 */
-async function connectionString() {
-  const secretId = process.env.DATABASE_SECRET_ARN;
-  if (secretId) {
-    const result = await new SecretsManagerClient({ maxAttempts: 2 }).send(
-      new GetSecretValueCommand({ SecretId: secretId }),
-      { abortSignal: AbortSignal.timeout(3500) },
-    );
-    if (result.SecretString) return result.SecretString;
-  } else if (process.env.DATABASE_URL) {
-    return process.env.DATABASE_URL;
-  }
-  throw new Error("DB接続先が設定されていません");
-}
-
-/** 大会ごとの集計を取得する。未登録の場合のみ undefined を返し、DB 障害は呼び出し元に伝える。 */
-export async function getSummary(eventSlug: string) {
+async function rows<T extends pg.QueryResultRow>(
+  query: string,
+  params: unknown[] = [],
+): Promise<T[]> {
   // Lambda の実行環境ごとに接続を再利用する。
   if (!pool) {
     pool = new pg.Pool({
-      connectionString: await connectionString(),
+      ...(await connection(process.env.DATABASE_SECRET_ARN)),
       // 1 回の呼び出しで実行する SQL は 1 文なので、実行環境あたりの接続を 1 本に絞る。
       max: 1,
       connectionTimeoutMillis: 3000,
@@ -39,10 +47,7 @@ export async function getSummary(eventSlug: string) {
   }
   const db = pool;
   try {
-    const { rows } = await db.query<EventSummary>(query, [eventSlug]);
-    // 集計 CLI と同じ順序にし、DB ごとの照合順序の違いを避ける。
-    rows[0]?.sponsors.sort((a, b) => b.prizes - a.prizes || a.sponsor.localeCompare(b.sponsor));
-    return rows[0];
+    return (await db.query<T>(query, params)).rows;
   } catch (error) {
     // 失敗したプールだけを破棄し、次の接続時に認証情報を取得し直す。
     if (pool === db) {
@@ -52,3 +57,21 @@ export async function getSummary(eventSlug: string) {
     throw error;
   }
 }
+
+export async function getSummary(eventSlug: string) {
+  const [summary] = await rows<EventSummary>(sql.summary, [eventSlug]);
+  // CLI と同じ順序にし、DB ごとの照合順序の違いを避ける。
+  summary?.sponsors.sort((a, b) => b.prizes - a.prizes || a.sponsor.localeCompare(b.sponsor));
+  return summary;
+}
+
+export const queries = {
+  dashboard: async () => (await rows<DashboardSummary>(sql.dashboard))[0],
+  events: () => rows<EventRow>(sql.events),
+  projects: async (params: unknown[]) => (await rows<ProjectPage>(sql.projects, params))[0],
+  project: async (id: string) => (await rows<ProjectDetail>(sql.project, [id]))[0],
+  sponsors: () => rows<Sponsor>(sql.sponsors),
+  sponsor: async (id: string) => (await rows<SponsorSummary>(sql.sponsor, [id]))[0],
+  trends: () => rows<AnnualTrend>(sql.trends),
+  tags: () => rows<TagCount>(sql.tags),
+};

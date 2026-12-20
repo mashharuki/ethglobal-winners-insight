@@ -4,6 +4,9 @@ with new_events as (
 ), new_sponsors as (
   insert into sponsors(id, name) values ('api-lab', 'API LAB'), ('api-final', 'Final')
   on conflict do nothing
+), new_tags as (
+  insert into project_tags(project_id,kind,tag,source) values ('api01','tech','infra','dict')
+  on conflict do nothing
 ), new_projects as (
   insert into projects(id, slug, event_slug, title, url, is_winner, is_finalist)
   select id, id, 'api2099', id, 'https://example.org/' || id, winner, finalist
