@@ -2,6 +2,7 @@ import { fileURLToPath } from "node:url";
 import { Agent } from "@strands-agents/sdk";
 import { BedrockModel } from "@strands-agents/sdk/models/bedrock";
 import { Skill } from "@strands-agents/sdk/vended-plugins/skills";
+import { ZodError } from "zod";
 import { modelId, region } from "../config/bedrock.js";
 import { Analysis, type Context, vocabulary } from "./classify.js";
 
@@ -34,17 +35,47 @@ ${score ? guide.replace("点数付けは行わない", "公式の点数付けは
 提出文に根拠がない項目はnull。点数の理由は該当する既存の説明欄に書く。`;
 }
 
-/** 応答を囲むコードフェンスだけを外し、タグの語彙と審査モードが一致するか検証する。 */
+/** コードフェンスを外し、タグの語彙と審査モードを検証する。 */
 export function parseOutput(raw: string, judge: boolean, score = false) {
   const json = raw
     .trim()
     .replace(/^\x60{3}(?:json)?\s*/i, "")
     .replace(/\s*\x60{3}$/, "");
-  const insight = Analysis.parse(JSON.parse(json));
+  const value = JSON.parse(json);
+  // 採点結果と関係のない辞書外タグだけを除く。点数や審査文の検証は緩めない。
+  if (score && value && Array.isArray(value.tech) && Array.isArray(value.theme)) {
+    for (const key of ["tech", "theme"] as const) {
+      const tags = value[key];
+      value[key] = tags.filter(
+        (tag: unknown) => typeof tag !== "string" || vocabulary[key].includes(tag),
+      );
+      if (tags.length !== value[key].length)
+        console.warn("辞書外タグを除外", key, tags.length - value[key].length);
+    }
+  }
+  const insight = Analysis.parse(value);
   if (Boolean(insight.review) !== judge) throw new Error("レビュー形式が不正です");
   if (Boolean(insight.review?.scores) !== score) throw new Error("評価点の形式が不正です");
   return insight;
 }
+
+// 形式エラーでも受信済み応答には推論料金がかかるため、利用量を呼び出し元へ伝える。
+export class InvalidResponse extends Error {
+  constructor(
+    public inputTokens: number,
+    public outputTokens: number,
+    cause: unknown,
+  ) {
+    super(
+      "採点結果の形式が不正です " +
+        (cause instanceof ZodError
+          ? cause.issues.map((i) => i.path.join(".") + " " + i.code).join(", ")
+          : "JSON"),
+    );
+  }
+}
+// 予算の予約と実際のモデル呼び出しで同じ出力上限を使う。
+export const maxOutputTokens = 1600;
 
 /** 作品間の会話履歴を共有しない。再試行・外部ツール・標準出力へのストリーミングを無効化する。 */
 export async function infer(context: Context, judge: boolean, score = false) {
@@ -53,7 +84,7 @@ export async function infer(context: Context, judge: boolean, score = false) {
     region,
     modelId,
     temperature: 0,
-    maxTokens: 1600,
+    maxTokens: maxOutputTokens,
     clientConfig: { maxAttempts: 1 },
   });
   const agent = new Agent({
@@ -68,9 +99,11 @@ export async function infer(context: Context, judge: boolean, score = false) {
     cancelSignal: AbortSignal.timeout(90000),
   });
   const usage = result.metrics?.accumulatedUsage;
-  return {
-    insight: parseOutput(result.toString(), judge, score),
-    inputTokens: usage?.inputTokens ?? 0,
-    outputTokens: usage?.outputTokens ?? 0,
-  };
+  const inputTokens = usage?.inputTokens ?? 0;
+  const outputTokens = usage?.outputTokens ?? 0;
+  try {
+    return { insight: parseOutput(result.toString(), judge, score), inputTokens, outputTokens };
+  } catch (cause) {
+    throw new InvalidResponse(inputTokens, outputTokens, cause);
+  }
 }
