@@ -1,1 +1,10 @@
-export { connect, type LoadResult, loadEvent, migrate, migrationsDir, sponsorId } from "./load.js";
+export {
+  connect,
+  type EventDataset,
+  type LoadResult,
+  loadEvent,
+  loadEvents,
+  migrate,
+  migrationsDir,
+  sponsorId,
+} from "./load.js";

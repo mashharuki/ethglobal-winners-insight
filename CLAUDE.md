@@ -26,6 +26,7 @@ Postgres のテストは `DATABASE_URL_TEST` を渡したときだけ動く。�
 ```bash
 pnpm db:up     # docker compose up -d --wait（両方）
 pnpm test:db   # DATABASE_URL_TEST=postgres://postgres@localhost:55432/ewi_test で全テスト
+pnpm ingest load --all-events         # 登録大会の全ファイルを検証して一括投入
 pnpm ingest load --event lisbon2026   # 開発用 DB に投入（マイグレーションも流れる）
 pnpm db:down   # docker compose down（開発用データは残る。消すときは -v）
 ```
@@ -36,7 +37,7 @@ pnpm db:down   # docker compose down（開発用データは残る。消すと�
 
 ```
 packages/shared   型と Zod スキーマ（データの形の正本）
-packages/db       migrations/*.sql と投入処理（migrate, loadEvent）
+packages/db       migrations/*.sql、query/ の SQL と投入処理（migrate, loadEvent）
 packages/ingest   取得・解析・保存・集計と CLI（src/cli.ts）
 docs/             M0 調査メモ、記事の下書き
 ```
@@ -60,6 +61,7 @@ docs/             M0 調査メモ、記事の下書き
 - TypeScript strict、NodeNext。相対 import は `.js` を付ける（`./parseDetail.js`）。型だけの import は `import type`。
 - データの形を変えるときは、先に `packages/shared/src/schema.ts` の Zod スキーマを直す。保存・読み込みは必ずスキーマを通す。
 - 通信する部分は `PageFetcher` と `Clock` を差し替えられる形にし、テストは `FakeFetcher` / `FakeClock`（`packages/ingest/test/helpers.ts`）で書く。テストから Context.dev を呼ばない。
+- 通常の SQL は `packages/db/query/` に1文ずつ置き、`packages/db/src/query.ts` で読み込む。値はプレースホルダーで渡す。テスト専用の SQL は `query/test/` に分ける。
 - スキーマ変更は新しい `packages/db/migrations/000N_*.sql` を足す。`create ... if not exists` などで何度流しても壊れない形にする。マージ済みの migration は書き換えない。
 - コメント、ログ、CLI のメッセージ、ドキュメントは日本語。コミットメッセージは英語。
 - 使わなくなった export や依存は消す（knip が落ちる）。似た処理を 2 か所に書かず、共通化する（jscpd が落ちる）。

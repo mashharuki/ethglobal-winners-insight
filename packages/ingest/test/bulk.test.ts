@@ -6,7 +6,7 @@ import { main } from "../src/cli.js";
 import { ContextDevFetcher } from "../src/fetcher.js";
 import { runIngest } from "../src/ingest.js";
 import { buildListUrl } from "../src/listPages.js";
-import { readDataset, readReport } from "../src/output.js";
+import { readDataset, readEventDatasets, readReport } from "../src/output.js";
 import { RawStore } from "../src/rawStore.js";
 import { FakeFetcher, fixture } from "./helpers.js";
 
@@ -58,6 +58,12 @@ describe("全大会の CLI", () => {
     expect(await readReport(data, "second")).toMatchObject({ detailsRequested: 1, winnerCards: 0 });
     expect(await main([...args, "--all-projects", "--resume"])).toBe(0);
     expect(requests).toHaveLength(8);
+    const datasets = await readEventDatasets(data, ["first", "second"]);
+    expect(datasets.map((d) => d.records[0]?.id)).toEqual(["rr222", "cc333"]);
+    await expect(readEventDatasets(data, ["first", "missing"])).rejects.toThrow(
+      "missing/projects.json",
+    );
+    await expect(readEventDatasets(data, ["first", "first"])).rejects.toThrow(/重複/);
     expect((await readDataset(data, "first"))[0]?.detail?.description).toBe("Test only");
   });
 
@@ -80,7 +86,9 @@ describe("全大会の CLI", () => {
   it.each([
     ["ingest", "--event", "demo", "--all-events"],
     ["ingest", "--list-only", "--all-projects"],
-    ["load", "--all-events"],
+    ["load", "--event", "first", "--all-events"],
+    ["load", "--all-events", "--all-projects"],
+    ["summary", "--all-events"],
   ])("不正な組み合わせは通信前に拒否する %s", async (...args) => {
     await expect(main(args)).rejects.toThrow(/併用|専用/);
   });

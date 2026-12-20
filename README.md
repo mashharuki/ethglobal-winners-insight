@@ -94,8 +94,19 @@ pnpm ingest ingest --all-events --all-projects --resume
 - 一覧は Context.dev の `formats.bytes` で元の HTML を取得し、作品カードとページ送りリンクを手元で抽出します。描画後の HTML ではページ番号が消え、2ページ目が先頭に戻ることがあるためです。以前の一覧取得で止まった場合は `pnpm ingest ingest --all-events --list-only --resume` で再開できます。
 - 一覧で新しい作品が0件ならキャッシュを使わず1回再試行します。重複が続く大会や一覧取得エラーは未完了として報告します。既定上限の40ページに到達しても次がある場合は `--max-pages` を増やして再開してください。明示した上限では部分取得になります。
 - 全大会の処理後に未完了があれば終了コードは 3 です。通信例外や保存先の異常などで処理全体が停止した場合も、保存済みのファイルから再開できます。
-- 一覧のみの取得や再開でも `data/<大会>/` の結果とレポートは上書きします。別に保存するには `--out data/trial --raw raw/trial` を指定し、再開時も同じパスを使ってください。DB 投入は従来どおり大会ごとの `load` で行います。
+- 一覧のみの取得や再開でも `data/<大会>/` の結果とレポートは上書きします。別に保存するには `--out data/trial --raw raw/trial` を指定し、再開時も同じパスを使ってください。
 - `detailsRequested` は今回の詳細リクエスト対象数、`detailsFetched` は再利用を含む詳細件数、`creditsConsumed` は今回の大会別消費量です。中断前の消費量は合算しません。
+
+### PostgreSQL への一括投入
+
+```bash
+pnpm db:up  # ローカル DB が停止中の場合
+pnpm ingest load --all-events
+```
+
+`DATABASE_URL` の接続先に、登録済みの全大会の `data/<大会>/projects.json` を投入します。取得 API は呼びません。保存先を変更した場合は `--out <ディレクトリ>` で読み込み元を指定します。
+
+全ファイルを先に検証し、ファイル不足、空の一覧、大会の不一致、作品 ID の重複があれば DB 接続前に停止します。マイグレーションを一度実行してから全大会を1トランザクションで投入し、途中で失敗した場合は全大会のデータ変更を取り消します。同じコマンドで再投入できます。完了時のスポンサー数は大会をまたいで ID の重複を除いた件数です。
 
 ### 対象の大会について
 
@@ -138,7 +149,10 @@ DATABASE_URL_TEST=postgres://localhost:5432/<使い捨てのDB名> pnpm test
 ```
 packages/
   shared/     型と Zod スキーマ
-  db/         Postgres のスキーマ（migrations/）と投入処理
+  db/
+    migrations/  Postgres のスキーマ変更（ファイル名順に実行）
+    query/       投入用の SQL（テスト専用は query/test/）
+    src/         SQL の読み込みと投入処理
   ingest/     取り込み（一覧・詳細の取得、解析、保存、集計）と CLI
 docs/         調査メモと記事の下書き
 ```

@@ -1,7 +1,13 @@
 import type { Prize, ProjectRecord } from "@ewi/shared";
 import pg from "pg";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
-import { loadEvent, migrate, sponsorId } from "../src/load.js";
+import { loadEvent, loadEvents, migrate, sponsorId } from "../src/load.js";
+import { readQuery } from "../src/query.js";
+
+const reset = readQuery("test/reset");
+const countRecords = readQuery("test/count-records");
+const eventName = readQuery("test/event-name");
+const sponsorCounts = readQuery("test/sponsor-counts");
 
 // テスト用の架空の作品
 const prize = (sponsor: string, prizeName: string, placement: string | null): Prize => ({
@@ -64,9 +70,7 @@ describe.skipIf(!url)("loadEvent（Postgres）", () => {
 
   beforeAll(async () => {
     await client.connect();
-    await client.query(
-      "drop table if exists project_tags, project_prizes, sponsors, projects, events cascade",
-    );
+    await client.query(reset);
     await migrate(client);
   });
   afterAll(() => client.end());
@@ -76,19 +80,45 @@ describe.skipIf(!url)("loadEvent（Postgres）", () => {
     expect(first).toEqual({ projects: 3, prizes: 3, sponsors: 2 });
     await loadEvent(client, "testville2099", null, records());
 
-    const count = async (t: string) =>
-      Number((await client.query(`select count(*) from ${t}`)).rows[0].count);
-    expect(await count("projects")).toBe(3);
-    expect(await count("project_prizes")).toBe(3);
-    expect(await count("sponsors")).toBe(2);
+    const counts = await client.query(countRecords);
+    expect(counts.rows).toEqual([{ projects: 3, prizes: 3, sponsors: 2 }]);
 
-    const ev = await client.query("select name from events where slug = 'testville2099'");
+    const ev = await client.query(eventName, ["testville2099"]);
     expect(ev.rows[0].name).toBe("ETHGlobal Testville 2099");
 
-    const top = await client.query(
-      `select s.name, count(*)::int as n from project_prizes p join sponsors s on s.id = p.sponsor_id
-       where not p.is_finalist group by s.name`,
-    );
+    const top = await client.query(sponsorCounts);
     expect(top.rows).toEqual([{ name: "Sponsor One", n: 2 }]);
+  });
+
+  it("作品の投入で失敗したら大会の登録もロールバックする", async () => {
+    const invalid = { ...record("bad01", []), scrapedAt: "invalid" };
+    await expect(loadEvent(client, "rollback2099", null, [invalid])).rejects.toMatchObject({
+      code: "22007",
+    });
+    const ev = await client.query(eventName, ["rollback2099"]);
+    expect(ev.rows).toEqual([]);
+  });
+
+  it("複数大会を再投入しても同じスポンサーは1社として数える", async () => {
+    const events = ["alpha", "beta"].map((eventSlug, i) => ({
+      eventSlug,
+      eventName: null,
+      records: [{ ...record(`dup0${i}`, [prize("Shared Lab", "Best Demo", null)]), eventSlug }],
+    }));
+    for (let n = 0; n < 2; n++) {
+      expect(await loadEvents(client, events)).toEqual({ projects: 2, prizes: 2, sponsors: 1 });
+    }
+  });
+
+  it("後続大会の作品 ID が別大会と衝突したら先行大会も取り消す", async () => {
+    const input = ["earlier", "later"].map((eventSlug) => ({
+      eventSlug,
+      eventName: null,
+      records: [{ ...record("same1", null), eventSlug }],
+    }));
+    await expect(loadEvents(client, input)).rejects.toThrow(/別の大会/);
+    for (const event of input) {
+      expect((await client.query(eventName, [event.eventSlug])).rows).toEqual([]);
+    }
   });
 });

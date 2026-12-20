@@ -3,6 +3,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import type { ProjectRecord } from "@ewi/shared";
 import pg from "pg";
+import { sql } from "./query.js";
 
 /** スポンサー名を ID にする。"The Graph" → "the-graph"、"0G" → "0g" */
 export function sponsorId(name: string): string {
@@ -48,73 +49,87 @@ export async function loadEvent(
   eventName: string | null,
   records: ProjectRecord[],
 ): Promise<LoadResult> {
-  const sponsors = new Map<string, string>();
+  return loadEvents(client, [{ eventSlug, eventName, records }]);
+}
+
+export interface EventDataset {
+  eventSlug: string;
+  eventName: string | null;
+  records: ProjectRecord[];
+}
+
+/** 全大会を同じ接続・同じトランザクションで投入する。 */
+export async function loadEvents(
+  client: pg.ClientBase,
+  events: EventDataset[],
+  onProgress?: (slug: string, index: number) => void,
+): Promise<LoadResult> {
+  const sponsors = new Set<string>();
+  let projects = 0;
   let prizes = 0;
-
-  await client.query("begin");
+  await client.query(sql.begin);
   try {
-    await client.query(
-      `insert into events (slug, name) values ($1, $2)
-       on conflict (slug) do update set name = coalesce(excluded.name, events.name)`,
-      [eventSlug, eventName],
-    );
-
-    for (const r of records) {
-      await client.query(
-        `insert into projects (id, slug, event_slug, title, tagline, description, how_its_made,
-                               url, is_winner, is_finalist, prize_org_ids, scraped_at)
-         values ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12)
-         on conflict (id) do update set
-           slug = excluded.slug, event_slug = excluded.event_slug, title = excluded.title,
-           tagline = excluded.tagline,
-           description = coalesce(excluded.description, projects.description),
-           how_its_made = coalesce(excluded.how_its_made, projects.how_its_made),
-           url = excluded.url, is_winner = excluded.is_winner, is_finalist = excluded.is_finalist,
-           prize_org_ids = excluded.prize_org_ids, scraped_at = excluded.scraped_at`,
-        [
-          r.id,
-          r.slug,
-          eventSlug,
-          r.title,
-          r.tagline,
-          r.detail?.description ?? null,
-          r.detail?.howItsMade ?? null,
-          r.url,
-          r.isWinner,
-          r.isFinalist,
-          r.prizeOrgIds,
-          r.scrapedAt,
-        ],
-      );
-
-      if (!r.detail) continue;
-      // 詳細を取り直した作品は、賞を入れ替える
-      await client.query("delete from project_prizes where project_id = $1", [r.id]);
-      for (const p of r.detail.prizes) {
-        const sid = sponsorId(p.sponsor);
-        if (!sponsors.has(sid)) {
-          sponsors.set(sid, p.sponsor);
-          await client.query(
-            `insert into sponsors (id, name) values ($1, $2)
-             on conflict (id) do update set name = excluded.name`,
-            [sid, p.sponsor],
-          );
-        }
-        await client.query(
-          `insert into project_prizes (project_id, sponsor_id, prize_name, placement, is_finalist, raw)
-           values ($1,$2,$3,$4,$5,$6)
-           on conflict (project_id, raw) do nothing`,
-          [r.id, sid, p.prizeName, p.placement, p.isFinalist, p.raw],
-        );
-        prizes++;
-      }
+    for (const [index, event] of events.entries()) {
+      onProgress?.(event.eventSlug, index);
+      prizes += await writeEvent(client, event, sponsors);
+      projects += event.records.length;
     }
-    await client.query("commit");
+    await client.query(sql.commit);
   } catch (err) {
-    await client.query("rollback");
+    await client.query(sql.rollback);
     throw err;
   }
-  return { projects: records.length, prizes, sponsors: sponsors.size };
+  return { projects, prizes, sponsors: sponsors.size };
+}
+
+async function writeEvent(
+  client: pg.ClientBase,
+  { eventSlug, eventName, records }: EventDataset,
+  sponsors: Set<string>,
+): Promise<number> {
+  let prizes = 0;
+  await client.query(sql.upsertEvent, [eventSlug, eventName]);
+
+  for (const r of records) {
+    const project = await client.query(sql.upsertProject, [
+      r.id,
+      r.slug,
+      eventSlug,
+      r.title,
+      r.tagline,
+      r.detail?.description ?? null,
+      r.detail?.howItsMade ?? null,
+      r.url,
+      r.isWinner,
+      r.isFinalist,
+      r.prizeOrgIds,
+      r.scrapedAt,
+    ]);
+
+    if (project.rowCount === 0) {
+      throw new Error(`作品 ID ${r.id} は別の大会に登録されています`);
+    }
+    if (!r.detail) continue;
+    // 詳細を取り直した作品は、賞を入れ替える
+    await client.query(sql.deleteProjectPrizes, [r.id]);
+    for (const p of r.detail.prizes) {
+      const sid = sponsorId(p.sponsor);
+      if (!sponsors.has(sid)) {
+        sponsors.add(sid);
+        await client.query(sql.upsertSponsor, [sid, p.sponsor]);
+      }
+      const inserted = await client.query(sql.insertProjectPrize, [
+        r.id,
+        sid,
+        p.prizeName,
+        p.placement,
+        p.isFinalist,
+        p.raw,
+      ]);
+      prizes += inserted.rowCount ?? 0;
+    }
+  }
+  return prizes;
 }
 
 export function connect(databaseUrl: string): pg.Client {

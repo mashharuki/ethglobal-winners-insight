@@ -2,14 +2,14 @@ import { existsSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
-import { connect, loadEvent, migrate } from "@ewi/db";
+import { connect, loadEvents, migrate } from "@ewi/db";
 import { readConfig } from "./config.js";
 import { fetchDetailsBatch } from "./details.js";
 import { EVENTS } from "./events.js";
 import { ContextDevFetcher } from "./fetcher.js";
 import { runIngest } from "./ingest.js";
 import { ListPageError } from "./listPages.js";
-import { readDataset, writeDataset } from "./output.js";
+import { readDataset, readEventDatasets, writeDataset } from "./output.js";
 import { buildRecords, buildReport, isWinnerCard, reparse } from "./pipeline.js";
 import { RawStore } from "./rawStore.js";
 import { summarize, summaryToMarkdown } from "./summary.js";
@@ -30,7 +30,7 @@ commands:
 
 options:
   --event <slug>          大会 slug（既定: ${DEFAULT_EVENT}）
-  --all-events            登録済みの全 ${EVENTS.length} 大会を順に取得（ingest 専用）
+  --all-events            登録済みの全 ${EVENTS.length} 大会を対象にする（ingest / load）
   --all-projects          非受賞作も含めて詳細を取得（ingest 専用）
   --resume                大会ごとの最新の raw を再利用（ingest 専用）
   --date <YYYY-MM-DD>     reparse で使う raw/ の日付（既定: 今日）
@@ -79,8 +79,11 @@ export async function main(argv: string[]): Promise<number> {
     return command || values.help ? 0 : 1;
   }
 
-  if (command !== "ingest" && (values["all-events"] || values["all-projects"] || values.resume)) {
-    throw new Error("--all-events / --all-projects / --resume は ingest 専用です");
+  if (values["all-events"] && command !== "ingest" && command !== "load") {
+    throw new Error("--all-events は ingest / load 専用です");
+  }
+  if (command !== "ingest" && (values["all-projects"] || values.resume || values["list-only"])) {
+    throw new Error("--all-projects / --resume / --list-only は ingest 専用です");
   }
   if (values["all-events"] && values.event !== undefined)
     throw new Error("--event と --all-events は併用できません");
@@ -189,15 +192,17 @@ export async function main(argv: string[]): Promise<number> {
         console.error("DATABASE_URL が設定されていません。");
         return 2;
       }
-      const records = await readDataset(dataDir, eventSlug);
-      const eventName = records.find((r) => r.detail?.eventName)?.detail?.eventName ?? null;
+      const slugs = values["all-events"] ? EVENTS : [eventSlug];
+      const datasets = await readEventDatasets(dataDir, slugs);
       const client = connect(config.databaseUrl);
       await client.connect();
       try {
         await migrate(client);
-        const res = await loadEvent(client, eventSlug, eventName, records);
+        const res = await loadEvents(client, datasets, (slug, index) => {
+          console.log(`[${index + 1}/${datasets.length}] ${slug} を投入中`);
+        });
         console.log(
-          `投入: 作品 ${res.projects} 件、賞 ${res.prizes} 件、スポンサー ${res.sponsors} 社`,
+          `投入完了: ${datasets.length} 大会、作品 ${res.projects} 件、賞 ${res.prizes} 件、スポンサー ${res.sponsors} 社`,
         );
       } finally {
         await client.end();
