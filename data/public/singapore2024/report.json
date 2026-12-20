@@ -1,0 +1,18 @@
+{
+  "eventSlug": "singapore2024",
+  "startedAt": "2026-12-20T04:46:53.682Z",
+  "finishedAt": "2026-12-20T04:46:53.762Z",
+  "listPages": 10,
+  "cards": 309,
+  "winnerCards": 138,
+  "finalistCards": 10,
+  "detailsRequested": 0,
+  "detailsFetched": 309,
+  "detailsFailed": 0,
+  "prizeLines": 215,
+  "prizeLinesParsed": 215,
+  "prizeParseRate": 1,
+  "creditsConsumed": 0,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}
