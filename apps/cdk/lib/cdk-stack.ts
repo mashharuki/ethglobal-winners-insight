@@ -2,68 +2,77 @@ import { HttpApi } from "aws-cdk-lib/aws-apigatewayv2";
 import { HttpLambdaIntegration } from "aws-cdk-lib/aws-apigatewayv2-integrations";
 import * as lambda from "aws-cdk-lib/aws-lambda";
 import { LogGroup } from "aws-cdk-lib/aws-logs";
-import { Secret } from "aws-cdk-lib/aws-secretsmanager";
 import * as cdk from "aws-cdk-lib/core";
 import type { Construct } from "constructs";
 import { stackConfig } from "../config/stack";
+import { createBudget } from "./budget";
+import { createDataLayer } from "./data";
 
-/**
- * 公開ダッシュボードの HTTP API と大会集計 Lambda を定義するスタック。
- * 接続先の DB は既存のものを使う。
- */
+interface Props extends cdk.StackProps {
+  apiCode: lambda.Code;
+  importCode: lambda.Code;
+}
+
+/** 公開 API と、管理者が明示的に起動するデータ投入処理を分離する。 */
 export class CdkStack extends cdk.Stack {
-  /**
-   * コンストラクター
-   * @param scope
-   * @param id
-   * @param props
-   */
-  constructor(scope: Construct, id: string, props: cdk.StackProps & { apiCode: lambda.Code }) {
+  constructor(scope: Construct, id: string, props: Props) {
     super(scope, id, props);
-    const { database, logs, summary, api, removalPolicy } = stackConfig;
-    // テンプレートには接続 URL を埋め込まず、Lambda が実行時に参照するシークレットの ARN を渡す。
-    const secretArn = new cdk.CfnParameter(this, database.parameterId, database.parameter);
-    // 既存のシークレットを参照する。
-    const secret = Secret.fromSecretCompleteArn(this, database.secretId, secretArn.valueAsString);
-
-    // 初回実行時の自動作成に任せず、保持期間と削除ポリシーをスタックで管理する。
+    const { database, logs, summary, api, importer, removalPolicy, runtime, handler } = stackConfig;
+    const { admin, reader, host, ...network } = createDataLayer(this);
+    const options = { ...network, runtime, handler };
+    const environment = {
+      DB_HOST: host,
+      DB_PORT: String(database.port),
+      DB_NAME: database.dbName,
+      NODE_EXTRA_CA_CERTS: "/var/runtime/ca-cert.pem",
+    };
     const logGroup = new LogGroup(this, logs.id, {
       logGroupName: logs.name,
       retention: logs.retention,
       removalPolicy,
     });
     (logGroup.node.defaultChild as cdk.CfnResource).overrideLogicalId(logs.logicalId);
-
-    // Lambda と API Gateway を定義する。
     const fn = new lambda.Function(this, summary.id, {
+      ...options,
       functionName: summary.functionName,
-      runtime: summary.runtime,
-      handler: summary.handler,
       code: props.apiCode,
       timeout: summary.timeout,
       memorySize: summary.memorySize,
+      reservedConcurrentExecutions: summary.concurrency,
       logGroup,
-      environment: { DATABASE_SECRET_ARN: secret.secretArn },
+      environment: { ...environment, DATABASE_SECRET_ARN: reader.secretArn },
     });
     (fn.node.defaultChild as cdk.CfnResource).overrideLogicalId(summary.logicalId);
-    secret.grantRead(fn);
+    reader.grantRead(fn);
 
-    // API Gateway の HTTP API を定義する。
-    const dashboard = new HttpApi(this, api.id, { apiName: api.name, corsPreflight: api.cors });
-    // API Gateway のリソース名は Lambda の関数名と同じにする。
-    (dashboard.node.defaultChild as cdk.CfnResource).overrideLogicalId(api.logicalId);
-    dashboard.addRoutes({
-      path: api.path,
-      methods: [api.method],
-      integration: new HttpLambdaIntegration(api.integrationId, fn),
+    // 管理用の接続情報は投入関数だけに渡す。同時実行を抑えて二重投入を防ぐ。
+    const loader = new lambda.Function(this, importer.id, {
+      ...options,
+      functionName: importer.functionName,
+      code: props.importCode,
+      timeout: importer.timeout,
+      memorySize: importer.memorySize,
+      reservedConcurrentExecutions: importer.concurrency,
+      logGroup: new LogGroup(this, importer.logsId, {
+        logGroupName: `/aws/lambda/${importer.functionName}`,
+        retention: logs.retention,
+        removalPolicy,
+      }),
+      environment: {
+        ...environment,
+        ADMIN_SECRET_ARN: admin.secretArn,
+        READER_SECRET_ARN: reader.secretArn,
+      },
     });
-
-    // ================================================================================
-    // 成果物
-    // ================================================================================
+    admin.grantRead(loader);
+    reader.grantRead(loader);
+    const dashboard = new HttpApi(this, api.id, { apiName: api.name, corsPreflight: api.cors });
+    (dashboard.node.defaultChild as cdk.CfnResource).overrideLogicalId(api.logicalId);
+    const integration = new HttpLambdaIntegration(api.integrationId, fn);
+    for (const path of api.paths) dashboard.addRoutes({ path, methods: [api.method], integration });
+    createBudget(this);
     new cdk.CfnOutput(this, api.outputId, { value: dashboard.apiEndpoint });
-
-    // 参照している既存のシークレットと DB はスタックの管理外。
+    new cdk.CfnOutput(this, importer.outputId, { value: loader.functionName });
     cdk.RemovalPolicies.of(this).apply(removalPolicy);
   }
 }

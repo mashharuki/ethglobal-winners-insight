@@ -9,5 +9,6 @@ const app = new cdk.App();
 new CdkStack(app, stackConfig.stack.id, {
   stackName: stackConfig.stack.name,
   // cdk.json のビルドで生成した Lambda 本体と集計 SQL をまとめて配布する。
-  apiCode: Code.fromAsset(resolve(__dirname, "../../api/dist")),
+  importCode: Code.fromAsset(resolve(__dirname, "../../api/dist/import")),
+  apiCode: Code.fromAsset(resolve(__dirname, "../../api/dist/api")),
 });
