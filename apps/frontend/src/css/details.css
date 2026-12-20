@@ -1,0 +1,142 @@
+.detail {
+  padding: clamp(16px, 2vw, 30px);
+  overflow-wrap: anywhere;
+  font-size: 14px;
+  line-height: 1.55;
+  min-width: 0;
+}
+.detail h2 {
+  font-size: 21px;
+  margin: 10px 0;
+  color: var(--ink);
+}
+.detail p,
+.detail small,
+.figures dt {
+  color: var(--muted);
+  margin: 4px 0 10px;
+}
+.detail a,
+.dashboard a.event-name,
+.sponsors a {
+  color: var(--accent);
+}
+.dashboard a.event-name,
+.sponsors a {
+  color: inherit;
+  min-width: 0;
+}
+.detail a:hover,
+.dashboard a.event-name:hover,
+.sponsors a:hover {
+  text-decoration: underline;
+  color: var(--accent);
+}
+.detail .line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 14px;
+}
+.detail summary {
+  cursor: pointer;
+  font-weight: 650;
+  padding: 12px 0;
+}
+.figures,
+.project-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(155px, 100%), 1fr));
+  gap: 14px;
+  margin: 18px 0;
+}
+.figures div {
+  padding: 14px;
+  background: var(--paper);
+  border-radius: 12px;
+}
+.figures dd {
+  color: var(--accent);
+  white-space: nowrap;
+  margin: 0;
+  font-size: 24px;
+  font-weight: 650;
+}
+.ratio {
+  display: grid;
+  grid-template-columns: minmax(110px, 22%) 1fr 58px;
+  gap: 10px;
+  align-items: center;
+  margin: 12px 0;
+  font-variant-numeric: tabular-nums;
+}
+.ratio meter {
+  width: 100%;
+  height: 20px;
+}
+.ratio meter::-webkit-meter-optimum-value {
+  background: var(--accent);
+}
+.scrollList {
+  max-height: 275px;
+  overflow: auto;
+}
+.detail .entry {
+  display: block;
+}
+.detail .item,
+.detail .entry,
+.pager {
+  border-top: 1px solid var(--line);
+  padding: 13px 0;
+}
+.detail .item small,
+.detail .entry small {
+  margin: 0;
+}
+.entry strong {
+  font-size: 16px;
+}
+.detail .entry:hover {
+  text-decoration: none;
+  background: var(--paper);
+}
+.badge {
+  display: inline-block;
+  border-radius: 6px;
+  padding: 3px 8px;
+  margin: 4px 5px 0 0;
+  font-size: 12px;
+  background: #edeaff;
+  color: #4534b3;
+}
+@media (max-width: 600px) {
+  .figures {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+.project-fields label {
+  min-width: 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+.project-fields :is(input, select) {
+  display: block;
+  width: 100%;
+  height: 41px;
+  background: white;
+  border: 1px solid #d4d7e4;
+  border-radius: 8px;
+  font: inherit;
+  color: var(--ink);
+  padding: 0 9px;
+  margin-top: 6px;
+}
+.detail button[type="submit"] {
+  background: var(--accent);
+  border-radius: 9px;
+  color: white;
+  padding: 10px 32px;
+  font-weight: 600;
+}

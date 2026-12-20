@@ -183,21 +183,21 @@ small {
   border-radius: 15px;
   border: 1px solid #e1e3ef;
 }
-dl div {
+.answer dl div {
   display: flex;
   align-items: center;
   justify-content: space-between;
   padding: 12px 0;
   gap: 9px;
 }
-dl div + div {
+.answer dl div + div {
   border-top: 1px solid #edeef6;
 }
-dt {
+.answer dt {
   overflow-wrap: anywhere;
   font-size: 14px;
 }
-dd {
+.answer dd {
   font-size: 18px;
   color: #4437c6;
   font-weight: 650;
