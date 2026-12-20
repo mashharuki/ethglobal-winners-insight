@@ -1,0 +1,6102 @@
+[
+  {
+    "id": "prick",
+    "slug": "unrug-dao",
+    "url": "https://ethglobal.com/showcase/unrug-dao-prick",
+    "eventSlug": "nfthack2022",
+    "title": "UnRUG DAO",
+    "tagline": "UnRUG DAO is the DAO that pledges to fight against the NFT scams and rugpulls running rampant in the wbe3 space by uniting all scammed chads in a DAO and leveraging their collective identity to counter all economic losses to the DAO members",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "UnRUG DAO",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize",
+        "🥇 Best use of Harmony NFT Bridge",
+        "🏊‍♂️ Harmony Pool Prize",
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "1nie1",
+    "slug": "the-dojo",
+    "url": "https://ethglobal.com/showcase/the-dojo-1nie1",
+    "eventSlug": "nfthack2022",
+    "title": "The Dojo",
+    "tagline": "Quick setup for defi projects, to build on and create a wonderful daap.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "The Dojo",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "e30p5",
+    "slug": "nines",
+    "url": "https://ethglobal.com/showcase/nines-e30p5",
+    "eventSlug": "nfthack2022",
+    "title": "Nines",
+    "tagline": "Nines is a cross-chain NFT game where NFTs from different chains come together in bands of 9 NFTs and challenge each other for low or high stakes.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Nines",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Best use of Moralis"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "cdsdu",
+    "slug": "klee-nfts-faucet",
+    "url": "https://ethglobal.com/showcase/klee-nfts-faucet-cdsdu",
+    "eventSlug": "nfthack2022",
+    "title": "Klee-NFTs-Faucet",
+    "tagline": "This project is a simple ERC721 (ethereum) NFT minting contract & user interface. It's a little play around the fork of https://github.com/DeveloperAlly/filecoin_nft_starter",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Klee-NFTs-Faucet",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "1in4u",
+    "slug": "flowing",
+    "url": "https://ethglobal.com/showcase/flowing-1in4u",
+    "eventSlug": "nfthack2022",
+    "title": "Flowing",
+    "tagline": "Flowing is a generative art  project where users create art using mouse/curosr",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Flowing",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize",
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "bqn7r",
+    "slug": "nft-birthday-cards",
+    "url": "https://ethglobal.com/showcase/nft-birthday-cards-bqn7r",
+    "eventSlug": "nfthack2022",
+    "title": "NFT Birthday Cards",
+    "tagline": "NFT Birthday Cards is an app that helps you digitalize your memories forever.  Join us to create, trade, and sell your Birthday Cards",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFT Birthday Cards",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize",
+        "🏊‍♂️ Covalent Pool Prize",
+        "🏊‍♂️ Harmony Pool Prize",
+        "🏊‍♂️ Unlock Pool Prize",
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "bxvfc",
+    "slug": "nft-wyre",
+    "url": "https://ethglobal.com/showcase/nft-wyre-bxvfc",
+    "eventSlug": "nfthack2022",
+    "title": "NFT Wyre",
+    "tagline": "an example tutorial for  providing non web3 native users to interact with multichain NFT marketplaces usinf circle  payment gateway",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFT Wyre",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "yr4v3",
+    "slug": "ens-resolver",
+    "url": "https://ethglobal.com/showcase/ens-resolver-yr4v3",
+    "eventSlug": "nfthack2022",
+    "title": "ens-resolver",
+    "tagline": "Microservice to resolve ENS domains to ERC-721 Token IDs, and viceversa.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ens-resolver",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "ubdcu",
+    "slug": "common-name-service",
+    "url": "https://ethglobal.com/showcase/common-name-service-ubdcu",
+    "eventSlug": "nfthack2022",
+    "title": "Common Name Service",
+    "tagline": "Add a personal touch to the blockchain by allowing any DApp access to your preferred name. All languages supported even emojis. ERC721 Compliant.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Common Name Service",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Harmony Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "b95tf",
+    "slug": "tulipmaniacs",
+    "url": "https://ethglobal.com/showcase/tulipmaniacs-b95tf",
+    "eventSlug": "nfthack2022",
+    "title": "TulipManiacs",
+    "tagline": "A new NFT generated art collection, based on tulip mania first speculative bubble from 1634.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "TulipManiacs",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "yonwk",
+    "slug": "swanky-manky-math-game",
+    "url": "https://ethglobal.com/showcase/swanky-manky-math-game-yonwk",
+    "eventSlug": "nfthack2022",
+    "title": "Swanky Manky Math Game",
+    "tagline": "It's a math game for kids that helps them learn basic mathematics and earn at the same time!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Swanky Manky Math Game",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "xu8tf",
+    "slug": "dbeats",
+    "url": "https://ethglobal.com/showcase/dbeats-xu8tf",
+    "eventSlug": "nfthack2022",
+    "title": "DBeats",
+    "tagline": "DBeats is a patreon on Web3 which lets Superfans make monthly subscriptions to their favorite creators",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DBeats",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "ft0tc",
+    "slug": "polysocial",
+    "url": "https://ethglobal.com/showcase/polysocial-ft0tc",
+    "eventSlug": "nfthack2022",
+    "title": "PolySocial",
+    "tagline": "NFT gated social media platform on Polygon. Unlock content by buying a NFT.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PolySocial",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "9f4ve",
+    "slug": "crypto-twitter-with-dao",
+    "url": "https://ethglobal.com/showcase/crypto-twitter-with-dao-9f4ve",
+    "eventSlug": "nfthack2022",
+    "title": "Crypto Twitter with DAO",
+    "tagline": "This is Crypto Twitter project to post tweets on blockchain as an NFT",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Crypto Twitter with DAO",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "xi7rr",
+    "slug": "365daysofweb3",
+    "url": "https://ethglobal.com/showcase/365daysofweb3-xi7rr",
+    "eventSlug": "nfthack2022",
+    "title": "365daysofweb3",
+    "tagline": "An NFT based Calendar app with a collection of unique NFTs - each one signifying one day of the year.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "365daysofweb3",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Harmony Pool Prize",
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "fhb45",
+    "slug": "nounonouno",
+    "url": "https://ethglobal.com/showcase/nounonouno-fhb45",
+    "eventSlug": "nfthack2022",
+    "title": "nounonouno",
+    "tagline": "A user focused web3 interface.  The web3 experience made social. The goal was to make an interface were the user can interact with several different decentralized tools.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "nounonouno",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "1fnus",
+    "slug": "gen-i",
+    "url": "https://ethglobal.com/showcase/gen-i-1fnus",
+    "eventSlug": "nfthack2022",
+    "title": "GEN-I",
+    "tagline": "Gen-I is a platform that leverages NFTs and tokens to incentivize Open source contribution. It rewards users with custom NFTs for their commits to open source projects and their repositories.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GEN-I",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "1nber",
+    "slug": "seeds-worlds-interop-and-generative-art-nfts",
+    "url": "https://ethglobal.com/showcase/seeds-worlds-interop-and-generative-art-nfts-1nber",
+    "eventSlug": "nfthack2022",
+    "title": "Seeds + Worlds: interop & generative art nfts",
+    "tagline": "Create a set of seed NFTs and a range of simulated worlds, in order to explore the complex phenomena possible between different NFTs and worlds they are placed in.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Seeds + Worlds: interop & generative art nfts",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "g36dp",
+    "slug": "nft-toolbox",
+    "url": "https://ethglobal.com/showcase/nft-toolbox-g36dp",
+    "eventSlug": "nfthack2022",
+    "title": "NFT Toolbox",
+    "tagline": "A suite of online tools for NFT collection, NFT discovery and NFT trading",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFT Toolbox",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize",
+        "🥉 Best use of Moralis"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "06n1w",
+    "slug": "quest-of-zelda-an-nft-based-game",
+    "url": "https://ethglobal.com/showcase/quest-of-zelda-an-nft-based-game-06n1w",
+    "eventSlug": "nfthack2022",
+    "title": "Quest Of Zelda - An NFT based game",
+    "tagline": "A new form of gaming with NFT based characters and interactive NPCs that unveils the story based on the progression of the player.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Quest Of Zelda - An NFT based game",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "a7nxy",
+    "slug": "decentralized-adspaces",
+    "url": "https://ethglobal.com/showcase/decentralized-adspaces-a7nxy",
+    "eventSlug": "nfthack2022",
+    "title": "Decentralized Adspaces",
+    "tagline": "The decentralized version of million dollar homepage. Own a piece of the future.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Decentralized Adspaces",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "v048b",
+    "slug": "carnival",
+    "url": "https://ethglobal.com/showcase/carnival-v048b",
+    "eventSlug": "nfthack2022",
+    "title": "Carnival",
+    "tagline": "An auction-based NFT fractionalize project on Harmony chain",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Carnival",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "sg6ur",
+    "slug": "block-ticket",
+    "url": "https://ethglobal.com/showcase/block-ticket-sg6ur",
+    "eventSlug": "nfthack2022",
+    "title": "Block Ticket",
+    "tagline": "Revolutionizing event management and decentralized ticketing with NFTs",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Block Ticket",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize",
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "kyog8",
+    "slug": "mobile-icons",
+    "url": "https://ethglobal.com/showcase/mobile-icons-kyog8",
+    "eventSlug": "nfthack2022",
+    "title": "Mobile Icons",
+    "tagline": "100 different NFT of Mobile Icons. There 100 unique NFT collection of Mobile Icons.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Mobile Icons",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize",
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "2rw9s",
+    "slug": "kryptobirds",
+    "url": "https://ethglobal.com/showcase/kryptobirds-2rw9s",
+    "eventSlug": "nfthack2022",
+    "title": "KryptoBirds",
+    "tagline": "KryptoBird is an NFT Marketplace where users can upload there work and other users could mint and become the owner of the NFTs.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "KryptoBirds",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "sj902",
+    "slug": "freewaydao",
+    "url": "https://ethglobal.com/showcase/freewaydao-sj902",
+    "eventSlug": "nfthack2022",
+    "title": "FreeWayDAO",
+    "tagline": "The Freeway DAO is a community owned ride sharing platform.  There are riders and drivers. There will be two different NFTs available to mint: Driver NFTs, and Rider NFTs. Governance token. Payment is done by streaming the driver's fare rate the the duration of the ride.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FreeWayDAO",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "c58if",
+    "slug": "nft-cast",
+    "url": "https://ethglobal.com/showcase/nft-cast-c58if",
+    "eventSlug": "nfthack2022",
+    "title": "NFT-Cast",
+    "tagline": "Radio for Music NFT, you can upload your music nft to this site",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFT-Cast",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "dgbth",
+    "slug": "nft-hunt",
+    "url": "https://ethglobal.com/showcase/nft-hunt-dgbth",
+    "eventSlug": "nfthack2022",
+    "title": "NFT Hunt",
+    "tagline": "NFT Hunt is a play to earn blockchain/Web3 game called NFT Hunt.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFT Hunt",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "nyb0x",
+    "slug": "writemon",
+    "url": "https://ethglobal.com/showcase/writemon-nyb0x",
+    "eventSlug": "nfthack2022",
+    "title": "Writemon",
+    "tagline": "Writemon is the experiment on Web 3, where you get rewarded with Writemon[pokemon + write !] NFTs based on how much you write and how often you write.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Writemon",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "0xbwe",
+    "slug": "metanft",
+    "url": "https://ethglobal.com/showcase/metanft-0xbwe",
+    "eventSlug": "nfthack2022",
+    "title": "MetaNFT",
+    "tagline": "MetaNFT is a fully community driven, 100% fair release NFT marketplace and DeFi community. Reflex, Auto LP and Burn.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MetaNFT",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "hbxjj",
+    "slug": "real-meta-key",
+    "url": "https://ethglobal.com/showcase/real-meta-key-hbxjj",
+    "eventSlug": "nfthack2022",
+    "title": "Real Meta Key",
+    "tagline": "Real Meta Key is a tool that enables users to support public goods and crypto brands through stream payments,  get NFT as rewards. The special NFT can be used to collect additional rewards such as activation codes.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "r9t85"
+    ],
+    "detail": {
+      "title": "Real Meta Key",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Unlock Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "j9x7h",
+    "slug": "storyblocks",
+    "url": "https://ethglobal.com/showcase/storyblocks-j9x7h",
+    "eventSlug": "nfthack2022",
+    "title": "Storyblocks",
+    "tagline": "A collaborative story, told one word at a time. Each word is an NFT. Holders get rewards for every word after them.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Storyblocks",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Best use of Polygon",
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "kxtcc",
+    "slug": "vrnft",
+    "url": "https://ethglobal.com/showcase/vrnft-kxtcc",
+    "eventSlug": "nfthack2022",
+    "title": "VRNFT",
+    "tagline": "DApp prototype, that allows any person to purchase entry tickets for virtual reality concerts and events as NFT, and uses livepeer as a decentralized video streaming protocol to connect fans with the artist.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "VRNFT",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "ipnys",
+    "slug": "nftickets",
+    "url": "https://ethglobal.com/showcase/nftickets-ipnys",
+    "eventSlug": "nfthack2022",
+    "title": "NFTickets",
+    "tagline": "NFTickets is a ticketing dApp that allows customers to select and reserve seats for restaurants, concerts, gatherings, and even Metaverse events!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "r9t85",
+      "r9t85"
+    ],
+    "detail": {
+      "title": "NFTickets",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Unlock Pool Prize",
+        "🥈 Best use of Unlock"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "sdhpe",
+    "slug": "tasker",
+    "url": "https://ethglobal.com/showcase/tasker-sdhpe",
+    "eventSlug": "nfthack2022",
+    "title": "Tasker",
+    "tagline": "A task assignment system that rewards with NFTs (built with educational institutions in mind). Teachers can assign Tasks and create NFTs to be rewarded on completion. Students report done, and win NFTs.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f5vjp"
+    ],
+    "detail": {
+      "title": "Tasker",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Harmony Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "j6yqz",
+    "slug": "decentralisedcoupons",
+    "url": "https://ethglobal.com/showcase/decentralisedcoupons-j6yqz",
+    "eventSlug": "nfthack2022",
+    "title": "DecentralisedCoupons",
+    "tagline": "NFT-ising consumer coupons. The goal of this project is to create a complete ecosystem around the coupon creation and redemption for all companies.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DecentralisedCoupons",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "7anqh",
+    "slug": "accred-badges",
+    "url": "https://ethglobal.com/showcase/accred-badges-7anqh",
+    "eventSlug": "nfthack2022",
+    "title": "Accred Badges",
+    "tagline": "Decentralized Application to Draft, Design and Issue Certificates, Badges and any type of Credential to Individuals as Non Fungible Tokens (NFTs) to your Recipients, Participants and Community",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Accred Badges",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "px1ru",
+    "slug": "zoraplayer",
+    "url": "https://ethglobal.com/showcase/zoraplayer-px1ru",
+    "eventSlug": "nfthack2022",
+    "title": "ZoraPlayer",
+    "tagline": "Spotify for NFTs (specifically Zora). Streaming platform to find and listen to the latest music NFTs",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ZoraPlayer",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "ijd8p",
+    "slug": "letterloops-unlocked",
+    "url": "https://ethglobal.com/showcase/letterloops-unlocked-ijd8p",
+    "eventSlug": "nfthack2022",
+    "title": "LetterLoops Unlocked!",
+    "tagline": "Our project uses the Unlock-Protocol to provide paid game access to Discord guild members.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "r9t85"
+    ],
+    "detail": {
+      "title": "LetterLoops Unlocked!",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Unlock Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "evz9v",
+    "slug": "nft-viewer",
+    "url": "https://ethglobal.com/showcase/nft-viewer-evz9v",
+    "eventSlug": "nfthack2022",
+    "title": "NFT Viewer",
+    "tagline": "A better NFT viewer for EVM testnets that reduces the friction to view and debug NFTs.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f7o0p"
+    ],
+    "detail": {
+      "title": "NFT Viewer",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Covalent Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "39rk2",
+    "slug": "dpaas",
+    "url": "https://ethglobal.com/showcase/dpaas-39rk2",
+    "eventSlug": "nfthack2022",
+    "title": "dPaaS",
+    "tagline": "A decentralized PaaS for DAO and Metaverse founders to connect Web3 with their ideas.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd"
+    ],
+    "detail": {
+      "title": "dPaaS",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "z95nt",
+    "slug": "grocery-quest",
+    "url": "https://ethglobal.com/showcase/grocery-quest-z95nt",
+    "eventSlug": "nfthack2022",
+    "title": "Grocery Quest",
+    "tagline": "Grocery Quest is a NFT turn-based battle play-to-earn game. Progress through the world by defeating enemies with your weapon arsenal - your groceries.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "k3j5f"
+    ],
+    "detail": {
+      "title": "Grocery Quest",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Best use of Rarible Protocol"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "bjhp7",
+    "slug": "jpegs-pay-it-forward",
+    "url": "https://ethglobal.com/showcase/jpegs-pay-it-forward-bjhp7",
+    "eventSlug": "nfthack2022",
+    "title": "JPEGs Pay It Forward",
+    "tagline": "Leveraging rivalries between NFT communities to see which can one-up the other to donate the most to Girls Who Code",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "JPEGs Pay It Forward",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "7jfvd",
+    "slug": "nftinbio",
+    "url": "https://ethglobal.com/showcase/nftinbio-7jfvd",
+    "eventSlug": "nfthack2022",
+    "title": "NFTinBio",
+    "tagline": "NFTinBio’s platform allows users to showcase their NFTs on their customizable page along with links to other social media channels for their audience. In the future, we hope users will be able to auction off their tokens to the highest bidder.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFTinBio",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "t84z5",
+    "slug": "exclusive-evenft",
+    "url": "https://ethglobal.com/showcase/exclusive-evenft-t84z5",
+    "eventSlug": "nfthack2022",
+    "title": "Exclusive EveNFT",
+    "tagline": "Dapp created for events like wedding websites where guests can mint party gifts after the event on Polygon",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "r9t85",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Exclusive EveNFT",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize",
+        "🏊‍♂️ Unlock Pool Prize",
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "gciar",
+    "slug": "reality-dapp",
+    "url": "https://ethglobal.com/showcase/reality-dapp-gciar",
+    "eventSlug": "nfthack2022",
+    "title": "Reality dApp",
+    "tagline": "A decentralized real estate platform that uses NFTs as deeds",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Reality dApp",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "dmcwz",
+    "slug": "blockchain-elections",
+    "url": "https://ethglobal.com/showcase/blockchain-elections-dmcwz",
+    "eventSlug": "nfthack2022",
+    "title": "Blockchain Elections",
+    "tagline": "A simple voting system to solve transparency issues by moving elections onto the blockchain!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Blockchain Elections",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "ee85f",
+    "slug": "myavatar",
+    "url": "https://ethglobal.com/showcase/myavatar-ee85f",
+    "eventSlug": "nfthack2022",
+    "title": "MyAvatar",
+    "tagline": "A fundamental web3 protocol that provides PFP NFTs utilization with ownership proven as an avatar in everywhere.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f7o0p"
+    ],
+    "detail": {
+      "title": "MyAvatar",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Covalent Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "ke217",
+    "slug": "toque-n-chef",
+    "url": "https://ethglobal.com/showcase/toque-n-chef-ke217",
+    "eventSlug": "nfthack2022",
+    "title": "Toque´n Chef",
+    "tagline": "Recipe license management and royalties payment automation for Chefs.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Toque´n Chef",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "tgjt2",
+    "slug": "scholar",
+    "url": "https://ethglobal.com/showcase/scholar-tgjt2",
+    "eventSlug": "nfthack2022",
+    "title": "Scholar",
+    "tagline": "The scholarship automation platform democratizing the ability to EASILY generate yield on your Axies with no management required.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Scholar",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "jhe9z",
+    "slug": "multi-contract-battle-royale-w-rolling-queue",
+    "url": "https://ethglobal.com/showcase/multi-contract-battle-royale-w-rolling-queue-jhe9z",
+    "eventSlug": "nfthack2022",
+    "title": "Multi-Contract Battle Royale w/ Rolling Queue",
+    "tagline": "A fully on chain battle royale, queueing system, & analytics with multi-contract support. The actual battle royale heavily utilizes chainlink VRF for determining power levels and dice rolls to determine winner.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Multi-Contract Battle Royale w/ Rolling Queue",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "NFTHack 2022 Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "w3n8a",
+    "slug": "nftix",
+    "url": "https://ethglobal.com/showcase/nftix-w3n8a",
+    "eventSlug": "nfthack2022",
+    "title": "NFTix",
+    "tagline": "A decentralised event organizing app, for selling NFT-based tickets & enabling a secure resell market - to make it simple - the Eventbrite of blockchain.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "NFTix",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "tehh7",
+    "slug": "cooode-code-one-of-ones",
+    "url": "https://ethglobal.com/showcase/cooode-code-one-of-ones-tehh7",
+    "eventSlug": "nfthack2022",
+    "title": "COOODE: Code One of Ones",
+    "tagline": "a code sandbox where you can get creative and mint anything you make",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd"
+    ],
+    "detail": {
+      "title": "COOODE: Code One of Ones",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "uwk0n",
+    "slug": "soul-minter",
+    "url": "https://ethglobal.com/showcase/soul-minter-uwk0n",
+    "eventSlug": "nfthack2022",
+    "title": "Soul Minter",
+    "tagline": "PFP collection that harnesses the VQGan+Clip machine learning model to create unique one of one NFT’s per user wallet",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Soul Minter",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "majnn",
+    "slug": "survey-dapp",
+    "url": "https://ethglobal.com/showcase/survey-dapp-majnn",
+    "eventSlug": "nfthack2022",
+    "title": "Survey DAPP",
+    "tagline": "Dapp using which users can fill up surveys as well as get their surveys filled",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Survey DAPP",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "fwz3w",
+    "slug": "linke",
+    "url": "https://ethglobal.com/showcase/linke-fwz3w",
+    "eventSlug": "nfthack2022",
+    "title": "LINKE",
+    "tagline": "LINKE is a decentralized image-sharing platform that is similar to Instagram",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "LINKE",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "gh92z",
+    "slug": "nft-widget",
+    "url": "https://ethglobal.com/showcase/nft-widget-gh92z",
+    "eventSlug": "nfthack2022",
+    "title": "NFT Widget",
+    "tagline": "Currently, there aren't any NFT specific widgets that a user or collection can add to their website, blog, storefront, or newsletter. It is usually links and all. So built an NFT widget that people can add to their website just like the Github fork widget.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd"
+    ],
+    "detail": {
+      "title": "NFT Widget",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "fn2fk",
+    "slug": "nftly",
+    "url": "https://ethglobal.com/showcase/nftly-fn2fk",
+    "eventSlug": "nfthack2022",
+    "title": "NFTly",
+    "tagline": "A mobile first Tiktok/Tinder like frictionless NFT explore and mint Dapp",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "f7o0p",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "NFTly",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize",
+        "🏊‍♂️ Covalent Pool Prize",
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "t60o5",
+    "slug": "nftastic",
+    "url": "https://ethglobal.com/showcase/nftastic-t60o5",
+    "eventSlug": "nfthack2022",
+    "title": "NFTastic",
+    "tagline": "Simple tool to pull some NFT Collection metrics across all Chains/Collections available from Covalent APIs",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f7o0p"
+    ],
+    "detail": {
+      "title": "NFTastic",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Covalent Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "nugye",
+    "slug": "zarena",
+    "url": "https://ethglobal.com/showcase/zarena-nugye",
+    "eventSlug": "nfthack2022",
+    "title": "zarena",
+    "tagline": "Zarena is a video livestream for decentralized communities for NFT drops",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f2so0"
+    ],
+    "detail": {
+      "title": "zarena",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [
+        {
+          "sponsor": "🥈 Zora",
+          "prizeName": "Best Protocol Hack",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🥈 Zora - Best Protocol Hack"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "uyq28",
+    "slug": "instant-blockchain-domain-search",
+    "url": "https://ethglobal.com/showcase/instant-blockchain-domain-search-uyq28",
+    "eventSlug": "nfthack2022",
+    "title": "Instant Blockchain Domain Search",
+    "tagline": "Search domain availability across various blockchain name providers",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "pfyco",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Instant Blockchain Domain Search",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Best use of Subgraph",
+        "NFTHack 2022 Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "4pf2z",
+    "slug": "fluidnfts",
+    "url": "https://ethglobal.com/showcase/fluidnfts-4pf2z",
+    "eventSlug": "nfthack2022",
+    "title": "FluidNFTs",
+    "tagline": "Concept to bring streambale NFts with the  aim of providing  platform for developer to build streamable NFTs on top of SuperFluit",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f7o0p",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "FluidNFTs",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [
+        {
+          "sponsor": "🥇 Superfluid",
+          "prizeName": "Most Futuristic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🥇 Superfluid - Most Futuristic"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Covalent Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "7jswv",
+    "slug": "dhub",
+    "url": "https://ethglobal.com/showcase/dhub-7jswv",
+    "eventSlug": "nfthack2022",
+    "title": "dHub",
+    "tagline": "Event Management for Web3 Audience. On dHub you can create exclusive events for your token holders.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "mdb6w"
+    ],
+    "detail": {
+      "title": "dHub",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [
+        {
+          "sponsor": "🥇 Livepeer",
+          "prizeName": "Best Token Gated Livestreaming Tool",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🥇 Livepeer - Best Token Gated Livestreaming Tool"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "zwmpm",
+    "slug": "zeusdao",
+    "url": "https://ethglobal.com/showcase/zeusdao-zwmpm",
+    "eventSlug": "nfthack2022",
+    "title": "ZeusDAO",
+    "tagline": "Web3 Open Protocol for Community Management (If Discord was to take the Web3 Pill)",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "ZeusDAO",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "NFTHack 2022 Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "mkbk3",
+    "slug": "trophy-case",
+    "url": "https://ethglobal.com/showcase/trophy-case-mkbk3",
+    "eventSlug": "nfthack2022",
+    "title": "Trophy Case",
+    "tagline": "A dead simple way for developers to let users mint NFTs from in-app achievements, and a wallet for users to view all their achievements & discover others with similar interests.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Trophy Case",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Best use of Polygon",
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "o4x4e",
+    "slug": "nft2defi",
+    "url": "https://ethglobal.com/showcase/nft2defi-o4x4e",
+    "eventSlug": "nfthack2022",
+    "title": "NFT2DeFi",
+    "tagline": "NFT Lending protocol and dapp allows borrowers to find best lenders via auction and both sides to further engage in DeFi",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFT2DeFi",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "dxyud",
+    "slug": "nft-passports-planet-earth",
+    "url": "https://ethglobal.com/showcase/nft-passports-planet-earth-dxyud",
+    "eventSlug": "nfthack2022",
+    "title": "NFT Passports - PLANET EARTH",
+    "tagline": "NFT digital Passports -  If you has verified your identity and your wallet address in POH you can get NFT Planet earth Passport. ( Interact Physical passport with virtual world )",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFT Passports - PLANET EARTH",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "spe8c",
+    "slug": "teacher-bais-friend",
+    "url": "https://ethglobal.com/showcase/teacher-bais-friend-spe8c",
+    "eventSlug": "nfthack2022",
+    "title": "Teacher Bai's Friend",
+    "tagline": "Teacher Bai's Friend publish XB NFT on Opensea and create its minting Dapp to optimize minting experience for Bat's Friend to interact with Xiao Shan Cat in metaverse.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Teacher Bai's Friend",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "xqxds",
+    "slug": "dronienexus",
+    "url": "https://ethglobal.com/showcase/dronienexus-xqxds",
+    "eventSlug": "nfthack2022",
+    "title": "DronieNexus",
+    "tagline": "A Map Centric NFT Marketplace for UAV image and video art, that features searching by location.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "DronieNexus",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize",
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "edkf1",
+    "slug": "pins2nft",
+    "url": "https://ethglobal.com/showcase/pins2nft-edkf1",
+    "eventSlug": "nfthack2022",
+    "title": "Pins2NFT",
+    "tagline": "Pins2NFT create your ideas as a pins on Pinterest. Then, use our DAPPs to do auto convert. And we can show their current available pin2NFT tokens, on token page. So that they can link to OpenSea for sell We will use ipfs, we can link users pinsNFT to for sales in opensea",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Pins2NFT",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "zatc5",
+    "slug": "kira",
+    "url": "https://ethglobal.com/showcase/kira-zatc5",
+    "eventSlug": "nfthack2022",
+    "title": "Kira",
+    "tagline": "What would be the ideal interface for everyone (even my mom) to manage NFTs?  The answer: a spreadsheet-like  interface.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Kira",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "ug0kp",
+    "slug": "cafecito-dao",
+    "url": "https://ethglobal.com/showcase/cafecito-dao-ug0kp",
+    "eventSlug": "nfthack2022",
+    "title": "Cafecito DAO",
+    "tagline": "Cafecito DAO is a co-operative organization to incentivize functional and active membership to spread Cafecito cheer!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Cafecito DAO",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "t6tyd",
+    "slug": "nftbet",
+    "url": "https://ethglobal.com/showcase/nftbet-t6tyd",
+    "eventSlug": "nfthack2022",
+    "title": "NFTBet",
+    "tagline": "NFTBet is a Dapp where players can pool in ETH and a random player will get an NFT as a prize.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "NFTBet",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "kntkj",
+    "slug": "firstname-nft",
+    "url": "https://ethglobal.com/showcase/firstname-nft-kntkj",
+    "eventSlug": "nfthack2022",
+    "title": "FirstName NFT",
+    "tagline": "Give a FirstName for NFTs, LastName for Collections . To ease the access to NFTs",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FirstName NFT",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "3h64j",
+    "slug": "prana",
+    "url": "https://ethglobal.com/showcase/prana-3h64j",
+    "eventSlug": "nfthack2022",
+    "title": "prana:",
+    "tagline": "An ebay like platform for ebooks where each book is represented as NFTs.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "prana:",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "rochu",
+    "slug": "popp-gotchi-score",
+    "url": "https://ethglobal.com/showcase/popp-gotchi-score-rochu",
+    "eventSlug": "nfthack2022",
+    "title": "POPP Gotchi Score",
+    "tagline": "🍿 POPP Gotchi Score will give Accountability  Score base on your Aavegotchi on-chain activities",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "POPP Gotchi Score",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "xyk3k",
+    "slug": "3-club",
+    "url": "https://ethglobal.com/showcase/3-club-xyk3k",
+    "eventSlug": "nfthack2022",
+    "title": "3.Club",
+    "tagline": "3.Club is bridging the NFT to IRL gap.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "3.Club",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "qiwsc",
+    "slug": "abswap",
+    "url": "https://ethglobal.com/showcase/abswap-qiwsc",
+    "eventSlug": "nfthack2022",
+    "title": "ABSwap",
+    "tagline": "Solves the problem of trustless batch swapping of NFTs between Alice and Bob",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "ABSwap",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "88mva",
+    "slug": "memint",
+    "url": "https://ethglobal.com/showcase/memint-88mva",
+    "eventSlug": "nfthack2022",
+    "title": "memint",
+    "tagline": "Enable anyone to easily mint an NFT for any day of their life.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "memint",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize",
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "5dfhk",
+    "slug": "blocktators",
+    "url": "https://ethglobal.com/showcase/blocktators-5dfhk",
+    "eventSlug": "nfthack2022",
+    "title": "Blocktators",
+    "tagline": "Blocktators are a collection of potatoes that dictate the narratives changing our world.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Blocktators",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "9ng6z",
+    "slug": "monkey-protocol",
+    "url": "https://ethglobal.com/showcase/monkey-protocol-9ng6z",
+    "eventSlug": "nfthack2022",
+    "title": "Monkey Protocol",
+    "tagline": "Feed, nurture and explore with your Monkey! Turn your favorite NFT into a Monkey or adopt one!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Monkey Protocol",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "xpg8n",
+    "slug": "gairdropper",
+    "url": "https://ethglobal.com/showcase/gairdropper-xpg8n",
+    "eventSlug": "nfthack2022",
+    "title": "GAirdropper",
+    "tagline": "One-stop solution that links and distributes with Generative Art.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "f7o0p",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "GAirdropper",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize",
+        "🏊‍♂️ Covalent Pool Prize",
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "oi4b8",
+    "slug": "nft-lounge",
+    "url": "https://ethglobal.com/showcase/nft-lounge-oi4b8",
+    "eventSlug": "nfthack2022",
+    "title": "NFT Lounge",
+    "tagline": "The future of web3, The metaverse : This is the metaverse where you can view your NFT in 3D and stream live across verses",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "f7o0p",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "NFT Lounge",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize",
+        "🏊‍♂️ Covalent Pool Prize",
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "724ck",
+    "slug": "creativenft",
+    "url": "https://ethglobal.com/showcase/creativenft-724ck",
+    "eventSlug": "nfthack2022",
+    "title": "CreativeNFT",
+    "tagline": "Creative is a marketplace aggregate that supports artists and creators in connecting to paid brand opportunities with low overhead and easy access..",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CreativeNFT",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "xiset",
+    "slug": "nftpay",
+    "url": "https://ethglobal.com/showcase/nftpay-xiset",
+    "eventSlug": "nfthack2022",
+    "title": "NFTpay",
+    "tagline": "Make your own blockchain-hosted invoices - hosted for free on IPFS and fulfilled by cryptocurrency.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "i90pd",
+      "f7o0p",
+      "r9t85",
+      "x3xey",
+      "r9t85",
+      "xdat5",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "NFTpay",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize",
+        "🏊‍♂️ Covalent Pool Prize",
+        "🥇 Best use of Unlock",
+        "🥉 Best use of Circle",
+        "🏊‍♂️ Unlock Pool Prize",
+        "NFTHack 2022 Finalist",
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "xi4c4",
+    "slug": "nftactions",
+    "url": "https://ethglobal.com/showcase/nftactions-xi4c4",
+    "eventSlug": "nfthack2022",
+    "title": "NFTActions",
+    "tagline": "NFTActions is a real-time dashboard to discover the hottest NFT projects on OpenSea",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFTActions",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "6j0eu",
+    "slug": "ontrac",
+    "url": "https://ethglobal.com/showcase/ontrac-6j0eu",
+    "eventSlug": "nfthack2022",
+    "title": "OnTrac",
+    "tagline": "OnTrac is a unique motivational tool that gifts you NFT's for completing goals, making your self-improvement journey more thrilling. It blends financial incentives, accountability partnering, and collectable rewards to help each user become the best version of themselves.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f5vjp",
+      "k3j5f",
+      "x3xey",
+      "f5vjp"
+    ],
+    "detail": {
+      "title": "OnTrac",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Best use of Harmony",
+        "🥇 Best use of Rarible Protocol",
+        "🥈 Best use of Circle",
+        "🏊‍♂️ Harmony Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "h0v71",
+    "slug": "bridge",
+    "url": "https://ethglobal.com/showcase/bridge-h0v71",
+    "eventSlug": "nfthack2022",
+    "title": "bridge",
+    "tagline": "A platform where traditional artists with an idea are matched with a supportive community (DAO) to grow & collaborate  in the creation of a piece of art.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "bridge",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "qzf5t",
+    "slug": "nft-showcases",
+    "url": "https://ethglobal.com/showcase/nft-showcases-qzf5t",
+    "eventSlug": "nfthack2022",
+    "title": "NFT Showcases",
+    "tagline": "A dapp where you can see all NFTs from wallet address in different networks.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "f7o0p"
+    ],
+    "detail": {
+      "title": "NFT Showcases",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize",
+        "🏊‍♂️ Covalent Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "bu8sp",
+    "slug": "nfty-links",
+    "url": "https://ethglobal.com/showcase/nfty-links-bu8sp",
+    "eventSlug": "nfthack2022",
+    "title": "Nfty links",
+    "tagline": "Do you want to create an NFT and package it into an URL ? Only whoever has the url can mint it, now you can :D",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Nfty links",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize",
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "to8ji",
+    "slug": "payee",
+    "url": "https://ethglobal.com/showcase/payee-to8ji",
+    "eventSlug": "nfthack2022",
+    "title": "Payee",
+    "tagline": "Payee is an AI-powered payroll Dapp enabling automated payment streams through the analysis of real life contracts. By leveraging the Superfluid framework, NFTs are issued to payees once the flow has been initiated.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Payee",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "kds0u",
+    "slug": "quote-me-on-that",
+    "url": "https://ethglobal.com/showcase/quote-me-on-that-kds0u",
+    "eventSlug": "nfthack2022",
+    "title": "Quote Me On That",
+    "tagline": "A simple chat dapp that allows you to mint NFT quotes from your chats",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "f7o0p",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Quote Me On That",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize",
+        "🏊‍♂️ Covalent Pool Prize",
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "d558b",
+    "slug": "nfps-non-fungible-podcasts",
+    "url": "https://ethglobal.com/showcase/nfps-non-fungible-podcasts-d558b",
+    "eventSlug": "nfthack2022",
+    "title": "NFPs: Non-Fungible Podcasts",
+    "tagline": "Non-fungible Podcasts enables the next million podcasters to use NFTs to make a living and connect more deeply with their fans",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFPs: Non-Fungible Podcasts",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "setwf",
+    "slug": "nifty-billy",
+    "url": "https://ethglobal.com/showcase/nifty-billy-setwf",
+    "eventSlug": "nfthack2022",
+    "title": "Nifty-Billy",
+    "tagline": "NFT expense management solution with invoices and currency conversion",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Nifty-Billy",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "u0wxa",
+    "slug": "cropsin",
+    "url": "https://ethglobal.com/showcase/cropsin-u0wxa",
+    "eventSlug": "nfthack2022",
+    "title": "Cropsin",
+    "tagline": "A platform that pays creators in crypto to use indie artists songs in their videos, and lets them share in an artists success by investing in them through album art, songs, tickets, metaverse merch, and song royalty NFTs. Artists stay independent and get noticed, paid, and funded",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Cropsin",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "NFTHack 2022 Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "njj20",
+    "slug": "cotropolis",
+    "url": "https://ethglobal.com/showcase/cotropolis-njj20",
+    "eventSlug": "nfthack2022",
+    "title": "Cotropolis",
+    "tagline": "Innovating on what a generative/cooperative NFT is. Everybody owns a part of the NFT / everybody contributes to it (with some lightweight leaderboard competition for biggest sector).",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Cotropolis",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "ge43y",
+    "slug": "memotickets",
+    "url": "https://ethglobal.com/showcase/memotickets-ge43y",
+    "eventSlug": "nfthack2022",
+    "title": "MemoTickets",
+    "tagline": "An NFT-based Ticketing Platform for Events. Event Planners and mangers can create a ticket for their events and users come and purchase using thier web3 wallet or credit card",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "f7o0p",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "MemoTickets",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize",
+        "🏊‍♂️ Covalent Pool Prize",
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "zjm9z",
+    "slug": "recursive",
+    "url": "https://ethglobal.com/showcase/recursive-zjm9z",
+    "eventSlug": "nfthack2022",
+    "title": "Recursive",
+    "tagline": "Recursive is a NFT marketplace which provides users recursive (repeat) value",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Recursive",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "p058x",
+    "slug": "speaking-alpha",
+    "url": "https://ethglobal.com/showcase/speaking-alpha-p058x",
+    "eventSlug": "nfthack2022",
+    "title": "Speaking Alpha",
+    "tagline": "Speaking Alpha lets anyone record and share their thoughts, insights, and alpha with other Web3 enthusiasts",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Speaking Alpha",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "scamh",
+    "slug": "nft-for-ai-ml-morphisms",
+    "url": "https://ethglobal.com/showcase/nft-for-ai-ml-morphisms-scamh",
+    "eventSlug": "nfthack2022",
+    "title": "NFT for AI/ML Morphisms",
+    "tagline": "A NFT representing personalities of AI/ML algorithms based on their training sets and/or morphisms",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFT for AI/ML Morphisms",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "0vd2y",
+    "slug": "ethereum-the-tribe",
+    "url": "https://ethglobal.com/showcase/ethereum-the-tribe-0vd2y",
+    "eventSlug": "nfthack2022",
+    "title": "Ethereum: The Tribe",
+    "tagline": "Digital collectible card based on a users Ethereum address. Uses ENS for card name and avatar. Additionally, it pulls traits from Etherscan API to determine user tx types. Acts as a scorecard for Ethereum engagement and can be minted as an NFT.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Ethereum: The Tribe",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "dqt31",
+    "slug": "transparentnfts",
+    "url": "https://ethglobal.com/showcase/transparentnfts-dqt31",
+    "eventSlug": "nfthack2022",
+    "title": "TransparentNFTs",
+    "tagline": "A multi-chain interface explorer, to make NFTs available to people with disabilities",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "TransparentNFTs",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "buihx",
+    "slug": "flashdrop",
+    "url": "https://ethglobal.com/showcase/flashdrop-buihx",
+    "eventSlug": "nfthack2022",
+    "title": "Flashdrop!",
+    "tagline": "Engage your target audience with a flash mob approach to advertising. Airdrop tokens to your most engaged customers within a limited timeframe.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Flashdrop!",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "mm0dj",
+    "slug": "blockchain-activity-avatar",
+    "url": "https://ethglobal.com/showcase/blockchain-activity-avatar-mm0dj",
+    "eventSlug": "nfthack2022",
+    "title": "Blockchain Activity Avatar",
+    "tagline": "Generate a visual representation of blockchain activity for an Ethereum address",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Blockchain Activity Avatar",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "1af7g",
+    "slug": "shinew-art",
+    "url": "https://ethglobal.com/showcase/shinew-art-1af7g",
+    "eventSlug": "nfthack2022",
+    "title": "shinew.art",
+    "tagline": "shinew.art is the first platform that enables artists to promote their art work through NFT Raffles",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "shinew.art",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "scfyx",
+    "slug": "renfter",
+    "url": "https://ethglobal.com/showcase/renfter-scfyx",
+    "eventSlug": "nfthack2022",
+    "title": "reNFTer",
+    "tagline": "A better, more secure and trustless way to rent your NFTs, no collateral",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "reNFTer",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "4war2",
+    "slug": "nft-heatmap",
+    "url": "https://ethglobal.com/showcase/nft-heatmap-4war2",
+    "eventSlug": "nfthack2022",
+    "title": "NFT HeatMap",
+    "tagline": "NFT Heatmap is a visual way to see the trends of NFT rankings",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFT HeatMap",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "u08j0",
+    "slug": "nft-house",
+    "url": "https://ethglobal.com/showcase/nft-house-u08j0",
+    "eventSlug": "nfthack2022",
+    "title": "NFT House",
+    "tagline": "Generate passive income buy holding your NFTs. House owners can buy, rent, and access their properties by holding their house NFTs.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFT House",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "x1gy8",
+    "slug": "onlyjpegs",
+    "url": "https://ethglobal.com/showcase/onlyjpegs-x1gy8",
+    "eventSlug": "nfthack2022",
+    "title": "OnlyJpegs",
+    "tagline": "A Dapp giving owners of specific NFTs exclusive access to live video streams.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f7o0p"
+    ],
+    "detail": {
+      "title": "OnlyJpegs",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Covalent Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "2dkzn",
+    "slug": "gether",
+    "url": "https://ethglobal.com/showcase/gether-2dkzn",
+    "eventSlug": "nfthack2022",
+    "title": "Gether",
+    "tagline": "Gether is an NFT badge protocol that gamifies event attendance through social staking. Instead of using tokens, attendees mint a NFT as a stake that can be kept and shared as proof of attendance.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Gether",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "45c54",
+    "slug": "nftickets",
+    "url": "https://ethglobal.com/showcase/nftickets-45c54",
+    "eventSlug": "nfthack2022",
+    "title": "NFTickets",
+    "tagline": "NFTickets is a public transportation ticketing dapp that allows users to purchase ride tickets as NFT's which will then be burnt on use.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "NFTickets",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize",
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "qd3eg",
+    "slug": "arcanar",
+    "url": "https://ethglobal.com/showcase/arcanar-qd3eg",
+    "eventSlug": "nfthack2022",
+    "title": "Arcanar",
+    "tagline": "Monetize your project faster than ever by turning it into an NFT.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Arcanar",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "q0hpj",
+    "slug": "holonft",
+    "url": "https://ethglobal.com/showcase/holonft-q0hpj",
+    "eventSlug": "nfthack2022",
+    "title": "HoloNFT",
+    "tagline": "Trunk is a minting service for 3D NFTs. It leverages existing NFT marketplaces by hiding three-dimensional assets within 2D pictures. The 3D rendition can only be produced by authorized users.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "HoloNFT",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "d5q93",
+    "slug": "streamgate",
+    "url": "https://ethglobal.com/showcase/streamgate-d5q93",
+    "eventSlug": "nfthack2022",
+    "title": "Streamgate",
+    "tagline": "Streamgate gives anyone the ability to add live streams to their webpages and configuring access control conditions",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Streamgate",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "i3whx",
+    "slug": "nft-cam",
+    "url": "https://ethglobal.com/showcase/nft-cam-i3whx",
+    "eventSlug": "nfthack2022",
+    "title": "NFT Cam",
+    "tagline": "NFT Cam brings your NFT to AR in one click: NFT Cam can turn any OpenSea NFT link into an interactive AR experience. >>Follow us (https://twitter.com/nftcam_cc) <<",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "NFT Cam",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "NFTHack 2022 Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "yqg1q",
+    "slug": "got-it",
+    "url": "https://ethglobal.com/showcase/got-it-yqg1q",
+    "eventSlug": "nfthack2022",
+    "title": "Got It",
+    "tagline": "Got it is an NFT-based ecosystem to help broadcasters better engage with their audiences. Got it is a censorship resistant video live streaming service with membership-only access options powered by Livepeer, IPFS, and Unlock.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "mdb6w",
+      "r9t85"
+    ],
+    "detail": {
+      "title": "Got It",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize",
+        "🥇 Best use of Livepeer & Unlock",
+        "🏊‍♂️ Unlock Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "6kdsd",
+    "slug": "simpledapp",
+    "url": "https://ethglobal.com/showcase/simpledapp-6kdsd",
+    "eventSlug": "nfthack2022",
+    "title": "SimpleDApp",
+    "tagline": "Simple DApp - greets, changes greet, gets the balance and sends the native token.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SimpleDApp",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "mr3vi",
+    "slug": "minthunt",
+    "url": "https://ethglobal.com/showcase/minthunt-mr3vi",
+    "eventSlug": "nfthack2022",
+    "title": "MintHunt",
+    "tagline": "MintHunt.io. - TreasureHunt NFT - Gems - TreasureMap - Moralis Wallet screen",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MintHunt",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "sxgua",
+    "slug": "ezux-redesign-nft-dashboard-and-metrics",
+    "url": "https://ethglobal.com/showcase/ezux-redesign-nft-dashboard-and-metrics-sxgua",
+    "eventSlug": "nfthack2022",
+    "title": "EZUX Redesign: NFT Dashboard and Metrics",
+    "tagline": "Measuring the quality of NFT artists and NFT artworks by redesigning the NFT creator Dashborad and metrics (i.e., Visual Hashing)",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "EZUX Redesign: NFT Dashboard and Metrics",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "5nr4o",
+    "slug": "spyglass",
+    "url": "https://ethglobal.com/showcase/spyglass-5nr4o",
+    "eventSlug": "nfthack2022",
+    "title": "Spyglass",
+    "tagline": "Spyglass is an NFT curation tool featuring powerful real-time analytics and organizational tools built into a snappy UI. Use Spyglass to find the best NFTs out in the OpenSea before anyone else!",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "e8ob5",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Spyglass",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥉 Best use of OpenSea",
+        "NFTHack 2022 Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "gngaw",
+    "slug": "liv3",
+    "url": "https://ethglobal.com/showcase/liv3-gngaw",
+    "eventSlug": "nfthack2022",
+    "title": "LIV3",
+    "tagline": "LIV3 is an NFT-driven live events Web3 company. We harness the power of Web3 to improve reality. Own the moment.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "LIV3",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "xsm39",
+    "slug": "nftcrawler",
+    "url": "https://ethglobal.com/showcase/nftcrawler-xsm39",
+    "eventSlug": "nfthack2022",
+    "title": "NFTCrawler",
+    "tagline": "Create an online NFT Crawler that makes possible to retrive NFT information on blockchains.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd"
+    ],
+    "detail": {
+      "title": "NFTCrawler",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "bcu8y",
+    "slug": "nft-fans",
+    "url": "https://ethglobal.com/showcase/nft-fans-bcu8y",
+    "eventSlug": "nfthack2022",
+    "title": "NFT_FANS",
+    "tagline": "(UNFINISHED) Social media platform where posts are tokenized and users can offer other users to buy subscriptions for  gated content",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd"
+    ],
+    "detail": {
+      "title": "NFT\\_FANS",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "r4ucr",
+    "slug": "eth-plz",
+    "url": "https://ethglobal.com/showcase/eth-plz-r4ucr",
+    "eventSlug": "nfthack2022",
+    "title": "ETH PLZ",
+    "tagline": "The seamless and secure gateway into the NFT ecosystem for casual users, leveraging cross-chain fiat gateways and cutting edge social recovery.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "ETH PLZ",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize",
+        "🥇 Best use of Polygon"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "skdww",
+    "slug": "zora-python-sdk",
+    "url": "https://ethglobal.com/showcase/zora-python-sdk-skdww",
+    "eventSlug": "nfthack2022",
+    "title": "ZORA Python SDK",
+    "tagline": "ZORA Protocol Python SDK for permissionless Ethereum NFT metadata retrieval",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f2so0",
+      "f2so0"
+    ],
+    "detail": {
+      "title": "ZORA Python SDK",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [
+        {
+          "sponsor": "🥇 Zora",
+          "prizeName": "Best Protocol Hack",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🥇 Zora - Best Protocol Hack"
+        },
+        {
+          "sponsor": "🥇 Zora",
+          "prizeName": "Community Choice",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🥇 Zora - Community Choice"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "7ebon",
+    "slug": "money-stream-network",
+    "url": "https://ethglobal.com/showcase/money-stream-network-7ebon",
+    "eventSlug": "nfthack2022",
+    "title": "Money Stream Network",
+    "tagline": "A Tradable Cash-Flow DeFi-NFT that gives a holder the power to leverage their superfluid flow to get loans or funds",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Money Stream Network",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "n77yg",
+    "slug": "nft4x",
+    "url": "https://ethglobal.com/showcase/nft4x-n77yg",
+    "eventSlug": "nfthack2022",
+    "title": "NFT4X",
+    "tagline": "A dApp 💻 for making an existed NFT collection become redeemable token\" for anything from hoodie merchandise to tungsten cube.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFT4X",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "0x0ee",
+    "slug": "dragons-and-dungeons",
+    "url": "https://ethglobal.com/showcase/dragons-and-dungeons-0x0ee",
+    "eventSlug": "nfthack2022",
+    "title": "Dragons and Dungeons",
+    "tagline": "A modular NFT game that uses the character model creation like Dungeons and Dragons",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Dragons and Dungeons",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "uj5xp",
+    "slug": "tr33-dao",
+    "url": "https://ethglobal.com/showcase/tr33-dao-uj5xp",
+    "eventSlug": "nfthack2022",
+    "title": "TR33 DAO",
+    "tagline": "TR33 DAO is a non-fungible token project that consumes ERC-20 in the contract. TR33 NFT will generate EXP from liquidity locked and grow the TR33 NFT as an evolution NFT. The locked liquidity can be governed by DAO using EXP points in TR33 DAO as a voting power.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "TR33 DAO",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "43y6p",
+    "slug": "pokumon",
+    "url": "https://ethglobal.com/showcase/pokumon-43y6p",
+    "eventSlug": "nfthack2022",
+    "title": "Pokumon",
+    "tagline": "This is an NFT game you raise and fight unique characters generated by AI called Pokumon. The NFT character pick up tokens by Walk and increase its status by Food.  If you lose a battle against another player, your Pokumon will never pick up a token again.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Pokumon",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "mquae",
+    "slug": "holoapes",
+    "url": "https://ethglobal.com/showcase/holoapes-mquae",
+    "eventSlug": "nfthack2022",
+    "title": "HoloApes",
+    "tagline": "Flex by truly diamond handing your Ape. Show CT who's got their Ape on ice.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "HoloApes",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "ebdsk",
+    "slug": "solvent-exchange",
+    "url": "https://ethglobal.com/showcase/solvent-exchange-ebdsk",
+    "eventSlug": "nfthack2022",
+    "title": "Solvent Exchange",
+    "tagline": "Solvent Exchange (SolvEx) provides liquidity pools for NFTs with randomised withdrawal function",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Solvent Exchange",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "5yggk",
+    "slug": "challengy",
+    "url": "https://ethglobal.com/showcase/challengy-5yggk",
+    "eventSlug": "nfthack2022",
+    "title": "Challengy",
+    "tagline": "Earn yield by being accountable through an NFT proof",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Challengy",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize",
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "o92rf",
+    "slug": "artisandao",
+    "url": "https://ethglobal.com/showcase/artisandao-o92rf",
+    "eventSlug": "nfthack2022",
+    "title": "ArtisanDAO",
+    "tagline": "ArtisanDAO aims to build a curated museum of indigenous art forms, connecting patrons with artisans through NFTs in the real world and  in the Metaverse.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ArtisanDAO",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "xe5m5",
+    "slug": "nftbags",
+    "url": "https://ethglobal.com/showcase/nftbags-xe5m5",
+    "eventSlug": "nfthack2022",
+    "title": "NFTBags",
+    "tagline": "Create NFTs Collections that you can trade, operate, and compose.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFTBags",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "8fmtv",
+    "slug": "noodles-streaming-app",
+    "url": "https://ethglobal.com/showcase/noodles-streaming-app-8fmtv",
+    "eventSlug": "nfthack2022",
+    "title": "Noodles - Streaming app",
+    "tagline": "Streaming app that uses NFT to encourage users to view, subscribe to content",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "f7o0p",
+      "bw7y9",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Noodles - Streaming app",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize",
+        "🏊‍♂️ Covalent Pool Prize",
+        "🥇 Best use of ENS",
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "thiza",
+    "slug": "member-only-event",
+    "url": "https://ethglobal.com/showcase/member-only-event-thiza",
+    "eventSlug": "nfthack2022",
+    "title": "Member only event",
+    "tagline": "Dapp that allow group members to access online events and join discussion",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "r9t85"
+    ],
+    "detail": {
+      "title": "Member only event",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Unlock Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "rpy5h",
+    "slug": "wise",
+    "url": "https://ethglobal.com/showcase/wise-rpy5h",
+    "eventSlug": "nfthack2022",
+    "title": "Wise",
+    "tagline": "NFT based Identity and Social Profile with Verifiable Credentials",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Wise",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "jsu6d",
+    "slug": "nft-starter",
+    "url": "https://ethglobal.com/showcase/nft-starter-jsu6d",
+    "eventSlug": "nfthack2022",
+    "title": "NFT Starter",
+    "tagline": "A tool for project owners to start their NFT sales in minutes, without concern about development.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "NFT Starter",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "494y2",
+    "slug": "the-mango-jelly",
+    "url": "https://ethglobal.com/showcase/the-mango-jelly-494y2",
+    "eventSlug": "nfthack2022",
+    "title": "The Mango Jelly",
+    "tagline": "A Web3 social media platform which helps content creators to build multiple revenue streams for attaining financial freedom.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "The Mango Jelly",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "nz1bv",
+    "slug": "drupal-nft",
+    "url": "https://ethglobal.com/showcase/drupal-nft-nz1bv",
+    "eventSlug": "nfthack2022",
+    "title": "Drupal NFT",
+    "tagline": "Integrate non-fungible tokens in Drupal as media. Mint NFTs from any given Drupal entities too.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd"
+    ],
+    "detail": {
+      "title": "Drupal NFT",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "xi56r",
+    "slug": "graphene",
+    "url": "https://ethglobal.com/showcase/graphene-xi56r",
+    "eventSlug": "nfthack2022",
+    "title": "Graphene",
+    "tagline": "With the rising amount of NFT metadata stored on IPFS, comes the need for new means to collaborate widely on our use of these storage capacities. Graphene is a protocol aimed at enabling such open collaboration, a necessary step towards the emergence of a free and open metaverse.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Graphene",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "11dv3",
+    "slug": "nftxfashion",
+    "url": "https://ethglobal.com/showcase/nftxfashion-11dv3",
+    "eventSlug": "nfthack2022",
+    "title": "NFTxFASHION",
+    "tagline": "NFT X Fashion is a platform that bridges the metaverse and physical world.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFTxFASHION",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "zor97",
+    "slug": "skillset",
+    "url": "https://ethglobal.com/showcase/skillset-zor97",
+    "eventSlug": "nfthack2022",
+    "title": "SkillSet",
+    "tagline": "NFT Talent & App Store Marketplace. Get hired based on skill NFT and paid real time per hour in crypto.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "SkillSet",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "49rc2",
+    "slug": "plutus",
+    "url": "https://ethglobal.com/showcase/plutus-49rc2",
+    "eventSlug": "nfthack2022",
+    "title": "Plutus",
+    "tagline": "A user-friendly decentralized lending platform that allows you to get a loan instantly using your NFTs",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Plutus",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "80g08",
+    "slug": "dspyt-nfts",
+    "url": "https://ethglobal.com/showcase/dspyt-nfts-80g08",
+    "eventSlug": "nfthack2022",
+    "title": "Dspyt-NFTs",
+    "tagline": "We provide simple interface to interact with NFT.storage. Particularly, the app is configured to store and upload images.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Dspyt-NFTs",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "rsa4h",
+    "slug": "the-guilds-of-sibiu",
+    "url": "https://ethglobal.com/showcase/the-guilds-of-sibiu-rsa4h",
+    "eventSlug": "nfthack2022",
+    "title": "The Guilds of Sibiu",
+    "tagline": "The Guilds of Sibiu is a mixed reality artwork using a new music web3 primitive — smart scores",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "k3j5f",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "The Guilds of Sibiu",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥉 Best use of Rarible Protocol",
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "ers1f",
+    "slug": "metaverse-advertisement-dao",
+    "url": "https://ethglobal.com/showcase/metaverse-advertisement-dao-ers1f",
+    "eventSlug": "nfthack2022",
+    "title": "Metaverse Advertisement DAO",
+    "tagline": "A decentralized autonomous organization dedicated to facilitating business models in the metaverse by maximizing utilization of community-owned virtual real estate assets in advertising, and sharing profits with metaverse players such as landowners and builders.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Metaverse Advertisement DAO",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "r7upf",
+    "slug": "gqlx",
+    "url": "https://ethglobal.com/showcase/gqlx-r7upf",
+    "eventSlug": "nfthack2022",
+    "title": "gqlX",
+    "tagline": "gqlX: building NFT-native music-making experience for music3-makers.  Tokenizing everything from your samples to DAW plug-ins  into NFTs.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd"
+    ],
+    "detail": {
+      "title": "gqlX",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "s22i0",
+    "slug": "sygs",
+    "url": "https://ethglobal.com/showcase/sygs-s22i0",
+    "eventSlug": "nfthack2022",
+    "title": "SYGS",
+    "tagline": "Using NFTs to fundraise money for small businesses through fiat currency",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SYGS",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "2f6hf",
+    "slug": "phi-land",
+    "url": "https://ethglobal.com/showcase/phi-land-2f6hf",
+    "eventSlug": "nfthack2022",
+    "title": "Phi Land",
+    "tagline": "Phi Land（φ Land）- Generates a unique Metaverse Land to Anyone with an ENS address.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "Phi Land",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Best use of ENS"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "bihz3",
+    "slug": "the-encrabment-series",
+    "url": "https://ethglobal.com/showcase/the-encrabment-series-bihz3",
+    "eventSlug": "nfthack2022",
+    "title": "The Encrabment Series",
+    "tagline": "The Encrabment is an auto-generated work of art composed of layers of text, graphics and music that will combine to form a unique story.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "The Encrabment Series",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "7icrx",
+    "slug": "truenft",
+    "url": "https://ethglobal.com/showcase/truenft-7icrx",
+    "eventSlug": "nfthack2022",
+    "title": "TrueNFT",
+    "tagline": "It is a NFT marketplace to mint NFTs with AI-enabled counterfeit NFT detection capability across networks and membership functionalities",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "r9t85"
+    ],
+    "detail": {
+      "title": "TrueNFT",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize",
+        "🏊‍♂️ Unlock Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "huqs4",
+    "slug": "nftearn",
+    "url": "https://ethglobal.com/showcase/nftearn-huqs4",
+    "eventSlug": "nfthack2022",
+    "title": "NFTEarn",
+    "tagline": "We help NFT projects grow by letting them rent profile picture space across Twitter & Discord",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFTEarn",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "rfnc0",
+    "slug": "watchmynft",
+    "url": "https://ethglobal.com/showcase/watchmynft-rfnc0",
+    "eventSlug": "nfthack2022",
+    "title": "WatchMyNFT",
+    "tagline": "WatchMyNFT is the NFT Apple Watch Face generator app supported by OpenSea. Create your own watch face with your NFT in seconds. NFT is no more just a in-browser’s item!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "e8ob5"
+    ],
+    "detail": {
+      "title": "WatchMyNFT",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Best use of OpenSea"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "dvppn",
+    "slug": "loreverse",
+    "url": "https://ethglobal.com/showcase/loreverse-dvppn",
+    "eventSlug": "nfthack2022",
+    "title": "Loreverse",
+    "tagline": "Loreverse enables anyone to create lore and fork what someone already wrote. And It enables anyone to count how many times the lore forked as on-chain data.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Loreverse",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "hm7k8",
+    "slug": "provenir",
+    "url": "https://ethglobal.com/showcase/provenir-hm7k8",
+    "eventSlug": "nfthack2022",
+    "title": "Provenir",
+    "tagline": "NFT-Based provenance to protect against counterfeit merchandise and authenticate ownership of a product",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Provenir",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "16506",
+    "slug": "battle-cryptography",
+    "url": "https://ethglobal.com/showcase/battle-cryptography-16506",
+    "eventSlug": "nfthack2022",
+    "title": "Battle Cryptography",
+    "tagline": "Add skills to your existing NFTs and go to battle against any other NFT",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f7o0p"
+    ],
+    "detail": {
+      "title": "Battle Cryptography",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Covalent Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "vokue",
+    "slug": "parakeet",
+    "url": "https://ethglobal.com/showcase/parakeet-vokue",
+    "eventSlug": "nfthack2022",
+    "title": "Parakeet",
+    "tagline": "Parakeet is an omni-chain bridge for NFTs . Enables users to transfer NFTs across chains.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Parakeet",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "48q2g",
+    "slug": "nft-arcade",
+    "url": "https://ethglobal.com/showcase/nft-arcade-48q2g",
+    "eventSlug": "nfthack2022",
+    "title": "NFT Arcade",
+    "tagline": "NFT-Arcade is an NFT marketplace where streamers, creators and gamers can easily and quickly upload short videos of their best moments and turn them into NFTs.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "mdb6w",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "NFT Arcade",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [
+        {
+          "sponsor": "🥇 Livepeer",
+          "prizeName": "Best Social/Gaming/Metaverse Video App",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🥇 Livepeer - Best Social/Gaming/Metaverse Video App"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "dr8f1",
+    "slug": "craftycocktails",
+    "url": "https://ethglobal.com/showcase/craftycocktails-dr8f1",
+    "eventSlug": "nfthack2022",
+    "title": "CraftyCocktails",
+    "tagline": "Buy and Sell cocktail ingredients to craft your own Cocktail Creations!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CraftyCocktails",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "n5s2c",
+    "slug": "pool-noodles-boat-cruise",
+    "url": "https://ethglobal.com/showcase/pool-noodles-boat-cruise-n5s2c",
+    "eventSlug": "nfthack2022",
+    "title": "Pool Noodles Boat Cruise",
+    "tagline": "Pool Noodle Boat Cruise represents a new sunset horizon for NFTs. Bringing connectivity, connectedness, and dynamic movement to the static jpeg movement. Jump aboard!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Pool Noodles Boat Cruise",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "fzg9t",
+    "slug": "poetgallery",
+    "url": "https://ethglobal.com/showcase/poetgallery-fzg9t",
+    "eventSlug": "nfthack2022",
+    "title": "PoetGallery",
+    "tagline": "PoetGallery is the first decentralized NFT Bookstore for Poetry Collections.  Artists and Poets co-create a shared Poetry Collection, of which they have full ownership, and whose royalties are shared amongst all the contributors.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PoetGallery",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "591cy",
+    "slug": "stems-nft-hack",
+    "url": "https://ethglobal.com/showcase/stems-nft-hack-591cy",
+    "eventSlug": "nfthack2022",
+    "title": "stems-nft-hack",
+    "tagline": "Using Superfluid for real-time money streams and The Graph for indexing on-chain data, NFTs can now showcase “sponsors” that provide ongoing revenue streams.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "pfyco"
+    ],
+    "detail": {
+      "title": "stems-nft-hack",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Best use of Subgraph"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "z5u5z",
+    "slug": "nftshuffle",
+    "url": "https://ethglobal.com/showcase/nftshuffle-z5u5z",
+    "eventSlug": "nfthack2022",
+    "title": "NFTShuffle",
+    "tagline": "Own randomness, building block for developers trying to empower their application with affordable randomness.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFTShuffle",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "feczf",
+    "slug": "dragverse",
+    "url": "https://ethglobal.com/showcase/dragverse-feczf",
+    "eventSlug": "nfthack2022",
+    "title": "Dragverse",
+    "tagline": "Drag artists belong in the metaverse! Let's build the DragVerse together, where you be the drag persona you always wanted to be.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "f2so0"
+    ],
+    "detail": {
+      "title": "Dragverse",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [
+        {
+          "sponsor": "🥇 Zora",
+          "prizeName": "Best Community Tools",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🥇 Zora - Best Community Tools"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "zw0j0",
+    "slug": "anala-art",
+    "url": "https://ethglobal.com/showcase/anala-art-zw0j0",
+    "eventSlug": "nfthack2022",
+    "title": "Anala Art",
+    "tagline": "Download Free, HD One-Of-A-Kind Analog Created Art Wallpapers - Sized For Any Device",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Anala Art",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "co1mg",
+    "slug": "biased-generative-art",
+    "url": "https://ethglobal.com/showcase/biased-generative-art-co1mg",
+    "eventSlug": "nfthack2022",
+    "title": "Biased generative art",
+    "tagline": "Creating an algorithm that controls the supply of minted ERC-721 tokens. This will focus on the supply of NFTs so that specific rare images stay rare.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "f2so0",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Biased generative art",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [
+        {
+          "sponsor": "🥈 Zora",
+          "prizeName": "Best Community Tools",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🥈 Zora - Best Community Tools"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize",
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "77jco",
+    "slug": "johnny-dapp",
+    "url": "https://ethglobal.com/showcase/johnny-dapp-77jco",
+    "eventSlug": "nfthack2022",
+    "title": "Johnny dApp",
+    "tagline": "NFT Project: Johnny dApp is the Pirate of the 7 (Open) Seas and sets the sail to find the big treasury across the entire Blockchain.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Johnny dApp",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "38th7",
+    "slug": "roadmaps",
+    "url": "https://ethglobal.com/showcase/roadmaps-38th7",
+    "eventSlug": "nfthack2022",
+    "title": "Roadmaps",
+    "tagline": "7,777 generative NFT project roadmaps, minted as NFTs (7,777 generative NFT project roadmaps, minted as NFTs)",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Roadmaps",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "kjks3",
+    "slug": "donft",
+    "url": "https://ethglobal.com/showcase/donft-kjks3",
+    "eventSlug": "nfthack2022",
+    "title": "DoNFT",
+    "tagline": "Do[NFT] is a protocol that allows to create NFT that can own other NFTs. We provide a protocol that helps to modify the existing NFT with the help of different neural network models.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DoNFT",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "8x5yc",
+    "slug": "metavault",
+    "url": "https://ethglobal.com/showcase/metavault-8x5yc",
+    "eventSlug": "nfthack2022",
+    "title": "MetaVault",
+    "tagline": "A web application for minting NFTs on Ethereum and permanently storing them on Subspace",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MetaVault",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "k1614",
+    "slug": "duomint",
+    "url": "https://ethglobal.com/showcase/duomint-k1614",
+    "eventSlug": "nfthack2022",
+    "title": "DuoMint",
+    "tagline": "Duomint is the stress-free onramp to web3. New users receive an NFT for free and are guided through the magic of web3 without the stress of wire transfers and gas fees.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "DuoMint",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "NFTHack 2022 Finalist",
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "od5pi",
+    "slug": "toddler-tycoons",
+    "url": "https://ethglobal.com/showcase/toddler-tycoons-od5pi",
+    "eventSlug": "nfthack2022",
+    "title": "Toddler Tycoons",
+    "tagline": "Li'l investors trying to take over the world economy. NFT's that own a treasury and reward their holders. #NFTthatPays #NFTxDEFI",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Toddler Tycoons",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "7fgq0",
+    "slug": "say-dao",
+    "url": "https://ethglobal.com/showcase/say-dao-7fgq0",
+    "eventSlug": "nfthack2022",
+    "title": "SAY DAO",
+    "tagline": "Governing an existing network between Donors,  E-commerce, NGOs, Social workers and Children using wallet signature and proof of Done need..",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "SAY DAO",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "syo2w",
+    "slug": "nftroad",
+    "url": "https://ethglobal.com/showcase/nftroad-syo2w",
+    "eventSlug": "nfthack2022",
+    "title": "NFTRoad",
+    "tagline": "NFTRoad is the Platform for content creators and their customers that uses NFTs as a subscription and access to the course.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f5vjp",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "NFTRoad",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Harmony Pool Prize",
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "jmy6y",
+    "slug": "arcland",
+    "url": "https://ethglobal.com/showcase/arcland-jmy6y",
+    "eventSlug": "nfthack2022",
+    "title": "ARCLand",
+    "tagline": "Arcade Virtual lands which are NFT Showcases",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ARCLand",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "i2mbv",
+    "slug": "the-imr-experience",
+    "url": "https://ethglobal.com/showcase/the-imr-experience-i2mbv",
+    "eventSlug": "nfthack2022",
+    "title": "The-IMR-Experience",
+    "tagline": "Checkout the next generation of Immersive Mixed Reality Experiences built on OpenSea, Moralis and Snapchat",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "e8ob5"
+    ],
+    "detail": {
+      "title": "The-IMR-Experience",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Best use of OpenSea"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "a0jzt",
+    "slug": "carbon-token-project",
+    "url": "https://ethglobal.com/showcase/carbon-token-project-a0jzt",
+    "eventSlug": "nfthack2022",
+    "title": "Carbon Token Project",
+    "tagline": "Issuing a crypto currency called Arboreum against living trees",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Carbon Token Project",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "jb5jp",
+    "slug": "mynft-app",
+    "url": "https://ethglobal.com/showcase/mynft-app-jb5jp",
+    "eventSlug": "nfthack2022",
+    "title": "MyNFT App",
+    "tagline": "MyNFT App allows a user send ERC20 tokens and query all NFT of the connected account @OpenSea",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "MyNFT App",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize",
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "8st3z",
+    "slug": "tock3ts",
+    "url": "https://ethglobal.com/showcase/tock3ts-8st3z",
+    "eventSlug": "nfthack2022",
+    "title": "tock3ts",
+    "tagline": "tock3ts is a dApp focused on migrating nowadays ticketing system to web3.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "tock3ts",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "w3do9",
+    "slug": "squadfund",
+    "url": "https://ethglobal.com/showcase/squadfund-w3do9",
+    "eventSlug": "nfthack2022",
+    "title": "SquadFund",
+    "tagline": "Squadfund.xyz - Funds to power your NFT community. Squad fund helps you create and fund projects together with your NFT squad",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SquadFund",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "zkxfd",
+    "slug": "nft-game-card",
+    "url": "https://ethglobal.com/showcase/nft-game-card-zkxfd",
+    "eventSlug": "nfthack2022",
+    "title": "NFT Game Card",
+    "tagline": "Game which uses the NFT score cards generated by your high scores in 2048 game to enter into a pool and win rewards",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "f7o0p",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "NFT Game Card",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize",
+        "🏊‍♂️ Covalent Pool Prize",
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "zkqgv",
+    "slug": "seadogs",
+    "url": "https://ethglobal.com/showcase/seadogs-zkqgv",
+    "eventSlug": "nfthack2022",
+    "title": "Seadogs",
+    "tagline": "Using Seadog NFTs as access tokens, the Seadogs project enables players and writers to experience the fantasy world of the Seadogs through games and co-operative storytelling.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Seadogs",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "jo8y4",
+    "slug": "tales-of-eldevia",
+    "url": "https://ethglobal.com/showcase/tales-of-eldevia-jo8y4",
+    "eventSlug": "nfthack2022",
+    "title": "Tales of Eldevia",
+    "tagline": "Discover the secrets of the metaverse through specific missions for each class, unravel the mysteries, defeat enemies and shape the story with your choices.  Evolve your character, making him UNIQUE and inimitable, in a continuous struggle between good and evil.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Tales of Eldevia",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "rv5n2",
+    "slug": "vhigh-avatar",
+    "url": "https://ethglobal.com/showcase/vhigh-avatar-rv5n2",
+    "eventSlug": "nfthack2022",
+    "title": "VHigh! Avatar",
+    "tagline": "We are here to excite Japanese VTuber culture, driving it with NFT",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "VHigh! Avatar",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "umwi7",
+    "slug": "ycyc-yacht-club-yacht-club",
+    "url": "https://ethglobal.com/showcase/ycyc-yacht-club-yacht-club-umwi7",
+    "eventSlug": "nfthack2022",
+    "title": "YCYC - yacht club yacht club",
+    "tagline": "Set your NFT Profile free, and join the Yacht Club Yacht Club. A community built around minigames and tokens that provides your NFT purpose!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "YCYC - yacht club yacht club",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "zt4en",
+    "slug": "squareeth",
+    "url": "https://ethglobal.com/showcase/squareeth-zt4en",
+    "eventSlug": "nfthack2022",
+    "title": "SquareETH",
+    "tagline": "Build with the community on a giant collaborative canvas of pixel NFTs",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SquareETH",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "k7oxt",
+    "slug": "codediamonds",
+    "url": "https://ethglobal.com/showcase/codediamonds-k7oxt",
+    "eventSlug": "nfthack2022",
+    "title": "CodeDiamonds",
+    "tagline": "CodeDiamonds is an NFT marketplace for all the artwork that is generated via code.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "CodeDiamonds",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "t3t70",
+    "slug": "nft-degenerator",
+    "url": "https://ethglobal.com/showcase/nft-degenerator-t3t70",
+    "eventSlug": "nfthack2022",
+    "title": "NFT Degenerator",
+    "tagline": "NFT Degenerator is a platform that empowers artists & creators to submit their NFTs to the blockchain. They can either upload their creations or mint a short video randomly generated for them to experience the power of the Degenerator",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f7o0p",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "NFT Degenerator",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Covalent Pool Prize",
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "x7hgh",
+    "slug": "nftsave",
+    "url": "https://ethglobal.com/showcase/nftsave-x7hgh",
+    "eventSlug": "nfthack2022",
+    "title": "NFTsave",
+    "tagline": "Nftlized Defi crypto savings platform and NFT dashboard to onboard users into nft and defi",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "NFTsave",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "pa9b1",
+    "slug": "nft-airdrop",
+    "url": "https://ethglobal.com/showcase/nft-airdrop-pa9b1",
+    "eventSlug": "nfthack2022",
+    "title": "NFT Airdrop",
+    "tagline": "NFT Airdrop is used to airdrop NFTs, anyone can create a campaign to start a NFT airdrop",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFT Airdrop",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "t2psw",
+    "slug": "web3hunt",
+    "url": "https://ethglobal.com/showcase/web3hunt-t2psw",
+    "eventSlug": "nfthack2022",
+    "title": "Web3Hunt",
+    "tagline": "Web3Hunt is THE hunting ground for all web3 products, starting with NFTs. It’s the one-stop-shop for you to conduct market and social intelligence research and discover your new NFTs, DeFi protocols, tokens, basically all things in web3!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "f7o0p"
+    ],
+    "detail": {
+      "title": "Web3Hunt",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize",
+        "🏊‍♂️ Covalent Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "4xjwg",
+    "slug": "niftybadger",
+    "url": "https://ethglobal.com/showcase/niftybadger-4xjwg",
+    "eventSlug": "nfthack2022",
+    "title": "NiftyBadger",
+    "tagline": "The one-click web3 platform for creators to generate NFT storefronts and empower their communities with exclusive gated experiences",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "mdb6w",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "NiftyBadger",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [
+        {
+          "sponsor": "🥇 Livepeer",
+          "prizeName": "Best Web3 Video App",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🥇 Livepeer - Best Web3 Video App"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "b00ra",
+    "slug": "chataro",
+    "url": "https://ethglobal.com/showcase/chataro-b00ra",
+    "eventSlug": "nfthack2022",
+    "title": "Chataro",
+    "tagline": "Basic NFT Marketplace built with the Moralis tutorial on YouTube",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Chataro",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "gfdzx",
+    "slug": "dop-io",
+    "url": "https://ethglobal.com/showcase/dop-io-gfdzx",
+    "eventSlug": "nfthack2022",
+    "title": "dop.io",
+    "tagline": "Dapp for NFT Derivatives from pixel based assets.  Punks are our main model.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "dop.io",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "bzt2k",
+    "slug": "planb",
+    "url": "https://ethglobal.com/showcase/planb-bzt2k",
+    "eventSlug": "nfthack2022",
+    "title": "PlanB",
+    "tagline": "Building stronger bonds  between creators and subscribers through airdrops and NFT-gated content",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd"
+    ],
+    "detail": {
+      "title": "PlanB",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "8kh19",
+    "slug": "charisma-personality-using-wallet-nft-data",
+    "url": "https://ethglobal.com/showcase/charisma-personality-using-wallet-nft-data-8kh19",
+    "eventSlug": "nfthack2022",
+    "title": "Charisma - Personality Using Wallet NFT Data",
+    "tagline": "Charisma analyzes your personality through your NFT assets and on-chain data. Mint your personality NFT and find similar friends.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Charisma - Personality Using Wallet NFT Data",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "NFTHack 2022 Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "j6c6e",
+    "slug": "superfluid-subscription-service",
+    "url": "https://ethglobal.com/showcase/superfluid-subscription-service-j6c6e",
+    "eventSlug": "nfthack2022",
+    "title": "Superfluid Subscription Service",
+    "tagline": "tOkeNisabLeY transFerAble super subscriptioNS - Create Web3 subscriptions with ownership proved by NFTs and viewership paid through Superfluid streams.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Superfluid Subscription Service",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "kj7dh",
+    "slug": "graffiti-mint",
+    "url": "https://ethglobal.com/showcase/graffiti-mint-kj7dh",
+    "eventSlug": "nfthack2022",
+    "title": "Graffiti Mint",
+    "tagline": "A Dapp to digitize and mint street art from IRL graffiti events",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "r9t85",
+      "xdat5",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Graffiti Mint",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Unlock Pool Prize",
+        "NFTHack 2022 Finalist",
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "orfc6",
+    "slug": "eggie-planet",
+    "url": "https://ethglobal.com/showcase/eggie-planet-orfc6",
+    "eventSlug": "nfthack2022",
+    "title": "Eggie Planet",
+    "tagline": "Welcome to Eggie Planet, home of the Eggies. They dreamed of being accepted by the other planets in their galaxy, but they were accepted neither as a fruit nor a vegetable, no matter how hard they tried to assimilate.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Eggie Planet",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "fhs4k",
+    "slug": "ens-on-steroids",
+    "url": "https://ethglobal.com/showcase/ens-on-steroids-fhs4k",
+    "eventSlug": "nfthack2022",
+    "title": "ENS On Steroids",
+    "tagline": "A dashboard to boost the power of ENS by showing the community very useful informations.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "ENS On Steroids",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Best use of ENS"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "knrmi",
+    "slug": "ens-events",
+    "url": "https://ethglobal.com/showcase/ens-events-knrmi",
+    "eventSlug": "nfthack2022",
+    "title": "ENS Events",
+    "tagline": "ENS debugger tool to see what happened to your ENS name and when it happened",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "pfyco",
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "ENS Events",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Best New Subgraph",
+        "🥇 Best use of ENS"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "eftgq",
+    "slug": "veridao-the-nft-collection-verification-dao",
+    "url": "https://ethglobal.com/showcase/veridao-the-nft-collection-verification-dao-eftgq",
+    "eventSlug": "nfthack2022",
+    "title": "VeriDAO, the NFT collection verification DAO",
+    "tagline": "Decentralized NFT collection verification for collectors, creators and developers",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "VeriDAO, the NFT collection verification DAO",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "1pjav",
+    "slug": "eth-time",
+    "url": "https://ethglobal.com/showcase/eth-time-1pjav",
+    "eventSlug": "nfthack2022",
+    "title": "ETH Time",
+    "tagline": "ETH Time is an on-chain generative NFT collection that changes with time and at each transfer.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ETH Time",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "tvao1",
+    "slug": "beastieland",
+    "url": "https://ethglobal.com/showcase/beastieland-tvao1",
+    "eventSlug": "nfthack2022",
+    "title": "Beastieland",
+    "tagline": "Beastieland is the first animal NFT collection responding to global environmental changes 🐼  Built with #SmartWeave Contracts, Beasties die out with negative climate trends and have offspring with positive ones - creating an emotional bond to human impact on the environment 🌎",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Beastieland",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "fvwjv",
+    "slug": "krakensclub-decentralized-membership",
+    "url": "https://ethglobal.com/showcase/krakensclub-decentralized-membership-fvwjv",
+    "eventSlug": "nfthack2022",
+    "title": "KrakensClub - Decentralized Membership",
+    "tagline": "KrakensClub - Decentralized Membership Platform based on generative NFTs",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "KrakensClub - Decentralized Membership",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "x9wd1",
+    "slug": "planit",
+    "url": "https://ethglobal.com/showcase/planit-x9wd1",
+    "eventSlug": "nfthack2022",
+    "title": "PlanIt",
+    "tagline": "No more scribbled notes, abandoned plans or the never ending search for the perfect restaurant. PLANIT is a one-stop planning tool that allows you to search, make lists, share, and even sell them as NFTs.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PlanIt",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "j4s0c",
+    "slug": "nft-architecture-skills",
+    "url": "https://ethglobal.com/showcase/nft-architecture-skills-j4s0c",
+    "eventSlug": "nfthack2022",
+    "title": "NFT Architecture Skills",
+    "tagline": "An NFT schema that allows you to proof, validate, and promote your skills in architectural design",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFT Architecture Skills",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "zirwy",
+    "slug": "kitajaga-volunteer-stream-money-nft",
+    "url": "https://ethglobal.com/showcase/kitajaga-volunteer-stream-money-nft-zirwy",
+    "eventSlug": "nfthack2022",
+    "title": "KitaJaga Volunteer Stream Money NFT",
+    "tagline": "Volunteer membership NFT that receives a constant stream of funds from donation campaigns",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "KitaJaga Volunteer Stream Money NFT",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "dt5pa",
+    "slug": "justifi",
+    "url": "https://ethglobal.com/showcase/justifi-dt5pa",
+    "eventSlug": "nfthack2022",
+    "title": "JustiFi",
+    "tagline": "Unsure about purchasing via NFT marketplaces? JustiFi's escrow service grants buyers and sellers fair trials with each transaction - allowing users to dispute transactions via crowdsourced juries.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "JustiFi",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "2tbbe",
+    "slug": "webill-io",
+    "url": "https://ethglobal.com/showcase/webill-io-2tbbe",
+    "eventSlug": "nfthack2022",
+    "title": "WeBill.io",
+    "tagline": "Instant cross-chain transactions to buy NFT or GameFi Tokens",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "WeBill.io",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "zoa9w",
+    "slug": "nftcerts",
+    "url": "https://ethglobal.com/showcase/nftcerts-zoa9w",
+    "eventSlug": "nfthack2022",
+    "title": "Nftcerts",
+    "tagline": "Make it easy to create and verify educational certificates as NFTs.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "Nftcerts",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Best use of Polygon"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "0pamb",
+    "slug": "mint-page",
+    "url": "https://ethglobal.com/showcase/mint-page-0pamb",
+    "eventSlug": "nfthack2022",
+    "title": "Mint Page",
+    "tagline": "A mint page for a Rinkeby NFT using a smart contract that could be deployed to Ethereum or Polygon.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Mint Page",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "fg1jz",
+    "slug": "scoreminter",
+    "url": "https://ethglobal.com/showcase/scoreminter-fg1jz",
+    "eventSlug": "nfthack2022",
+    "title": "scoreMinter",
+    "tagline": "a marketplace (and a DAP) for musical scores, to buy, sell and get commisioned!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "scoreMinter",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize",
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "p43h4",
+    "slug": "creep-kids-nft-polygon-extension",
+    "url": "https://ethglobal.com/showcase/creep-kids-nft-polygon-extension-p43h4",
+    "eventSlug": "nfthack2022",
+    "title": "Creep Kids NFT Polygon Extension",
+    "tagline": "Verify Asset ownership on ETH from polygon to build game layer for NFT Collection",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Creep Kids NFT Polygon Extension",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "1fpnx",
+    "slug": "roboto-interactive-nft",
+    "url": "https://ethglobal.com/showcase/roboto-interactive-nft-1fpnx",
+    "eventSlug": "nfthack2022",
+    "title": "Roboto Interactive NFT",
+    "tagline": "Roboto is a SVG composable and interactive NFT.  Wear your Roboto with antennas, ears and glasses. Keep the battery charged!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Roboto Interactive NFT",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "mdgur",
+    "slug": "super-fractionalizer",
+    "url": "https://ethglobal.com/showcase/super-fractionalizer-mdgur",
+    "eventSlug": "nfthack2022",
+    "title": "Super Fractionalizer",
+    "tagline": "An NFT to Super Token Fractionalizer factory contract serving as a primitive for real time NFT fraction streaming on the Superfluid Protocol.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x59d1"
+    ],
+    "detail": {
+      "title": "Super Fractionalizer",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [
+        {
+          "sponsor": "🥇 Superfluid",
+          "prizeName": "Most Futuristic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🥇 Superfluid - Most Futuristic"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "sf3nw",
+    "slug": "nftpass",
+    "url": "https://ethglobal.com/showcase/nftpass-sf3nw",
+    "eventSlug": "nfthack2022",
+    "title": "NFTPass",
+    "tagline": "Create Wallet passes for your NFT collection so you can more easily",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFTPass",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "ftwyv",
+    "slug": "nftown",
+    "url": "https://ethglobal.com/showcase/nftown-ftwyv",
+    "eventSlug": "nfthack2022",
+    "title": "NFTown",
+    "tagline": "NFTown is an NFT (meta-)marketplace with a Super NES JRPG-style UI",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd"
+    ],
+    "detail": {
+      "title": "NFTown",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "wai9i",
+    "slug": "nfz-world",
+    "url": "https://ethglobal.com/showcase/nfz-world-wai9i",
+    "eventSlug": "nfthack2022",
+    "title": "NFZ.WORLD",
+    "tagline": "NFZ.WORLD – A world where we take your 2D NFT collection into the 3D-Metaverse, or what we prefer calling it - Profile Pictures 2.0",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFZ.WORLD",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "k72tj",
+    "slug": "taxidermeme",
+    "url": "https://ethglobal.com/showcase/taxidermeme-k72tj",
+    "eventSlug": "nfthack2022",
+    "title": "TaxiderMeme",
+    "tagline": "Humanely framed memes, stuffed, and mounted on a wall to decorate your meta-home (Your Twitter Banner).",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "TaxiderMeme",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "sh96c",
+    "slug": "openshelf-opendesk",
+    "url": "https://ethglobal.com/showcase/openshelf-opendesk-sh96c",
+    "eventSlug": "nfthack2022",
+    "title": "OpenShelf | OpenDesk",
+    "tagline": "A NFT marketplace for e-Book. Here, Authors can self-publish books. Readers can buy or sell books while compensating the author on every exchange transaction.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "OpenShelf | OpenDesk",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Best use of Polygon",
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "9mp32",
+    "slug": "nftbet-1",
+    "url": "https://ethglobal.com/showcase/nftbet-1-9mp32",
+    "eventSlug": "nfthack2022",
+    "title": "NFTBet 1",
+    "tagline": "A betting game where users guess the colors of a randomized NFT's tiles to win it",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd"
+    ],
+    "detail": {
+      "title": "NFTBet 1",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "ws520",
+    "slug": "openland",
+    "url": "https://ethglobal.com/showcase/openland-ws520",
+    "eventSlug": "nfthack2022",
+    "title": "OpenLand",
+    "tagline": "OpenLand is the most open platform for buying, selling and earning returns on land assets on the blockchain.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "OpenLand",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "mxfh0",
+    "slug": "nfthackst",
+    "url": "https://ethglobal.com/showcase/nfthackst-mxfh0",
+    "eventSlug": "nfthack2022",
+    "title": "NFTHackST",
+    "tagline": "NFTHackST is an NFT factory for minting recording artist community social tokens",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFTHackST",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "03r7a",
+    "slug": "verse",
+    "url": "https://ethglobal.com/showcase/verse-03r7a",
+    "eventSlug": "nfthack2022",
+    "title": "Verse",
+    "tagline": "Verse is a high liquidity NFT Marketplace that allows users to buy and sell NFTs without having to worry about it's future worth",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Verse",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "w7u75",
+    "slug": "mural-token-whitepaper-v-0",
+    "url": "https://ethglobal.com/showcase/mural-token-whitepaper-v-0-w7u75",
+    "eventSlug": "nfthack2022",
+    "title": "MURAL TOKEN - Whitepaper V.0",
+    "tagline": "Community token from the cryptomurals platform who allows people to promote street art around the world and the metaverse.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MURAL TOKEN - Whitepaper V.0",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "sevbv",
+    "slug": "debooki",
+    "url": "https://ethglobal.com/showcase/debooki-sevbv",
+    "eventSlug": "nfthack2022",
+    "title": "DeBooki",
+    "tagline": "A Metaverse NFT Books Library. Here, Authors can self publish NFT books. Readers can buy or sell NFT books while compensating the author on every exchange transaction.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f5vjp",
+      "f5vjp",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "DeBooki",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Best use of Harmony",
+        "🏊‍♂️ Harmony Pool Prize",
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "vuuz0",
+    "slug": "whoodid-com",
+    "url": "https://ethglobal.com/showcase/whoodid-com-vuuz0",
+    "eventSlug": "nfthack2022",
+    "title": "WHOODID.COM",
+    "tagline": "NFT Native Social Platform - connecting people with NFT as a bond of identity, persona, and interest.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd"
+    ],
+    "detail": {
+      "title": "WHOODID.COM",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "3kxkf",
+    "slug": "supercard",
+    "url": "https://ethglobal.com/showcase/supercard-3kxkf",
+    "eventSlug": "nfthack2022",
+    "title": "SuperCard",
+    "tagline": "Superfluid credit card. Get revolving credit against your Superfluid income stream.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x59d1"
+    ],
+    "detail": {
+      "title": "SuperCard",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [
+        {
+          "sponsor": "🥇 Superfluid",
+          "prizeName": "Financial Innovation",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🥇 Superfluid - Financial Innovation"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "g2n94",
+    "slug": "ens-signatures-on-docusign-with-mywallid",
+    "url": "https://ethglobal.com/showcase/ens-signatures-on-docusign-with-mywallid-g2n94",
+    "eventSlug": "nfthack2022",
+    "title": "ENS Signatures on DocuSign with MyWalliD",
+    "tagline": "We're bringing ENS into WalliD and DocuSign's integration for PDF signatures with ETH addresses",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "ENS Signatures on DocuSign with MyWalliD",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Best use of ENS"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "kf3ha",
+    "slug": "0xphotos",
+    "url": "https://ethglobal.com/showcase/0xphotos-kf3ha",
+    "eventSlug": "nfthack2022",
+    "title": "0xPhotos",
+    "tagline": "Stock photography marketplace using NFTs that puts creators first  and pays royalties every second.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "f7o0p",
+      "qy8m3",
+      "x59d1",
+      "xdat5",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "0xPhotos",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [
+        {
+          "sponsor": "🥇 Superfluid",
+          "prizeName": "Coordination Mechanisms",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🥇 Superfluid - Coordination Mechanisms"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Covalent Pool Prize",
+        "🥇 Best use of Polygon",
+        "NFTHack 2022 Finalist",
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "usdqg",
+    "slug": "nftopia",
+    "url": "https://ethglobal.com/showcase/nftopia-usdqg",
+    "eventSlug": "nfthack2022",
+    "title": "NFTopia",
+    "tagline": "An NFT marketplace fusing the power of DAO and AI, that encourages reviewing NFT to earn reward,  and provides smart insights to help buyers make better decisions.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "NFTopia",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "NFTHack 2022 Finalist",
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "1mc64",
+    "slug": "plantybois",
+    "url": "https://ethglobal.com/showcase/plantybois-1mc64",
+    "eventSlug": "nfthack2022",
+    "title": "PlantyBois",
+    "tagline": "🌼 PlantyBois is a dynamically changing collection of 3,333 hand drawn plants minted on Polygon.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x59d1",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "PlantyBois",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [
+        {
+          "sponsor": "🥇 Superfluid",
+          "prizeName": "Gaming or Art",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🥇 Superfluid - Gaming or Art"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "vutfc",
+    "slug": "dapp-ideas",
+    "url": "https://ethglobal.com/showcase/dapp-ideas-vutfc",
+    "eventSlug": "nfthack2022",
+    "title": "Dapp Ideas",
+    "tagline": "Mint your projects as NFTs to gain some decentralised funding",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Dapp Ideas",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "c6q9s",
+    "slug": "nftportal",
+    "url": "https://ethglobal.com/showcase/nftportal-c6q9s",
+    "eventSlug": "nfthack2022",
+    "title": "NFTPortal",
+    "tagline": "The project that I hacked on is a ticketing API for Nfts. It uses Moralis to get user addresses and verify token ids. The platform itself lets users sign-up, create a portal (ticketing portal) where they can see what tickets are being used, if they are successful and so on.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFTPortal",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "rongn",
+    "slug": "student-loans-on-defi",
+    "url": "https://ethglobal.com/showcase/student-loans-on-defi-rongn",
+    "eventSlug": "nfthack2022",
+    "title": "Student Loans on DEFI",
+    "tagline": "Bringing support to web3 learners to reduce the pain to get the first web3 job",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Student Loans on DEFI",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize",
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "iaa4i",
+    "slug": "poly-machine",
+    "url": "https://ethglobal.com/showcase/poly-machine-iaa4i",
+    "eventSlug": "nfthack2022",
+    "title": "Poly Machine",
+    "tagline": "A digital vending machine that mints Polygon NFTs in timed drops",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Poly Machine",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "vhzrw",
+    "slug": "random-acts-of-kindness",
+    "url": "https://ethglobal.com/showcase/random-acts-of-kindness-vhzrw",
+    "eventSlug": "nfthack2022",
+    "title": "Random Acts of Kindness",
+    "tagline": "Deposit into tiers, wait a day and hit withdraw to receive a random deposit within that tier. 6% tx fee taken and sent to charity (Fred Hutchinson Cancer Research Center). Guaranteed to receive almost your entire deposit back. Can receive up to max deposit for tier. Be kind!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Random Acts of Kindness",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "c1giu",
+    "slug": "nft-floor-price-prediction",
+    "url": "https://ethglobal.com/showcase/nft-floor-price-prediction-c1giu",
+    "eventSlug": "nfthack2022",
+    "title": "NFT Floor Price Prediction",
+    "tagline": "NFT floor price prediction using Covalent API data and time-series model, developed in Python's Jupyter Notebook",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFT Floor Price Prediction",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "pmhnu",
+    "slug": "hourglass",
+    "url": "https://ethglobal.com/showcase/hourglass-pmhnu",
+    "eventSlug": "nfthack2022",
+    "title": "Hourglass",
+    "tagline": "Crowdfunding with money streaming through an NFT. An unique and better way to send funds to projects.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Hourglass",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "zoqpu",
+    "slug": "bl3nd",
+    "url": "https://ethglobal.com/showcase/bl3nd-zoqpu",
+    "eventSlug": "nfthack2022",
+    "title": "Bl3nd",
+    "tagline": "Generate super rare NFTs by yourself, by mixing your beloved collection.  Let’s Bl3nd them! | by Wake Up DAO",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Bl3nd",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "wrodr",
+    "slug": "creativerse-minecraft-on-ethereum",
+    "url": "https://ethglobal.com/showcase/creativerse-minecraft-on-ethereum-wrodr",
+    "eventSlug": "nfthack2022",
+    "title": "Creativerse (Minecraft on Ethereum)",
+    "tagline": "A Minecraft server where you own plots of land as NFTs, and all of the block data of each plot is stored in the NFT. This allows anyone to run a server, making it a decentralized Minecraft protocol.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Creativerse (Minecraft on Ethereum)",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "NFTHack 2022 Finalist",
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "qs2g3",
+    "slug": "nft-marketplace",
+    "url": "https://ethglobal.com/showcase/nft-marketplace-qs2g3",
+    "eventSlug": "nfthack2022",
+    "title": "nft-marketplace",
+    "tagline": "A market place to mint and purchase NFT's using the rinkeby testnet",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "f7o0p",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "nft-marketplace",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize",
+        "🏊‍♂️ Covalent Pool Prize",
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "sou6t",
+    "slug": "greedy-bots",
+    "url": "https://ethglobal.com/showcase/greedy-bots-sou6t",
+    "eventSlug": "nfthack2022",
+    "title": "Greedy Bots",
+    "tagline": "A robot themed NFT project that comes with its very own trading bot in each NFT. The cheapest and most universal trading bot you can find.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Greedy Bots",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "bbndf",
+    "slug": "nft-dungeon-adventure",
+    "url": "https://ethglobal.com/showcase/nft-dungeon-adventure-bbndf",
+    "eventSlug": "nfthack2022",
+    "title": "NFT Dungeon Adventure",
+    "tagline": "Mint an adventurer and a dungeon map and fight monsters and find treasure!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "yrwii",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "NFT Dungeon Adventure",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Best use of Moralis",
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "kc14o",
+    "slug": "nftree",
+    "url": "https://ethglobal.com/showcase/nftree-kc14o",
+    "eventSlug": "nfthack2022",
+    "title": "NFTree",
+    "tagline": "The Linktree for NFTs. View the NFTs owned by a wallet address or ENS you enter, and get a shareable link of those NFTS for others to see.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd"
+    ],
+    "detail": {
+      "title": "NFTree",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "4ybgy",
+    "slug": "nifty-memories",
+    "url": "https://ethglobal.com/showcase/nifty-memories-4ybgy",
+    "eventSlug": "nfthack2022",
+    "title": "Nifty Memories",
+    "tagline": "A social platform with an endless feed of memorable tokens, like photoalbum, that you can share with people with whom you've experienced some emotions or you're just in the same interest group",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Nifty Memories",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "5jxx8",
+    "slug": "crypt0graff",
+    "url": "https://ethglobal.com/showcase/crypt0graff-5jxx8",
+    "eventSlug": "nfthack2022",
+    "title": "crypt0graff",
+    "tagline": "crypt0graffs mission is to enable all members in graffiti's ecosystem to take part in its growth by contributing a defi based value system.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "crypt0graff",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort Pool Prize",
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "qdp9a",
+    "slug": "nst-nft",
+    "url": "https://ethglobal.com/showcase/nst-nft-qdp9a",
+    "eventSlug": "nfthack2022",
+    "title": "NST-NFT",
+    "tagline": "Generate Art NFTs from Neural Style Transfer method by help of Eager Execution",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NST-NFT",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "jc17p",
+    "slug": "yoink-club",
+    "url": "https://ethglobal.com/showcase/yoink-club-jc17p",
+    "eventSlug": "nfthack2022",
+    "title": "Yoink Club",
+    "tagline": "Releases NFT utility tokens that are otherwise locked in secondary markets and liquidity pools",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Yoink Club",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "NFTHack 2022 Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "px8on",
+    "slug": "poolfi",
+    "url": "https://ethglobal.com/showcase/poolfi-px8on",
+    "eventSlug": "nfthack2022",
+    "title": "PoolFi",
+    "tagline": "Collateralized & instant borrowing protocol working with NFT collections of all sizes and trade volumes.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x3xey",
+      "f5vjp",
+      "f5vjp",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "PoolFi",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Best use of Circle",
+        "🥉 Best use of Harmony",
+        "🏊‍♂️ Harmony Pool Prize",
+        "🏊‍♂️ IPFS Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "xc8o7",
+    "slug": "rainbowribbon",
+    "url": "https://ethglobal.com/showcase/rainbowribbon-xc8o7",
+    "eventSlug": "nfthack2022",
+    "title": "RainbowRibbon",
+    "tagline": "After the rain, the sky was clear, the rainbow appeared in the sky at this moment, and its soft body stretched out like a magnificent ribbon.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "RainbowRibbon",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  },
+  {
+    "id": "b0x7m",
+    "slug": "zappierfi",
+    "url": "https://ethglobal.com/showcase/zappierfi-b0x7m",
+    "eventSlug": "nfthack2022",
+    "title": "ZappierFi",
+    "tagline": "Permissionless funding for early-stage projects based on NFT credentials",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ZappierFi",
+      "eventName": "NFTHack 2022",
+      "eventSlug": "nfthack2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.371Z"
+  }
+]
