@@ -59,7 +59,13 @@ it("追加質問で大会を調べ、作品検索結果をモデルに返す", a
   const requests = simulate(["lookup", "search_projects"]);
   db.lookup.mockResolvedValue([{ eventSlug: "tokyo", winners: 32 }]);
   db.projects.mockResolvedValue({ items: [{ title: "Example" }] });
-  expect(await research("受賞作は？", ["東京について"], db)).toContain("Example");
+  const chunks: string[] = [];
+  const answer = await research("受賞作は？", ["東京について"], db, {
+    signal: new AbortController().signal,
+    emit: (text) => chunks.push(text),
+  });
+  expect(answer).toContain("Example");
+  expect(chunks.join("")).toBe(answer);
   expect(requests[0]).toContain("東京について");
   expect(requests[1]).toContain("winners");
   expect(requests[2]).toContain("Example");
