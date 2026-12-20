@@ -11,7 +11,8 @@ const stack = new CdkStack(new App(), "TestStack", {
 const template = Template.fromStack(stack);
 
 test("OpenAPI の全 GET ルートを公開し、管理用関数は API に接続しない", () => {
-  template.resourceCountIs("AWS::ApiGatewayV2::Route", 9);
+  template.resourceCountIs("AWS::ApiGatewayV2::Route", 10);
+  template.hasResourceProperties("AWS::ApiGatewayV2::Route", { RouteKey: "POST /v1/chat" });
   for (const path of stackConfig.api.paths) {
     template.hasResourceProperties("AWS::ApiGatewayV2::Route", { RouteKey: `GET ${path}` });
   }

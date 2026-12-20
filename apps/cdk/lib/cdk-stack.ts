@@ -70,6 +70,7 @@ export class CdkStack extends cdk.Stack {
     (dashboard.node.defaultChild as cdk.CfnResource).overrideLogicalId(api.logicalId);
     const integration = new HttpLambdaIntegration(api.integrationId, fn);
     for (const path of api.paths) dashboard.addRoutes({ path, methods: [api.method], integration });
+    dashboard.addRoutes({ path: api.chatPath, methods: [api.chatMethod], integration });
     createBudget(this);
     new cdk.CfnOutput(this, api.outputId, { value: dashboard.apiEndpoint });
     new cdk.CfnOutput(this, importer.outputId, { value: loader.functionName });

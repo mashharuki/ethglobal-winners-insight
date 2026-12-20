@@ -84,6 +84,12 @@ export const stackConfig = {
     outputId: "ApiBaseUrl",
     paths: Object.keys(spec.paths).filter((path) => spec.paths[path].get),
     method: HttpMethod.GET,
-    cors: { allowOrigins: ["*"], allowMethods: [CorsHttpMethod.GET] },
+    chatPath: "/v1/chat",
+    chatMethod: HttpMethod.POST,
+    cors: {
+      allowOrigins: ["*"],
+      allowMethods: [CorsHttpMethod.GET, CorsHttpMethod.POST],
+      allowHeaders: ["Content-Type"],
+    },
   },
 };
