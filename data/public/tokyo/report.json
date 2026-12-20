@@ -1,0 +1,18 @@
+{
+  "eventSlug": "tokyo",
+  "startedAt": "2026-12-20T04:47:04.116Z",
+  "finishedAt": "2026-12-20T04:47:04.241Z",
+  "listPages": 10,
+  "cards": 310,
+  "winnerCards": 201,
+  "finalistCards": 11,
+  "detailsRequested": 0,
+  "detailsFetched": 310,
+  "detailsFailed": 0,
+  "prizeLines": 435,
+  "prizeLinesParsed": 0,
+  "prizeParseRate": 0,
+  "creditsConsumed": 0,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}
