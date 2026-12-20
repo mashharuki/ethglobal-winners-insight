@@ -1,5 +1,6 @@
 import type { ApiError } from "@ewi/openapi";
 import type { APIGatewayProxyEventV2 } from "aws-lambda";
+import { type Analyst, ask } from "./chat.js";
 import { getSummary, queries } from "./database.js";
 
 function json(statusCode: number, body: unknown) {
@@ -15,7 +16,10 @@ function error(status: number, code: string, message: string) {
 const invalid = () => error(400, "INVALID_PARAMETER", "パラメーターが不正です");
 const slugPattern = /^[a-z0-9][a-z0-9-]{0,99}$/;
 const sponsorPattern = /^[a-z0-9][a-z0-9-]{0,255}$/;
-type Event = Pick<APIGatewayProxyEventV2, "routeKey" | "pathParameters" | "queryStringParameters">;
+type Event = Pick<
+  APIGatewayProxyEventV2,
+  "routeKey" | "pathParameters" | "queryStringParameters" | "body"
+> & { isBase64Encoded?: boolean };
 
 /** ページ指定と検索条件を検証してから、projects.sql の順番に並べる。 */
 function searchParams(query: NonNullable<Event["queryStringParameters"]>) {
@@ -37,9 +41,33 @@ function searchParams(query: NonNullable<Event["queryStringParameters"]>) {
 
 /** API Gateway のルートキーで処理を選ぶ。SQL エラーや認証情報は公開しない。 */
 export async function handler(event: Event) {
+  return handleRequest(event);
+}
+
+export async function handleRequest(event: Event, analyst?: Analyst) {
   const { eventSlug, id } = event.pathParameters ?? {};
   try {
     switch (event.routeKey) {
+      case "POST /v1/chat": {
+        if (!event.body || event.isBase64Encoded || Buffer.byteLength(event.body) > 4096)
+          return invalid();
+        // 履歴はクライアントから受け取るため、質問と別に件数と文字数を検証する。
+        let question: unknown, history: unknown;
+        try {
+          ({ question, history = [] } = JSON.parse(event.body));
+        } catch {
+          return invalid();
+        }
+        if (typeof question !== "string" || !question.trim() || question.length > 300)
+          return invalid();
+        if (
+          !Array.isArray(history) ||
+          history.length > 2 ||
+          history.some((x) => typeof x !== "string" || x.length > 400)
+        )
+          return invalid();
+        return json(200, await ask(question.trim(), history, analyst));
+      }
       case "GET /v1/events/{eventSlug}/summary": {
         if (!eventSlug || !slugPattern.test(eventSlug))
           return error(400, "INVALID_EVENT_SLUG", "大会の識別子が不正です");
@@ -47,7 +75,12 @@ export async function handler(event: Event) {
         return summary ? json(200, summary) : error(404, "EVENT_NOT_FOUND", "大会が見つかりません");
       }
       case "GET /v1/dashboard/summary":
-        return json(200, await queries.dashboard());
+        return json(
+          200,
+          analyst
+            ? { ...(await queries.dashboard()), agentEnabled: true }
+            : await queries.dashboard(),
+        );
       case "GET /v1/events":
         return json(200, await queries.events());
       case "GET /v1/projects": {

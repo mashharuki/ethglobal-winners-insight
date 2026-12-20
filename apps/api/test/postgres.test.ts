@@ -4,6 +4,7 @@ import { promisify } from "node:util";
 import { connect, migrate } from "@ewi/db";
 import { readQuery } from "@ewi/db/query";
 import { expect, it, vi } from "vitest";
+import { handleRequest } from "../src/handler.js";
 import { createApiServer } from "../src/server.js";
 
 const url = process.env.DATABASE_URL_TEST;
@@ -86,6 +87,58 @@ it.skipIf(!url)(
         tag: "infra",
         projects: 1,
       });
+      const chat = (question: string) =>
+        fetch(`${baseUrl}/v1/chat`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ question }),
+        });
+      expect((await chat("  ")).status).toBe(400);
+      expect((await chat("a".repeat(301))).status).toBe(400);
+      expect((await (await chat("技術難易度と受賞率の関係は？")).json()).rows).toEqual([]);
+      const routeKey = "POST /v1/chat";
+      const question = "この大会の受賞作品は？";
+      expect(
+        (
+          await handleRequest({
+            routeKey,
+            body: JSON.stringify({ question, history: ["a", "b", "c"] }),
+          })
+        ).statusCode,
+      ).toBe(400);
+      const response = await handleRequest(
+        { routeKey, body: JSON.stringify({ question, history: ["api2099"] }) },
+        async (q, history, db) => {
+          expect(q).toBe(question);
+          expect(history).toEqual(["api2099"]);
+          expect(await db.lookup("events", "API")).toMatchObject({
+            items: [{ eventSlug: "api2099" }],
+          });
+          expect(await db.event("api2099")).toMatchObject({ winners: 2 });
+          expect(
+            await db.projects({ eventSlug: "api2099", winner: true, tag: "infra" }),
+          ).toMatchObject({ total: 1, items: [{ id: "api01" }] });
+          expect(await db.project("api01")).toMatchObject({ id: "api01" });
+          expect(await db.statistics("overall")).toHaveProperty("answer");
+          return "分析結果";
+        },
+      );
+      expect(JSON.parse(response.body)).toMatchObject({
+        answer: "分析結果",
+        rows: [{ url: "https://ethglobal.com/showcase/test-api01" }],
+      });
+      const seed = connect(url);
+      await seed.connect();
+      try {
+        await seed.query(readQuery("test/compare"));
+      } finally {
+        await seed.end();
+      }
+      const difficulty = await (await chat("難易度が高いほど受賞する？")).json();
+      expect(difficulty.rows.map((r: { value: string }) => r.value)).toEqual(["20.0%", "100.0%"]);
+      const novelty = await (await chat("どのスポンサーが独自性を重視している？")).json();
+      expect(novelty.rows.map((r: { value: string }) => r.value)).toEqual(["80.0%", "60.0%"]);
+      expect(JSON.stringify(novelty)).not.toContain("private-note");
       // API_BASE_URL で Newman の接続先を起動中のテストサーバーに切り替える。
       await promisify(execFile)("pnpm", ["--filter", "@ewi/openapi", "test"], {
         env: { ...process.env, API_BASE_URL: baseUrl, API_EVENT_SLUG: "api2099" },

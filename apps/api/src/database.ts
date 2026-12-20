@@ -15,6 +15,7 @@ import { connection } from "./connection.js";
 
 // ファイル名は固定し、リクエストの値はプレースホルダーにだけ渡す。
 const sql = {
+  comparison: readQuery("api/comparison"),
   dashboard: readQuery("api/dashboard"),
   events: readQuery("api/events"),
   summary: readQuery("api/event-summary"),
@@ -66,6 +67,8 @@ export async function getSummary(eventSlug: string) {
 }
 
 export const queries = {
+  comparison: () =>
+    rows<{ metric: string; label: string; sample: number; positive: number }>(sql.comparison),
   dashboard: async () => (await rows<DashboardSummary>(sql.dashboard))[0],
   events: () => rows<EventRow>(sql.events),
   projects: async (params: unknown[]) => (await rows<ProjectPage>(sql.projects, params))[0],

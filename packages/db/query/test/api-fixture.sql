@@ -9,7 +9,7 @@ with new_events as (
   on conflict do nothing
 ), new_projects as (
   insert into projects(id, slug, event_slug, title, url, is_winner, is_finalist)
-  select id, id, 'api2099', id, 'https://example.org/' || id, winner, finalist
+  select id, id, 'api2099', id, 'https://ethglobal.com/showcase/test-' || id, winner, finalist
   from (values ('api01', true, false), ('api02', true, true), ('api03', false, false))
     as entries(id, winner, finalist)
   on conflict do nothing
