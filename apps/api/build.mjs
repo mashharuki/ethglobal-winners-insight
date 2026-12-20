@@ -9,7 +9,7 @@ await build({
   outfile: "dist/src/index.mjs",
   bundle: true,
   platform: "node",
-  target: "node22",
+  target: "node26",
   format: "esm",
   minify: true,
   // ESM の配布ファイル内で CommonJS の依存ライブラリが require を呼べるようにする。
