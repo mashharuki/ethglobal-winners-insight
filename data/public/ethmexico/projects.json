@@ -1,0 +1,2286 @@
+[
+  {
+    "id": "7oczs",
+    "slug": "sunlight-exchange",
+    "url": "https://ethglobal.com/showcase/sunlight-exchange-7oczs",
+    "eventSlug": "ethmexico",
+    "title": "Sunlight Exchange",
+    "tagline": "A decentralized NFT marketplace that provides increased robustness, higher transparency, equal access, and better liquidity in the NFT markets.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Sunlight Exchange",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "1xms7",
+    "slug": "extrasafe",
+    "url": "https://ethglobal.com/showcase/extrasafe-1xms7",
+    "eventSlug": "ethmexico",
+    "title": "ExtraSafe",
+    "tagline": "A gnosis safe hardware wallet that is meant to work on multiple EVM chains running on a raspberry pi.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ExtraSafe",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ WalletConnect — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "j4p4m",
+    "slug": "drop",
+    "url": "https://ethglobal.com/showcase/drop-j4p4m",
+    "eventSlug": "ethmexico",
+    "title": "DROP",
+    "tagline": "Buy and Sell temporal property rights through NFTs and ZKProofs.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DROP",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "o3tns",
+    "slug": "emergence",
+    "url": "https://ethglobal.com/showcase/emergence-o3tns",
+    "eventSlug": "ethmexico",
+    "title": "Emergence",
+    "tagline": "Emergence is an on-chain video platform that distribute tokens during calls + generates a script for DAO documentation + increases DAO health and onboarding quality.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Emergence",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 ETHMexico Finalist",
+        "🎮 Polygon — Best Metaverse or Gaming Project",
+        "🥇 Superfluid — Best Overall Project"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "s5wga",
+    "slug": "crypto-restaurant-week-crw-loyalty",
+    "url": "https://ethglobal.com/showcase/crypto-restaurant-week-crw-loyalty-s5wga",
+    "eventSlug": "ethmexico",
+    "title": "CRYPTO RESTAURANT WEEK - CRW Loyalty",
+    "tagline": "We give restaurants access to a new group of clients that are crypto enthusiasts and travelers . We save restaurants millions in revenue.  We also offer continued support to both traveling foodies and the best restaurants around the world. Pay seamlessly, Eat deliciously!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CRYPTO RESTAURANT WEEK - CRW Loyalty",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "yryc8",
+    "slug": "base",
+    "url": "https://ethglobal.com/showcase/base-yryc8",
+    "eventSlug": "ethmexico",
+    "title": "Base",
+    "tagline": "All-in-one platform to consume, create, grow & monetize content with NFT memberships.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Base",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS/Filecoin — Pool Prize",
+        "🌿 Lens Protocol — API Bounty"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "r3xqa",
+    "slug": "f00tprint",
+    "url": "https://ethglobal.com/showcase/f00tprint-r3xqa",
+    "eventSlug": "ethmexico",
+    "title": "F00tprint",
+    "tagline": "This is an app that mints an NFT based on your carbon footprint, it asks you basic questions and generates the NFT on the go.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "F00tprint",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "30fvf",
+    "slug": "owntheland",
+    "url": "https://ethglobal.com/showcase/owntheland-30fvf",
+    "eventSlug": "ethmexico",
+    "title": "OwnTheLand",
+    "tagline": "A project to search, sell and purchase properties to web3. Allowing others to participate in de descentralization of land data, and a starting point for land ownership and citizen identity on the chain",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "OwnTheLand",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🎮 Polygon — Best Metaverse or Gaming Project"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "9x206",
+    "slug": "kiwik",
+    "url": "https://ethglobal.com/showcase/kiwik-9x206",
+    "eventSlug": "ethmexico",
+    "title": "Kiwik",
+    "tagline": "Kiwik allows creators and game devs to buy and sell tokenized 3D assets to create higher quality and quantity games and metaverses!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Kiwik",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 ETHMexico Finalist",
+        "🥇 Chainlink — Best Use",
+        "🏊‍♂️ Worldcoin — Pool Prize",
+        "🎮 Polygon — Best Metaverse or Gaming Project",
+        "🔎 Lens Protocol — 🥇 Marketplace Discovery",
+        "🚀 Superfluid — Most Futuristic/Creative Project"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "ywex0",
+    "slug": "origyn-nft",
+    "url": "https://ethglobal.com/showcase/origyn-nft-ywex0",
+    "eventSlug": "ethmexico",
+    "title": "Origyn NFT",
+    "tagline": "Origyn NFT is a multi-asset, marketplace ready, cross-chain NFT with the capacity to store up to two gigs of resources on chain.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Origyn NFT",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "1dafa",
+    "slug": "heptagon-decentralized-music-streaming",
+    "url": "https://ethglobal.com/showcase/heptagon-decentralized-music-streaming-1dafa",
+    "eventSlug": "ethmexico",
+    "title": "Heptagon: Decentralized Music Streaming",
+    "tagline": "It is a decentralized music streaming service through NFT's and IPFS data",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Heptagon: Decentralized Music Streaming",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔊 Lens Protocol — 🥈 Audio"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "6f9sc",
+    "slug": "drain",
+    "url": "https://ethglobal.com/showcase/drain-6f9sc",
+    "eventSlug": "ethmexico",
+    "title": "Drain",
+    "tagline": "Send all tokens from one wallet to another quickly. Whether getting hacked or starting fresh, Drain makes sure you get every last wei.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Drain",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ WalletConnect — Pool Prize",
+        "🌳 Polygon — Best Refi Project"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "cbt16",
+    "slug": "short-stop",
+    "url": "https://ethglobal.com/showcase/short-stop-cbt16",
+    "eventSlug": "ethmexico",
+    "title": "Short-Stop",
+    "tagline": "Short-stop gives the opportunity for users to take a short position on tokens.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Short-Stop",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Aave Grants DAO — Best Use",
+        "💰 Superfluid — Best DeFi Project"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "2c4o7",
+    "slug": "memorialsbts",
+    "url": "https://ethglobal.com/showcase/memorialsbts-2c4o7",
+    "eventSlug": "ethmexico",
+    "title": "MemorialSBTs",
+    "tagline": "You can mint your own Soulbound Tokens(SBTs) with your photo",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MemorialSBTs",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "tvdfq",
+    "slug": "mixdown",
+    "url": "https://ethglobal.com/showcase/mixdown-tvdfq",
+    "eventSlug": "ethmexico",
+    "title": "Mixdown",
+    "tagline": "A dapp for creating collaborative audio on top of Lens Protocol. Fork, remix, add, collect, and collaborate.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Mixdown",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 IPFS/Filecoin — Best use",
+        "🔊 Lens Protocol — 🥇 Audio"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "gmiic",
+    "slug": "did",
+    "url": "https://ethglobal.com/showcase/did-gmiic",
+    "eventSlug": "ethmexico",
+    "title": "DID",
+    "tagline": "Web 3 Digital Identity Photo Storage Dapp is a platform which enables users to create an online private and unique digital Identity profile where all official credentials can be safely and permanently stored allowing easier access to manage and allocate user identification.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DID",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "2nuv2",
+    "slug": "web3-fortnite-achievements",
+    "url": "https://ethglobal.com/showcase/web3-fortnite-achievements-2nuv2",
+    "eventSlug": "ethmexico",
+    "title": "Web3 Fortnite Achievements",
+    "tagline": "On boards web2 fortnite players into web3 by giving them exclusive NFT achievements.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Web3 Fortnite Achievements",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🌿 Lens Protocol — API Bounty"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "34owk",
+    "slug": "spiritus",
+    "url": "https://ethglobal.com/showcase/spiritus-34owk",
+    "eventSlug": "ethmexico",
+    "title": "Spiritus",
+    "tagline": "Spiritus is the dynamic NFT creation and management platform focused on facilitating metadata-driven development",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Spiritus",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 ETHMexico Finalist",
+        "🥇 WalletConnect — 2️⃣ v2.0 Track",
+        "🏊‍♂️ IPFS/Filecoin — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "oh2ae",
+    "slug": "abacast",
+    "url": "https://ethglobal.com/showcase/abacast-oh2ae",
+    "eventSlug": "ethmexico",
+    "title": "Abacast",
+    "tagline": "Abacus relayer fee incentivisation implementation and profit/loss dashboard",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Abacast",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Abacus — Best Use",
+        "💡 The Graph — 🥇 Best New Subgraph"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "j90ey",
+    "slug": "convobridge",
+    "url": "https://ethglobal.com/showcase/convobridge-j90ey",
+    "eventSlug": "ethmexico",
+    "title": "ConvoBridge",
+    "tagline": "ConvoBridge is bridging the gap between on-chain voting and off-chain discussion in DAO governance. By creating an on-chain governance forum, that integrates on-chain proposal data: we are creating a user experience that provides clarity to the DAO proposal process.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ConvoBridge",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Worldcoin — Pool Prize",
+        "🌿 Lens Protocol — API Bounty"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "r23a1",
+    "slug": "eezywards",
+    "url": "https://ethglobal.com/showcase/eezywards-r23a1",
+    "eventSlug": "ethmexico",
+    "title": "Eezywards",
+    "tagline": "Point of sale system with crypto payments done through QR codes to reward loyal customers with coupons and achievements.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Eezywards",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Worldcoin — Best Use",
+        "🌳 Polygon — Best Refi Project"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "vegih",
+    "slug": "sell-your-stuff",
+    "url": "https://ethglobal.com/showcase/sell-your-stuff-vegih",
+    "eventSlug": "ethmexico",
+    "title": "Sell Your Stuff",
+    "tagline": "Sell Your Stuff App gives users the ability to buy, rent, sell and request items they need from other people, all in one app.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Sell Your Stuff",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS/Filecoin — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "pnjoe",
+    "slug": "decent-insurance",
+    "url": "https://ethglobal.com/showcase/decent-insurance-pnjoe",
+    "eventSlug": "ethmexico",
+    "title": "decent insurance",
+    "tagline": "Decentralized Insurance for gadgets, backed up by some NFTs, and Superfluid technology for smart contracts and money streams. If you back up someone you get payed by the second.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "decent insurance",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🌿 Lens Protocol — API Bounty"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "w8cxv",
+    "slug": "dao-risk",
+    "url": "https://ethglobal.com/showcase/dao-risk-w8cxv",
+    "eventSlug": "ethmexico",
+    "title": "DAO Risk",
+    "tagline": "DAO Risk analyzes the risk a DAO is able to service its debts in the future. This enables on-chain DAO bonds.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DAO Risk",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "0a7zd",
+    "slug": "audioflow",
+    "url": "https://ethglobal.com/showcase/audioflow-0a7zd",
+    "eventSlug": "ethmexico",
+    "title": "AudioFlow",
+    "tagline": "This proof of concept uses Lens Protocol to allow users to create their profile (if they dont have any), post audio files as lens publications and also donate tokens to users by using superfluid protocol.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AudioFlow",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "9qzip",
+    "slug": "verified-fan-on-mina",
+    "url": "https://ethglobal.com/showcase/verified-fan-on-mina-9qzip",
+    "eventSlug": "ethmexico",
+    "title": "Verified Fan on Mina",
+    "tagline": "Building zero knowledge proof of verified fan status on Mina",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Verified Fan on Mina",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "bnhoz",
+    "slug": "peer2pirate",
+    "url": "https://ethglobal.com/showcase/peer2pirate-bnhoz",
+    "eventSlug": "ethmexico",
+    "title": "Peer2Pirate",
+    "tagline": "Peer 2 Peer, permissionless  fiat <> crypto ramp for the polygon blockchain",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Peer2Pirate",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "6un2p",
+    "slug": "dictatordao",
+    "url": "https://ethglobal.com/showcase/dictatordao-6un2p",
+    "eventSlug": "ethmexico",
+    "title": "DictatorDAO",
+    "tagline": "Dictator DAO is an experiment with an authoritarian DAO structure, inspired by open source BDFLs.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DictatorDAO",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "i2vbk",
+    "slug": "infrareth",
+    "url": "https://ethglobal.com/showcase/infrareth-i2vbk",
+    "eventSlug": "ethmexico",
+    "title": "InfraRETH",
+    "tagline": "Artistic NFT movement with a cause. InfreRETH is the first proyect which seeks for equality, education, space expansion, tolerance, through infrared technology.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "InfraRETH",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Worldcoin — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "i6p9t",
+    "slug": "metate",
+    "url": "https://ethglobal.com/showcase/metate-i6p9t",
+    "eventSlug": "ethmexico",
+    "title": "Metate",
+    "tagline": "Metate allows anyone to stream XOC - decentralized Mexican Pesos",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Metate",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "fbyoy",
+    "slug": "projectingproject",
+    "url": "https://ethglobal.com/showcase/projectingproject-fbyoy",
+    "eventSlug": "ethmexico",
+    "title": "ProjectingProject",
+    "tagline": "ERC20 and ERC721 Templates to deploy and make your own tokens and NFTs.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "ProjectingProject",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🌐 Polygon — Open Track"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "pcg7w",
+    "slug": "integrations-dex",
+    "url": "https://ethglobal.com/showcase/integrations-dex-pcg7w",
+    "eventSlug": "ethmexico",
+    "title": "Integrations_Dex",
+    "tagline": "A intregration of libs that looking for a dedicated services not just the typical copy cat node js.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Integrations\\_Dex",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "wcfmy",
+    "slug": "waphl",
+    "url": "https://ethglobal.com/showcase/waphl-wcfmy",
+    "eventSlug": "ethmexico",
+    "title": "WAPHL",
+    "tagline": "We took queries in The Graph to the next level, turning play languaje in the subgraph queries, so that anyone can take advantage of The Graph. They will also be able to see recommendations of similar tokens based on your balance sheet",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "pfyco"
+    ],
+    "detail": {
+      "title": "WAPHL",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "📈 The Graph — 🥇 Best Use of Existing Subgraph"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "0aaks",
+    "slug": "infinite-grants-garden",
+    "url": "https://ethglobal.com/showcase/infinite-grants-garden-0aaks",
+    "eventSlug": "ethmexico",
+    "title": "Infinite Grants Garden",
+    "tagline": "Helping grow infinite goods with a more open grants process.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Infinite Grants Garden",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "twmdv",
+    "slug": "mati",
+    "url": "https://ethglobal.com/showcase/mati-twmdv",
+    "eventSlug": "ethmexico",
+    "title": "Mati",
+    "tagline": "Create a collection of NFTs that stores the words of a native language, pronunciation and, meaning, in this way the words will be stored permanently  and people will have access to this information as a repository of the different languages.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "9zj01",
+      "vxwti"
+    ],
+    "detail": {
+      "title": "Mati",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "💊 Polygon — Best Public Goods Project",
+        "🏊‍♂️ IPFS/Filecoin — Pool Prize",
+        "🎓 Lens Protocol — 🥇 Honors"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "i94ae",
+    "slug": "bookie-bookie",
+    "url": "https://ethglobal.com/showcase/bookie-bookie-i94ae",
+    "eventSlug": "ethmexico",
+    "title": "Bookie Bookie",
+    "tagline": "Bookie Bookie is an NFT marketplace powered by AI serving authors and readers.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Bookie Bookie",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "i4b4m",
+    "slug": "apprende",
+    "url": "https://ethglobal.com/showcase/apprende-i4b4m",
+    "eventSlug": "ethmexico",
+    "title": "APPrende",
+    "tagline": "APPrende is a learn to earn platform that empowers individuals to begin their blockchain journey.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "oiv32"
+    ],
+    "detail": {
+      "title": "APPrende",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥉 Aave Grants DAO — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "qwneh",
+    "slug": "lens-manager",
+    "url": "https://ethglobal.com/showcase/lens-manager-qwneh",
+    "eventSlug": "ethmexico",
+    "title": "Lens Manager",
+    "tagline": "Management tool for lens. Makes it possible to post to an account without holding the NFT in that wallet",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "vxwti"
+    ],
+    "detail": {
+      "title": "Lens Manager",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🎓 Lens Protocol — 🥈 Honors"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "ncd84",
+    "slug": "oktopus-protocol",
+    "url": "https://ethglobal.com/showcase/oktopus-protocol-ncd84",
+    "eventSlug": "ethmexico",
+    "title": "Oktopus Protocol",
+    "tagline": "Oktopus is an educational platform oriented to encourage learning web3 content, learning while staking.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Oktopus Protocol",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "9bzz9",
+    "slug": "hourglass",
+    "url": "https://ethglobal.com/showcase/hourglass-9bzz9",
+    "eventSlug": "ethmexico",
+    "title": "Hourglass",
+    "tagline": "Hourglass allows companies to pay employees instantly, straight to their debit card.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "Hourglass",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "👩🏻‍💻 Polygon — Best UX and User Onboarding"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "58y4b",
+    "slug": "ai-mv-pfp-platform-and-co-listening-metaverse",
+    "url": "https://ethglobal.com/showcase/ai-mv-pfp-platform-and-co-listening-metaverse-58y4b",
+    "eventSlug": "ethmexico",
+    "title": "AI MV PFP platform and co-listening metaverse",
+    "tagline": "A platform enables Musicians generate Audio-Visual NFT artworks and PFPs(not developed yet)) easily, with AI generating perfectly matched image/video.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "AI MV PFP platform and co-listening metaverse",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🎮 Polygon — Best Metaverse or Gaming Project"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "7bcgo",
+    "slug": "timestone",
+    "url": "https://ethglobal.com/showcase/timestone-7bcgo",
+    "eventSlug": "ethmexico",
+    "title": "Timestone",
+    "tagline": "TimeStone enables easy to capture, verified screenshots of web-based content that is contextualized by metadata and user-created tags.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Timestone",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🌐 Polygon — Open Track",
+        "🏊‍♂️ IPFS/Filecoin — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "omvp5",
+    "slug": "datamorpho",
+    "url": "https://ethglobal.com/showcase/datamorpho-omvp5",
+    "eventSlug": "ethmexico",
+    "title": "Datamorpho",
+    "tagline": "Dynamic file standard and protocol using cryptography and IPFS that let any file do data metamorphosis over time: datamorphosis",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Datamorpho",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 ETHMexico Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "kr7i7",
+    "slug": "popin",
+    "url": "https://ethglobal.com/showcase/popin-kr7i7",
+    "eventSlug": "ethmexico",
+    "title": "Popin",
+    "tagline": "Popin lets you discover your nearby NFT fres and connect with them. You can also filter your list based on your specific NFT/tokens.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "46q4i"
+    ],
+    "detail": {
+      "title": "Popin",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ WalletConnect — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "ix5hu",
+    "slug": "stitch",
+    "url": "https://ethglobal.com/showcase/stitch-ix5hu",
+    "eventSlug": "ethmexico",
+    "title": "Stitch",
+    "tagline": "Decentralized streaming platform that gives ownership to creators at the time that rewards the fans for their attention and donations.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "pfyco"
+    ],
+    "detail": {
+      "title": "Stitch",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "💡 The Graph — 🥈 Best New Subgraph"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "p9ivq",
+    "slug": "zkredit",
+    "url": "https://ethglobal.com/showcase/zkredit-p9ivq",
+    "eventSlug": "ethmexico",
+    "title": "Zkredit",
+    "tagline": "Mina ZkApp for secure, private and bias-free mortgage credit",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "6wi0d"
+    ],
+    "detail": {
+      "title": "Zkredit",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Mina — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "bf8pf",
+    "slug": "staxx",
+    "url": "https://ethglobal.com/showcase/staxx-bf8pf",
+    "eventSlug": "ethmexico",
+    "title": "Staxx",
+    "tagline": "Social content creation of the future, empowering creators and users to take ownership of their social feeds and content",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5",
+      "qy8m3",
+      "9zj01",
+      "vxwti"
+    ],
+    "detail": {
+      "title": "Staxx",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 ETHMexico Finalist",
+        "👩🏻‍💻 Polygon — Best UX and User Onboarding",
+        "🥇 IPFS/Filecoin — Best use",
+        "📸 Lens Protocol — 🥇 Photo Sharing"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "mgc5f",
+    "slug": "reunited",
+    "url": "https://ethglobal.com/showcase/reunited-mgc5f",
+    "eventSlug": "ethmexico",
+    "title": "Reunited",
+    "tagline": "Reunited opens the door to thousands of people whose loved ones are missing to find them in a descentrlalized way",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5",
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "Reunited",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 ETHMexico Finalist",
+        "💊 Polygon — Best Public Goods Project"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "np862",
+    "slug": "pikabu",
+    "url": "https://ethglobal.com/showcase/pikabu-np862",
+    "eventSlug": "ethmexico",
+    "title": "pikabu",
+    "tagline": "Pikabu is a social streaming content creation space where creators can develop a solid community and income through subscription and pay-per-time watched content with live shows and previously uploaded content.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "pikabu",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "5if38",
+    "slug": "harpo",
+    "url": "https://ethglobal.com/showcase/harpo-5if38",
+    "eventSlug": "ethmexico",
+    "title": "HARPO",
+    "tagline": "We built a ZK-APP that allows everyone to generate a  stealth address ( One time untraceable address generated per transaction ) for Mina protocol.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "6wi0d"
+    ],
+    "detail": {
+      "title": "HARPO",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Mina — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "gkoom",
+    "slug": "socialens",
+    "url": "https://ethglobal.com/showcase/socialens-gkoom",
+    "eventSlug": "ethmexico",
+    "title": "SociaLens",
+    "tagline": "SociaLens is an immersive VR social app in which people can share, experience, discover and collect any NFT contents to their own wallet.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "46q4i",
+      "vxwti"
+    ],
+    "detail": {
+      "title": "SociaLens",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥉 WalletConnect — 1️⃣ v1.0 Track",
+        "🎓 Lens Protocol — 🥇 Honors"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "zwq15",
+    "slug": "pet-crowdfunding",
+    "url": "https://ethglobal.com/showcase/pet-crowdfunding-zwq15",
+    "eventSlug": "ethmexico",
+    "title": "Pet Crowdfunding",
+    "tagline": "Our initative is a site for crowdfunding to help abandoned pets, using Vercel, Next.js, IPFS and Solidity.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Pet Crowdfunding",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "9bzur",
+    "slug": "workies",
+    "url": "https://ethglobal.com/showcase/workies-9bzur",
+    "eventSlug": "ethmexico",
+    "title": "Workies",
+    "tagline": "Workies is a HR payroll provider that pays staff by the second and facilitates employers to loan money to their employees. This can enable upward mobility and is a first step to a universal credit system.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x59d1"
+    ],
+    "detail": {
+      "title": "Workies",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🌠 Superfluid — Best Use of Superfluid and NFTs"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "bihoz",
+    "slug": "athlete-showcase",
+    "url": "https://ethglobal.com/showcase/athlete-showcase-bihoz",
+    "eventSlug": "ethmexico",
+    "title": "Athlete Showcase",
+    "tagline": "Allows permissionless public funding of varsity and collegiate athletes in Mexico (and beyond)",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "vxwti"
+    ],
+    "detail": {
+      "title": "Athlete Showcase",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🌿 Lens Protocol — API Bounty"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "ddho8",
+    "slug": "vnus",
+    "url": "https://ethglobal.com/showcase/vnus-ddho8",
+    "eventSlug": "ethmexico",
+    "title": "VNUS",
+    "tagline": "Creation of a token using Lenster's technology to give women access to a secure social network.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "vxwti"
+    ],
+    "detail": {
+      "title": "VNUS",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🌿 Lens Protocol — API Bounty"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "17ujy",
+    "slug": "blockcommunity",
+    "url": "https://ethglobal.com/showcase/blockcommunity-17ujy",
+    "eventSlug": "ethmexico",
+    "title": "BlockCommunity",
+    "tagline": "Dapp for payments and traceability oriented to physical gated communities",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "BlockCommunity",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 ETHMexico Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "3ewrp",
+    "slug": "myplac3",
+    "url": "https://ethglobal.com/showcase/myplac3-3ewrp",
+    "eventSlug": "ethmexico",
+    "title": "MyPlac3",
+    "tagline": "Check out the unique recommendations curated by your favorite communities!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f8ku2",
+      "vxwti"
+    ],
+    "detail": {
+      "title": "MyPlac3",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Chainlink — Best Use",
+        "🔎 Lens Protocol — 🥈 Marketplace Discovery"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "46fpe",
+    "slug": "meritdaocracy",
+    "url": "https://ethglobal.com/showcase/meritdaocracy-46fpe",
+    "eventSlug": "ethmexico",
+    "title": "MeritDAOcracy",
+    "tagline": "Earn badges that increase your voting power by completing bounties. An open-source, merit-based governance protocol that issues Soulbound voting power based on eligible contributions to a DAO.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "vxwti"
+    ],
+    "detail": {
+      "title": "MeritDAOcracy",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "💊 Polygon — Best Public Goods Project",
+        "🌿 Lens Protocol — API Bounty"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "v08g8",
+    "slug": "lens-library",
+    "url": "https://ethglobal.com/showcase/lens-library-v08g8",
+    "eventSlug": "ethmexico",
+    "title": "Lens Library",
+    "tagline": "A scientific hub for share your ideas, write your opinion, own your content and be rewarded for your contribution",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "vxwti"
+    ],
+    "detail": {
+      "title": "Lens Library",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🌿 Lens Protocol — API Bounty"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "6cirs",
+    "slug": "unicar-titulos-de-propiedad-con-ntfs",
+    "url": "https://ethglobal.com/showcase/unicar-titulos-de-propiedad-con-ntfs-6cirs",
+    "eventSlug": "ethmexico",
+    "title": "UNICAR - Títulos de propiedad con NTFs",
+    "tagline": "Universal vehicle verification on a blockchain for theft and fraud prevention, with universal tokens that can be verified by individuals and manufacturers.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "UNICAR - Títulos de propiedad con NTFs",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "kkrb3",
+    "slug": "torebit",
+    "url": "https://ethglobal.com/showcase/torebit-kkrb3",
+    "eventSlug": "ethmexico",
+    "title": "Torebit",
+    "tagline": "Help to trader be a super traders with our platform that automate strategies",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Torebit",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "j93ft",
+    "slug": "metaboletos",
+    "url": "https://ethglobal.com/showcase/metaboletos-j93ft",
+    "eventSlug": "ethmexico",
+    "title": "Metaboletos",
+    "tagline": "Buy tickets you can really own. An NFT ticket platform where people can purchase tickets securely using crypto and avoiding frauds.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "46q4i",
+      "f8ku2",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Metaboletos",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 WalletConnect — 2️⃣ v2.0 Track",
+        "🥇 Chainlink — Best Use",
+        "🏊‍♂️ IPFS/Filecoin — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "d48ty",
+    "slug": "tickets-xyz",
+    "url": "https://ethglobal.com/showcase/tickets-xyz-d48ty",
+    "eventSlug": "ethmexico",
+    "title": "Tickets.xyz",
+    "tagline": "Protocol and platform for issuing and handling event tickets as NFTs. Ethereum allows for programmable money, we allow for programmable tickets!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "vxwti"
+    ],
+    "detail": {
+      "title": "Tickets.xyz",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🎓 Lens Protocol — 🥇 Honors"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "1e7ns",
+    "slug": "rafflehouse",
+    "url": "https://ethglobal.com/showcase/rafflehouse-1e7ns",
+    "eventSlug": "ethmexico",
+    "title": "RaffleHouse",
+    "tagline": "A free, public, and permissionless on chain raffle and giveaway platform.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f8ku2"
+    ],
+    "detail": {
+      "title": "RaffleHouse",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Chainlink — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "mzxc5",
+    "slug": "sticky-app",
+    "url": "https://ethglobal.com/showcase/sticky-app-mzxc5",
+    "eventSlug": "ethmexico",
+    "title": "Sticky App",
+    "tagline": "We are bringing Crypto to the masses, by allowing creators to turn their content into crypto",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "oiv32"
+    ],
+    "detail": {
+      "title": "Sticky App",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "👩🏻‍💻 Polygon — Best UX and User Onboarding",
+        "🥈 Aave Grants DAO — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "uaif9",
+    "slug": "mymemories-888",
+    "url": "https://ethglobal.com/showcase/mymemories-888-uaif9",
+    "eventSlug": "ethmexico",
+    "title": "mymemories.888",
+    "tagline": "An app to tag specific moments of the day using a wearable. mymemories.888 is an app to tag specific moments of the day using a wearable (The crown, Aura ring, Apple watch, etc).",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "mymemories.888",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "u9tjn",
+    "slug": "dharma",
+    "url": "https://ethglobal.com/showcase/dharma-u9tjn",
+    "eventSlug": "ethmexico",
+    "title": "Dharma",
+    "tagline": "Dharma tiene la finalidad de ser un token de cambio para recibir ayuda cuando la necesites, sin embargo no podrás comprarlo y sólo puedes adquirirlo ayudando a alguien mas",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9z8z1",
+      "vxwti"
+    ],
+    "detail": {
+      "title": "Dharma",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Gnosis Chain — Best Use",
+        "🎓 Lens Protocol — 🥈 Honors"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "g92d9",
+    "slug": "cryptoassetpayments",
+    "url": "https://ethglobal.com/showcase/cryptoassetpayments-g92d9",
+    "eventSlug": "ethmexico",
+    "title": "CryptoAssetPayments",
+    "tagline": "Crypto assets (NFTs, Tokens, etc) payments scheduler to allow for wider adoption of crypto assets, closing gaps for better inclusion",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CryptoAssetPayments",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "pu1fn",
+    "slug": "woosh",
+    "url": "https://ethglobal.com/showcase/woosh-pu1fn",
+    "eventSlug": "ethmexico",
+    "title": "Woosh",
+    "tagline": "A jargon-free, crypto cash app welcoming the next billion Web2 users of the world.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5",
+      "3zpxc",
+      "9zj01",
+      "vxwti"
+    ],
+    "detail": {
+      "title": "Woosh",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 ETHMexico Finalist",
+        "🏊‍♂️ Worldcoin — Pool Prize",
+        "🏊‍♂️ IPFS/Filecoin — Pool Prize",
+        "🎓 Lens Protocol — 🥈 Honors"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "c87s1",
+    "slug": "ethpoint",
+    "url": "https://ethglobal.com/showcase/ethpoint-c87s1",
+    "eventSlug": "ethmexico",
+    "title": "ETHPoint",
+    "tagline": "We created a Mobile-first and Point of Sale application for the Ethereum and Polygon ecosystem that brings together TradFi with Web3 through WalletConnect.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5",
+      "46q4i",
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "ETHPoint",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 ETHMexico Finalist",
+        "🥇 WalletConnect — 1️⃣ v1.0 Track",
+        "🌳 Polygon — Best Refi Project"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "myhou",
+    "slug": "oasis-nft",
+    "url": "https://ethglobal.com/showcase/oasis-nft-myhou",
+    "eventSlug": "ethmexico",
+    "title": "Oasis NFT",
+    "tagline": "A multi-chain NFT marketplace and wallet where each user can buy NFTs by credit card and cash and can view their NFTs from different chains.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Oasis NFT",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "k7ur9",
+    "slug": "keyppi",
+    "url": "https://ethglobal.com/showcase/keyppi-k7ur9",
+    "eventSlug": "ethmexico",
+    "title": "Keyppi",
+    "tagline": "Keyppi is a zero-knowledge private key recovery platform. We secure your keys by implementing zero-knowledge proof, decentralized storage and identity verification using proof-of-personhood.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5",
+      "46q4i",
+      "3zpxc",
+      "qy8m3",
+      "9zj01",
+      "6wi0d"
+    ],
+    "detail": {
+      "title": "Keyppi",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 ETHMexico Finalist",
+        "🏊‍♂️ WalletConnect — Pool Prize",
+        "🏊‍♂️ Worldcoin — Pool Prize",
+        "🌐 Polygon — Open Track",
+        "🏊‍♂️ IPFS/Filecoin — Pool Prize",
+        "🥉 Mina — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "u63sb",
+    "slug": "shilo",
+    "url": "https://ethglobal.com/showcase/shilo-u63sb",
+    "eventSlug": "ethmexico",
+    "title": "Shilo",
+    "tagline": "A decentralized music streaming platform that gives real value to artists and fans",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "vxwti"
+    ],
+    "detail": {
+      "title": "Shilo",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🌿 Lens Protocol — API Bounty"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "xcnhv",
+    "slug": "playrn",
+    "url": "https://ethglobal.com/showcase/playrn-xcnhv",
+    "eventSlug": "ethmexico",
+    "title": "PLAYRN",
+    "tagline": "Reward fans for listening to  music with valuable utility tokens.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "vxwti"
+    ],
+    "detail": {
+      "title": "PLAYRN",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🌿 Lens Protocol — API Bounty"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "h2i19",
+    "slug": "ethereum-uncensored",
+    "url": "https://ethglobal.com/showcase/ethereum-uncensored-h2i19",
+    "eventSlug": "ethmexico",
+    "title": "Ethereum Uncensored",
+    "tagline": "Public good tool for the Ethereum Community that informs when a block may have been intentionally censored and allows the community to take action against these intentional attacks.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Ethereum Uncensored",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 ETHMexico Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "rfo4z",
+    "slug": "w3-citizens",
+    "url": "https://ethglobal.com/showcase/w3-citizens-rfo4z",
+    "eventSlug": "ethmexico",
+    "title": "W3 Citizens",
+    "tagline": "The project gives a non-transferable ID of identity to every “real” citizen that associates its biometric data, official credentials, and wallet. Users store their credentials to interact in the physical world and to validate their identity in the virtual one.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "W3 Citizens",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "ketwo",
+    "slug": "giftly",
+    "url": "https://ethglobal.com/showcase/giftly-ketwo",
+    "eventSlug": "ethmexico",
+    "title": "Giftly",
+    "tagline": "Giftly is a web3 gift card service powered by Polygon and IPFS. Users can send NFT gift cards to express their love and gratitude to others. Make someone's day special with Giftly.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Giftly",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "👩🏻‍💻 Polygon — Best UX and User Onboarding",
+        "🥇 IPFS/Filecoin — Best use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "4eavr",
+    "slug": "airvertise-eth",
+    "url": "https://ethglobal.com/showcase/airvertise-eth-4eavr",
+    "eventSlug": "ethmexico",
+    "title": "airvertise.eth",
+    "tagline": "Airvertise is a decentralized marketing platform that allows targeting people who interacted with similar kinds of contracts (i.e. NFT collections). End users are paid to view advertisements sent via airdrop, shifting profits to users instead of centralized platforms.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "airvertise.eth",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈Worldcoin — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "f87om",
+    "slug": "credere",
+    "url": "https://ethglobal.com/showcase/credere-f87om",
+    "eventSlug": "ethmexico",
+    "title": "Crēdere",
+    "tagline": "Allows human DeFi users to have 1:1 credit socres based on on-chain data.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Crēdere",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "rpkwp",
+    "slug": "iamm",
+    "url": "https://ethglobal.com/showcase/iamm-rpkwp",
+    "eventSlug": "ethmexico",
+    "title": "IAMM",
+    "tagline": "IAMM [ImpAct Meta-Market] serves as a foundational platform for the entire NFT ecosystem and provides opportunities for many markets to emerge.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "46q4i"
+    ],
+    "detail": {
+      "title": "IAMM",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥉 WalletConnect — 2️⃣ v2.0 Track"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "62np4",
+    "slug": "vaultmi",
+    "url": "https://ethglobal.com/showcase/vaultmi-62np4",
+    "eventSlug": "ethmexico",
+    "title": "Vaultmi",
+    "tagline": "Vaultmi is a zk-app to share files with multiple owners through the Mina protocol.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01",
+      "6wi0d"
+    ],
+    "detail": {
+      "title": "Vaultmi",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS/Filecoin — Pool Prize",
+        "🥉 Mina — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "5y2xi",
+    "slug": "sell-out",
+    "url": "https://ethglobal.com/showcase/sell-out-5y2xi",
+    "eventSlug": "ethmexico",
+    "title": "Sell Out",
+    "tagline": "The best way to checkout in a dApp. Sell Out is a component library for building delightful Web3 checkout experiences.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5",
+      "46q4i",
+      "qy8m3",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Sell Out",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 ETHMexico Finalist",
+        "🏊‍♂️ WalletConnect — Pool Prize",
+        "💊 Polygon — Best Public Goods Project",
+        "🏊‍♂️ IPFS/Filecoin — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "367mt",
+    "slug": "universal-secure-descentralized-identity",
+    "url": "https://ethglobal.com/showcase/universal-secure-descentralized-identity-367mt",
+    "eventSlug": "ethmexico",
+    "title": "Universal Secure Descentralized IDentity",
+    "tagline": "DiDs solution using fingerprints under the NIST protocol with NFQ2 as the basis for creating keys from any IOS or android device",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Universal Secure Descentralized IDentity",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS/Filecoin — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "d7n01",
+    "slug": "hashhunter-xyz",
+    "url": "https://ethglobal.com/showcase/hashhunter-xyz-d7n01",
+    "eventSlug": "ethmexico",
+    "title": "HashHunter.xyz",
+    "tagline": "HashHunter is a chain agnostic block explorer. Hunt hashes. Search streams. All in one easy explorer.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9z8z1",
+      "qy8m3",
+      "pfyco"
+    ],
+    "detail": {
+      "title": "HashHunter.xyz",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Gnosis Chain — Best Use",
+        "🌐 Polygon — Open Track",
+        "📈 The Graph — 🥈 Best Use of Existing Subgraph"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "yor61",
+    "slug": "genoverse-by-genobank-io",
+    "url": "https://ethglobal.com/showcase/genoverse-by-genobank-io-yor61",
+    "eventSlug": "ethmexico",
+    "title": "GenoVerse (by GenoBank.io)",
+    "tagline": "Ethical Marketplace for Consented Biosamples (BioNFTs 🧬) for Research.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "GenoVerse (by GenoBank.io)",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS/Filecoin — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "tqbtt",
+    "slug": "voyage",
+    "url": "https://ethglobal.com/showcase/voyage-tqbtt",
+    "eventSlug": "ethmexico",
+    "title": "Voyage",
+    "tagline": "Voyage is a DApp for Travelers to mint Voyage NFTs, register Memories from travels as Lens posts and get DeFi rewards from destinations visited.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc",
+      "9zj01",
+      "vxwti"
+    ],
+    "detail": {
+      "title": "Voyage",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Worldcoin — Pool Prize",
+        "🏊‍♂️ IPFS/Filecoin — Pool Prize",
+        "📸 Lens Protocol — 🥈 Photo Sharing"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "eb3dw",
+    "slug": "criptotianguis-mx",
+    "url": "https://ethglobal.com/showcase/criptotianguis-mx-eb3dw",
+    "eventSlug": "ethmexico",
+    "title": "criptotianguis.mx",
+    "tagline": "Cripto tianguis MX is a 100% web3 evm phone refills and payments market",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f8ku2"
+    ],
+    "detail": {
+      "title": "criptotianguis.mx",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Chainlink — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "xsi31",
+    "slug": "wemerang",
+    "url": "https://ethglobal.com/showcase/wemerang-xsi31",
+    "eventSlug": "ethmexico",
+    "title": "wemerang",
+    "tagline": "Wemerang is a marketplace to connect brands with everyday heroes, to help the planet, people and animals.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "wemerang",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "bmqos",
+    "slug": "knimo",
+    "url": "https://ethglobal.com/showcase/knimo-bmqos",
+    "eventSlug": "ethmexico",
+    "title": "Knimo",
+    "tagline": "Knimo is a platform built on top of Lens Protocol that enables social clubs to create their own membership ecosystems.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc",
+      "vxwti"
+    ],
+    "detail": {
+      "title": "Knimo",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥉 Worldcoin — Best Use",
+        "🎓 Lens Protocol — 🥈 Honors"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "35pgi",
+    "slug": "dao-dash",
+    "url": "https://ethglobal.com/showcase/dao-dash-35pgi",
+    "eventSlug": "ethmexico",
+    "title": "DAO-Dash",
+    "tagline": "DAO-Dash is a treasury management dashboard for DAO portfolios. It allows for the simulation of portfolio asset distributions, proposal backed rebalancing of fund allocations and real time tracking of changes to the distribution or aggregated value of a DAOs portfolio.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DAO-Dash",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "m6nyz",
+    "slug": "dtt-dex",
+    "url": "https://ethglobal.com/showcase/dtt-dex-m6nyz",
+    "eventSlug": "ethmexico",
+    "title": "$DTT DEX",
+    "tagline": "There is a niche for $DERO w/ pmts since it is much faster than $XMR & you will be able to pay in wrapped stablecoins like $DAI. I paid for a hotel in Mazatlan in DAI but we are working towards bringing wrapped stablecoins to DERO via an Ethereum-DERO bridge.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "$DTT DEX",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "n6roh",
+    "slug": "cypherpunk-citadel-dao",
+    "url": "https://ethglobal.com/showcase/cypherpunk-citadel-dao-n6roh",
+    "eventSlug": "ethmexico",
+    "title": "Cypherpunk Citadel DAO",
+    "tagline": "We aim to create the first online Citadel for the Spanish-speaking world, our DAO focuses on creating content and building community tools to empower the onboarding of the 500 million Spanish speaking people  into the Cryptogenerative Economy.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Cypherpunk Citadel DAO",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "p59vw",
+    "slug": "ethernalhope",
+    "url": "https://ethglobal.com/showcase/ethernalhope-p59vw",
+    "eventSlug": "ethmexico",
+    "title": "EthernalHope",
+    "tagline": "At EthernalHope, we are the experts in searching for missing persons through collaboration and decentralization.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "EthernalHope",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS/Filecoin — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  },
+  {
+    "id": "ckss6",
+    "slug": "alcancia",
+    "url": "https://ethglobal.com/showcase/alcancia-ckss6",
+    "eventSlug": "ethmexico",
+    "title": "Alcancía",
+    "tagline": "The first ReFi Recycle-To-Earn App using the power of Polygon, mobile wallets, and circular economy.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "46q4i",
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "Alcancía",
+      "eventName": "ETHMexico",
+      "eventSlug": "ethmexico",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 WalletConnect — 1️⃣ v1.0 Track",
+        "🌳 Polygon — Best Refi Project"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.886Z"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "eventSlug": "ethmexico",
+  "startedAt": "2026-12-20T04:47:04.862Z",
+  "finishedAt": "2026-12-20T04:47:04.886Z",
+  "listPages": 3,
+  "cards": 94,
+  "winnerCards": 48,
+  "finalistCards": 9,
+  "detailsRequested": 0,
+  "detailsFetched": 94,
+  "detailsFailed": 0,
+  "prizeLines": 115,
+  "prizeLinesParsed": 0,
+  "prizeParseRate": 0,
+  "creditsConsumed": 0,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}
