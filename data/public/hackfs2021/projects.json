@@ -1,0 +1,3251 @@
+[
+  {
+    "id": "nmrcu",
+    "slug": "namdaemun-marketplace-nm",
+    "url": "https://ethglobal.com/showcase/namdaemun-marketplace-nm-nmrcu",
+    "eventSlug": "hackfs2021",
+    "title": "Namdaemun Marketplace",
+    "tagline": "Marketplace for Buyers and Seller utilizing the Polygon MATIC",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Namdaemun Marketplace",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "kdfnv",
+    "slug": "filament-finance",
+    "url": "https://ethglobal.com/showcase/filament-finance-kdfnv",
+    "eventSlug": "hackfs2021",
+    "title": "Filament Finance",
+    "tagline": "A Dapp for managing personal finance, including scheduled streaming payments using NFT anchors.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Filament Finance",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "uegx2",
+    "slug": "dchan",
+    "url": "https://ethglobal.com/showcase/dchan-uegx2",
+    "eventSlug": "hackfs2021",
+    "title": "DChan",
+    "tagline": "DChan is a decentralized meme and picture conversation, where people post on multiple pages referencing there favorite topics while only using Memes and pictures with description",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DChan",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Ceramic Pool prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "f88fk",
+    "slug": "metamark",
+    "url": "https://ethglobal.com/showcase/metamark-f88fk",
+    "eventSlug": "hackfs2021",
+    "title": "METAMARK",
+    "tagline": "Decentralized note that you can trust  and data stored securely",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "METAMARK",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Unlock Protocol Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "zj3ju",
+    "slug": "append",
+    "url": "https://ethglobal.com/showcase/append-zj3ju",
+    "eventSlug": "hackfs2021",
+    "title": "Append",
+    "tagline": "Create a pixel-perfect Web 3.0 blog, store, or app. Drag and drop elements to create an unstoppable website with no code.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Append",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "tw60z",
+    "slug": "pastepin",
+    "url": "https://ethglobal.com/showcase/pastepin-tw60z",
+    "eventSlug": "hackfs2021",
+    "title": "Pastepin",
+    "tagline": "Pastepin is a decentralized pastebin that allows you to share text and files easily.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Pastepin",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "⭐️ HackFS Finalist",
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "ai82o",
+    "slug": "space-fs",
+    "url": "https://ethglobal.com/showcase/space-fs-ai82o",
+    "eventSlug": "hackfs2021",
+    "title": "Space FS",
+    "tagline": "Idea is to Blockchain-based platform for hosting live audio/music/voice events. It's a social platform for the artist to perform and their supporters can join there where both parties get incentives to participate. As of now its incomplete",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Space FS",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "ykaej",
+    "slug": "image-sharing-as-nft",
+    "url": "https://ethglobal.com/showcase/image-sharing-as-nft-ykaej",
+    "eventSlug": "hackfs2021",
+    "title": "Image Sharing as NFT",
+    "tagline": "Image sharing as NFT on IPFS using  NFT.storage by using IPFS this you can store your image and share with your friends using CID",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Image Sharing as NFT",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "r2p6g",
+    "slug": "multichainbot",
+    "url": "https://ethglobal.com/showcase/multichainbot-r2p6g",
+    "eventSlug": "hackfs2021",
+    "title": "MultiChainBot",
+    "tagline": "MultiChainBot - an example of best use of sponsors APIs in a Discord Bot",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MultiChainBot",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Covalent Prize Pool",
+        "Pillar Prize Pool",
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "wk0en",
+    "slug": "juan-obligado-hfs2021",
+    "url": "https://ethglobal.com/showcase/juan-obligado-hfs2021-wk0en",
+    "eventSlug": "hackfs2021",
+    "title": "DxAggregator",
+    "tagline": "Composable price aggregation service which will allow devs to easily access / create and store historical data sets in a descentralized manner",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DxAggregator",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Ceramic Pool prize",
+        "Best use of Fluence and Ceramic or Textile"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "p9yyw",
+    "slug": "innovatract",
+    "url": "https://ethglobal.com/showcase/innovatract-p9yyw",
+    "eventSlug": "hackfs2021",
+    "title": "Innovatract",
+    "tagline": "A smart contract that enables users to enter binding contracts with themselves",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Innovatract",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "gqr7g",
+    "slug": "inlight-meditation",
+    "url": "https://ethglobal.com/showcase/inlight-meditation-gqr7g",
+    "eventSlug": "hackfs2021",
+    "title": "InLight Meditation",
+    "tagline": "A meditation timer and progress tracking app that mints an NFT for every meditation session. Buy and sell meditation NFTs inside the app.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "InLight Meditation",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "wdvxq",
+    "slug": "out-of-the-ether",
+    "url": "https://ethglobal.com/showcase/out-of-the-ether-wdvxq",
+    "eventSlug": "hackfs2021",
+    "title": "Out of the Ether",
+    "tagline": "One-click NFT minting from 'screesnhot' of animated Canvas. Animation is an Ethereum logo silhouette with scaling rectangles from within it.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Out of the Ether",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "psa46",
+    "slug": "unstoppable-clubs",
+    "url": "https://ethglobal.com/showcase/unstoppable-clubs-psa46",
+    "eventSlug": "hackfs2021",
+    "title": "Unstoppable Clubs",
+    "tagline": "Creators can create clubs where people can become members and have access to exclusive content. Everything is decentralised. No one can censor anything.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Unstoppable Clubs",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Textile Pool Prize",
+        "Best new subgraph runner up"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "535dw",
+    "slug": "nftfreezer",
+    "url": "https://ethglobal.com/showcase/nftfreezer-535dw",
+    "eventSlug": "hackfs2021",
+    "title": "NFTFreezer",
+    "tagline": "Not all NFT projects have metadata uploaded to IPFS. NFTFreezer is a way for NFT collectors to upload their NFTs on chain and have their metadata and images stored on the polygon chain.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFTFreezer",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "p2w3g",
+    "slug": "jrnlst",
+    "url": "https://ethglobal.com/showcase/jrnlst-p2w3g",
+    "eventSlug": "hackfs2021",
+    "title": "jrnlst",
+    "tagline": "A decentralized text differencing and change tracking tool to compare immutable versions of text. Built for journalists and publishers in an effort to foster transparency in corrections, retractions and updates made to published pieces. Think of git diffs, but for articles.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "jrnlst",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "s348q",
+    "slug": "chill-with-audius",
+    "url": "https://ethglobal.com/showcase/chill-with-audius-s348q",
+    "eventSlug": "hackfs2021",
+    "title": "Chill with Audius",
+    "tagline": "Discover Popular Music along with info about Genres. Shuffle some music or just let it play continuously.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Chill with Audius",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "xnycw",
+    "slug": "p2p-advertising",
+    "url": "https://ethglobal.com/showcase/p2p-advertising-xnycw",
+    "eventSlug": "hackfs2021",
+    "title": "P2P Advertising",
+    "tagline": "P2P advertising using Polygon Blockchain and Chainlink. It also uses Chainlink and Metamask.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "P2P Advertising",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "q6cfe",
+    "slug": "om-parikh-hfs2021",
+    "url": "https://ethglobal.com/showcase/om-parikh-hfs2021-q6cfe",
+    "eventSlug": "hackfs2021",
+    "title": "Decentralized Git",
+    "tagline": "This is decentralized version of git which allows basic functionalities of git",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Decentralized Git",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "v7iya",
+    "slug": "meme-lord-game-built-with-jvm-metaverse",
+    "url": "https://ethglobal.com/showcase/meme-lord-game-built-with-jvm-metaverse-v7iya",
+    "eventSlug": "hackfs2021",
+    "title": "Meme Lord Game built with JVM Metaverse",
+    "tagline": "JVM is a metaverse platform and Meme Lord Adventure is a Polygon based play-to-earn meme community game built using NFT on IPFS and related technologies.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Meme Lord Game built with JVM Metaverse",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "m1taf",
+    "slug": "nft-options",
+    "url": "https://ethglobal.com/showcase/nft-options-m1taf",
+    "eventSlug": "hackfs2021",
+    "title": "NFT Options",
+    "tagline": "NFT options protocol using IPFS and UMA long short pair library.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFT Options",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "kkxtb",
+    "slug": "bulletin-block-system",
+    "url": "https://ethglobal.com/showcase/bulletin-block-system-kkxtb",
+    "eventSlug": "hackfs2021",
+    "title": "Bulletin Block System",
+    "tagline": "Bulletin Block System: An homage to BBSes as a board of scrolling blocks of ANSi art",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Bulletin Block System",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "2996h",
+    "slug": "pulp",
+    "url": "https://ethglobal.com/showcase/pulp-2996h",
+    "eventSlug": "hackfs2021",
+    "title": "Pulp",
+    "tagline": "Pulp is a distributed publishing platform built on Ethereum and IPFS. Not your keys? Not your Subscriber.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Pulp",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "nyi6n",
+    "slug": "storage-monkey",
+    "url": "https://ethglobal.com/showcase/storage-monkey-nyi6n",
+    "eventSlug": "hackfs2021",
+    "title": "Storage Monkey",
+    "tagline": "Storage Monkey lets users share their address aliases across DApps, in a secure and decentralised fashion.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Storage Monkey",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Runner up for best use of Superfluid"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "809to",
+    "slug": "blockchain-robotics",
+    "url": "https://ethglobal.com/showcase/blockchain-robotics-809to",
+    "eventSlug": "hackfs2021",
+    "title": "Blockchain Robotics",
+    "tagline": "A framework for integrating IoT devices and blockchain applications",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Blockchain Robotics",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "ippa1",
+    "slug": "block-map",
+    "url": "https://ethglobal.com/showcase/block-map-ippa1",
+    "eventSlug": "hackfs2021",
+    "title": "Block Map",
+    "tagline": "There are so many services an user uses nowadays. This app will help visualize user's DeFi ecosystems.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Block Map",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "ifqsr",
+    "slug": "nebary",
+    "url": "https://ethglobal.com/showcase/nebary-ifqsr",
+    "eventSlug": "hackfs2021",
+    "title": "Nebary",
+    "tagline": "iOS Siri bridge to IPFS/Filecoin built as an iOS Shortcut which leverages the Estuary API.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "Nebary",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "unr9z",
+    "slug": "dough-maker",
+    "url": "https://ethglobal.com/showcase/dough-maker-unr9z",
+    "eventSlug": "hackfs2021",
+    "title": "Dough Maker",
+    "tagline": "Dough maker is a project for turning data into Web3 dough on blockchain",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f8ku2",
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "Dough Maker",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Chainlink Pool Prize",
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "ochoe",
+    "slug": "babel",
+    "url": "https://ethglobal.com/showcase/babel-ochoe",
+    "eventSlug": "hackfs2021",
+    "title": "Babel",
+    "tagline": "Babel is a generative NFT protocol, allowing users to contribute to a collaborative poem with words that they own.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f8ku2"
+    ],
+    "detail": {
+      "title": "Babel",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Chainlink Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "kvujs",
+    "slug": "audiustip",
+    "url": "https://ethglobal.com/showcase/audiustip-kvujs",
+    "eventSlug": "hackfs2021",
+    "title": "AudiusTip",
+    "tagline": "AudiusTip - Musician-Fan token liquidity service which aid support & buy items",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3kfd8"
+    ],
+    "detail": {
+      "title": "AudiusTip",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Audius Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "ouku6",
+    "slug": "frakture",
+    "url": "https://ethglobal.com/showcase/frakture-ouku6",
+    "eventSlug": "hackfs2021",
+    "title": "Frakture",
+    "tagline": "Factory for ongoing revenue sharing, using Superfluid IDA, storing data on IPFS.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "Frakture",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Protocol Labs Pool Prize",
+        "Runner up for best use of Superfluid"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "s78j9",
+    "slug": "doxx",
+    "url": "https://ethglobal.com/showcase/doxx-s78j9",
+    "eventSlug": "hackfs2021",
+    "title": "Doxx",
+    "tagline": "A web3 notebook linked to your ENS name. Edit text, upload files and images, and publish to the decentralized web.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "96pd9",
+      "96pd9",
+      "xdat5",
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "Doxx",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Ceramic Pool prize",
+        "Best use of Ceramic or IDX",
+        "⭐️ HackFS Finalist",
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "4sy4k",
+    "slug": "immutable-news",
+    "url": "https://ethglobal.com/showcase/immutable-news-4sy4k",
+    "eventSlug": "hackfs2021",
+    "title": "Immutable News",
+    "tagline": "The idea will be to have few stories a day that is related to news of the day that seems important to the author of the new and voters of the new, that deserves to be remembered (e.g. a plane crash, a nobel prize, etc...)",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Immutable News",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "icpd7",
+    "slug": "generatxor",
+    "url": "https://ethglobal.com/showcase/generatxor-icpd7",
+    "eventSlug": "hackfs2021",
+    "title": "GENERATXOR",
+    "tagline": "The focus for this project was NFT creation and storage with interaction on layer one and layer two.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GENERATXOR",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "w3zvb",
+    "slug": "web3-dev-tools",
+    "url": "https://ethglobal.com/showcase/web3-dev-tools-w3zvb",
+    "eventSlug": "hackfs2021",
+    "title": "Web3 Dev Tools",
+    "tagline": "Web3 Dev Tools consists of dev tools powered by Web3 technologies. As of now, it includes Container Registry & NFT Detection using machine learning models (AI Hub).",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "Web3 Dev Tools",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "c6acm",
+    "slug": "blockhead-the-hackfs-web-3-0-update",
+    "url": "https://ethglobal.com/showcase/blockhead-the-hackfs-web-3-0-update-c6acm",
+    "eventSlug": "hackfs2021",
+    "title": "Blockhead: The HackFS Web 3.0 Update",
+    "tagline": "The building continues! Adding Ceramic/IDX decentralized identity authentication, historical transactions via Etherspot & Covalent, IPFS gateway controls, and an Audius explorer/music player to Blockhead, a crypto portfolio/block explorer/DeFi/web 3.0 interface!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "oiv32",
+      "3kfd8",
+      "96pd9",
+      "f8ku2",
+      "f7o0p",
+      "mdb6w",
+      "a1him"
+    ],
+    "detail": {
+      "title": "Blockhead: The HackFS Web 3.0 Update",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Aave Grants DAO Prize Pool",
+        "Audius Pool Prize",
+        "Ceramic Pool prize",
+        "Chainlink Pool Prize",
+        "Covalent Prize Pool",
+        "Livepeer Prize Pool",
+        "Pillar Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "qfv4e",
+    "slug": "web3-dark-mode",
+    "url": "https://ethglobal.com/showcase/web3-dark-mode-qfv4e",
+    "eventSlug": "hackfs2021",
+    "title": "Web3 Dark Mode",
+    "tagline": "Change website designs and crowdsource the edits to increase your reputation.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Web3 Dark Mode",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "1q34z",
+    "slug": "vitrine",
+    "url": "https://ethglobal.com/showcase/vitrine-1q34z",
+    "eventSlug": "hackfs2021",
+    "title": "Vitrine",
+    "tagline": "Vitrine is the Web3 User Profile. It aggregates all different types of assets from different chains and metaverse apps",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Vitrine",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "74r2z",
+    "slug": "piyoush-choudhary-hfs2021",
+    "url": "https://ethglobal.com/showcase/piyoush-choudhary-hfs2021-74r2z",
+    "eventSlug": "hackfs2021",
+    "title": "Creators CrowdFund",
+    "tagline": "This dapp is designed in such a way that creators can raise the funds in milestone and funders can vote on quality of campaign following which contract will decide weather creator is fraud or not and will only release funds when milestone is reached!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Creators CrowdFund",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "oovzo",
+    "slug": "petgram",
+    "url": "https://ethglobal.com/showcase/petgram-oovzo",
+    "eventSlug": "hackfs2021",
+    "title": "Petgram",
+    "tagline": "PetGram is a decentralized version of the Instagram platform where each viewer pays to have access to the exclusive content of their favorite pets.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq",
+      "r9t85"
+    ],
+    "detail": {
+      "title": "Petgram",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Protocol Labs Pool Prize",
+        "Unlock Protocol Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "vec8q",
+    "slug": "nftaftermarket",
+    "url": "https://ethglobal.com/showcase/nftaftermarket-vec8q",
+    "eventSlug": "hackfs2021",
+    "title": "NFTaftermarket",
+    "tagline": "SuperXEROX V2 SDK released for developers to create their own NFT copy machines.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "a1him",
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "NFTaftermarket",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Pillar Prize Pool",
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "u17ah",
+    "slug": "snapnft",
+    "url": "https://ethglobal.com/showcase/snapnft-u17ah",
+    "eventSlug": "hackfs2021",
+    "title": "SnapNFT",
+    "tagline": "We are building a decetralised solution to create and sell AR Filters as NFTs. People can use these AR Filters to take pictures and videos and post it directly on our platform.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3kfd8",
+      "96pd9",
+      "f8ku2",
+      "f7o0p",
+      "s0vuq",
+      "eov0f",
+      "f2so0"
+    ],
+    "detail": {
+      "title": "SnapNFT",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Audius Pool Prize",
+        "Ceramic Pool prize",
+        "Chainlink Pool Prize",
+        "Covalent Prize Pool",
+        "Protocol Labs Pool Prize",
+        "Textile Pool Prize",
+        "Zora Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "sunsz",
+    "slug": "easy-web3",
+    "url": "https://ethglobal.com/showcase/easy-web3-sunsz",
+    "eventSlug": "hackfs2021",
+    "title": "Easy Web3",
+    "tagline": "A website builder for non-coder to create simple web3 applications",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3kfd8",
+      "f7o0p",
+      "mdb6w",
+      "s0vuq",
+      "f2so0"
+    ],
+    "detail": {
+      "title": "Easy Web3",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Audius Pool Prize",
+        "Covalent Prize Pool",
+        "Livepeer Prize Pool",
+        "Protocol Labs Pool Prize",
+        "Zora Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "ckmg9",
+    "slug": "p2p-game",
+    "url": "https://ethglobal.com/showcase/p2p-game-ckmg9",
+    "eventSlug": "hackfs2021",
+    "title": "p2p game",
+    "tagline": "p2p game(tic-tac-toe) using libp2p, stores game data on web3.storage.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "p2p game",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "q2zmm",
+    "slug": "filscan",
+    "url": "https://ethglobal.com/showcase/filscan-q2zmm",
+    "eventSlug": "hackfs2021",
+    "title": "Filscan",
+    "tagline": "Filscan provides one-stop data service for participants of Filecoin ecosystem.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "eov0f"
+    ],
+    "detail": {
+      "title": "Filscan",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Textile Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "ns1v6",
+    "slug": "kopper",
+    "url": "https://ethglobal.com/showcase/kopper-ns1v6",
+    "eventSlug": "hackfs2021",
+    "title": "Kopper",
+    "tagline": "Decentralized Music Streaming Platform that allows music artists to form a close community with their fans through music streaming, distribution, and event promoting.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "oiv32",
+      "f8ku2"
+    ],
+    "detail": {
+      "title": "Kopper",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Aave Grants DAO Prize Pool",
+        "Chainlink Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "jmajp",
+    "slug": "kensho",
+    "url": "https://ethglobal.com/showcase/kensho-jmajp",
+    "eventSlug": "hackfs2021",
+    "title": "Kensho",
+    "tagline": "Solving  issues of trust in the higher education space using blockchain.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Kensho",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "cj45i",
+    "slug": "courtify",
+    "url": "https://ethglobal.com/showcase/courtify-cj45i",
+    "eventSlug": "hackfs2021",
+    "title": "Courtify",
+    "tagline": "A platform for storing tamper proof evidence for the Court Proceedings.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Courtify",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "i7f02",
+    "slug": "openlabs",
+    "url": "https://ethglobal.com/showcase/openlabs-i7f02",
+    "eventSlug": "hackfs2021",
+    "title": "OpenLabs",
+    "tagline": "OpenLabs is a blockchain-based peer review platform for scholarly research that promotes open science through the use of tokenomics and a robust reputation system. Our mission is to mitigate the replication crisis currently experienced in the soft sciences.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "96pd9",
+      "f8ku2",
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "OpenLabs",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Ceramic Pool prize",
+        "Chainlink Pool Prize",
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "1zr5z",
+    "slug": "web3comics",
+    "url": "https://ethglobal.com/showcase/web3comics-1zr5z",
+    "eventSlug": "hackfs2021",
+    "title": "web3comics",
+    "tagline": "Webcomics for the web3 so that content creators can find new ways to monetize their comics and users can support their favorite artists by collecting NFTs of their publications",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "96pd9",
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "web3comics",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Ceramic Pool prize",
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "3od9b",
+    "slug": "p2p-lending-platform",
+    "url": "https://ethglobal.com/showcase/p2p-lending-platform-3od9b",
+    "eventSlug": "hackfs2021",
+    "title": "P2P Lending Platform",
+    "tagline": "A Peer to Peer exchange that uses ERC-721 token standards to allow the lending and borrowing of real world items.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "P2P Lending Platform",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "kc9ix",
+    "slug": "checkoutfs",
+    "url": "https://ethglobal.com/showcase/checkoutfs-kc9ix",
+    "eventSlug": "hackfs2021",
+    "title": "CheckoutFS",
+    "tagline": "Create instant checkout pages for your business or service hosted on IPFS.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3kfd8",
+      "96pd9",
+      "96pd9",
+      "b2u1b",
+      "a1him",
+      "s0vuq",
+      "r9t85"
+    ],
+    "detail": {
+      "title": "CheckoutFS",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Audius Pool Prize",
+        "Ceramic Pool prize",
+        "Best use of Ceramic alongside another sponsor",
+        "Fluence use honorable mention",
+        "Pillar Prize Pool",
+        "Protocol Labs Grand Prize Winner",
+        "Unlock Protocol Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "wqv9t",
+    "slug": "fidelius-eth",
+    "url": "https://ethglobal.com/showcase/fidelius-eth-wqv9t",
+    "eventSlug": "hackfs2021",
+    "title": "Fidelius.eth",
+    "tagline": "Fidelius.eth  is a dApp used to share organizational secrets among DAO members using Ethereum identities. The age of the encrypted DAOs is about to begin!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "96pd9"
+    ],
+    "detail": {
+      "title": "Fidelius.eth",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Ceramic Pool prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "pqw6r",
+    "slug": "decentralised-social-media",
+    "url": "https://ethglobal.com/showcase/decentralised-social-media-pqw6r",
+    "eventSlug": "hackfs2021",
+    "title": "Decentralised Social Media",
+    "tagline": "Provide a decentralised social media for users to interact with friends and community and also provide an option to sell some of the content as NFT for content creators.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f2so0"
+    ],
+    "detail": {
+      "title": "Decentralised Social Media",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Zora Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "kzae0",
+    "slug": "shuttersea",
+    "url": "https://ethglobal.com/showcase/shuttersea-kzae0",
+    "eventSlug": "hackfs2021",
+    "title": "ShutterSea",
+    "tagline": "Unsplash on IPFS: A decentralized platform for downloading high-quality stock photos.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "96pd9",
+      "s0vuq",
+      "eov0f"
+    ],
+    "detail": {
+      "title": "ShutterSea",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Ceramic Pool prize",
+        "Protocol Labs Pool Prize",
+        "Textile Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "xquik",
+    "slug": "upld",
+    "url": "https://ethglobal.com/showcase/upld-xquik",
+    "eventSlug": "hackfs2021",
+    "title": "Upld",
+    "tagline": "Upld is a video sharing website built on top of IPFS. The main goal of the platform is to be able to provide content creators with the ability of monetizing their contents, without filling up their users screentime with ads.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3kfd8",
+      "r9t85"
+    ],
+    "detail": {
+      "title": "Upld",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Audius Pool Prize",
+        "Unlock Protocol Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "jvo4o",
+    "slug": "cryptopotatoes",
+    "url": "https://ethglobal.com/showcase/cryptopotatoes-jvo4o",
+    "eventSlug": "hackfs2021",
+    "title": "CryptoPotatoes",
+    "tagline": "Memory game where users can match cute pairs of potatoes and buy as NFTs",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CryptoPotatoes",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "uxu93",
+    "slug": "cidsign",
+    "url": "https://ethglobal.com/showcase/cidsign-uxu93",
+    "eventSlug": "hackfs2021",
+    "title": "cidSign",
+    "tagline": "Sign CIDs on Ethereum Blockchain and verify address using DNS",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "cidSign",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "z0r9k",
+    "slug": "sprout",
+    "url": "https://ethglobal.com/showcase/sprout-z0r9k",
+    "eventSlug": "hackfs2021",
+    "title": "Sprout",
+    "tagline": "Decentralized Medium+Twitter powered by web3, smart contracts, and IPFS.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f7o0p",
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "Sprout",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Covalent Prize Pool",
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "e8m2w",
+    "slug": "braineumverse",
+    "url": "https://ethglobal.com/showcase/braineumverse-e8m2w",
+    "eventSlug": "hackfs2021",
+    "title": "BraineumVerse",
+    "tagline": "BraineumVerse is the mapping of the real world into the mind-space of a pseudo-AI called Braineum to simplify life and its interactions.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "BraineumVerse",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "8myf0",
+    "slug": "mote",
+    "url": "https://ethglobal.com/showcase/mote-8myf0",
+    "eventSlug": "hackfs2021",
+    "title": "Mote",
+    "tagline": "Mote is a social media Dapp for podcast-style 1:1 conversations. Conversations are saved as NFTs, which are fractionated & speculated on by followers.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "Mote",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "ie6gn",
+    "slug": "medical-images-uploaded-to-filecoin-by-openvessels",
+    "url": "https://ethglobal.com/showcase/medical-images-uploaded-to-filecoin-by-openvessels-ie6gn",
+    "eventSlug": "hackfs2021",
+    "title": "Medical Images uploaded to FileCoin by OpenVessels",
+    "tagline": "healthcare systems are required by law to keep a CT scan on file for 7 years storage cost can be costly so providing a feature to access FileCoin with Medical Datapipeline",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "Medical Images uploaded to FileCoin by OpenVessels",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "n1sid",
+    "slug": "crypto-devs-nft",
+    "url": "https://ethglobal.com/showcase/crypto-devs-nft-n1sid",
+    "eventSlug": "hackfs2021",
+    "title": "Crypto Devs NFT",
+    "tagline": "A non-transferrable NFT that serves as a personal portfolio/resume for aspiring crypto developers.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "Crypto Devs NFT",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "037iw",
+    "slug": "cryptoastmasters-org",
+    "url": "https://ethglobal.com/showcase/cryptoastmasters-org-037iw",
+    "eventSlug": "hackfs2021",
+    "title": "Cryptoastmasters.org",
+    "tagline": "We are building a community of people who want to get better at communicating, improve public speaking and learn leadership skills. Members would participate in meetings by preparing, delivering crypto or blockchain presentations and getting feedback.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Cryptoastmasters.org",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "ptb6d",
+    "slug": "difo",
+    "url": "https://ethglobal.com/showcase/difo-ptb6d",
+    "eventSlug": "hackfs2021",
+    "title": "Difo",
+    "tagline": "DIFO - Derivated Income Funding Operations; Non-zero-sum structure - For funding or for subscription and Quadratic Funding option.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Difo",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "239db",
+    "slug": "the-mango-jelly-hackfs",
+    "url": "https://ethglobal.com/showcase/the-mango-jelly-hackfs-239db",
+    "eventSlug": "hackfs2021",
+    "title": "The Mango Jelly",
+    "tagline": "Earn passive income using your NFTs. How? Sell merch with your NFTs. Discover The Mango Jelly's NFT plus Print on Demand solution.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "The Mango Jelly",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "3jbvm",
+    "slug": "fungyproof",
+    "url": "https://ethglobal.com/showcase/fungyproof-3jbvm",
+    "eventSlug": "hackfs2021",
+    "title": "FungyProof",
+    "tagline": "A Third-Party Grading and Enrichments Platform for the token metaverse.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "96pd9",
+      "f7o0p",
+      "xdat5",
+      "s0vuq",
+      "eov0f"
+    ],
+    "detail": {
+      "title": "FungyProof",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Ceramic Pool prize",
+        "Covalent Prize Pool",
+        "⭐️ HackFS Finalist",
+        "Protocol Labs Pool Prize",
+        "Textile Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "w3ep5",
+    "slug": "fen-san-de-majiang",
+    "url": "https://ethglobal.com/showcase/fen-san-de-majiang-w3ep5",
+    "eventSlug": "hackfs2021",
+    "title": "Decentralized Mahjong",
+    "tagline": "Mahjong but decentralized with the option of betting. It stores logs in IPFS.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "96pd9",
+      "s0vuq",
+      "eov0f"
+    ],
+    "detail": {
+      "title": "Decentralized Mahjong",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Ceramic Pool prize",
+        "Protocol Labs Pool Prize",
+        "Textile Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "2c3fz",
+    "slug": "carbonreviews",
+    "url": "https://ethglobal.com/showcase/carbonreviews-2c3fz",
+    "eventSlug": "hackfs2021",
+    "title": "CarbonReviews",
+    "tagline": "Decentralized and tamper-proof review mechanism for consumers to rate the carbon footprint of products available in major supermarkets in the country and help other consumers to make more informed purchases on the products.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "CarbonReviews",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "3es2q",
+    "slug": "defi-together-moon-together",
+    "url": "https://ethglobal.com/showcase/defi-together-moon-together-3es2q",
+    "eventSlug": "hackfs2021",
+    "title": "Defi Together - Moon Together",
+    "tagline": "Chat and invest in Defi together with friends, no trust required.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "96pd9"
+    ],
+    "detail": {
+      "title": "Defi Together - Moon Together",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Ceramic Pool prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "qx781",
+    "slug": "nftrail",
+    "url": "https://ethglobal.com/showcase/nftrail-qx781",
+    "eventSlug": "hackfs2021",
+    "title": "NFTrail",
+    "tagline": "Create an On-Chain Documentation Trail for your physical assets using a combination of NFTs, IPFS Document storage and Chainlink Oracles.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f8ku2",
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "NFTrail",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Chainlink Pool Prize",
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "tcvxd",
+    "slug": "atlantis-world",
+    "url": "https://ethglobal.com/showcase/atlantis-world-tcvxd",
+    "eventSlug": "hackfs2021",
+    "title": "Atlantis World",
+    "tagline": "A virtual world where you can live, work, play + earn: we are building the first lightweight metaverse enabling interactive, token-gated community spaces powered by secure DeFi.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "oiv32",
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "Atlantis World",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Aave Grants DAO Prize Pool",
+        "Best DeFi Project on Polygon"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "r9d87",
+    "slug": "footprints",
+    "url": "https://ethglobal.com/showcase/footprints-r9d87",
+    "eventSlug": "hackfs2021",
+    "title": "Footprints",
+    "tagline": "Location based memorials and Photography Specific NFT marketplace with inbuilt tool to identify counterfeit NFTs",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "Footprints",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "a0k5k",
+    "slug": "filedag",
+    "url": "https://ethglobal.com/showcase/filedag-a0k5k",
+    "eventSlug": "hackfs2021",
+    "title": "FileDAG",
+    "tagline": "FileDAG is a decentralized storage solution based on IPFS. It will provide high-quality and efficient IPFS Pin Service and customized network service based on customer requirements.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FileDAG",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "51o6e",
+    "slug": "cryptoshooters",
+    "url": "https://ethglobal.com/showcase/cryptoshooters-51o6e",
+    "eventSlug": "hackfs2021",
+    "title": "CryptoShooters",
+    "tagline": "CypherShooters is a blockchain play-and-earn game that gives you the opportunity to battle enemies with a mix of Operators and Gun NFTs. In the world of CypherShooters, you must put together a team of operators and arm them with the best guns available to take down the enemies.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "f8ku2",
+      "xdat5",
+      "qy8m3",
+      "s0vuq",
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "CryptoShooters",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Chainlink Pool Prize",
+        "⭐️ HackFS Finalist",
+        "Best NFT or Gaming Project on Polygon",
+        "Protocol Labs Grand Prize Winner",
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "m88hy",
+    "slug": "defiwiki",
+    "url": "https://ethglobal.com/showcase/defiwiki-m88hy",
+    "eventSlug": "hackfs2021",
+    "title": "DeFiWiki",
+    "tagline": "DeFiWiki is a platform with information about DeFi projects. Its advantages are that the content is immutable(IPFS), attributable(signed by creator) and there are tokenomic incentives in place to ensure high content quality and curation.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DeFiWiki",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "dqtmo",
+    "slug": "xirva",
+    "url": "https://ethglobal.com/showcase/xirva-dqtmo",
+    "eventSlug": "hackfs2021",
+    "title": "xirva",
+    "tagline": "Xirva (pronounced Kirva) is the decentralized version of Arxiv.  Publish, store and share your scientific papers using IPFS.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5",
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "xirva",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "⭐️ HackFS Finalist",
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "b37sd",
+    "slug": "ethblox",
+    "url": "https://ethglobal.com/showcase/ethblox-b37sd",
+    "eventSlug": "hackfs2021",
+    "title": "EthBlox",
+    "tagline": "A social platform for users to share their NFTs, join communities, and make friends—with all posts and communication hosted on IPFS.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "96pd9",
+      "f7o0p"
+    ],
+    "detail": {
+      "title": "EthBlox",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Ceramic Pool prize",
+        "Covalent Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "9brhy",
+    "slug": "disco-rock-repo",
+    "url": "https://ethglobal.com/showcase/disco-rock-repo-9brhy",
+    "eventSlug": "hackfs2021",
+    "title": "Disco Rock Repo",
+    "tagline": "Last 60 years of popular music video and audio file repository.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq",
+      "eov0f"
+    ],
+    "detail": {
+      "title": "Disco Rock Repo",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Protocol Labs Pool Prize",
+        "Textile Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "bss48",
+    "slug": "rightoken",
+    "url": "https://ethglobal.com/showcase/rightoken-bss48",
+    "eventSlug": "hackfs2021",
+    "title": "Rightoken",
+    "tagline": "Rightoken is reimagining the music industry by building a stock market for music",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq",
+      "f2so0"
+    ],
+    "detail": {
+      "title": "Rightoken",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Protocol Labs Pool Prize",
+        "Zora Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "r078r",
+    "slug": "netsepio",
+    "url": "https://ethglobal.com/showcase/netsepio-r078r",
+    "eventSlug": "hackfs2021",
+    "title": "NetSepio",
+    "tagline": "Browser Extension allowing users to review a website (or any virtual asset) minted as an NFT for making web browsing experience safer",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "96pd9"
+    ],
+    "detail": {
+      "title": "NetSepio",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Ceramic Pool prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "6tstk",
+    "slug": "project-infinity",
+    "url": "https://ethglobal.com/showcase/project-infinity-6tstk",
+    "eventSlug": "hackfs2021",
+    "title": "Project Infinity",
+    "tagline": "Infinity Portal of NFTs, create NFTs within NFTs to traverse through different portals.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "Project Infinity",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "mzz76",
+    "slug": "blizzt",
+    "url": "https://ethglobal.com/showcase/blizzt-mzz76",
+    "eventSlug": "hackfs2021",
+    "title": "Blizzt",
+    "tagline": "Blizzt evolution NFTs is a NFT that can evolve to another phases. It's designed to use in the video game industry supporting two evolving methods, free2play and pay2win",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Blizzt",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "qam9m",
+    "slug": "fivetoken",
+    "url": "https://ethglobal.com/showcase/fivetoken-qam9m",
+    "eventSlug": "hackfs2021",
+    "title": "FiveToken",
+    "tagline": "to bridge Filecoin ecosystem to Web 3 metaverse with reliable ID management",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FiveToken",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "rw4ge",
+    "slug": "coffee-chain",
+    "url": "https://ethglobal.com/showcase/coffee-chain-rw4ge",
+    "eventSlug": "hackfs2021",
+    "title": "Coffee Chain",
+    "tagline": "Marketplace with digital payment systems, which provides traceability and digital certificates based on IPFS and the Filecoin Blockchain.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "Coffee Chain",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "4a258",
+    "slug": "certificate-maker-nft",
+    "url": "https://ethglobal.com/showcase/certificate-maker-nft-4a258",
+    "eventSlug": "hackfs2021",
+    "title": "Certificate Maker NFT",
+    "tagline": "A dapp where users can use certificate template to create certificate and upload it to IPFS",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f8ku2",
+      "s0vuq",
+      "r9t85"
+    ],
+    "detail": {
+      "title": "Certificate Maker NFT",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Chainlink Pool Prize",
+        "Protocol Labs Pool Prize",
+        "Unlock Protocol Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "8cyfe",
+    "slug": "dapper",
+    "url": "https://ethglobal.com/showcase/dapper-8cyfe",
+    "eventSlug": "hackfs2021",
+    "title": "Dapper",
+    "tagline": "Dapper is a meta-NFT handshake collectible based on Ethereum. We provide iconic handshakes from the web for you to mint!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Dapper",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "fr8x4",
+    "slug": "googli-eth",
+    "url": "https://ethglobal.com/showcase/googli-eth-fr8x4",
+    "eventSlug": "hackfs2021",
+    "title": "googli.eth",
+    "tagline": "creating a blockchain based notary service with final document minted to  nfts. Native token reward system.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq",
+      "r9t85"
+    ],
+    "detail": {
+      "title": "googli.eth",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Protocol Labs Pool Prize",
+        "Unlock Protocol Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "oc9eg",
+    "slug": "spect",
+    "url": "https://ethglobal.com/showcase/spect-oc9eg",
+    "eventSlug": "hackfs2021",
+    "title": "Spect",
+    "tagline": "Spect is a reputation based deal making  protocol that makes it easy for contributors to contribute to Web 3.0 projects and the projects to find talented contributors.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f8ku2",
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "Spect",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Chainlink Pool Prize",
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "89zwg",
+    "slug": "games-vault",
+    "url": "https://ethglobal.com/showcase/games-vault-89zwg",
+    "eventSlug": "hackfs2021",
+    "title": "Games Vault",
+    "tagline": "Games Vault is a decentralised game distribution eco-system. This includes a game NFT marketplace, game libraries and developer portal with profile and game upload functionality.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq",
+      "s0vuq",
+      "eov0f",
+      "pfyco",
+      "r9t85"
+    ],
+    "detail": {
+      "title": "Games Vault",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Protocol Labs Grand Prize Winner",
+        "Protocol Labs Pool Prize",
+        "Textile Pool Prize",
+        "Best use of existing subgraphs of the sponsors",
+        "Unlock Protocol Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "vgr7w",
+    "slug": "geddit",
+    "url": "https://ethglobal.com/showcase/geddit-vgr7w",
+    "eventSlug": "hackfs2021",
+    "title": "Geddit",
+    "tagline": "Social media platform developed by using blockchain technology and introduce a social networking decentralized application.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Geddit",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "4e4xp",
+    "slug": "saturn",
+    "url": "https://ethglobal.com/showcase/saturn-4e4xp",
+    "eventSlug": "hackfs2021",
+    "title": "Saturn",
+    "tagline": "P2P decentralized file sharing application without any limits. Think Wetransfer, but way better.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "96pd9",
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "Saturn",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Ceramic Pool prize",
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "bsgpw",
+    "slug": "filecoin-payment-bridge",
+    "url": "https://ethglobal.com/showcase/filecoin-payment-bridge-bsgpw",
+    "eventSlug": "hackfs2021",
+    "title": "Filecoin Payment Bridge",
+    "tagline": "A multichain payment solution for Filecoin system  in one platform",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f8ku2"
+    ],
+    "detail": {
+      "title": "Filecoin Payment Bridge",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Chainlink Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "g1dvr",
+    "slug": "scholardao",
+    "url": "https://ethglobal.com/showcase/scholardao-g1dvr",
+    "eventSlug": "hackfs2021",
+    "title": "ScholarDAO",
+    "tagline": "Democratize research using a decentralized peer-review mechanism, reputation system of scientists, validators & papers, and a citations indexer.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5",
+      "pfyco"
+    ],
+    "detail": {
+      "title": "ScholarDAO",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "⭐️ HackFS Finalist",
+        "Best new subgraph runner up"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "4xqo5",
+    "slug": "metabank",
+    "url": "https://ethglobal.com/showcase/metabank-4xqo5",
+    "eventSlug": "hackfs2021",
+    "title": "METABANK",
+    "tagline": "We are creating a Banking Dapp that provides  savings account and 'digital credit card' for the Metaverse",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "METABANK",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "dd4z9",
+    "slug": "watchhh",
+    "url": "https://ethglobal.com/showcase/watchhh-dd4z9",
+    "eventSlug": "hackfs2021",
+    "title": "Watchhh",
+    "tagline": "Watchhh - a censorship/takedown resistant archive of your tweets & DMs",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "96pd9",
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "Watchhh",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Ceramic Pool prize",
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "np0wb",
+    "slug": "metacards-v2",
+    "url": "https://ethglobal.com/showcase/metacards-v2-np0wb",
+    "eventSlug": "hackfs2021",
+    "title": "Metacards (v2)",
+    "tagline": "Metacards is a platform where people can mint their own Trading Card Set as NFTs with a few clicks. To enable their fans to access exclusive content through holding the NFTs.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq",
+      "r9t85"
+    ],
+    "detail": {
+      "title": "Metacards (v2)",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Protocol Labs Pool Prize",
+        "Unlock Protocol Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "she04",
+    "slug": "journals",
+    "url": "https://ethglobal.com/showcase/journals-she04",
+    "eventSlug": "hackfs2021",
+    "title": "Journals",
+    "tagline": "Investigative journalism for real-time news events that creates a healthy balance between human input and Artificial Intelligence . Humans even get rewarded!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "Journals",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "1sz5d",
+    "slug": "royalty-free-nft",
+    "url": "https://ethglobal.com/showcase/royalty-free-nft-1sz5d",
+    "eventSlug": "hackfs2021",
+    "title": "Royalty Free NFT",
+    "tagline": "Royalty Free NFT is a marketplace and hub for artist to sell their work as a royalty free licensable legal agreement.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "eov0f"
+    ],
+    "detail": {
+      "title": "Royalty Free NFT",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Textile Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "9eckv",
+    "slug": "dbeats",
+    "url": "https://ethglobal.com/showcase/dbeats-9eckv",
+    "eventSlug": "hackfs2021",
+    "title": "DBeats",
+    "tagline": "DBeats is a decentralised Live Video Streaming & Music Streaming censorship resistant Platform for Content Creators & Artists. Fans & Followers(Audience) can donate(MATIC) directly to their favorite artists with an oboard fiat-on-Ramp.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "mdb6w",
+      "f2so0"
+    ],
+    "detail": {
+      "title": "DBeats",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Livepeer Prize Pool",
+        "Zora Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "6u9bz",
+    "slug": "2c-publisher",
+    "url": "https://ethglobal.com/showcase/2c-publisher-6u9bz",
+    "eventSlug": "hackfs2021",
+    "title": "2C Publisher",
+    "tagline": "Decentralized dApp for web3/static file deployment. Allows developers to publish web3 frontends on Filecoin/IPFS, and digitally sign their version/location hash.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "2C Publisher",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "3j1po",
+    "slug": "photolla",
+    "url": "https://ethglobal.com/showcase/photolla-3j1po",
+    "eventSlug": "hackfs2021",
+    "title": "Photolla",
+    "tagline": "Decentralized image sharing platform for the creators to create and the fans to support",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Photolla",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "tyyoa",
+    "slug": "arthology",
+    "url": "https://ethglobal.com/showcase/arthology-tyyoa",
+    "eventSlug": "hackfs2021",
+    "title": "Arthology",
+    "tagline": "Bridging the gap between NFTs and the traditional art world.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Arthology",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "b888c",
+    "slug": "memex",
+    "url": "https://ethglobal.com/showcase/memex-b888c",
+    "eventSlug": "hackfs2021",
+    "title": "MemeX",
+    "tagline": "MemeX is a DeFi Powered NFT Lottery. Users will stake $MEMEX to earn points to enter lottery drops.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f8ku2",
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "MemeX",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Chainlink Pool Prize",
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "54rbw",
+    "slug": "ventura-protocol",
+    "url": "https://ethglobal.com/showcase/ventura-protocol-54rbw",
+    "eventSlug": "hackfs2021",
+    "title": "Ventura Protocol",
+    "tagline": "Crowdsourced NFT wish-list, where anyone who pledges gets a % of the sale",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "f7o0p",
+      "xdat5",
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "Ventura Protocol",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Covalent Prize Pool",
+        "⭐️ HackFS Finalist",
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "osbcs",
+    "slug": "fragment",
+    "url": "https://ethglobal.com/showcase/fragment-osbcs",
+    "eventSlug": "hackfs2021",
+    "title": "Fragment",
+    "tagline": "Fragment is a proposition to leverage Filecoin, IPLD schemas and the Fluence network to organize data processing pipeline in open contexts, foster collaboration and data re-usability.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "96pd9",
+      "xdat5",
+      "b2u1b",
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "Fragment",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Ceramic Pool prize",
+        "⭐️ HackFS Finalist",
+        "Fluence use honorable mention",
+        "Protocol Labs Grand Prize Winner"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "0fvgt",
+    "slug": "bald-nft-storage",
+    "url": "https://ethglobal.com/showcase/bald-nft-storage-0fvgt",
+    "eventSlug": "hackfs2021",
+    "title": "BALD NFT Storage",
+    "tagline": "Backend system to deploy assets to nft.storage and nft contract to ethereum",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "BALD NFT Storage",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "qfeyv",
+    "slug": "dead-man-s-switch",
+    "url": "https://ethglobal.com/showcase/dead-man-s-switch-qfeyv",
+    "eventSlug": "hackfs2021",
+    "title": "Dead Man's Switch",
+    "tagline": "Dead Man's Switch -  Automatically releases files to trustees if you become incapacitated",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "96pd9",
+      "f8ku2",
+      "s0vuq",
+      "eov0f"
+    ],
+    "detail": {
+      "title": "Dead Man's Switch",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Ceramic Pool prize",
+        "Chainlink Pool Prize",
+        "Protocol Labs Pool Prize",
+        "Textile Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "ms6uq",
+    "slug": "rhadapay",
+    "url": "https://ethglobal.com/showcase/rhadapay-ms6uq",
+    "eventSlug": "hackfs2021",
+    "title": "RhadaPay",
+    "tagline": "Rhada is pioneering 'Event Driven Payments'. We are building a service for DApp developers to link  payment streams to real world events.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "x59d1",
+      "eov0f"
+    ],
+    "detail": {
+      "title": "RhadaPay",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Best overall use of Polygon",
+        "Best use of Superfluid",
+        "Textile Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "yfn0h",
+    "slug": "crimson-affe",
+    "url": "https://ethglobal.com/showcase/crimson-affe-yfn0h",
+    "eventSlug": "hackfs2021",
+    "title": "Crimson Affe",
+    "tagline": "A decentralized NFT marketplace exchange for artists that helps adopt them to the blockchain ecosystem",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "Crimson Affe",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "jdop6",
+    "slug": "ferry",
+    "url": "https://ethglobal.com/showcase/ferry-jdop6",
+    "eventSlug": "hackfs2021",
+    "title": "Ferry",
+    "tagline": "A short term file transfer tooling for Web 3. This simple Dapp can be used for quick and UX friendly file transfers on IPFS/Filecoin made for the everyday user, for free! Subscribers can get more features including, link management, extended file size and expiry limits",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "oiv32",
+      "f8ku2",
+      "xdat5",
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "Ferry",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Aave Grants DAO Prize Pool",
+        "Chainlink Pool Prize",
+        "⭐️ HackFS Finalist",
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "jd6z5",
+    "slug": "-dtt",
+    "url": "https://ethglobal.com/showcase/-dtt-jd6z5",
+    "eventSlug": "hackfs2021",
+    "title": "$DTT",
+    "tagline": "We are focused on building a self-sovereign identity solution using crypto-economic incentives in the Filecoin ecosystem. https://showcase.ethglobal.co/hackfs2021/-dtt",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "96pd9",
+      "f2so0"
+    ],
+    "detail": {
+      "title": "$DTT",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Ceramic Pool prize",
+        "Zora Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "fjjzf",
+    "slug": "shadowy-super-coder-the-game",
+    "url": "https://ethglobal.com/showcase/shadowy-super-coder-the-game-fjjzf",
+    "eventSlug": "hackfs2021",
+    "title": "Shadowy Super Coder == The Game",
+    "tagline": "A  simple endless runner blockchain game using IPFS for game state storage and",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f8ku2"
+    ],
+    "detail": {
+      "title": "Shadowy Super Coder == The Game",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Chainlink Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "jg12u",
+    "slug": "mdtp",
+    "url": "https://ethglobal.com/showcase/mdtp-jg12u",
+    "eventSlug": "hackfs2021",
+    "title": "MDTP",
+    "tagline": "Digital content space to show off your NFTs, that you own as an NFT!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "MDTP",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "kng96",
+    "slug": "landpeer",
+    "url": "https://ethglobal.com/showcase/landpeer-kng96",
+    "eventSlug": "hackfs2021",
+    "title": "Landpeer",
+    "tagline": "Sell your land, not your token. Landpeer enables videos of your NFT real estate to display on WeMeta.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "mdb6w"
+    ],
+    "detail": {
+      "title": "Landpeer",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Livepeer Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "8uwfg",
+    "slug": "descrow",
+    "url": "https://ethglobal.com/showcase/descrow-8uwfg",
+    "eventSlug": "hackfs2021",
+    "title": "Descrow",
+    "tagline": "A decentralized escrow service for swapping code and crypto.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Descrow",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "6k1a9",
+    "slug": "call-meta",
+    "url": "https://ethglobal.com/showcase/call-meta-6k1a9",
+    "eventSlug": "hackfs2021",
+    "title": "Call Meta",
+    "tagline": "Application for navigating pair programming and online meeting videos with rich metadata.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "96pd9"
+    ],
+    "detail": {
+      "title": "Call Meta",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Ceramic Pool prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "nct1h",
+    "slug": "coopart",
+    "url": "https://ethglobal.com/showcase/coopart-nct1h",
+    "eventSlug": "hackfs2021",
+    "title": "Coopart",
+    "tagline": "Coopart is the first-ever cooperative tile-based NFT art marketplace.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5",
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "Coopart",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "⭐️ HackFS Finalist",
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "jfm2n",
+    "slug": "dunp-org",
+    "url": "https://ethglobal.com/showcase/dunp-org-jfm2n",
+    "eventSlug": "hackfs2021",
+    "title": "dunp.org",
+    "tagline": "Decentralized Universal Networking Protocol - social/professional networking media data layer for web3 apps",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "dunp.org",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "3f36k",
+    "slug": "meme-verse",
+    "url": "https://ethglobal.com/showcase/meme-verse-3f36k",
+    "eventSlug": "hackfs2021",
+    "title": "Meme-verse",
+    "tagline": "Platform to mint memes to sell. Audience can buy the memes giving them access to creator's livestream.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "mdb6w",
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "Meme-verse",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Livepeer Prize Pool",
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "p79ev",
+    "slug": "internal-story",
+    "url": "https://ethglobal.com/showcase/internal-story-p79ev",
+    "eventSlug": "hackfs2021",
+    "title": "Internal Story",
+    "tagline": "Internal story is decentralized inventory management system. The goal is to provide people to manage a simple retail store using our inventory management system and accept crpto payments",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "a1him",
+      "eov0f"
+    ],
+    "detail": {
+      "title": "Internal Story",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Pillar Prize Pool",
+        "Textile Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "otq5g",
+    "slug": "discovery",
+    "url": "https://ethglobal.com/showcase/discovery-otq5g",
+    "eventSlug": "hackfs2021",
+    "title": "Discovery",
+    "tagline": "Discovery educates and onboards users and developers into the future of the web through collaboration and gamification.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "96pd9",
+      "f7o0p",
+      "xdat5",
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "Discovery",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Ceramic Pool prize",
+        "Covalent Prize Pool",
+        "⭐️ HackFS Finalist",
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "hmrg6",
+    "slug": "arnav-shah-hfs2021",
+    "url": "https://ethglobal.com/showcase/arnav-shah-hfs2021-hmrg6",
+    "eventSlug": "hackfs2021",
+    "title": "Traffic Light Simulator",
+    "tagline": "Creating a smart contract as an introduction to Ethereum. Using State channels as the main backbone.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Traffic Light Simulator",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "zt0cj",
+    "slug": "puma-ios-eth-unlock-web3-storage-preview",
+    "url": "https://ethglobal.com/showcase/puma-ios-eth-unlock-web3-storage-preview-zt0cj",
+    "eventSlug": "hackfs2021",
+    "title": "Puma iOS: Eth & Unlock & Web3.storage preview",
+    "tagline": "Puma: Ethereum Wallet, Unlock Protocol and Web3.storage preview for iOS demo",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq",
+      "r9t85"
+    ],
+    "detail": {
+      "title": "Puma iOS: Eth & Unlock & Web3.storage preview",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Protocol Labs Pool Prize",
+        "Unlock Protocol Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "x9kzg",
+    "slug": "glyph-an-nft-marketplace-for-minting-scientific-experiemets-and-using-splitstream-funding-mechanism-to-fund-open-ideas-innovation",
+    "url": "https://ethglobal.com/showcase/glyph-an-nft-marketplace-for-minting-scientific-experiemets-and-using-splitstream-funding-mechanism-to-fund-open-ideas-innovation-x9kzg",
+    "eventSlug": "hackfs2021",
+    "title": "Glyph",
+    "tagline": "We are creating an Dapp for people to  mint the papers / scientific ideas  ( as an way to  support the author and references ) and then using the merkle distributor mechanism to pay to all the contributors  , the proceeds of the bid of that given token",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Glyph",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "qf40x",
+    "slug": "joshua-cheong-hfs2021",
+    "url": "https://ethglobal.com/showcase/joshua-cheong-hfs2021-qf40x",
+    "eventSlug": "hackfs2021",
+    "title": "Joshua Cheong",
+    "tagline": "Betting Game in Matic network with Chainlink based from Dapp University's game.  This is to test that Chainlink Oracles can operate independently from Ethereum Mainnet, with Matic.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Joshua Cheong",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "0vorr",
+    "slug": "lucas-viana-hfs2021",
+    "url": "https://ethglobal.com/showcase/lucas-viana-hfs2021-0vorr",
+    "eventSlug": "hackfs2021",
+    "title": "filwallet",
+    "tagline": "A simple desktop wallet build with javascript react electron filcoin wallet  with support to web3storage",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "filwallet",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Protocol Labs Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "c8szu",
+    "slug": "trapchain",
+    "url": "https://ethglobal.com/showcase/trapchain-c8szu",
+    "eventSlug": "hackfs2021",
+    "title": "Trapchain",
+    "tagline": "Using flashbots to send batch transactions to token curated playlists.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Trapchain",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "bdqna",
+    "slug": "daoware",
+    "url": "https://ethglobal.com/showcase/daoware-bdqna",
+    "eventSlug": "hackfs2021",
+    "title": "daoWare",
+    "tagline": "No code MVP Application to generate a DAO + Deploy website to IPFS",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "eov0f"
+    ],
+    "detail": {
+      "title": "daoWare",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Textile Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  },
+  {
+    "id": "muewk",
+    "slug": "insurance-network-hfs2021",
+    "url": "https://ethglobal.com/showcase/insurance-network-hfs2021-muewk",
+    "eventSlug": "hackfs2021",
+    "title": "Insurance.network",
+    "tagline": "A Cyber Insurance Marketplace that allows people to create, bid and fufill cyber insurance contracts.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Insurance.network",
+      "eventName": "HackFS 2021",
+      "eventSlug": "hackfs2021",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.538Z"
+  }
+]
