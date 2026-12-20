@@ -1,0 +1,18 @@
+{
+  "eventSlug": "buildquest",
+  "startedAt": "2026-12-20T04:47:05.164Z",
+  "finishedAt": "2026-12-20T04:47:05.203Z",
+  "listPages": 5,
+  "cards": 138,
+  "winnerCards": 73,
+  "finalistCards": 9,
+  "detailsRequested": 0,
+  "detailsFetched": 138,
+  "detailsFailed": 0,
+  "prizeLines": 176,
+  "prizeLinesParsed": 82,
+  "prizeParseRate": 0.4659090909090909,
+  "creditsConsumed": 0,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}

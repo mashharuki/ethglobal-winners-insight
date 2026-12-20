@@ -1,0 +1,3907 @@
+[
+  {
+    "id": "frncm",
+    "slug": "openbisea",
+    "url": "https://ethglobal.com/showcase/openbisea-frncm",
+    "eventSlug": "buildquest",
+    "title": "OpenBiSea",
+    "tagline": "OpenBiSea  Multi-chain NFT auctions in all-in-one place to cut any NFT deal in a few clicks with a $200M support fund. No registration, mobile apps, wallet includes.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "OpenBiSea",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♂️ NFTPort",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♂️ NFTPort - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "8xtvg",
+    "slug": "bet-your-eth",
+    "url": "https://ethglobal.com/showcase/bet-your-eth-8xtvg",
+    "eventSlug": "buildquest",
+    "title": "Bet Your Eth",
+    "tagline": "This is Play to earn Game. Here, you can earn some ethereum and also loss ethereum by playing this game.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Bet Your Eth",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "cpyg1",
+    "slug": "cyber-matrix",
+    "url": "https://ethglobal.com/showcase/cyber-matrix-cpyg1",
+    "eventSlug": "buildquest",
+    "title": "Cyber Matrix",
+    "tagline": "A website enables community to create and trade NFT via their ERC 20 token",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Cyber Matrix",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♂️ NFTPort",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♂️ NFTPort - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "xc9n7",
+    "slug": "teambounties",
+    "url": "https://ethglobal.com/showcase/teambounties-xc9n7",
+    "eventSlug": "buildquest",
+    "title": "TeamBounties",
+    "tagline": "Create a smart wallet address to split bounties and ETH within a team",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "TeamBounties",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "xtmmv",
+    "slug": "xo-game",
+    "url": "https://ethglobal.com/showcase/xo-game-xtmmv",
+    "eventSlug": "buildquest",
+    "title": "xo_game",
+    "tagline": "Getting Started with XO_Game 2 player (Tic-Tac-Toe) with based in blockchain and React.js",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "xo\\_game",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "4bja7",
+    "slug": "polyblock-racing",
+    "url": "https://ethglobal.com/showcase/polyblock-racing-4bja7",
+    "eventSlug": "buildquest",
+    "title": "PolyBlock Racing",
+    "tagline": "A blockchain based low poly racing game using Unity engine and Moralis SDK",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PolyBlock Racing",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "u6ox1",
+    "slug": "gamester",
+    "url": "https://ethglobal.com/showcase/gamester-u6ox1",
+    "eventSlug": "buildquest",
+    "title": "Gamester",
+    "tagline": "Gamester - A zero collateral rental platform to lend and Borrow Game NFT Assets!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Gamester",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "8uch7",
+    "slug": "chessmatic",
+    "url": "https://ethglobal.com/showcase/chessmatic-8uch7",
+    "eventSlug": "buildquest",
+    "title": "ChessMatic",
+    "tagline": "Create and play a chess game on the Mumbai Testnet by interacting with a smart contract",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ChessMatic",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "2z8zx",
+    "slug": "swift",
+    "url": "https://ethglobal.com/showcase/swift-2z8zx",
+    "eventSlug": "buildquest",
+    "title": "Swift",
+    "tagline": "Swift is a decentralized HTML play to earn game based on popular Memory Card Game.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Swift",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "60swi",
+    "slug": "tetris-nft-game",
+    "url": "https://ethglobal.com/showcase/tetris-nft-game-60swi",
+    "eventSlug": "buildquest",
+    "title": "Tetris-nft-game",
+    "tagline": "Tetris Based Game Implemented On Blockchain , which mints the end score as nft which players can use to stake and earn crypto from it. This game is a part of arcade card games nft collection on opensea",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Tetris-nft-game",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♂️ NFTPort",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♂️ NFTPort - Pool Prize"
+        },
+        {
+          "sponsor": "🏊‍♀️ Covalent",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♀️ Covalent - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "💸 Best Play-to-Earn Idea"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "3k66t",
+    "slug": "gas-pay",
+    "url": "https://ethglobal.com/showcase/gas-pay-3k66t",
+    "eventSlug": "buildquest",
+    "title": "Gas Pay",
+    "tagline": "Gas pay will enable to pay gas in any token & NFT while using any Dex.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Gas Pay",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♂️ NFTPort",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♂️ NFTPort - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "oz5jh",
+    "slug": "crowd-coin",
+    "url": "https://ethglobal.com/showcase/crowd-coin-oz5jh",
+    "eventSlug": "buildquest",
+    "title": "Crowd coin",
+    "tagline": "A kickstarter-like crowd funding blockchain website. Users can request for funds to be approved and sent on the blockchain.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Crowd coin",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "ndgr4",
+    "slug": "tai-shang-ascii-nft-wallet-and-protocol",
+    "url": "https://ethglobal.com/showcase/tai-shang-ascii-nft-wallet-and-protocol-ndgr4",
+    "eventSlug": "buildquest",
+    "title": "Tai-Shang-Ascii-NFT-Wallet&Protocol",
+    "tagline": "At present, NFT combined with Ascii art has not exerted its value. We designed an card type of Ascii NFT protocol and matching wallet, which can be used for various NFT-related games and Metaverse.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Tai-Shang-Ascii-NFT-Wallet&Protocol",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "qtsnj",
+    "slug": "geonft",
+    "url": "https://ethglobal.com/showcase/geonft-qtsnj",
+    "eventSlug": "buildquest",
+    "title": "GeoNFT",
+    "tagline": "An NFT game where players move around in the real world to collect Geolocation based NFTs.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GeoNFT",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♂️ NFTPort",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♂️ NFTPort - Pool Prize"
+        },
+        {
+          "sponsor": "🏊‍♀️ Covalent",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♀️ Covalent - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🏊‍♀️ Sequence Pool Prize",
+        "🥉 Best Sequence Integration",
+        "🥈 Best Dapp using Moralis",
+        "ETHGlobal Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "iovyg",
+    "slug": "aquatic-wars",
+    "url": "https://ethglobal.com/showcase/aquatic-wars-iovyg",
+    "eventSlug": "buildquest",
+    "title": "Aquatic Wars",
+    "tagline": "Aquatic Wars is 100% on-chain, dynamic, NFT multiplayer game.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Aquatic Wars",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "zg9w3",
+    "slug": "gameinsta",
+    "url": "https://ethglobal.com/showcase/gameinsta-zg9w3",
+    "eventSlug": "buildquest",
+    "title": "GameInsta",
+    "tagline": "Discover  nft, game and game nft eailsy, Also buy,sale, trade, dowload game source code too",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GameInsta",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♂️ NFTPort",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♂️ NFTPort - Pool Prize"
+        },
+        {
+          "sponsor": "🏊‍♀️ Covalent",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♀️ Covalent - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "6qdt4",
+    "slug": "re4min",
+    "url": "https://ethglobal.com/showcase/re4min-6qdt4",
+    "eventSlug": "buildquest",
+    "title": "\"re4min\"",
+    "tagline": "\"re4min\" is a web3 dynamic performance art and generated music",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "\"re4min\"",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♂️ NFTPort",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♂️ NFTPort - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "iavxa",
+    "slug": "roll-and-stake",
+    "url": "https://ethglobal.com/showcase/roll-and-stake-iavxa",
+    "eventSlug": "buildquest",
+    "title": "Roll and Stake",
+    "tagline": "A monopoly game that lets users create NFTs of the places accquired and also to trade the same",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Roll and Stake",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "71kda",
+    "slug": "web3forum",
+    "url": "https://ethglobal.com/showcase/web3forum-71kda",
+    "eventSlug": "buildquest",
+    "title": "Web3Forum",
+    "tagline": "A chat forum for the decentralised web, built on the Polygon network.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Web3Forum",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "38r8o",
+    "slug": "crypto-chicken-run",
+    "url": "https://ethglobal.com/showcase/crypto-chicken-run-38r8o",
+    "eventSlug": "buildquest",
+    "title": "Crypto Chicken Run",
+    "tagline": "Easy and colourful game three.js based game with NFTs super powers added!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Crypto Chicken Run",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♂️ NFTPort",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♂️ NFTPort - Pool Prize"
+        },
+        {
+          "sponsor": "🏊‍♀️ Tableland",
+          "prizeName": "Prize Pool",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♀️ Tableland - Prize Pool"
+        },
+        {
+          "sponsor": "🏊‍♀️ Covalent",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♀️ Covalent - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🏊‍♀️ Sequence Pool Prize",
+        "🎮✨ Best Games published with Valist",
+        "🏊‍♀️ Valist Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "ckdon",
+    "slug": "personal-storage",
+    "url": "https://ethglobal.com/showcase/personal-storage-ckdon",
+    "eventSlug": "buildquest",
+    "title": "Personal Storage",
+    "tagline": "It let the user select a file to upload in lighthouse storage and paying a small fee is pinned forever! You get back the CID of the uploaded file and you can retrieve it with a given url.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Personal Storage",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♀️ Lighthouse",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♀️ Lighthouse - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "1jrem",
+    "slug": "composable-chess-pieces",
+    "url": "https://ethglobal.com/showcase/composable-chess-pieces-1jrem",
+    "eventSlug": "buildquest",
+    "title": "Composable Chess Pieces",
+    "tagline": "Composable Chess Pieces is a Dapp that composes NFTs as playable chess pieces",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Composable Chess Pieces",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "mkmdo",
+    "slug": "the-radical-market",
+    "url": "https://ethglobal.com/showcase/the-radical-market-mkmdo",
+    "eventSlug": "buildquest",
+    "title": "The Radical Market",
+    "tagline": "The radical marketplace is built to auction land use right. The market lowers the bar for metaverse players by creating a better use right market. You can bid to lease land for a reasonable price here.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "The Radical Market",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "w5m2m",
+    "slug": "spaghetti-game-2-the-monster-within",
+    "url": "https://ethglobal.com/showcase/spaghetti-game-2-the-monster-within-w5m2m",
+    "eventSlug": "buildquest",
+    "title": "Spaghetti Game 2: The Monster Within",
+    "tagline": "Spaghetti Game 2: The Monster Within is a game which randomly generates a single level every day based on the blockchain.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Spaghetti Game 2: The Monster Within",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♀️ Lighthouse",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♀️ Lighthouse - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🎮✨ Best Games published with Valist",
+        "🏊‍♀️ Valist Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "azps1",
+    "slug": "shattered-realms",
+    "url": "https://ethglobal.com/showcase/shattered-realms-azps1",
+    "eventSlug": "buildquest",
+    "title": "Shattered Realms",
+    "tagline": "Shattered realms is a 90s style RPG with top down pixel art graphics. Gameplay involves exploration and dungeon clearing.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xefox",
+      "ryn0r",
+      "xefox",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Shattered Realms",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🎮🥇 Best Games published with Valist",
+        "🥈 Best Use of Immutable",
+        "🏊‍♀️ Valist Prize Pool",
+        "ETHGlobal Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "zehnj",
+    "slug": "game-station",
+    "url": "https://ethglobal.com/showcase/game-station-zehnj",
+    "eventSlug": "buildquest",
+    "title": "Game Station",
+    "tagline": "Game Station - A Gaming community platform where Gamers Hangouts, Trade Gaming Assets and Tokenize their game play moments.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f7o0p"
+    ],
+    "detail": {
+      "title": "Game Station",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♀️ Covalent",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♀️ Covalent - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "qn713",
+    "slug": "nightmare-survivors",
+    "url": "https://ethglobal.com/showcase/nightmare-survivors-qn713",
+    "eventSlug": "buildquest",
+    "title": "Nightmare Survivors",
+    "tagline": "Nightmare Survivors is a gothic horror casual game with rogue-lite elements, where your choices can allow you to fight against the hundreds of monsters that get thrown at you.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Nightmare Survivors",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "g707a",
+    "slug": "renderpub",
+    "url": "https://ethglobal.com/showcase/renderpub-g707a",
+    "eventSlug": "buildquest",
+    "title": "Renderpub",
+    "tagline": "Renderpub Spaces is a metaverse & NFT platform for immersive, social experiences in photorealistic environments. Spaces can be created with any 3D content creation app or seamlessly with Renderpub Studio, a realtime archviz tool to produce performant, photorealistic VR assets.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Renderpub",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "j058z",
+    "slug": "niftyguilds",
+    "url": "https://ethglobal.com/showcase/niftyguilds-j058z",
+    "eventSlug": "buildquest",
+    "title": "NiftyGuilds",
+    "tagline": "A web3 based NFT gated group chat platform with blockchain level security.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "f7o0p",
+      "9zj01",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "NiftyGuilds",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♀️ Covalent",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♀️ Covalent - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🥇 Best Use of IPFS / Filecoin",
+        "ETHGlobal Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "kceu7",
+    "slug": "lastminute-nft",
+    "url": "https://ethglobal.com/showcase/lastminute-nft-kceu7",
+    "eventSlug": "buildquest",
+    "title": "Lastminute NFT",
+    "tagline": "A simple NFT card game designed to delight and entertain and help users have fun",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd"
+    ],
+    "detail": {
+      "title": "Lastminute NFT",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♂️ NFTPort",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♂️ NFTPort - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "s9wyv",
+    "slug": "cryptoteckels",
+    "url": "https://ethglobal.com/showcase/cryptoteckels-s9wyv",
+    "eventSlug": "buildquest",
+    "title": "CryptoTeckels",
+    "tagline": "CryptoTeckels is a Metaverse of Teckel Dogs, looking to take your pet to each metaverse of the crypto world, with funny NFT's you can buy and then trade on the polygon network.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd"
+    ],
+    "detail": {
+      "title": "CryptoTeckels",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♂️ NFTPort",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♂️ NFTPort - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "bpx0a",
+    "slug": "blocz-learners",
+    "url": "https://ethglobal.com/showcase/blocz-learners-bpx0a",
+    "eventSlug": "buildquest",
+    "title": "Blocz Learners",
+    "tagline": "Blocz learners is a fun dapp to learn crypto, play with blocz and earn real rewards ! Have you ever wondered how you could teach blockchain  concepts to your parents , Blockz learners comes to the rescue",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "uyxnw",
+      "x2bo0"
+    ],
+    "detail": {
+      "title": "Blocz Learners",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♂️ NFTPort",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♂️ NFTPort - Pool Prize"
+        },
+        {
+          "sponsor": "🏊‍♀️ Lighthouse",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♀️ Lighthouse - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🏊‍♀️ Sequence Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "14fms",
+    "slug": "battle-arena",
+    "url": "https://ethglobal.com/showcase/battle-arena-14fms",
+    "eventSlug": "buildquest",
+    "title": "Battle Arena",
+    "tagline": "Battle Arena allows gaming enthusiasts (and even non gaming enthusiasts) to bet on their favorite professional teams participating in E-Games World Tournaments  in a single button!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Battle Arena",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "ewfav",
+    "slug": "symbals",
+    "url": "https://ethglobal.com/showcase/symbals-ewfav",
+    "eventSlug": "buildquest",
+    "title": "Symbals",
+    "tagline": "Symbals is a game with an awesome UI and sound effects, which helps calm the mind",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "eov0f",
+      "uyxnw",
+      "f7o0p",
+      "9zj01",
+      "xefox"
+    ],
+    "detail": {
+      "title": "Symbals",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♂️ NFTPort",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♂️ NFTPort - Pool Prize"
+        },
+        {
+          "sponsor": "🏊‍♀️ Tableland",
+          "prizeName": "Prize Pool",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♀️ Tableland - Prize Pool"
+        },
+        {
+          "sponsor": "🏊‍♀️ Covalent",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♀️ Covalent - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🏊‍♀️ Sequence Pool Prize",
+        "🥉 Best Use of IPFS / Filecoin",
+        "🏊‍♀️ Valist Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "iqt7w",
+    "slug": "nftenia",
+    "url": "https://ethglobal.com/showcase/nftenia-iqt7w",
+    "eventSlug": "buildquest",
+    "title": "NFTenia",
+    "tagline": "NFTenia provides tokenization of web2 subscription mechanisms. We enable access of content and services using tokens in a secure and hassle-free manner ( no need to remember login/paswords).",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFTenia",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "x30ba",
+    "slug": "meta-capsule",
+    "url": "https://ethglobal.com/showcase/meta-capsule-x30ba",
+    "eventSlug": "buildquest",
+    "title": "Meta Capsule",
+    "tagline": "Meta Capsule is a marketplace for wearables both, physical & digital with infrastructure to match fashionbrands & 3D artists to bring physical fashion collections to the metaverse.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f8ku2"
+    ],
+    "detail": {
+      "title": "Meta Capsule",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏅 Best Use of Chainlink"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "2ds3s",
+    "slug": "nftrials",
+    "url": "https://ethglobal.com/showcase/nftrials-2ds3s",
+    "eventSlug": "buildquest",
+    "title": "NFTrials",
+    "tagline": "NFTrials is a free to play game that allows players to earn NFTs. Each player has equal chance of winning. NFTrials also seeks to acquaint players with the concept of NFTs while promoting African culture by integrating art created by Africans.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFTrials",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "c5hfh",
+    "slug": "romeaverse",
+    "url": "https://ethglobal.com/showcase/romeaverse-c5hfh",
+    "eventSlug": "buildquest",
+    "title": "Romeaverse",
+    "tagline": "A Roman-themed metaverse game. Players complete mini-games to earn COMMODITY tokens, which are burned to CRAFT in-game NFT items.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Romeaverse",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "km2tk",
+    "slug": "soldier-ant-colony",
+    "url": "https://ethglobal.com/showcase/soldier-ant-colony-km2tk",
+    "eventSlug": "buildquest",
+    "title": "Soldier-Ant Colony",
+    "tagline": "An Epic Game for everyone that mimics the bio-science of soldier ants",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "3wes0",
+      "x2bo0",
+      "xefox"
+    ],
+    "detail": {
+      "title": "Soldier-Ant Colony",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♂️ NFTPort",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♂️ NFTPort - Pool Prize"
+        },
+        {
+          "sponsor": "🏊‍♀️ Lighthouse",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♀️ Lighthouse - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🏊‍♀️ Quixotic Prize Pool",
+        "🏊‍♀️ Valist Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "92yiu",
+    "slug": "meta-deso-club",
+    "url": "https://ethglobal.com/showcase/meta-deso-club-92yiu",
+    "eventSlug": "buildquest",
+    "title": "Meta DeSo Club",
+    "tagline": "NFT-gated content using Submarine. Metaverse is open but you can create content only designated NFT owners can view.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Meta DeSo Club",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "x3r2u",
+    "slug": "nftmarchmadness",
+    "url": "https://ethglobal.com/showcase/nftmarchmadness-x3r2u",
+    "eventSlug": "buildquest",
+    "title": "NftMarchMadness",
+    "tagline": "Provide a new and fun way to play MarchMadness, now your bracket will be minted as an NFT.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "eov0f",
+      "uyxnw"
+    ],
+    "detail": {
+      "title": "NftMarchMadness",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♀️ Tableland",
+          "prizeName": "Prize Pool",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♀️ Tableland - Prize Pool"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🏊‍♀️ Sequence Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "kkckq",
+    "slug": "playmint",
+    "url": "https://ethglobal.com/showcase/playmint-kkckq",
+    "eventSlug": "buildquest",
+    "title": "PLAYMINT",
+    "tagline": "Take your NFT music into the metaverse! With playmint you can create custom AR music distributions hosted on IPFS, listen to them the AR Metaverse, share your music and transfer them to others. The dapp incentives music sharing by compensating users and artists with custom tokens",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f7o0p"
+    ],
+    "detail": {
+      "title": "PLAYMINT",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♀️ Covalent",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♀️ Covalent - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "j4ruc",
+    "slug": "nft-analytics-dashboard",
+    "url": "https://ethglobal.com/showcase/nft-analytics-dashboard-j4ruc",
+    "eventSlug": "buildquest",
+    "title": "NFT-analytics-dashboard",
+    "tagline": "NFT Dashboard is a website to watch the nft market, create your own nft collections and mint them and display your nfts from your wallet.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f7o0p"
+    ],
+    "detail": {
+      "title": "NFT-analytics-dashboard",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♀️ Covalent",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♀️ Covalent - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "im8zs",
+    "slug": "landminers",
+    "url": "https://ethglobal.com/showcase/landminers-im8zs",
+    "eventSlug": "buildquest",
+    "title": "LandMiners",
+    "tagline": "We are having two games in which we are giving interoperability feature in the assets.At first,we will be converting all the assets to NFT's and then we will be using it and all the games are connected to metamask wallet.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "LandMiners",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "2oxdw",
+    "slug": "barbarian-prince",
+    "url": "https://ethglobal.com/showcase/barbarian-prince-2oxdw",
+    "eventSlug": "buildquest",
+    "title": "Barbarian Prince",
+    "tagline": "Crypto OG is a solitaire game of heroic adventure in a forgotten age of barbarism and sorcery.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Barbarian Prince",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "vhysu",
+    "slug": "liquiditynft",
+    "url": "https://ethglobal.com/showcase/liquiditynft-vhysu",
+    "eventSlug": "buildquest",
+    "title": "LiquidityNFT",
+    "tagline": "Implement a model that automatically determines the price by fractionalizing NFT and linking it to Uniswap's liquidity. As a model for this, it was applied to the music field, which could be the most advantageous.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "f7o0p",
+      "xefox"
+    ],
+    "detail": {
+      "title": "LiquidityNFT",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♂️ NFTPort",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♂️ NFTPort - Pool Prize"
+        },
+        {
+          "sponsor": "🏊‍♀️ Covalent",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♀️ Covalent - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🏊‍♀️ Valist Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "4394s",
+    "slug": "parcels",
+    "url": "https://ethglobal.com/showcase/parcels-4394s",
+    "eventSlug": "buildquest",
+    "title": "Parcels",
+    "tagline": "Parcels is a game where players own parcels, which are chunks of a big common terrain. Each parcel produces a token $RES (ressources) and $RES can be used to mint",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "3wes0",
+      "9zj01",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Parcels",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♀️ Quixotic Prize Pool",
+        "🌉 Best Bridges",
+        "ETHGlobal Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "atdon",
+    "slug": "game-as-a-service",
+    "url": "https://ethglobal.com/showcase/game-as-a-service-atdon",
+    "eventSlug": "buildquest",
+    "title": "Game as a Service",
+    "tagline": "Game as a service is a multi-tenant platform that allow users to upload their games and monetize them directly.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Game as a Service",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "763qi",
+    "slug": "nft-metaverse",
+    "url": "https://ethglobal.com/showcase/nft-metaverse-763qi",
+    "eventSlug": "buildquest",
+    "title": "NFT Metaverse",
+    "tagline": "NFT Metaverse is a immersive virtual world based on NFTs and created by generative algorithms",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "uyxnw"
+    ],
+    "detail": {
+      "title": "NFT Metaverse",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♂️ NFTPort",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♂️ NFTPort - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🏊‍♀️ Sequence Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "sofhm",
+    "slug": "dynamic-nft",
+    "url": "https://ethglobal.com/showcase/dynamic-nft-sofhm",
+    "eventSlug": "buildquest",
+    "title": "Dynamic NFT",
+    "tagline": "We proposed a more dynamic NFT that can be generated on the fly. In order to achieve this without much ambiguity. we infused a 3D filter into our design systems so users can apply esthetic filters in different art styles to their NFT's and make changes to them.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd"
+    ],
+    "detail": {
+      "title": "Dynamic NFT",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♂️ NFTPort",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♂️ NFTPort - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "k9e0g",
+    "slug": "pol-party",
+    "url": "https://ethglobal.com/showcase/pol-party-k9e0g",
+    "eventSlug": "buildquest",
+    "title": "Pol Party",
+    "tagline": "Pol Party, a web app to mint your Spotify listening data and share it with your friends!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd"
+    ],
+    "detail": {
+      "title": "Pol Party",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♂️ NFTPort",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♂️ NFTPort - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "y2kip",
+    "slug": "linkkey",
+    "url": "https://ethglobal.com/showcase/linkkey-y2kip",
+    "eventSlug": "buildquest",
+    "title": "Linkkey",
+    "tagline": "A high-value social chat and personal social domain service built on NFT.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Linkkey",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "p9jba",
+    "slug": "maxzworld",
+    "url": "https://ethglobal.com/showcase/maxzworld-p9jba",
+    "eventSlug": "buildquest",
+    "title": "MAXZWorld",
+    "tagline": "A merchant-first 3D world created for businesses to start exploring the Web3 and Metaverse!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MAXZWorld",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "7jp8r",
+    "slug": "citizen-alpha",
+    "url": "https://ethglobal.com/showcase/citizen-alpha-7jp8r",
+    "eventSlug": "buildquest",
+    "title": "Citizen Alpha",
+    "tagline": "Citizen Alpha is an educational game that teaches kids about climate change and sustainability using blockchain for NFTs and reward incentivisation",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "ryn0r"
+    ],
+    "detail": {
+      "title": "Citizen Alpha",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Best Use of Immutable"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "deiw8",
+    "slug": "the-collector-not-final-name",
+    "url": "https://ethglobal.com/showcase/the-collector-not-final-name-deiw8",
+    "eventSlug": "buildquest",
+    "title": "The Collector [not final name]",
+    "tagline": "its a new idea of whitlisting people for minting and instead of them grinding on discord, you take them on a journy full of games and puzzles",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "x2bo0",
+      "xefox"
+    ],
+    "detail": {
+      "title": "The Collector \\[not final name\\]",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♂️ NFTPort",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♂️ NFTPort - Pool Prize"
+        },
+        {
+          "sponsor": "🏊‍♀️ Lighthouse",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♀️ Lighthouse - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🏊‍♀️ Valist Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "vaore",
+    "slug": "martiann",
+    "url": "https://ethglobal.com/showcase/martiann-vaore",
+    "eventSlug": "buildquest",
+    "title": "martiann",
+    "tagline": "decentralized pseudo-anonymous browser-based user and content recommendation(Youtube, Spotify, Twitter, medium, Reddit) with the click of a button on chrome extension upon submitting your browsing history using a model with privacy-focused.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "martiann",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "61nqe",
+    "slug": "wordl3",
+    "url": "https://ethglobal.com/showcase/wordl3-61nqe",
+    "eventSlug": "buildquest",
+    "title": "WORDL3",
+    "tagline": "Competitive wordle, think wordle battleship! Choose a word for your opponent to guess and win NFTs.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "w9gtd",
+      "f7o0p",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "WORDL3",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♂️ NFTPort",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♂️ NFTPort - Pool Prize"
+        },
+        {
+          "sponsor": "🥈 OP Games",
+          "prizeName": "Best HTML5 Games using BuildQuest Sponsor SDKs / APIs",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🥈 OP Games - Best HTML5 Games using BuildQuest Sponsor SDKs / APIs"
+        },
+        {
+          "sponsor": "🏊‍♀️ Covalent",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♀️ Covalent - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🥉 Best Use of IPFS / Filecoin"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "etwap",
+    "slug": "null-zoners",
+    "url": "https://ethglobal.com/showcase/null-zoners-etwap",
+    "eventSlug": "buildquest",
+    "title": "Null Zoners",
+    "tagline": "An AI Generated NFT viral attack game.There is crypto battle from the future raging in the present. Null Zoners are rebels against the evil Hash Lords who have outlawed the use of cryptocurrencies",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd"
+    ],
+    "detail": {
+      "title": "Null Zoners",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♂️ NFTPort",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♂️ NFTPort - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "34tza",
+    "slug": "crypto-bidding",
+    "url": "https://ethglobal.com/showcase/crypto-bidding-34tza",
+    "eventSlug": "buildquest",
+    "title": "Crypto Bidding",
+    "tagline": "Crypto Bidding is a Web3 version of the popular Jackbox Party game Bidiots!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd"
+    ],
+    "detail": {
+      "title": "Crypto Bidding",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♂️ NFTPort",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♂️ NFTPort - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "4dgwt",
+    "slug": "cosmo-infinitas",
+    "url": "https://ethglobal.com/showcase/cosmo-infinitas-4dgwt",
+    "eventSlug": "buildquest",
+    "title": "Cosmo Infinitas",
+    "tagline": "A Platform where you can mint Harry Potter Themed NFTs, which can be later used in Different Games inspired by Harry Potter.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Cosmo Infinitas",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "jgztt",
+    "slug": "ollie-verse",
+    "url": "https://ethglobal.com/showcase/ollie-verse-jgztt",
+    "eventSlug": "buildquest",
+    "title": "Ollie Verse",
+    "tagline": "Ollie Verse is an NFT Trading Card Game that allows player to create and mint their own trading cards. These trading cards can be traded and playable in the game.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "i90pd",
+      "eov0f",
+      "9zj01",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Ollie Verse",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♂️ NFTPort",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♂️ NFTPort - Pool Prize"
+        },
+        {
+          "sponsor": "🏊‍♀️ Tableland",
+          "prizeName": "Prize Pool",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♀️ Tableland - Prize Pool"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🖼 Best implementation of NFT collectibles",
+        "ETHGlobal Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "xeyr3",
+    "slug": "clash-of-cards",
+    "url": "https://ethglobal.com/showcase/clash-of-cards-xeyr3",
+    "eventSlug": "buildquest",
+    "title": "Clash Of Cards",
+    "tagline": "Clash of Cards is a web app game based on Monster Cards as NFTs. You play your monster cards, win coins, buy rare and super rare cards and have your own collection of NFT Monsters.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "uyxnw",
+      "w9gtd",
+      "f8ku2",
+      "9zj01",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Clash Of Cards",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🥈 OP Games",
+          "prizeName": "Best HTML5 Games using BuildQuest Sponsor SDKs / APIs",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🥈 OP Games - Best HTML5 Games using BuildQuest Sponsor SDKs / APIs"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🏊‍♀️ Sequence Pool Prize",
+        "🏅 Best Use of Chainlink",
+        "🎨 Best design in gaming or metaverse project",
+        "ETHGlobal Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "54e8z",
+    "slug": "quizzer",
+    "url": "https://ethglobal.com/showcase/quizzer-54e8z",
+    "eventSlug": "buildquest",
+    "title": "Quizzer",
+    "tagline": "A platform where users can learn, play, compete and earn at the same time.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Quizzer",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "eyz23",
+    "slug": "chess-3-0",
+    "url": "https://ethglobal.com/showcase/chess-3-0-eyz23",
+    "eventSlug": "buildquest",
+    "title": "Chess 3.0",
+    "tagline": "A mobile-first chess app powered by decentralized technologies - You can stake to play, win games and earn tokens and NFTs and upload your best matches to IPFS for friends to watch",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Chess 3.0",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "vzwu7",
+    "slug": "skylar",
+    "url": "https://ethglobal.com/showcase/skylar-vzwu7",
+    "eventSlug": "buildquest",
+    "title": "Skylar",
+    "tagline": "Skylar game is a science game for students where they can play science adventures and win tokens they can use to redeem exclusive educational resources.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Skylar",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "fbzby",
+    "slug": "bit-chem",
+    "url": "https://ethglobal.com/showcase/bit-chem-fbzby",
+    "eventSlug": "buildquest",
+    "title": "Bit=Chem",
+    "tagline": "An ever-expanding scientific game that is secured on the blockchain. We want to make it as fun, educational and rewarding as possible to learn about chemistry and experiment at your virtual lab.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "uyxnw",
+      "xefox"
+    ],
+    "detail": {
+      "title": "Bit=Chem",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♀️ Sequence Pool Prize",
+        "🏊‍♀️ Valist Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "n6ifx",
+    "slug": "titan-analytics",
+    "url": "https://ethglobal.com/showcase/titan-analytics-n6ifx",
+    "eventSlug": "buildquest",
+    "title": "Titan Analytics",
+    "tagline": "Player Performance Management Platform for Blockchain Gaming",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Titan Analytics",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "p6yoh",
+    "slug": "mushroom-hunt",
+    "url": "https://ethglobal.com/showcase/mushroom-hunt-p6yoh",
+    "eventSlug": "buildquest",
+    "title": "Mushroom Hunt",
+    "tagline": "Although our original aim was to develop an AR experience, we still managed to create some composable NFTs.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3wes0"
+    ],
+    "detail": {
+      "title": "Mushroom Hunt",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♀️ Quixotic Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "te7d8",
+    "slug": "zk-sieve",
+    "url": "https://ethglobal.com/showcase/zk-sieve-te7d8",
+    "eventSlug": "buildquest",
+    "title": "zk-Sieve",
+    "tagline": "Quiz game that can be embedded in any blockchain project to give advantages to real people and discourage bots. Playing with real people are more fun!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd"
+    ],
+    "detail": {
+      "title": "zk-Sieve",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♂️ NFTPort",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♂️ NFTPort - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "53jx5",
+    "slug": "prism",
+    "url": "https://ethglobal.com/showcase/prism-53jx5",
+    "eventSlug": "buildquest",
+    "title": "Prism",
+    "tagline": "PRISM unlocks the loop of limitless composability in creative ecosystems.  Composability of child NFTs that compose a parent NFT is an composability standard PRISM aims to develop.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "eov0f"
+    ],
+    "detail": {
+      "title": "Prism",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♀️ Tableland",
+          "prizeName": "Prize Pool",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♀️ Tableland - Prize Pool"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "0e3rv",
+    "slug": "dojo-challenge",
+    "url": "https://ethglobal.com/showcase/dojo-challenge-0e3rv",
+    "eventSlug": "buildquest",
+    "title": "Dojo Challenge",
+    "tagline": "Compete against the whole world and see who is the fittest or help the community by judging and finding the winner.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Dojo Challenge",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♂️ NFTPort",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♂️ NFTPort - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🥉 Best Use of IPFS / Filecoin"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "kazww",
+    "slug": "aavegotchi-arena",
+    "url": "https://ethglobal.com/showcase/aavegotchi-arena-kazww",
+    "eventSlug": "buildquest",
+    "title": "Aavegotchi Arena",
+    "tagline": "Have you ever wanted to see who has the best team of Aavegotchis? Now you can! Assemble a team of Aavegotchis and battle them in the arena!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Aavegotchi Arena",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "4apso",
+    "slug": "kewl-kevins",
+    "url": "https://ethglobal.com/showcase/kewl-kevins-4apso",
+    "eventSlug": "buildquest",
+    "title": "Kewl Kevins",
+    "tagline": "Kewl Kevins is a fully-decentralized play-to-earn puzzle game that tests your ability to find solutions to kewl slippery problems.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "xefox",
+      "xefox"
+    ],
+    "detail": {
+      "title": "Kewl Kevins",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🎮🥈 Best Games published with Valist",
+        "🏊‍♀️ Valist Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "c64fm",
+    "slug": "trojan-box",
+    "url": "https://ethglobal.com/showcase/trojan-box-c64fm",
+    "eventSlug": "buildquest",
+    "title": "trojan box",
+    "tagline": "A Trojan war themed mystery box game   *PLay to earn (Maximum 3300 ARES/Per time ) *Share to earn (Share to 5 platforms/ per day) *Supports VRF algorithm, configured randomness *Off-chain signature, decrease trading Gas fee",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "trojan box",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "eg3xr",
+    "slug": "dooz",
+    "url": "https://ethglobal.com/showcase/dooz-eg3xr",
+    "eventSlug": "buildquest",
+    "title": "Dooz",
+    "tagline": "Decentralized draughts game played against AI. The winner gets his money doubled and gets a free winner NFT",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "uyxnw"
+    ],
+    "detail": {
+      "title": "Dooz",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♂️ NFTPort",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♂️ NFTPort - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🏊‍♀️ Sequence Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "ivyao",
+    "slug": "dmagic",
+    "url": "https://ethglobal.com/showcase/dmagic-ivyao",
+    "eventSlug": "buildquest",
+    "title": "dMagic",
+    "tagline": "decentralized Magic card collection powered by NFT with strong ownership and easy tradability",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "uyxnw"
+    ],
+    "detail": {
+      "title": "dMagic",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♂️ NFTPort",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♂️ NFTPort - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🏊‍♀️ Sequence Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "98b3d",
+    "slug": "0xsimple",
+    "url": "https://ethglobal.com/showcase/0xsimple-98b3d",
+    "eventSlug": "buildquest",
+    "title": "0xSimple",
+    "tagline": "A no code tool that allows game developers to create and manage their in-game asset.   Gamer can use social/email login to claim free in-game asset (like Prime Gaming) in a non-custodial way without gas fee/wallet install.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "uyxnw",
+      "uyxnw"
+    ],
+    "detail": {
+      "title": "0xSimple",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♂️ NFTPort",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♂️ NFTPort - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🏊‍♀️ Sequence Pool Prize",
+        "🥈 Best Sequence Integration"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "d6ck5",
+    "slug": "nft-info-panel",
+    "url": "https://ethglobal.com/showcase/nft-info-panel-d6ck5",
+    "eventSlug": "buildquest",
+    "title": "NFT Info panel",
+    "tagline": "An easy way to create customizable pages about NFTs so that NFT project creators and the community can show what's important and add functionality.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "eov0f",
+      "uyxnw",
+      "f7o0p"
+    ],
+    "detail": {
+      "title": "NFT Info panel",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♂️ NFTPort",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♂️ NFTPort - Pool Prize"
+        },
+        {
+          "sponsor": "🏊‍♀️ Tableland",
+          "prizeName": "Prize Pool",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♀️ Tableland - Prize Pool"
+        },
+        {
+          "sponsor": "🏊‍♀️ Covalent",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♀️ Covalent - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🏊‍♀️ Sequence Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "p76mm",
+    "slug": "nftcast",
+    "url": "https://ethglobal.com/showcase/nftcast-p76mm",
+    "eventSlug": "buildquest",
+    "title": "nftcast",
+    "tagline": "Contracts to easily add composable and dynamic NFTs to any application",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "nftcast",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "yfpis",
+    "slug": "pixel2canvas",
+    "url": "https://ethglobal.com/showcase/pixel2canvas-yfpis",
+    "eventSlug": "buildquest",
+    "title": "Pixel2Canvas",
+    "tagline": "Pixel2Canvas lets you and your frnds interact in a whole new way, you mint a PIXEL NFT which you can use to create a canvas consisting of many such NFTs.  Finally you can mint the big canvas NFT as a token of collaboration or proof that you were part of this particular event.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "3wes0"
+    ],
+    "detail": {
+      "title": "Pixel2Canvas",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♂️ NFTPort",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♂️ NFTPort - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🏊‍♀️ Quixotic Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "dmosg",
+    "slug": "metaversemusic",
+    "url": "https://ethglobal.com/showcase/metaversemusic-dmosg",
+    "eventSlug": "buildquest",
+    "title": "MetaverseMusic",
+    "tagline": "Ever wonder how music could exist in the metaverse? Metaverse Music is a WebXR prototype that puts you inside of a song, creating a spatial, interactive audio experience.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "5neyp",
+      "eov0f",
+      "eov0f",
+      "9zj01",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "MetaverseMusic",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♀️ Tableland",
+          "prizeName": "Prize Pool",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♀️ Tableland - Prize Pool"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🥇 Best Use of Pinata",
+        "🥇 Best use of Tableland",
+        "🥈 Best Use of IPFS / Filecoin",
+        "ETHGlobal Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "wiz06",
+    "slug": "dreamland",
+    "url": "https://ethglobal.com/showcase/dreamland-wiz06",
+    "eventSlug": "buildquest",
+    "title": "DreamLand",
+    "tagline": "DreamLand is a virtual place where the users can can visit with their own NFT characters.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "uyxnw",
+      "uyxnw",
+      "x2bo0"
+    ],
+    "detail": {
+      "title": "DreamLand",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♀️ Lighthouse",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♀️ Lighthouse - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🏊‍♀️ Sequence Pool Prize",
+        "🥇 Best Sequence Integration"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "dcvk4",
+    "slug": "metaconnect",
+    "url": "https://ethglobal.com/showcase/metaconnect-dcvk4",
+    "eventSlug": "buildquest",
+    "title": "MetaConnect",
+    "tagline": "A dashboard for Creators,  for minting the image of their choice into a ERC-1155 based NFT token.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd"
+    ],
+    "detail": {
+      "title": "MetaConnect",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♂️ NFTPort",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♂️ NFTPort - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "2nj45",
+    "slug": "ghoda-crypto-shatranj",
+    "url": "https://ethglobal.com/showcase/ghoda-crypto-shatranj-2nj45",
+    "eventSlug": "buildquest",
+    "title": "GHODA.crypto - Shatranj",
+    "tagline": "HODL your Horses! Own your A-Game like never before. Each win can mint an NFT and tell the story of your triumph for the next eternity!!!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GHODA.crypto - Shatranj",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "vj7yb",
+    "slug": "crypto-crush",
+    "url": "https://ethglobal.com/showcase/crypto-crush-vj7yb",
+    "eventSlug": "buildquest",
+    "title": "Crypto Crush",
+    "tagline": "Crypto Crush - play to earn App.  Crypto Crush allows you to play, learn, collect NFTs, donate them and share them with your friends.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "x2bo0",
+      "f7o0p",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Crypto Crush",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♂️ NFTPort",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♂️ NFTPort - Pool Prize"
+        },
+        {
+          "sponsor": "🏊‍♀️ Lighthouse",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♀️ Lighthouse - Pool Prize"
+        },
+        {
+          "sponsor": "🏊‍♀️ Covalent",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♀️ Covalent - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "😈 Host Doom or other classic game on IPFS"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "nmhxk",
+    "slug": "sunny",
+    "url": "https://ethglobal.com/showcase/sunny-nmhxk",
+    "eventSlug": "buildquest",
+    "title": "Sunny",
+    "tagline": "Sunny is a candy-crush crypto crash game where the user will match tiles to get a high score",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x2bo0"
+    ],
+    "detail": {
+      "title": "Sunny",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♀️ Lighthouse",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♀️ Lighthouse - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "ncn7r",
+    "slug": "blockchain-explorer",
+    "url": "https://ethglobal.com/showcase/blockchain-explorer-ncn7r",
+    "eventSlug": "buildquest",
+    "title": "blockchain-explorer",
+    "tagline": "A website to view data about your account sort of like an explorer",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd"
+    ],
+    "detail": {
+      "title": "blockchain-explorer",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♂️ NFTPort",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♂️ NFTPort - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "d28mo",
+    "slug": "convoy-block",
+    "url": "https://ethglobal.com/showcase/convoy-block-d28mo",
+    "eventSlug": "buildquest",
+    "title": "Convoy Block",
+    "tagline": "ConvoyBlock: A player-vs-player turn-based strategy game in solidity. Defend your country with missiles.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Convoy Block",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "kxyvt",
+    "slug": "akashic-recorder-on-chain-action-history",
+    "url": "https://ethglobal.com/showcase/akashic-recorder-on-chain-action-history-kxyvt",
+    "eventSlug": "buildquest",
+    "title": "Akashic Recorder ― On-Chain Action History",
+    "tagline": "AkashicRecorder writes in-game events to the IPFS and blockchain and assists in issuing NFTs as proof of fulfillment. Allowing for the accumulation of life experiences across platforms, making the metaverse and real world seamless.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "uyxnw",
+      "x2bo0",
+      "f7o0p",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Akashic Recorder ― On-Chain Action History",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♂️ NFTPort",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♂️ NFTPort - Pool Prize"
+        },
+        {
+          "sponsor": "🏊‍♀️ Lighthouse",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♀️ Lighthouse - Pool Prize"
+        },
+        {
+          "sponsor": "🏊‍♀️ Covalent",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♀️ Covalent - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🏊‍♀️ Sequence Pool Prize",
+        "🥈 Best Use of IPFS / Filecoin"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "tensg",
+    "slug": "instaverse",
+    "url": "https://ethglobal.com/showcase/instaverse-tensg",
+    "eventSlug": "buildquest",
+    "title": "Instaverse",
+    "tagline": "Instaverse is a web3 and metaverse version of Instagram. Where people can connect and share the NFT along with viewing  their collection on personal gallery.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "eov0f"
+    ],
+    "detail": {
+      "title": "Instaverse",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♀️ Tableland",
+          "prizeName": "Prize Pool",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♀️ Tableland - Prize Pool"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "uft3b",
+    "slug": "web3analyticsdashboard",
+    "url": "https://ethglobal.com/showcase/web3analyticsdashboard-uft3b",
+    "eventSlug": "buildquest",
+    "title": "web3AnalyticsDashBoard",
+    "tagline": "Web3 Analytic Dashboard present an interoperable AI Dashboard to query Web3 metadata in a scientific  context",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd"
+    ],
+    "detail": {
+      "title": "web3AnalyticsDashBoard",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♂️ NFTPort",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♂️ NFTPort - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "db42i",
+    "slug": "nft-bonfire",
+    "url": "https://ethglobal.com/showcase/nft-bonfire-db42i",
+    "eventSlug": "buildquest",
+    "title": "NFT bonfire",
+    "tagline": "Purging the internet of unwanted NFTs and at the same time helping KlimaDAO to rid the planet of Co2.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "NFT bonfire",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "ETHGlobal Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "htd4b",
+    "slug": "rally3-0",
+    "url": "https://ethglobal.com/showcase/rally3-0-htd4b",
+    "eventSlug": "buildquest",
+    "title": "Rally3.0",
+    "tagline": "A 2D top-down - rally game, embracing the power of web3.0 to mint your own car and compete with others",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "ryn0r",
+      "xefox"
+    ],
+    "detail": {
+      "title": "Rally3.0",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥉 Best Use of Immutable",
+        "🏊‍♀️ Valist Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "u6kf6",
+    "slug": "metanox",
+    "url": "https://ethglobal.com/showcase/metanox-u6kf6",
+    "eventSlug": "buildquest",
+    "title": "MetaNox",
+    "tagline": "MetaNox aims to be a strategy based P2E game which runs on web3 ; By staking and strategically strengthening the overall defences and attack users can earn rewards",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "yrwii"
+    ],
+    "detail": {
+      "title": "MetaNox",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Best Dapp using Moralis"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "jhwmp",
+    "slug": "nf3d",
+    "url": "https://ethglobal.com/showcase/nf3d-jhwmp",
+    "eventSlug": "buildquest",
+    "title": "NF3D",
+    "tagline": "NFT 2D to 3D generator. Make your own 3D models to be used as game avatars.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "i90pd",
+      "f7o0p",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "NF3D",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♂️ NFTPort",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♂️ NFTPort - Pool Prize"
+        },
+        {
+          "sponsor": "🏊‍♀️ Covalent",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♀️ Covalent - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "ETHGlobal Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "3poif",
+    "slug": "metasnap",
+    "url": "https://ethglobal.com/showcase/metasnap-3poif",
+    "eventSlug": "buildquest",
+    "title": "MetaSnap",
+    "tagline": "Decentralized archive for storing verifiable Snapshots of any Metaverse or API Call. MetaSnap allows you to travel back in time, store digital artifacts and have proof for copyright infringements!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MetaSnap",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "jcvyc",
+    "slug": "tama-world",
+    "url": "https://ethglobal.com/showcase/tama-world-jcvyc",
+    "eventSlug": "buildquest",
+    "title": "Tama World",
+    "tagline": "Play, have fun and enjoy a great time with your NFTs in Tama World",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "3wes0",
+      "xefox",
+      "xefox"
+    ],
+    "detail": {
+      "title": "Tama World",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♂️ NFTPort",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♂️ NFTPort - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🏊‍♀️ Quixotic Prize Pool",
+        "🎮✨ Best Games published with Valist",
+        "🏊‍♀️ Valist Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "wea4s",
+    "slug": "starbasketball",
+    "url": "https://ethglobal.com/showcase/starbasketball-wea4s",
+    "eventSlug": "buildquest",
+    "title": "StarBasketball",
+    "tagline": "This is a real time BasketBall Betting Game. Bet on any team and win the rewards if you're right.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "StarBasketball",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "en3xh",
+    "slug": "metafin",
+    "url": "https://ethglobal.com/showcase/metafin-en3xh",
+    "eventSlug": "buildquest",
+    "title": "MetaFin",
+    "tagline": "MetaFin is DeFi for the Metaverse , an attempt to implement common DeFi paradigms in an in-game environment",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MetaFin",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "ywr32",
+    "slug": "crafterverse",
+    "url": "https://ethglobal.com/showcase/crafterverse-ywr32",
+    "eventSlug": "buildquest",
+    "title": "CrafterVerse",
+    "tagline": "Players are crafters who acquire in-game resources and use them to craft NFT weapons and armor for metaverse games. Crafters store item-specific information (name, description, image urls) using IPFS by storing the CID in the tokenURI metadata.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "CrafterVerse",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🖼 Best implementation of NFT collectibles"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "m7bgy",
+    "slug": "caste",
+    "url": "https://ethglobal.com/showcase/caste-m7bgy",
+    "eventSlug": "buildquest",
+    "title": "Caste",
+    "tagline": "A Trading Card Game (T.C.G.) with an emphasis on a caste system and an environment magic system in a constant state of flux (",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Caste",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "👥 Best Multiplayer"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "qdp23",
+    "slug": "nft-lands",
+    "url": "https://ethglobal.com/showcase/nft-lands-qdp23",
+    "eventSlug": "buildquest",
+    "title": "NFT Lands",
+    "tagline": "Allow for purchase of NFT Worlds land plots, and give unique data to each plot holder using Pinata Submarine",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "5neyp"
+    ],
+    "detail": {
+      "title": "NFT Lands",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 Best Use of Pinata Submarining"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "44qtu",
+    "slug": "desert-wars",
+    "url": "https://ethglobal.com/showcase/desert-wars-44qtu",
+    "eventSlug": "buildquest",
+    "title": "Desert Wars",
+    "tagline": "In a quest for intergalactic expansion, humanity has found ways to further its journey on a dry alien planet. In this world, strategy and intellect win over repetitive effort. The only hope for survival is to correctly predict the scorching weather. Enter the Desert Wars",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Desert Wars",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "vcze8",
+    "slug": "wrdl3",
+    "url": "https://ethglobal.com/showcase/wrdl3-vcze8",
+    "eventSlug": "buildquest",
+    "title": "Wrdl3",
+    "tagline": "Wordle game on blockchain & IPFS. With composable NFTs and win-to-earn game strategies :)",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Wrdl3",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "👥 Best Multiplayer"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "uz7h1",
+    "slug": "tuqiu",
+    "url": "https://ethglobal.com/showcase/tuqiu-uz7h1",
+    "eventSlug": "buildquest",
+    "title": "Tuqiu",
+    "tagline": "The classic brick breaker game merged with your NFT collection. Now your NFTs are not just pictures, but actual players!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd"
+    ],
+    "detail": {
+      "title": "Tuqiu",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♂️ NFTPort",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♂️ NFTPort - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "92ek0",
+    "slug": "missing-minotaurs",
+    "url": "https://ethglobal.com/showcase/missing-minotaurs-92ek0",
+    "eventSlug": "buildquest",
+    "title": "Missing Minotaurs",
+    "tagline": "Aid the Missing Minotaurs to escape from the intricate and perplexing Labyrinth.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "xefox",
+      "xefox"
+    ],
+    "detail": {
+      "title": "Missing Minotaurs",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🎮✨ Best Games published with Valist",
+        "🏊‍♀️ Valist Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "7xz9r",
+    "slug": "suprarms",
+    "url": "https://ethglobal.com/showcase/suprarms-7xz9r",
+    "eventSlug": "buildquest",
+    "title": "SuprArms",
+    "tagline": "A 3D multiplayer FPS MetaVerse with 8400+ unique gun NFTs having distinguished looks and stats. Mint your own SuprArm and battle out your team mates in our sci-fi space arena.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "yrwii",
+      "f8ku2"
+    ],
+    "detail": {
+      "title": "SuprArms",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🕹 Best 3D Metaverse Game built on Polygon",
+        "🥉 Best Dapp using Moralis",
+        "🏅 Best Use of Chainlink"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "zpikx",
+    "slug": "unstable-sorcery",
+    "url": "https://ethglobal.com/showcase/unstable-sorcery-zpikx",
+    "eventSlug": "buildquest",
+    "title": "Unstable Sorcery",
+    "tagline": "Enjoy a short 2.5D HTML5 rogue-lite game. Do you have what it takes to survive the dungeon?",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Unstable Sorcery",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "92wr2",
+    "slug": "borntodaynftwall",
+    "url": "https://ethglobal.com/showcase/borntodaynftwall-92wr2",
+    "eventSlug": "buildquest",
+    "title": "BornTodayNFTWall",
+    "tagline": "BornTodayNFTWall, A simple way for friends to write you a message and generate a NFT on the day your child is born.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "BornTodayNFTWall",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "wndpy",
+    "slug": "de-scratch-off",
+    "url": "https://ethglobal.com/showcase/de-scratch-off-wndpy",
+    "eventSlug": "buildquest",
+    "title": "De-Scratch Off",
+    "tagline": "A digital scratch card Dapp where users can win prizes by matching 3 images",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "x2bo0",
+      "f7o0p",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "De-Scratch Off",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♂️ NFTPort",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♂️ NFTPort - Pool Prize"
+        },
+        {
+          "sponsor": "🏊‍♀️ Lighthouse",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♀️ Lighthouse - Pool Prize"
+        },
+        {
+          "sponsor": "🏊‍♀️ Covalent",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♀️ Covalent - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🌉 Best Bridges"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "onx8h",
+    "slug": "nft-capsule",
+    "url": "https://ethglobal.com/showcase/nft-capsule-onx8h",
+    "eventSlug": "buildquest",
+    "title": "NFT Capsule",
+    "tagline": "Create your own NFT Capsule that distribute prizes based on a fair on-chain verifiable mechanism!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f8ku2"
+    ],
+    "detail": {
+      "title": "NFT Capsule",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏅 Best Use of Chainlink"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "ynp8r",
+    "slug": "teacher-bais-friend-nft-card-game",
+    "url": "https://ethglobal.com/showcase/teacher-bais-friend-nft-card-game-ynp8r",
+    "eventSlug": "buildquest",
+    "title": "Teacher Bai's Friend NFT Card Game",
+    "tagline": "An Awesome NFT Card Game for Teacher Bai's Friend XiaoShan Cat.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Teacher Bai's Friend NFT Card Game",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "pp99b",
+    "slug": "hasha",
+    "url": "https://ethglobal.com/showcase/hasha-pp99b",
+    "eventSlug": "buildquest",
+    "title": "Hasha",
+    "tagline": "An engaging F2P, P2E faction-based multiplayer Hero Defense game, a twist on the classic tower defense genre.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "eov0f",
+      "uyxnw",
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "Hasha",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♂️ NFTPort",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♂️ NFTPort - Pool Prize"
+        },
+        {
+          "sponsor": "🏊‍♀️ Tableland",
+          "prizeName": "Prize Pool",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♀️ Tableland - Prize Pool"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🏊‍♀️ Sequence Pool Prize",
+        "🤑 Best Play to Earn Game built on Polygon"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "jkqaz",
+    "slug": "merkallow-com",
+    "url": "https://ethglobal.com/showcase/merkallow-com-jkqaz",
+    "eventSlug": "buildquest",
+    "title": "merkallow.com",
+    "tagline": "10K NFT projects use merkallow to quickly build their private allow list for almost free compared to storing their list on-chain.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "merkallow.com",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "er66f",
+    "slug": "emergent-reputation",
+    "url": "https://ethglobal.com/showcase/emergent-reputation-er66f",
+    "eventSlug": "buildquest",
+    "title": "Emergent Reputation",
+    "tagline": "Social coordination is notoriously difficult in the cyber domain due to the propensity of sybil attacks. We're developing a POC to show that web-of-trust can be reduced to lists of simple account-id on-chain, providing effective defence against sybil attacks.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Emergent Reputation",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "💸 Most efficient asset distribution"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "r1hbd",
+    "slug": "metachessteam",
+    "url": "https://ethglobal.com/showcase/metachessteam-r1hbd",
+    "eventSlug": "buildquest",
+    "title": "MetaChessTeam",
+    "tagline": "A NFT based multiplayer Chess Game which rewards Winner with Tokens and Nft",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "xefox"
+    ],
+    "detail": {
+      "title": "MetaChessTeam",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♀️ Valist Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "cb395",
+    "slug": "aquametaverse",
+    "url": "https://ethglobal.com/showcase/aquametaverse-cb395",
+    "eventSlug": "buildquest",
+    "title": "AquaMetaverse",
+    "tagline": "We are building Aquatic Sports Games and DEFI financial services that have a positive impact on communities and our planet. Our simulation and minigames are about Aquatic sports and Water activities where the recycling/reusing or cleaning out plastics debris rewards the player",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AquaMetaverse",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "g3g6q",
+    "slug": "nft-cromos",
+    "url": "https://ethglobal.com/showcase/nft-cromos-g3g6q",
+    "eventSlug": "buildquest",
+    "title": "NFT Cromos",
+    "tagline": "An NFT game of trading and skill that leverages AR and hand motion recognition",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "w9gtd"
+    ],
+    "detail": {
+      "title": "NFT Cromos",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🥇 OP Games",
+          "prizeName": "Best HTML5 Games using BuildQuest Sponsor SDKs / APIs",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🥇 OP Games - Best HTML5 Games using BuildQuest Sponsor SDKs / APIs"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "domcc",
+    "slug": "shake-shock",
+    "url": "https://ethglobal.com/showcase/shake-shock-domcc",
+    "eventSlug": "buildquest",
+    "title": "Shake Shock",
+    "tagline": "Shake Shock, is a utility-based NFT MMORPG game that draws inspiration from Super Smash Bros, allows fight against other champions, earn loot and evolve with your clan.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "i90pd",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Shake Shock",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♂️ NFTPort",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♂️ NFTPort - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "ETHGlobal Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "ysprh",
+    "slug": "idleverse",
+    "url": "https://ethglobal.com/showcase/idleverse-ysprh",
+    "eventSlug": "buildquest",
+    "title": "Idleverse",
+    "tagline": "Idleverse is a nft based  play to earn game. Where you can earn by doing literally nothing",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Idleverse",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "70vez",
+    "slug": "super-chain-fighter-turbo",
+    "url": "https://ethglobal.com/showcase/super-chain-fighter-turbo-70vez",
+    "eventSlug": "buildquest",
+    "title": "Super Chain Fighter TURBO",
+    "tagline": "1v1 fighting game on the blockchain that uses Tableland as a decentralised way of storing character stats and upgrades",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "eov0f"
+    ],
+    "detail": {
+      "title": "Super Chain Fighter TURBO",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♀️ Tableland",
+          "prizeName": "Prize Pool",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♀️ Tableland - Prize Pool"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "7k6mh",
+    "slug": "banguins-tcg",
+    "url": "https://ethglobal.com/showcase/banguins-tcg-7k6mh",
+    "eventSlug": "buildquest",
+    "title": "Banguins TCG",
+    "tagline": "Battle NFT Trading Cards in Banguins! We also have staking, swaps, trading, regenerating energy and a wagering overlay for even more fun!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Banguins TCG",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "t5oth",
+    "slug": "fading-hope",
+    "url": "https://ethglobal.com/showcase/fading-hope-t5oth",
+    "eventSlug": "buildquest",
+    "title": "Fading Hope",
+    "tagline": "A complete blockchain P2E game for players to participate in exploring the dark nature of Dapps.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3wes0"
+    ],
+    "detail": {
+      "title": "Fading Hope",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♀️ Quixotic Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "urtvp",
+    "slug": "origami",
+    "url": "https://ethglobal.com/showcase/origami-urtvp",
+    "eventSlug": "buildquest",
+    "title": "Origami",
+    "tagline": "Opening the doors to 3D asset creation to those aged 8 to 80 through a revolutionary 3D scanning software, private metaverse playroom, and an open NFT marketplace.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x2bo0"
+    ],
+    "detail": {
+      "title": "Origami",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♀️ Lighthouse",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♀️ Lighthouse - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "5rvj3",
+    "slug": "hashchat",
+    "url": "https://ethglobal.com/showcase/hashchat-5rvj3",
+    "eventSlug": "buildquest",
+    "title": "Hashchat",
+    "tagline": "Hashchat -- wallet-to-wallet encrypted messaging, cross-chain. secure, open messaging for all crypto.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "xefox",
+      "xefox"
+    ],
+    "detail": {
+      "title": "Hashchat",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🎮✨ Best Games published with Valist",
+        "🏊‍♀️ Valist Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "u4cay",
+    "slug": "learna",
+    "url": "https://ethglobal.com/showcase/learna-u4cay",
+    "eventSlug": "buildquest",
+    "title": "Learna",
+    "tagline": "A mathematics learning game for kids, receiving their primary education. The aim is to make learning mathematics fun for small children.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Learna",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "a3tpt",
+    "slug": "dynamic-drops",
+    "url": "https://ethglobal.com/showcase/dynamic-drops-a3tpt",
+    "eventSlug": "buildquest",
+    "title": "Dynamic Drops",
+    "tagline": "Dynamic Drops is an app that allows creators to deploy NFT collections with dynamic pricing",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Dynamic Drops",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "t403p",
+    "slug": "onboard-web3-in-your-hands",
+    "url": "https://ethglobal.com/showcase/onboard-web3-in-your-hands-t403p",
+    "eventSlug": "buildquest",
+    "title": "Onboard - web3, in your hands",
+    "tagline": "A metaverse that gamifies the learning process into Web3 and DAOs",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Onboard - web3, in your hands",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "qfipk",
+    "slug": "cyber-music-workbbench",
+    "url": "https://ethglobal.com/showcase/cyber-music-workbbench-qfipk",
+    "eventSlug": "buildquest",
+    "title": "Cyber Music Workbbench",
+    "tagline": "Cyber Music is a web3 dApp, where you can create music tracks with everybody around the world.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Cyber Music Workbbench",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♂️ NFTPort",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♂️ NFTPort - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🌉 Best Bridges"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "hojp4",
+    "slug": "chain-of-empires",
+    "url": "https://ethglobal.com/showcase/chain-of-empires-hojp4",
+    "eventSlug": "buildquest",
+    "title": "Chain Of Empires",
+    "tagline": "Chain Of Empires is a full on-chain, decentralized play to earn game. Harvest resources, craft consumable and equipable NFTs, make alliances and conquer the metaverse.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Chain Of Empires",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "gkvtd",
+    "slug": "coinfight",
+    "url": "https://ethglobal.com/showcase/coinfight-gkvtd",
+    "eventSlug": "buildquest",
+    "title": "CoinFight",
+    "tagline": "Fight in a FFA RTS, where every unit requires crypto to build - and killed units drop the crypto for others to grab!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CoinFight",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "t71if",
+    "slug": "armed-loogies",
+    "url": "https://ethglobal.com/showcase/armed-loogies-t71if",
+    "eventSlug": "buildquest",
+    "title": "Armed Loogies",
+    "tagline": "Armed loogies are loogies with arms, that can handle contundent objects!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3wes0"
+    ],
+    "detail": {
+      "title": "Armed Loogies",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♀️ Quixotic Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "sjrch",
+    "slug": "learning-animals",
+    "url": "https://ethglobal.com/showcase/learning-animals-sjrch",
+    "eventSlug": "buildquest",
+    "title": "Learning Animals",
+    "tagline": "Learning Animals is a quiz-themed web3 application. It is a place where you can learn and earn by playing  quiz.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Learning Animals",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "hs50f",
+    "slug": "phi",
+    "url": "https://ethglobal.com/showcase/phi-hs50f",
+    "eventSlug": "buildquest",
+    "title": "Phi",
+    "tagline": "Phi is a blockchain-native metaverse built on Starknet with ENS domains and User's On-Chain Activities. This will allow users to show off their On-Chain Identity (achievements, community, interactions, etc) in a spacious land, not a limited space like Twitter's PFP.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f7o0p",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Phi",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [
+        {
+          "sponsor": "🏊‍♀️ Covalent",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🏊‍♀️ Covalent - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🎨 Best design in gaming or metaverse project"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "psfem",
+    "slug": "colomint-mint-it-to-winit",
+    "url": "https://ethglobal.com/showcase/colomint-mint-it-to-winit-psfem",
+    "eventSlug": "buildquest",
+    "title": "ColoMint - Mint it to WiniT !!",
+    "tagline": "NFT-based color lottery game that will always have winner !!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3wes0",
+      "xefox"
+    ],
+    "detail": {
+      "title": "ColoMint - Mint it to WiniT !!",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♀️ Quixotic Prize Pool",
+        "🏊‍♀️ Valist Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "0w24e",
+    "slug": "punk-cities",
+    "url": "https://ethglobal.com/showcase/punk-cities-0w24e",
+    "eventSlug": "buildquest",
+    "title": "Punk Cities",
+    "tagline": "Collaborative web3 game to register, verify and upgrade IRL places and create value from cities metadata",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Punk Cities",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🖼 Best implementation of NFT collectibles"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "r76sq",
+    "slug": "zen-koi",
+    "url": "https://ethglobal.com/showcase/zen-koi-r76sq",
+    "eventSlug": "buildquest",
+    "title": "Zen Koi",
+    "tagline": "Enjoy the tranquility and zen of building a virtual koi pond and breeding koi fish.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "xefox",
+      "xefox"
+    ],
+    "detail": {
+      "title": "Zen Koi",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🎮🥉 Best Games published with Valist",
+        "🏊‍♀️ Valist Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  },
+  {
+    "id": "7xy7a",
+    "slug": "mindjam",
+    "url": "https://ethglobal.com/showcase/mindjam-7xy7a",
+    "eventSlug": "buildquest",
+    "title": "MindJam",
+    "tagline": "MindJam offers time-based word puzzles, plus a Game Creator platform, all on the blockchain, powered by the MINDJAM token",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MindJam",
+      "eventName": "BuildQuest",
+      "eventSlug": "buildquest",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.203Z"
+  }
+]
