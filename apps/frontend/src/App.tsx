@@ -1,9 +1,9 @@
 import type { ChatAnswer, ChatQuestion, DashboardSummary } from "@ewi/openapi";
 import { useEffect, useRef, useState } from "react";
-import { Chart } from "./Chart";
-import { AnswerText } from "./Markdown";
-import { readAnswer } from "./stream";
+import { Chart } from "./components/Chart";
+import { AnswerText } from "./components/Markdown";
 import "./css/App.css";
+import { readAnswer } from "./utils/stream";
 
 const base = (import.meta.env.VITE_API_BASE_URL ?? "").replace(/\/+$/, "");
 const examples = [
