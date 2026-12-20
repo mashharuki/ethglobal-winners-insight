@@ -49,7 +49,9 @@ export function Sponsors({ rows, full }: { rows: Sponsor[]; full: boolean }) {
                 {s.name.slice(0, 1).toUpperCase()}
               </span>
               <div>
-                <strong title={s.name}>{s.name}</strong>
+                <a href={"#partners/" + s.id}>
+                  <strong title={s.name}>{s.name}</strong>
+                </a>
                 <span className="meter">
                   <i
                     style={{

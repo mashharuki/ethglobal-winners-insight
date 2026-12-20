@@ -10,15 +10,17 @@ import { useDashboard } from "./hooks/useDashboard";
 import { currentPage } from "./utils/navigation";
 import "./css/App.css";
 import "./css/dashboard.css";
+import "./css/details.css";
 
 export default function App() {
   const { t, i18n } = useTranslation();
-  const [page, setPage] = useState(currentPage);
+  const [hash, setHash] = useState(location.hash);
+  const page = currentPage(hash);
   useEffect(() => {
     // ブラウザーの戻る・進む操作でもメニューと表示内容を同期する。
     const navigate = () => {
       window.scrollTo(0, 0);
-      setPage(currentPage());
+      setHash(location.hash);
     };
     window.addEventListener("hashchange", navigate);
     return () => window.removeEventListener("hashchange", navigate);
@@ -45,7 +47,7 @@ export default function App() {
         !error && <main className="loading" aria-label={t("loadData")} aria-busy="true" />
       ) : !chat ? (
         <main className="dashboard">
-          <Dashboard data={data} page={page} />
+          <Dashboard hash={hash} data={data} page={page} />
         </main>
       ) : (
         !snapshot && (

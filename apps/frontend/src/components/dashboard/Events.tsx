@@ -169,7 +169,7 @@ export function Scores({
               : entries.map((r, i) => (
                   <tr key={r.eventSlug}>
                     <th scope="row">
-                      <div className="event-name">
+                      <a href={"#hackathons/" + r.eventSlug} className="event-name">
                         <span className={`gem gem-${i % 5}`} aria-hidden="true">
                           <svg
                             aria-hidden="true"
@@ -183,7 +183,7 @@ export function Scores({
                           </svg>
                         </span>
                         {r.name}
-                      </div>
+                      </a>
                     </th>
                     <td>{r.startedOn ? date.format(new Date(r.startedOn)) : "—"}</td>
                     {cells(r)}

@@ -3,6 +3,10 @@ import type { DashboardData } from "../../api/dashboard";
 import type { Page } from "../../utils/navigation";
 import { SymbolIcon } from "../Symbol";
 import { Scores } from "./Events";
+import { Hackathon } from "./Hackathon";
+import { InsightsPanel } from "./InsightsPanel";
+import { Partner } from "./Partner";
+import { Project, Projects } from "./Projects";
 import { Sponsors } from "./Sponsors";
 import { Trend } from "./Trend";
 
@@ -14,11 +18,23 @@ const metrics = [
   ["finalists", "finalists", "finalists"],
 ] as const;
 
-export function Dashboard({ page, data }: { page: Page; data: DashboardData }) {
+export function Dashboard({ page, data, hash }: { page: Page; data: DashboardData; hash: string }) {
   const { t, i18n } = useTranslation();
   const { summary, events, trends, sponsors } = data;
+  // 例として #projects/abc12?tag=AI では、作品 ID と一覧に戻るための条件を別々に取り出す。
+  const [, id] = hash.split("?")[0].split("/");
+  const query = new URLSearchParams(hash.split("?")[1]);
+  if (page === "hackathons" && id) return <Hackathon slug={id} data={data} query={query} />;
+  if (page === "projects")
+    return id ? (
+      <Project id={id} data={data} query={query} />
+    ) : (
+      <Projects key={hash} data={data} query={query} />
+    );
+  if (page === "partners" && id) return <Partner id={id} data={data} query={query} />;
   if (page === "partners") return <Sponsors rows={sponsors} full />;
   if (page === "hackathons") return <Scores rows={events} full />;
+  if (page === "insights") return <InsightsPanel />;
   if (page === "annual")
     return (
       <>
