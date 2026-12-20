@@ -1,0 +1,18 @@
+{
+  "eventSlug": "ethindia2023",
+  "startedAt": "2026-12-20T04:47:03.191Z",
+  "finishedAt": "2026-12-20T04:47:03.307Z",
+  "listPages": 15,
+  "cards": 479,
+  "winnerCards": 221,
+  "finalistCards": 12,
+  "detailsRequested": 0,
+  "detailsFetched": 479,
+  "detailsFailed": 0,
+  "prizeLines": 309,
+  "prizeLinesParsed": 309,
+  "prizeParseRate": 1,
+  "creditsConsumed": 0,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}
