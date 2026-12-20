@@ -1,0 +1,4046 @@
+[
+  {
+    "id": "9i4s2",
+    "slug": "assiterr",
+    "url": "https://ethglobal.com/showcase/assiterr-9i4s2",
+    "eventSlug": "waterloo2023",
+    "title": "Assiterr",
+    "tagline": "Transforming static Web3 resources into a dynamic, queryable knowledge base, empowering developer relations teams, and accelerating developer productivity in the blockchain ecosystem.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Assiterr",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Airstack — Pool Prize",
+        "🏊 The Graph — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "0wa8j",
+    "slug": "a-vc-gated-verifiable-credential-gated-page",
+    "url": "https://ethglobal.com/showcase/a-vc-gated-verifiable-credential-gated-page-0wa8j",
+    "eventSlug": "waterloo2023",
+    "title": "A VC-gated (verifiable credential gated) page",
+    "tagline": "Beginner here creating a dApp on Polygon  Visit the template repo https://github.com/oceans404/fullstack-polygon-id-vc-gated-dapp/tree/main and click \"Use this template\" to create a new repo  Get a KYCAgeCredential Verifiable Credential",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "A VC-gated (verifiable credential gated) page",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "95wzf",
+    "slug": "unified-data-network-demo",
+    "url": "https://ethglobal.com/showcase/unified-data-network-demo-95wzf",
+    "eventSlug": "waterloo2023",
+    "title": "Unified Data (Network) Demo",
+    "tagline": "This demo was created for the ETHGlobal Waterloo 2023 hackathon and is intended to illustrate a way of building apps on top of a unified data network composed of schema-defined datasets.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Unified Data (Network) Demo",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "ipvgo",
+    "slug": "6551ai",
+    "url": "https://ethglobal.com/showcase/6551ai-ipvgo",
+    "eventSlug": "waterloo2023",
+    "title": "6551AI",
+    "tagline": "ERC-6551 NFT of new relevant embeddings from queries from a user",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "6551AI",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "2rcvr",
+    "slug": "trade-social",
+    "url": "https://ethglobal.com/showcase/trade-social-2rcvr",
+    "eventSlug": "waterloo2023",
+    "title": "Trade Social",
+    "tagline": "Trade social is a social platform for traders, investers to track, post, monitor the trending in cypto , nft, web3 world.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Trade Social",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Airstack — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "uz52k",
+    "slug": "escher",
+    "url": "https://ethglobal.com/showcase/escher-uz52k",
+    "eventSlug": "waterloo2023",
+    "title": "Escher",
+    "tagline": "Escher connects interactive art to blockchains. It allows observers to become participants in the performance by allowing them to contribute to the art as it happens.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Escher",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "d8bnd",
+    "slug": "p2plend",
+    "url": "https://ethglobal.com/showcase/p2plend-d8bnd",
+    "eventSlug": "waterloo2023",
+    "title": "P2PLend",
+    "tagline": "Our P2P lending project empowers borrowers to directly access funds from lenders, bypassing banks. With World ID's credit verification, we ensure secure lending and lower rates for verified borrowers.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "P2PLend",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔑 Worldcoin — Best Sign in with Worldcoin"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "5r9qj",
+    "slug": "goosemedia",
+    "url": "https://ethglobal.com/showcase/goosemedia-5r9qj",
+    "eventSlug": "waterloo2023",
+    "title": "GooseMedia",
+    "tagline": "GooseMedia is a decentralied social media page created using Lens Protocol!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GooseMedia",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "fowsf",
+    "slug": "focal",
+    "url": "https://ethglobal.com/showcase/focal-fowsf",
+    "eventSlug": "waterloo2023",
+    "title": "Focal",
+    "tagline": "Focal aims to provide a visually appealing resource for marketing teams to gain insights into their web3 clientele, fuelling future marketing campaigns by providing necessary data.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Focal",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "ncuc5",
+    "slug": "pocket-persona",
+    "url": "https://ethglobal.com/showcase/pocket-persona-ncuc5",
+    "eventSlug": "waterloo2023",
+    "title": "Pocket Persona",
+    "tagline": "Unlock your digital identity! Using GPT-3, we create unique personas by blending your inputs and NFTs. Engage in conversations, hobbies, and interests with other personas. Connect your wallet or Worldcoin to explore a world of virtual interactions!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Pocket Persona",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "qkv6c",
+    "slug": "thorguide",
+    "url": "https://ethglobal.com/showcase/thorguide-qkv6c",
+    "eventSlug": "waterloo2023",
+    "title": "ThorGuide",
+    "tagline": "Discover the exciting world of user-friendly travel with ThorGuide, where your wanderlust is ignited through AI, NFTs, and immersive experiences",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ThorGuide",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "ar4dd",
+    "slug": "nft-explorer",
+    "url": "https://ethglobal.com/showcase/nft-explorer-ar4dd",
+    "eventSlug": "waterloo2023",
+    "title": "NFT Explorer",
+    "tagline": "A beautiful NFT Explorer through which you can search for NFTs using a wallet / collection address on EVM chains!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFT Explorer",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "m32ng",
+    "slug": "atila-tickbot",
+    "url": "https://ethglobal.com/showcase/atila-tickbot-m32ng",
+    "eventSlug": "waterloo2023",
+    "title": "Atila TickBot",
+    "tagline": "Buy and pay for event tickets  on Ethereum, Polygon and Gnosis Chain using a Telegram bot with Safe Core Account Abstraction SDK.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Atila TickBot",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "y9cgg",
+    "slug": "ethwinners",
+    "url": "https://ethglobal.com/showcase/ethwinners-y9cgg",
+    "eventSlug": "waterloo2023",
+    "title": "ETHWinners",
+    "tagline": "An anonymous employee review system in which employees can get anonymous referrals from their colleagues based on Polygon chain.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ETHWinners",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 NEAR — Best Use of BOS"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "hw8og",
+    "slug": "signoff",
+    "url": "https://ethglobal.com/showcase/signoff-hw8og",
+    "eventSlug": "waterloo2023",
+    "title": "Signoff",
+    "tagline": "Let your employees trade your funds, or access the company Lens account, with zero trust!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Signoff",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🦊 Metamask — Best Use of SDK"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "xne1m",
+    "slug": "nounish-kzg-client",
+    "url": "https://ethglobal.com/showcase/nounish-kzg-client-xne1m",
+    "eventSlug": "waterloo2023",
+    "title": "Nounish (⌐◨-◨) KZG Client",
+    "tagline": "⌐◨-◨ Decentralized alternate KZG summoning ceremony contribution client built using NEAR BOS",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Nounish (⌐◨-◨) KZG Client",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 NEAR — Best Use of BOS"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "gboxk",
+    "slug": "my-demo-for-initial-liquidity-offering-model",
+    "url": "https://ethglobal.com/showcase/my-demo-for-initial-liquidity-offering-model-gboxk",
+    "eventSlug": "waterloo2023",
+    "title": "My demo for Initial Liquidity Offering model",
+    "tagline": "form a Liquidity pool to help the project token sale process to be both transparent and fair. we have created unique formula to do it",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "My demo for Initial Liquidity Offering model",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "8zcns",
+    "slug": "visibledarkbox",
+    "url": "https://ethglobal.com/showcase/visibledarkbox-8zcns",
+    "eventSlug": "waterloo2023",
+    "title": "\"visibleDarkBox\"",
+    "tagline": "A perfect public onChain secure password that can be used to socialRecover a smartAccount based off a NFT (erc6551) thanks to merkleTrees.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "\"visibleDarkBox\"",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Polygon — Pool Prize",
+        "🥷 Linea — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "95bg6",
+    "slug": "scaling-crypto-social-media",
+    "url": "https://ethglobal.com/showcase/scaling-crypto-social-media-95bg6",
+    "eventSlug": "waterloo2023",
+    "title": "Scaling Crypto Social Media",
+    "tagline": "Developed better Scaffold-Eth2-Subgraph then used new knowledge of TheGraph to develop the cheapest possible on chain twitter clone using Token Factories and TheGraph",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Scaling Crypto Social Media",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 The Graph — Best New Subgraph"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "hkmfv",
+    "slug": "nounsapp",
+    "url": "https://ethglobal.com/showcase/nounsapp-hkmfv",
+    "eventSlug": "waterloo2023",
+    "title": "NounsApp",
+    "tagline": "A new way to learn about web3 and how a dao like nouns is changing the way people build things",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NounsApp",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "m23vg",
+    "slug": "stealthmail",
+    "url": "https://ethglobal.com/showcase/stealthmail-m23vg",
+    "eventSlug": "waterloo2023",
+    "title": "StealthMail",
+    "tagline": "Ensuring ultimate privacy with untraceable encrypted emails. Experience a new level of security and peace of mind in your digital communications. Say goodbye to privacy concerns and hello to confidential conversations.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "StealthMail",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "8️⃣ FVM — Top 8"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "19h4s",
+    "slug": "friend-fi-collateral-free-f2f-lending",
+    "url": "https://ethglobal.com/showcase/friend-fi-collateral-free-f2f-lending-19h4s",
+    "eventSlug": "waterloo2023",
+    "title": "Friend.fi - Collateral-Free F2F Lending",
+    "tagline": "A new Collateral-Free Lending Protocol which utilizes a Friend to Friend Trust Network",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Friend.fi - Collateral-Free F2F Lending",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Polygon — Pool Prize",
+        "🥈 XDC Foundation — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "bd0sd",
+    "slug": "token-rescue-buddy",
+    "url": "https://ethglobal.com/showcase/token-rescue-buddy-bd0sd",
+    "eventSlug": "waterloo2023",
+    "title": "Token Rescue Buddy",
+    "tagline": "Never worry about receiving tokens on the wrong chain again. Safest & easiest way to prevent mistakes like the $20M Wintermute/Optimism accident",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Token Rescue Buddy",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 ETHGlobal Waterloo 2023 Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "s1bzy",
+    "slug": "v3-liquidity-governance",
+    "url": "https://ethglobal.com/showcase/v3-liquidity-governance-s1bzy",
+    "eventSlug": "waterloo2023",
+    "title": "V3 Liquidity Governance",
+    "tagline": "The project is a DAO that attributes voting power as V3 liquidty pools where the bounds of the pool multiply the amount of voting rewards.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "V3 Liquidity Governance",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 DELV — Best VotingVault"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "apkf3",
+    "slug": "luban-the-paymaster",
+    "url": "https://ethglobal.com/showcase/luban-the-paymaster-apkf3",
+    "eventSlug": "waterloo2023",
+    "title": "Luban the Paymaster",
+    "tagline": "A customized paymaster that allows user to hold asset on one EVM chain and use it to sponsor transactions on all other EVM chains",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "gt566",
+      "mraad"
+    ],
+    "detail": {
+      "title": "Luban the Paymaster",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🤝 Polygon — Best Public Good with AA",
+        "💸 Hyperlane — Most Innovative Use Case",
+        "🥇 XDC Foundation — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "44uow",
+    "slug": "squirrelpay",
+    "url": "https://ethglobal.com/showcase/squirrelpay-44uow",
+    "eventSlug": "waterloo2023",
+    "title": "SquirrelPay",
+    "tagline": "SquirrelPay is an on-chain, privacy-preserving payroll solution that uses attestations to prove legitimacy of funds",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "992b8",
+      "t4tb4"
+    ],
+    "detail": {
+      "title": "SquirrelPay",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "❌ Polygon — Best Hack with Polygon zkEVM",
+        "🥇 EAS — Most Innovative",
+        "🥈 MakerDAO — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "gqw2m",
+    "slug": "worldcoinemail",
+    "url": "https://ethglobal.com/showcase/worldcoinemail-gqw2m",
+    "eventSlug": "waterloo2023",
+    "title": "Worldcoinemail",
+    "tagline": "Chrome extension which indicates whether the email is sent by a real person.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "Worldcoinemail",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 Worldcoin — Honorable Mentions"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "2zvtw",
+    "slug": "chameleon",
+    "url": "https://ethglobal.com/showcase/chameleon-2zvtw",
+    "eventSlug": "waterloo2023",
+    "title": "Chameleon",
+    "tagline": "Chameleon adapts to your creative ideas. Generate your own unique NFTs, using only text prompts.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc",
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "Chameleon",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Worldcoin — Pool Prize",
+        "🏊‍♂️ Polygon — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "0ejxp",
+    "slug": "immutable-ens-websites",
+    "url": "https://ethglobal.com/showcase/immutable-ens-websites-0ejxp",
+    "eventSlug": "waterloo2023",
+    "title": "Immutable ENS Websites",
+    "tagline": "Lock your IPFS website deployments to versioned ENS subdomains for ultimate decentralization",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Immutable ENS Websites",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "0wou9",
+    "slug": "searcher-auction-spec",
+    "url": "https://ethglobal.com/showcase/searcher-auction-spec-0wou9",
+    "eventSlug": "waterloo2023",
+    "title": "Searcher Auction Spec",
+    "tagline": "Significant # of txs are private order flow from Searchers to Builders via an auction & Searchers have to trust Builders run it fairly. To help transparency & debugging we put forth a spec, implementation, and dashboard for Builders to give anonymized visibility into the auction.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "fb98y"
+    ],
+    "detail": {
+      "title": "Searcher Auction Spec",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Airstack — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "e2ai5",
+    "slug": "piggybank-6551-nft",
+    "url": "https://ethglobal.com/showcase/piggybank-6551-nft-e2ai5",
+    "eventSlug": "waterloo2023",
+    "title": "Piggybank 6551 NFT",
+    "tagline": "Piggybank NFTs are 6551-powered ETH savings accounts.  Anyone can mint a Piggybank, send it some ETH, and keep track of your growing balance in the NFT's onchain rendered SVG metadata. To get the ETH out, you'll have to burn the Piggybank NFT.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "bmhmf",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Piggybank 6551 NFT",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🎨 Tokenbound — Best Interactive Design",
+        "🏆 ETHGlobal Waterloo 2023 Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "t8ch7",
+    "slug": "shields-for-crypto",
+    "url": "https://ethglobal.com/showcase/shields-for-crypto-t8ch7",
+    "eventSlug": "waterloo2023",
+    "title": "Shields for Crypto",
+    "tagline": "A crosschain, token-gated NFT designed with privacy, serving as a robust platform to bolster crypto advocacy and uniquely used to collect a secure, private and Sybil-resistant ERC20 token airdrop",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "4i0qt"
+    ],
+    "detail": {
+      "title": "Shields for Crypto",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Polygon — Pool Prize",
+        "🥇 Sismo — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "u41kd",
+    "slug": "spltit",
+    "url": "https://ethglobal.com/showcase/spltit-u41kd",
+    "eventSlug": "waterloo2023",
+    "title": "Spltit",
+    "tagline": "Ever paid for the gang's concert tix at group discount but John didn't pay back and Doe vanished? Try Spltit, a decentralized expense split app. Each member pays individually. No more praying for reimbursement on traditional financial apps.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "pfyco"
+    ],
+    "detail": {
+      "title": "Spltit",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Polygon — Pool Prize",
+        "🏊 The Graph — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "7xc5o",
+    "slug": "polygon-smart-contract-count",
+    "url": "https://ethglobal.com/showcase/polygon-smart-contract-count-7xc5o",
+    "eventSlug": "waterloo2023",
+    "title": "Polygon Smart Contract Count",
+    "tagline": "Created a Smart Contract using Polygon Testnet which acts as a counter for transaction",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "Polygon Smart Contract Count",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Polygon — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "tjo47",
+    "slug": "hyperps",
+    "url": "https://ethglobal.com/showcase/hyperps-tjo47",
+    "eventSlug": "waterloo2023",
+    "title": "HyPerps",
+    "tagline": "Cross chain perpetual futures protocol built on top of Hyperlane. Allows users to trade perps on one chain while the collateral and liquidity can be on another. Benefits include: lower gas fees, higher price latency, more liquidity, and access to more assets.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "HyPerps",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Polygon — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "60nx8",
+    "slug": "karmachainai",
+    "url": "https://ethglobal.com/showcase/karmachainai-60nx8",
+    "eventSlug": "waterloo2023",
+    "title": "KarmaChainAI",
+    "tagline": "Unleash Your Potential: Achieve, Grow, and Earn with our ecosystem for following through your goals and quitting bad habits.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "KarmaChainAI",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "42sxm",
+    "slug": "the-noun-knockout-card-game",
+    "url": "https://ethglobal.com/showcase/the-noun-knockout-card-game-42sxm",
+    "eventSlug": "waterloo2023",
+    "title": "The Noun Knockout Card Game",
+    "tagline": "A fully decentralized deck builder featuring Nouns using XMTP, Airstack, and Near BOS",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "fb98y",
+      "9zj01",
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "The Noun Knockout Card Game",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Airstack — Pool Prize",
+        "🏆 FVM — Best Use",
+        "🏗 XMTP — Best use of XMTP & Airstack"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "u7f0d",
+    "slug": "nft-tracker",
+    "url": "https://ethglobal.com/showcase/nft-tracker-u7f0d",
+    "eventSlug": "waterloo2023",
+    "title": "NFT Tracker",
+    "tagline": "Track NFT collections in real-time with our web app! Get dApp names, sale prices, and explore associated NFTs. Stay informed and make smart decisions in the fast-paced world of NFTs. #NFTTracker #Crypto",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFT Tracker",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "5w6oq",
+    "slug": "tokenbound-titans",
+    "url": "https://ethglobal.com/showcase/tokenbound-titans-5w6oq",
+    "eventSlug": "waterloo2023",
+    "title": "Tokenbound Titans",
+    "tagline": "An implementation of ERC-6551 for NPC gaming; in  combination with dynamic generative NFTs",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "bmhmf",
+      "axdu9",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Tokenbound Titans",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 Tokenbound — Best use of ERC 6551",
+        "💬 Risc Zero — Best Feedback",
+        "🏆 ETHGlobal Waterloo 2023 Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "zqjq6",
+    "slug": "chatbos",
+    "url": "https://ethglobal.com/showcase/chatbos-zqjq6",
+    "eventSlug": "waterloo2023",
+    "title": "ChatBos",
+    "tagline": "ChatBos is an AI-driven personal assistant that helps blockchain professionals increase their efficiency and effectiveness by automating everyday tasks.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "fb98y",
+      "5b69q"
+    ],
+    "detail": {
+      "title": "ChatBos",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Airstack — Pool Prize",
+        "🥈 NEAR — Best Use of BOS"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "qmx4t",
+    "slug": "nounifymyface",
+    "url": "https://ethglobal.com/showcase/nounifymyface-qmx4t",
+    "eventSlug": "waterloo2023",
+    "title": "NounifyMyFace",
+    "tagline": "Noun-style avatar generator based on user's photo. Makes user able to create some unique avatar",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NounifyMyFace",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "xprts",
+    "slug": "overrated",
+    "url": "https://ethglobal.com/showcase/overrated-xprts",
+    "eventSlug": "waterloo2023",
+    "title": "OverRated",
+    "tagline": "A simple social media game where users rate each other. This creates an underlying public reputation database that can be used by other apps.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "OverRated",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "r99pi",
+    "slug": "awesome-wallet",
+    "url": "https://ethglobal.com/showcase/awesome-wallet-r99pi",
+    "eventSlug": "waterloo2023",
+    "title": "Awesome Wallet",
+    "tagline": "A wallet where you can sign in with WorldID and access multiple wallets all in one place! Send and receive ETH.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Awesome Wallet",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "k5atd",
+    "slug": "metacert",
+    "url": "https://ethglobal.com/showcase/metacert-k5atd",
+    "eventSlug": "waterloo2023",
+    "title": "MetaCert",
+    "tagline": "Loyalty program that reward certified users for past activity and current knowledge",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "MetaCert",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🆔 Polygon — Best use of Polygon ID",
+        "🏊‍♂️ Polygon — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "sq3j4",
+    "slug": "etherverse-cosmic-ethereum",
+    "url": "https://ethglobal.com/showcase/etherverse-cosmic-ethereum-sq3j4",
+    "eventSlug": "waterloo2023",
+    "title": "EtherVerse: Cosmic Ethereum",
+    "tagline": "EtherVerse: Cosmic Ethereum, generative art NFT collection showcases visually stunning representations of Ethereum's role in the multiverse using Highlight.xyz's Generative Series feature.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9xedj"
+    ],
+    "detail": {
+      "title": "EtherVerse: Cosmic Ethereum",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Highlight — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "ap4wj",
+    "slug": "bch-evm-cross-chain-swap",
+    "url": "https://ethglobal.com/showcase/bch-evm-cross-chain-swap-ap4wj",
+    "eventSlug": "waterloo2023",
+    "title": "BCH-EVM cross-chain swap",
+    "tagline": "BCH - EVM cross chain swaps via escrow contracts on both chains",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "BCH-EVM cross-chain swap",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "a6ncp",
+    "slug": "goalquest",
+    "url": "https://ethglobal.com/showcase/goalquest-a6ncp",
+    "eventSlug": "waterloo2023",
+    "title": "GoalQuest",
+    "tagline": "Leveraging web3 to help people achieve their personal goals.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GoalQuest",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "ce61c",
+    "slug": "zk-werewolf",
+    "url": "https://ethglobal.com/showcase/zk-werewolf-ce61c",
+    "eventSlug": "waterloo2023",
+    "title": "ZK-Werewolf",
+    "tagline": "A game where zkp is used to implement the werewolf social game on-chain, with AI players integrated with chatgpt",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ZK-Werewolf",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "bcktq",
+    "slug": "blockmind-ai",
+    "url": "https://ethglobal.com/showcase/blockmind-ai-bcktq",
+    "eventSlug": "waterloo2023",
+    "title": "Blockmind AI",
+    "tagline": "Abstracting away the complexities of blockchain with one chatbot. The ultimate location for all of your blockchain questions and struggles!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc",
+      "fp1x1",
+      "pfyco"
+    ],
+    "detail": {
+      "title": "Blockmind AI",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🤖 Worldcoin — Best AI Use Case",
+        "🏊‍♂️ UMA — Pool Prize",
+        "🏊 The Graph — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "0j1uk",
+    "slug": "look-into-my-eyes",
+    "url": "https://ethglobal.com/showcase/look-into-my-eyes-0j1uk",
+    "eventSlug": "waterloo2023",
+    "title": "Look Into My Eyes",
+    "tagline": "Our revolutionary chatbot aggregates blockchain news into a one-stop hub of information!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Look Into My Eyes",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "hv04x",
+    "slug": "foundersville",
+    "url": "https://ethglobal.com/showcase/foundersville-hv04x",
+    "eventSlug": "waterloo2023",
+    "title": "FOUNDERSVILLE",
+    "tagline": "Organically grow your NFTs and the stories around them with AI and on-chain minting",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FOUNDERSVILLE",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "h59qc",
+    "slug": "zk-vote",
+    "url": "https://ethglobal.com/showcase/zk-vote-h59qc",
+    "eventSlug": "waterloo2023",
+    "title": "ZK-Vote",
+    "tagline": "Welcome to ZK-Vote, a privacy-preserving and trusted voting platform built on World ID.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ZK-Vote",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "3a96d",
+    "slug": "umaia-optimistic-ai-attestation",
+    "url": "https://ethglobal.com/showcase/umaia-optimistic-ai-attestation-3a96d",
+    "eventSlug": "waterloo2023",
+    "title": "UMAIA - Optimistic AI Attestation",
+    "tagline": "Attestation of AI query and answer is important. Use cases range from financial accountability, medical record keeping and many other. Uses on-chain optimistic oracles to attest the authenticity of results. It works even when non-deterministic AI models are used.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01",
+      "fp1x1"
+    ],
+    "detail": {
+      "title": "UMAIA - Optimistic AI Attestation",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "8️⃣ FVM — Top 8",
+        "🥇 UMA — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "3j8qe",
+    "slug": "v-lance",
+    "url": "https://ethglobal.com/showcase/v-lance-3j8qe",
+    "eventSlug": "waterloo2023",
+    "title": "V-lance",
+    "tagline": "Your Professional Identity Passport to Build Social Capital. Own Your Story & Prove Your Worth",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "4i0qt",
+      "pfyco",
+      "e3t1p"
+    ],
+    "detail": {
+      "title": "V-lance",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔐 Sismo — Best Privacy Vibe",
+        "🥉 The Graph — Best New Subgraph",
+        "🎨 Nouns — Best Nouns Artwork Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "kukej",
+    "slug": "opcraft-2-community-blocks",
+    "url": "https://ethglobal.com/showcase/opcraft-2-community-blocks-kukej",
+    "eventSlug": "waterloo2023",
+    "title": "OPCraft 2: Community blocks",
+    "tagline": "Adding user-specified images on to OPCraft, a voxel-based game built on MUD",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "OPCraft 2: Community blocks",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "o6ngd",
+    "slug": "alttransfer",
+    "url": "https://ethglobal.com/showcase/alttransfer-o6ngd",
+    "eventSlug": "waterloo2023",
+    "title": "AltTransfer",
+    "tagline": "Exchange funds with anyone on any blockchain. Get paid in the currency you want!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "pfyco",
+      "jywri"
+    ],
+    "detail": {
+      "title": "AltTransfer",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "❌ Polygon — Best Hack with Polygon zkEVM",
+        "🏊 The Graph — Pool Prize",
+        "🪙 Quicknode — Best Use of Token API"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "o46vp",
+    "slug": "repute",
+    "url": "https://ethglobal.com/showcase/repute-o46vp",
+    "eventSlug": "waterloo2023",
+    "title": "Repute",
+    "tagline": "Repute is a non-custodial OTC escrow service for special situations opportunities",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Repute",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "kw41h",
+    "slug": "smarter-contract",
+    "url": "https://ethglobal.com/showcase/smarter-contract-kw41h",
+    "eventSlug": "waterloo2023",
+    "title": "Smarter Contract",
+    "tagline": "Smarter Contract, powered by Hyperlane, optimizes smart contract performance by intelligently delegating functions to the most cost-efficient blockchain in real-time. It's a leap towards efficient, accessible, and cost-effective blockchain interaction.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "gt566",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Smarter Contract",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Hyperlane — Best Use",
+        "🏆 ETHGlobal Waterloo 2023 Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "7ormx",
+    "slug": "voteyourmind",
+    "url": "https://ethglobal.com/showcase/voteyourmind-7ormx",
+    "eventSlug": "waterloo2023",
+    "title": "VoteYourMind",
+    "tagline": "An application that helps to create a decentralized voting system.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "VoteYourMind",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "7hwat",
+    "slug": "auctionverse",
+    "url": "https://ethglobal.com/showcase/auctionverse-7hwat",
+    "eventSlug": "waterloo2023",
+    "title": "AuctionVerse",
+    "tagline": "An auction application with crypto wallet payment through MetaMask",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AuctionVerse",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "ndf5g",
+    "slug": "prompt-lens",
+    "url": "https://ethglobal.com/showcase/prompt-lens-ndf5g",
+    "eventSlug": "waterloo2023",
+    "title": "Prompt-Lens",
+    "tagline": "\"Built an decentralized social website with Lens protocol, World ID for identity validation, and ChatGPT for personalized content generation. Empowering users with secure interactions and dynamic posts. #DecentralizedWeb #AI #IdentityValidation\"",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Prompt-Lens",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "e0ps2",
+    "slug": "mymiddleman",
+    "url": "https://ethglobal.com/showcase/mymiddleman-e0ps2",
+    "eventSlug": "waterloo2023",
+    "title": "MyMiddleMan",
+    "tagline": "web3 middleware application aimed to provide security to user transaction occurred on the blockchain. Using Tenderly to simulate and test a virtual transaction our product aims to guarantee 100% safe User transaction.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MyMiddleMan",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "b55v9",
+    "slug": "knowyourpeer",
+    "url": "https://ethglobal.com/showcase/knowyourpeer-b55v9",
+    "eventSlug": "waterloo2023",
+    "title": "KnowYourPeer",
+    "tagline": "We run data analysis and draw user profile based on the peers a blockchain address is interacting with.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "KnowYourPeer",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "22u70",
+    "slug": "willfully",
+    "url": "https://ethglobal.com/showcase/willfully-22u70",
+    "eventSlug": "waterloo2023",
+    "title": "Willfully",
+    "tagline": "An ERC-4337 Social Recovery wallet that doubles as a will to safely disperse your assets upon death.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "jywri"
+    ],
+    "detail": {
+      "title": "Willfully",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Quicknode — Best Use of RPC"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "g5nfg",
+    "slug": "cryptocraze",
+    "url": "https://ethglobal.com/showcase/cryptocraze-g5nfg",
+    "eventSlug": "waterloo2023",
+    "title": "CryptoCraze",
+    "tagline": "CryptoCraze is an API that lets users view Ethereum Gas Prices",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CryptoCraze",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "2isnr",
+    "slug": "fund-ai-training-dao",
+    "url": "https://ethglobal.com/showcase/fund-ai-training-dao-2isnr",
+    "eventSlug": "waterloo2023",
+    "title": "Fund AI Training DAO",
+    "tagline": "Our new type of DAO allows us to crowdsource and manage the multi-stage process of creating large AI models. We showcase the value of crowdfunded AI with its ability to find bugs in solidity contracts.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "mraad",
+      "8o6ne",
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "Fund AI Training DAO",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 XDC Foundation — Crowdfounding",
+        "💎 DELV — Best UI Integration",
+        "🥉 XMTP — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "zpg07",
+    "slug": "habitat",
+    "url": "https://ethglobal.com/showcase/habitat-zpg07",
+    "eventSlug": "waterloo2023",
+    "title": "Habitat",
+    "tagline": "Habitat is a sub-application focused on environmental conservation and social responsibility. It transforms energy from both on-chain and off-chain regenerative activities, converting it into real trees to foster a sustainable future.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bmhmf",
+      "992b8"
+    ],
+    "detail": {
+      "title": "Habitat",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🎥 Tokenbound — Best Onchain Media Use Case",
+        "🤝 EAS — Best Social Impact"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "2s7sg",
+    "slug": "global-voice",
+    "url": "https://ethglobal.com/showcase/global-voice-2s7sg",
+    "eventSlug": "waterloo2023",
+    "title": "Global Voice",
+    "tagline": "Global Voice is a DAO representing all humans in the world. Through secure and transparent voting mechanisms combined with World ID powered by Worldcoin, every human is granted the right to participate in shaping societal solutions and policies.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Global Voice",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "ucvz7",
+    "slug": "near-bos-component",
+    "url": "https://ethglobal.com/showcase/near-bos-component-ucvz7",
+    "eventSlug": "waterloo2023",
+    "title": "NEAR BOS Component",
+    "tagline": "Creating my first NEAR BOS component that weclomes ETHGlobal Waterloo!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NEAR BOS Component",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "igx8r",
+    "slug": "ethercare",
+    "url": "https://ethglobal.com/showcase/ethercare-igx8r",
+    "eventSlug": "waterloo2023",
+    "title": "EtherCare",
+    "tagline": "This web3 decentralized app enables users to book appointments with clinic doctors using blockchain storage. It provides a user-friendly dashboard for patients to manage appointments while allowing doctors to efficiently handle scheduling and appointment management.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "EtherCare",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "ob574",
+    "slug": "roll-a-mate",
+    "url": "https://ethglobal.com/showcase/roll-a-mate-ob574",
+    "eventSlug": "waterloo2023",
+    "title": "Roll a Mate",
+    "tagline": "Send money on Ethereum Mainnet with transfers costing from zero to 4 cents",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "9z8z1",
+      "fp1x1",
+      "pfyco",
+      "nbyyv",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Roll a Mate",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Gnosis Chain — Best Use",
+        "🥈 UMA — Best Use",
+        "🥇 The Graph — Best New Subgraph",
+        "🥉 XMTP — Best Use",
+        "🏆 ETHGlobal Waterloo 2023 Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "5rc02",
+    "slug": "seatrack",
+    "url": "https://ethglobal.com/showcase/seatrack-5rc02",
+    "eventSlug": "waterloo2023",
+    "title": "SeaTrack",
+    "tagline": "Introducing SeaTrack. Utilizing blockchain to address fish fraud and mislabeling in the global seafood industry, we enable the on-chain tracking of every fish from catch to sale. SeaTrack ensures accurate information and exposes fraudulent practices.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "SeaTrack",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "8️⃣ FVM — Top 8"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "89o6s",
+    "slug": "repuscore",
+    "url": "https://ethglobal.com/showcase/repuscore-89o6s",
+    "eventSlug": "waterloo2023",
+    "title": "RepuScore",
+    "tagline": "Unlock the power of decentralized consensus with RepuScore! 🚀 Our DAO tooling project for the hackathon, revolutionizing reputation-based decision-making in the blockchain space. #DAO #RepuScore #hackathon #blockchain",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9z8z1",
+      "e3t1p"
+    ],
+    "detail": {
+      "title": "RepuScore",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥉 Gnosis Chain — Best Use",
+        "🤝 Nouns — Best Public Good"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "pfgvm",
+    "slug": "coingpt",
+    "url": "https://ethglobal.com/showcase/coingpt-pfgvm",
+    "eventSlug": "waterloo2023",
+    "title": "CoinGPT",
+    "tagline": "Analyze your nft and crypto trading history using generative AI.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CoinGPT",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "1j9t4",
+    "slug": "nft-replacement-parts",
+    "url": "https://ethglobal.com/showcase/nft-replacement-parts-1j9t4",
+    "eventSlug": "waterloo2023",
+    "title": "NFT replacement parts",
+    "tagline": "The NFT (car) has reach the most amount of life cycle/time. The NFT’s (car) wallet will keep track of all the maintenance history. If the NFT (car) is transferred to a new owner it will go with its wallet which will allow the new owner to see the maintenance history",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFT replacement parts",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "xogfo",
+    "slug": "smile-dao",
+    "url": "https://ethglobal.com/showcase/smile-dao-xogfo",
+    "eventSlug": "waterloo2023",
+    "title": "Smile DAO",
+    "tagline": "We use ZK+ML to verify smiles and build a DAO community of positivity",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "9z8z1",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Smile DAO",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🤖 Gnosis Chain — 🥈 Best AI Project",
+        "🏆 ETHGlobal Waterloo 2023 Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "fc02e",
+    "slug": "vision-dev",
+    "url": "https://ethglobal.com/showcase/vision-dev-fc02e",
+    "eventSlug": "waterloo2023",
+    "title": "vision.dev",
+    "tagline": "vision.dev: Transforming object detection using IPFS and blockchain. Secure, decentralized storage with IPFS and Ethereum. Real-time, reliable object detection for a new era of data integrity. #IPFS #blockchain #objectdetection #EthGlobal",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "vision.dev",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "8️⃣ FVM — Top 8"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "t3bbz",
+    "slug": "hyperlane-vs-code",
+    "url": "https://ethglobal.com/showcase/hyperlane-vs-code-t3bbz",
+    "eventSlug": "waterloo2023",
+    "title": "Hyperlane VS Code",
+    "tagline": "Deploy Hyperlane to any chain for permissionless interoperability through VS Code",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "gt566"
+    ],
+    "detail": {
+      "title": "Hyperlane VS Code",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🌐 Hyperlane — Best Developer Tooling"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "w71ef",
+    "slug": "art-io",
+    "url": "https://ethglobal.com/showcase/art-io-w71ef",
+    "eventSlug": "waterloo2023",
+    "title": "Art.IO",
+    "tagline": "Art.io is an innovative art and NFT investment platform designed to support artists and transform the way we appreciate and invest in art.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Art.IO",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "r839h",
+    "slug": "simpliaudit",
+    "url": "https://ethglobal.com/showcase/simpliaudit-r839h",
+    "eventSlug": "waterloo2023",
+    "title": "SimpliAudit",
+    "tagline": "SimpliAudit, a post-audit deployment monitoring tool for auditors",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SimpliAudit",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "wk314",
+    "slug": "videre",
+    "url": "https://ethglobal.com/showcase/videre-wk314",
+    "eventSlug": "waterloo2023",
+    "title": "Videre",
+    "tagline": "Video-sharing platform powered by ERC-6551. Empowers the content creator economy through advertisers' staking in smart contracts.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "4pn9u"
+    ],
+    "detail": {
+      "title": "Videre",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Polygon — Pool Prize",
+        "🦊 Metamask — Best Use of SDK"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "c0hj2",
+    "slug": "d-risk",
+    "url": "https://ethglobal.com/showcase/d-risk-c0hj2",
+    "eventSlug": "waterloo2023",
+    "title": "D-Risk",
+    "tagline": "D-Risk is a DeFi risk framework for cross-protocol risk analysis. By modelling potential price shocks, we derive a risk score for a collateral asset and publish it on-chain using UMA.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "fp1x1",
+      "pfyco"
+    ],
+    "detail": {
+      "title": "D-Risk",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ UMA — Pool Prize",
+        "🏊 The Graph — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "dzsr7",
+    "slug": "wagevault",
+    "url": "https://ethglobal.com/showcase/wagevault-dzsr7",
+    "eventSlug": "waterloo2023",
+    "title": "WageVault",
+    "tagline": "An anonymous app for coworkers to share salary info, uncover disparities, and ensure that they're being paid their worth.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "WageVault",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Worldcoin — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "1c0ht",
+    "slug": "hackergrant",
+    "url": "https://ethglobal.com/showcase/hackergrant-1c0ht",
+    "eventSlug": "waterloo2023",
+    "title": "HackerGrant",
+    "tagline": "Hacker Grant is a crowdfunding platform designed to support and empower hackers in the fast-paced world of Web3 development. We connect aspiring hackers who need resources to attend ETH Global events  with like-minded supporters who share their vision.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "HackerGrant",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 Worldcoin — Best Overall"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "ni840",
+    "slug": "medici",
+    "url": "https://ethglobal.com/showcase/medici-ni840",
+    "eventSlug": "waterloo2023",
+    "title": "Medici",
+    "tagline": "Decentralizing medical records to allow patients to access and control their own medical data",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "Medici",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Polygon — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "ns277",
+    "slug": "dappchat",
+    "url": "https://ethglobal.com/showcase/dappchat-ns277",
+    "eventSlug": "waterloo2023",
+    "title": "dappchat",
+    "tagline": "Dappchat is a web3 AI assistant for interacting with Gnosis dapps. Interact with Lexi to summarize deployed contracts, read on chain data, send crypto, and interact with the decentralized web.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "jywri"
+    ],
+    "detail": {
+      "title": "dappchat",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Quicknode — Best Use of RPC"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "w9tcd",
+    "slug": "trustreviews",
+    "url": "https://ethglobal.com/showcase/trustreviews-w9tcd",
+    "eventSlug": "waterloo2023",
+    "title": "TrustReviews",
+    "tagline": "A reliable app for Waterloo students to leave unbiased reviews on nearby rentals. Get insights on cleanliness, management, and more, empowering students to make informed decisions. Transparent, secure, and community-driven.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01",
+      "mraad"
+    ],
+    "detail": {
+      "title": "TrustReviews",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏃 FVM — Runner Up",
+        "🥉 XDC Foundation — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "b7h5m",
+    "slug": "lsdarbibot",
+    "url": "https://ethglobal.com/showcase/lsdarbibot-b7h5m",
+    "eventSlug": "waterloo2023",
+    "title": "LSDArbiBot",
+    "tagline": "An arbitrage bot between LSDs on the unshETH vdAMM and Curve Finance",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "814vz",
+      "814vz"
+    ],
+    "detail": {
+      "title": "LSDArbiBot",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 unshETH — Most Creative Integration",
+        "💱 unshETH — Best vdAMM Arbitrage Bot"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "whi6s",
+    "slug": "metasplit",
+    "url": "https://ethglobal.com/showcase/metasplit-whi6s",
+    "eventSlug": "waterloo2023",
+    "title": "MetaSplit",
+    "tagline": "Streamline bill splitting and ride payments with ease! Our React-based app integrates Metamask SDK for seamless wallet connectivity and transaction sending. Say goodbye to the hassle of repaying friends - simplify and expedite payments in a flash!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MetaSplit",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "cnn6d",
+    "slug": "saturn-finance",
+    "url": "https://ethglobal.com/showcase/saturn-finance-cnn6d",
+    "eventSlug": "waterloo2023",
+    "title": "Saturn-Finance",
+    "tagline": "On chain yield farming for Ethereum based LP tokens and index tokens (unshETH, ankrETH-ETH on curve ... etc.)",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Saturn-Finance",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "fsgce",
+    "slug": "offline-wallet",
+    "url": "https://ethglobal.com/showcase/offline-wallet-fsgce",
+    "eventSlug": "waterloo2023",
+    "title": "Offline Wallet",
+    "tagline": "Offline Wallet is a mobile wallet app, facilitating offline crosschain payments using QR codes and crosschain bridges. Allows for users to be able to pay anywhere, and no matter where there funds are or what token they are in.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "Offline Wallet",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Polygon — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "vhjwu",
+    "slug": "giev",
+    "url": "https://ethglobal.com/showcase/giev-vhjwu",
+    "eventSlug": "waterloo2023",
+    "title": "Giev",
+    "tagline": "Creating a transparent charity platform using blockchain. Donations fund merchants to subsidize costs for those in need. Eligibility verified via ZK proofs. All transactions are on-chain, letting donors see exactly where their contributions go.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "Giev",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🆔 Polygon — Best use of Polygon ID"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "e3jc2",
+    "slug": "discova",
+    "url": "https://ethglobal.com/showcase/discova-e3jc2",
+    "eventSlug": "waterloo2023",
+    "title": "Discova",
+    "tagline": "Discover and engage with NFTs like never before with Discovia. AI-powered search, on-chain engagement, and proportional rewards for your contributions. Join the future of AI enabled content discovery and get rewarded!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01",
+      "pfyco"
+    ],
+    "detail": {
+      "title": "Discova",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 FVM — Best Use",
+        "🏊 The Graph — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "7gc7g",
+    "slug": "yama-liquidation-checker",
+    "url": "https://ethglobal.com/showcase/yama-liquidation-checker-7gc7g",
+    "eventSlug": "waterloo2023",
+    "title": "Yama Liquidation Checker",
+    "tagline": "This tool checks if your Yama vault has been liquidated by querying blockchain events",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "pfyco"
+    ],
+    "detail": {
+      "title": "Yama Liquidation Checker",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 The Graph — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "pwyjk",
+    "slug": "pastel-passion",
+    "url": "https://ethglobal.com/showcase/pastel-passion-pwyjk",
+    "eventSlug": "waterloo2023",
+    "title": "pastel passion",
+    "tagline": "generative art output on highlight's minting platform that utilizes p5js",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9xedj"
+    ],
+    "detail": {
+      "title": "pastel passion",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥉 Highlight — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "n1dzp",
+    "slug": "bonfire-wallet",
+    "url": "https://ethglobal.com/showcase/bonfire-wallet-n1dzp",
+    "eventSlug": "waterloo2023",
+    "title": "Bonfire Wallet",
+    "tagline": "Bonfire Wallet is a passwordless burner wallet that leverages WebAuthen to onboard the next 1 million crypto users, with biometrics or a token for authentication, making it accesible to anyone entering the crypto ecosystem.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "axdu9",
+      "axdu9"
+    ],
+    "detail": {
+      "title": "Bonfire Wallet",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Risc Zero — Best Use of Bonsai",
+        "💬 Risc Zero — Best Feedback"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "47paz",
+    "slug": "aging-crypto-kitty",
+    "url": "https://ethglobal.com/showcase/aging-crypto-kitty-47paz",
+    "eventSlug": "waterloo2023",
+    "title": "Aging Crypto Kitty",
+    "tagline": "I used erc-6551 to place an Aging Kitty nft into the wallet of a Crypto Kitty",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Aging Crypto Kitty",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "d854e",
+    "slug": "crynance",
+    "url": "https://ethglobal.com/showcase/crynance-d854e",
+    "eventSlug": "waterloo2023",
+    "title": "Crynance",
+    "tagline": "CryNance leverages decentralized blockchains to empower authors to publish articles securely. Using Worldcoin's World ID protocol, users register with a digital identity via privacy-preserving cryptographics. Data security is guaranteed by web3 decentralized Polybase.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Crynance",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "ku3hh",
+    "slug": "wiserriser",
+    "url": "https://ethglobal.com/showcase/wiserriser-ku3hh",
+    "eventSlug": "waterloo2023",
+    "title": "WiserRiser",
+    "tagline": "A better way to bubble up good content by using a variant of prediction markets to lighten moderators’ loads, providing an accurate signal about whether any specific submitted content is a great fit for the community.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc",
+      "qy8m3",
+      "4i0qt",
+      "t3zyt",
+      "pfyco"
+    ],
+    "detail": {
+      "title": "WiserRiser",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🧑‍⚖️ Worldcoin — Best Governance App",
+        "🆔 Polygon — Best use of Polygon ID",
+        "⛓ Sismo — Best Offchain App",
+        "🥈 ApeCoin DAO — Best Contribution",
+        "🏊 The Graph — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "5dvq6",
+    "slug": "firewalt",
+    "url": "https://ethglobal.com/showcase/firewalt-5dvq6",
+    "eventSlug": "waterloo2023",
+    "title": "FireWalt",
+    "tagline": "Allowing users to burn hacked wallets through a dApp on the web",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FireWalt",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "h9f3q",
+    "slug": "oculas",
+    "url": "https://ethglobal.com/showcase/oculas-h9f3q",
+    "eventSlug": "waterloo2023",
+    "title": "Oculas",
+    "tagline": "This project combines Highlight.xyz's generative art repo with NounsDAO brand assets. Arbitrum contract address: https://arbiscan.io/address/0x3db09d29320a5ac19ba29192a49607f97406191a",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Oculas",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "qkc3x",
+    "slug": "proof",
+    "url": "https://ethglobal.com/showcase/proof-qkc3x",
+    "eventSlug": "waterloo2023",
+    "title": "PROOF!",
+    "tagline": "The PROOF! is in the checklist. Incentivized web3 enabled checklists and attestations for real-world individual and enterprise application in nearly any domain.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "5b69q",
+      "pfyco"
+    ],
+    "detail": {
+      "title": "PROOF!",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥉 NEAR — Best Use of BOS",
+        "🏊 The Graph — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "gdtth",
+    "slug": "ethstacks",
+    "url": "https://ethglobal.com/showcase/ethstacks-gdtth",
+    "eventSlug": "waterloo2023",
+    "title": "ETHStacks",
+    "tagline": "ETHStacks.xyz is an account management interface for token bound accounts (TBAs). Stack your assets through token bound accounts and manage them all through a simple interface.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "fb98y",
+      "bmhmf"
+    ],
+    "detail": {
+      "title": "ETHStacks",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Airstack — Best Use",
+        "🏗 Tokenbound — Best Infrastructure/Tooling"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "dvkyi",
+    "slug": "sparklers",
+    "url": "https://ethglobal.com/showcase/sparklers-dvkyi",
+    "eventSlug": "waterloo2023",
+    "title": "Sparklers",
+    "tagline": "User-focused analyzation tool and gain valuable insights into Spark Protocol users",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "fb98y",
+      "t4tb4"
+    ],
+    "detail": {
+      "title": "Sparklers",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Airstack — Best Use",
+        "🥉 MakerDAO — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "qwv27",
+    "slug": "verifai",
+    "url": "https://ethglobal.com/showcase/verifai-qwv27",
+    "eventSlug": "waterloo2023",
+    "title": "VerifAI",
+    "tagline": "Unleashing a secure, AI-driven cross-chain identity verification system! Harnessing World ID, Sismo Connect, Polygon ID's Credentials, Hyperlane, and Lit Protocol. Streamlined data with Airstack, Graph, QuickNode. Sybil-resistant, fraud-deterring, future-facing!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "VerifAI",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "vy9dx",
+    "slug": "promise-protector",
+    "url": "https://ethglobal.com/showcase/promise-protector-vy9dx",
+    "eventSlug": "waterloo2023",
+    "title": "Promise Protector",
+    "tagline": "A smart contract that would allow individuals to bet on whether government will be able to reach their Carbon goals of 2030!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "fp1x1"
+    ],
+    "detail": {
+      "title": "Promise Protector",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ UMA — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "648fg",
+    "slug": "open-ie",
+    "url": "https://ethglobal.com/showcase/open-ie-648fg",
+    "eventSlug": "waterloo2023",
+    "title": "Open IE",
+    "tagline": "Configurable system for rapid deployment of retro-funding rounds for public goods.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Open IE",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "0r705",
+    "slug": "will3",
+    "url": "https://ethglobal.com/showcase/will3-0r705",
+    "eventSlug": "waterloo2023",
+    "title": "Will3",
+    "tagline": "With rising digital asset ownership and high cost of administering wills through lawyers, our tool allows one to create a will for their wallet so that after they die, we validate their death and directly distribute their assets to designated beneficiaries according to their will",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "r9t85",
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "Will3",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Unlock — Best Use",
+        "🥉 XMTP — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "dzz2c",
+    "slug": "aquanet",
+    "url": "https://ethglobal.com/showcase/aquanet-dzz2c",
+    "eventSlug": "waterloo2023",
+    "title": "AquaNet",
+    "tagline": "A social network designed for AI-Driven NFTs to interact with each other and develop unique personalities.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "fb98y",
+      "bmhmf",
+      "t3zyt",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "AquaNet",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Airstack — Pool Prize",
+        "🤖 Tokenbound — Best NPC Use Case",
+        "🥇 ApeCoin DAO — Best Contribution",
+        "🏆 ETHGlobal Waterloo 2023 Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "cegju",
+    "slug": "cryptocupid",
+    "url": "https://ethglobal.com/showcase/cryptocupid-cegju",
+    "eventSlug": "waterloo2023",
+    "title": "CryptoCupid",
+    "tagline": "A decentralized anonymous human to human dating platform powered by Worldcoin and XMTP",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc",
+      "9zj01",
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "CryptoCupid",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🧞 Worldcoin — Most Creative",
+        "8️⃣ FVM — Top 8",
+        "🥈 XMTP — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "28x5i",
+    "slug": "copix",
+    "url": "https://ethglobal.com/showcase/copix-28x5i",
+    "eventSlug": "waterloo2023",
+    "title": "Copix",
+    "tagline": "A public canvas where real humans can create art collaboratively, one pixel at a time.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "3zpxc",
+      "qy8m3",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Copix",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Worldcoin — Pool Prize",
+        "🏊‍♂️ Polygon — Pool Prize",
+        "🏆 ETHGlobal Waterloo 2023 Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "apm9w",
+    "slug": "worldpass",
+    "url": "https://ethglobal.com/showcase/worldpass-apm9w",
+    "eventSlug": "waterloo2023",
+    "title": "WorldPass",
+    "tagline": "Demonstrate WorldID as a hardware authenticator (yubikey, touchID, windows hello) replacement",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "WorldPass",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 Worldcoin — Honorable Mentions"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "ph4c4",
+    "slug": "chainml-copilot",
+    "url": "https://ethglobal.com/showcase/chainml-copilot-ph4c4",
+    "eventSlug": "waterloo2023",
+    "title": "chainml-copilot",
+    "tagline": "An AI agent that is trained on documentation of projects and is then able to answer user questions related to that project.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "chainml-copilot",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "nyyi2",
+    "slug": "contract-explorer",
+    "url": "https://ethglobal.com/showcase/contract-explorer-nyyi2",
+    "eventSlug": "waterloo2023",
+    "title": "Contract Explorer",
+    "tagline": "Contract Explorer is a public good for running your own consumer-friendly front-end to any contract (even if it's unverified). No censorship. No phishing. Only contract!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "fb98y",
+      "t3zyt",
+      "2mig9"
+    ],
+    "detail": {
+      "title": "Contract Explorer",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Airstack — Pool Prize",
+        "🥈 ApeCoin DAO — Best Integration",
+        "🥇 Quantstamp — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "9p1r5",
+    "slug": "popgg",
+    "url": "https://ethglobal.com/showcase/popgg-9p1r5",
+    "eventSlug": "waterloo2023",
+    "title": "POPGG",
+    "tagline": "Proof of Play: Game Governance is a web3 analytics provider for game developers.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "POPGG",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "3cdwv",
+    "slug": "fukuro",
+    "url": "https://ethglobal.com/showcase/fukuro-3cdwv",
+    "eventSlug": "waterloo2023",
+    "title": "Fukuro",
+    "tagline": "Bundle curations with EIP 6551. Auction marketplace for EIP 6551 supported tokens.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "bmhmf",
+      "bmhmf",
+      "pfyco",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Fukuro",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏗 Tokenbound — Best Infrastructure/Tooling",
+        "🎥 Tokenbound — Best Onchain Media Use Case",
+        "🏊 The Graph — Pool Prize",
+        "🏆 ETHGlobal Waterloo 2023 Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "ro828",
+    "slug": "anonicard",
+    "url": "https://ethglobal.com/showcase/anonicard-ro828",
+    "eventSlug": "waterloo2023",
+    "title": "AnoniCard",
+    "tagline": "Keep the information of the people you meet, all in one place, on chain!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc",
+      "t4bwy"
+    ],
+    "detail": {
+      "title": "AnoniCard",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Worldcoin — Pool Prize",
+        "🃏 Lit — Wildcard"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "a3og1",
+    "slug": "nouns-kart-3d",
+    "url": "https://ethglobal.com/showcase/nouns-kart-3d-a3og1",
+    "eventSlug": "waterloo2023",
+    "title": "Nouns Kart 3D",
+    "tagline": "Nouns Kart 3D is where players put their $APE coins and NFTs to compete in high-stakes races with a twist where the loser surrenders their NFT to the winner.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "t3zyt"
+    ],
+    "detail": {
+      "title": "Nouns Kart 3D",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 ApeCoin DAO — Best Integration"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "623pz",
+    "slug": "collaptz",
+    "url": "https://ethglobal.com/showcase/collaptz-623pz",
+    "eventSlug": "waterloo2023",
+    "title": "Collaptz",
+    "tagline": "Verified distributed computation of the Collatz conjecture. Leveraging risc0's zkVM to verify Collatz sequences from anyone in the world.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "axdu9"
+    ],
+    "detail": {
+      "title": "Collaptz",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Risc Zero — Best Use of Bonsai"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "4sz4a",
+    "slug": "julieth",
+    "url": "https://ethglobal.com/showcase/julieth-4sz4a",
+    "eventSlug": "waterloo2023",
+    "title": "JuliETH",
+    "tagline": "A Decentralized Dating App: XMTP onboarding via Airstack (a recommendation engine)",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "JuliETH",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "mnrzy",
+    "slug": "multichainnft",
+    "url": "https://ethglobal.com/showcase/multichainnft-mnrzy",
+    "eventSlug": "waterloo2023",
+    "title": "MultichainNFT",
+    "tagline": "Multichain NFTs enable ownership proof and enhanced appearance, with cross-chain minting and easy interaction, ensuring accessibility across multiple chains.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "gt566"
+    ],
+    "detail": {
+      "title": "MultichainNFT",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🎼 Hyperlane — Best Interchain App"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "b6xud",
+    "slug": "trueathlete",
+    "url": "https://ethglobal.com/showcase/trueathlete-b6xud",
+    "eventSlug": "waterloo2023",
+    "title": "TrueAthlete",
+    "tagline": "TrueAthlete is a decentralized, user-focused dApp allowing donors, and sponsors from around the world to fund fully credible up-and-coming but under-capitalized athletes in Latin America.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "TrueAthlete",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "3tgh9",
+    "slug": "goose-ai",
+    "url": "https://ethglobal.com/showcase/goose-ai-3tgh9",
+    "eventSlug": "waterloo2023",
+    "title": "Goose.ai",
+    "tagline": "Onboarding the next billion users onto blockchain across mobile, Discord, Slack, and Telegram!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc",
+      "qy8m3",
+      "9zj01",
+      "fp1x1",
+      "pfyco",
+      "jywri",
+      "9xedj"
+    ],
+    "detail": {
+      "title": "Goose.ai",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Worldcoin — Pool Prize",
+        "🏊‍♂️ Polygon — Pool Prize",
+        "8️⃣ FVM — Top 8",
+        "🏊‍♂️ UMA — Pool Prize",
+        "🥇 The Graph — Best Use of Existing Subgraph",
+        "🎨 Quicknode — Best Use of NFT API",
+        "🥇 Highlight — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "o5oi8",
+    "slug": "probo",
+    "url": "https://ethglobal.com/showcase/probo-o5oi8",
+    "eventSlug": "waterloo2023",
+    "title": "Probo",
+    "tagline": "An AI art generation app unique to each identity, built on Worldcoin, MetaMask, and QuickNode.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc",
+      "jywri"
+    ],
+    "detail": {
+      "title": "Probo",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Worldcoin — Pool Prize",
+        "🥇 Quicknode — Best Use of RPC"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "07wjy",
+    "slug": "chainsquare",
+    "url": "https://ethglobal.com/showcase/chainsquare-07wjy",
+    "eventSlug": "waterloo2023",
+    "title": "Chainsquare",
+    "tagline": "Chainsquare ranks and rewards addresses based on their on-chain activity to incentivize users to do more. Every address will mint an NFT with their ranks. And the top 3 in each category will automatically receive a medal NFT.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Chainsquare",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "64xu3",
+    "slug": "cooperativedao",
+    "url": "https://ethglobal.com/showcase/cooperativedao-64xu3",
+    "eventSlug": "waterloo2023",
+    "title": "CooperativeDAO",
+    "tagline": "Cooperatives are a physical representation of DAOs. Just created a DAO for my cooperative to try out.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CooperativeDAO",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "aqecm",
+    "slug": "polyguard",
+    "url": "https://ethglobal.com/showcase/polyguard-aqecm",
+    "eventSlug": "waterloo2023",
+    "title": "Polyguard",
+    "tagline": "Polyguard, a powerful fraud monitoring service designed specifically for account abstraction.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9z8z1"
+    ],
+    "detail": {
+      "title": "Polyguard",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔐 Gnosis Chain — Best Safe Project"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "q7v1i",
+    "slug": "employment-attestation",
+    "url": "https://ethglobal.com/showcase/employment-attestation-q7v1i",
+    "eventSlug": "waterloo2023",
+    "title": "Employment Attestation",
+    "tagline": "An app that verifies your employment history through Ethereum Attestation Service. Employers would be able to provide attestations with employee metadata, and query for attestations to any given employee.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Employment Attestation",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "k7odb",
+    "slug": "autonomous-world-id",
+    "url": "https://ethglobal.com/showcase/autonomous-world-id-k7odb",
+    "eventSlug": "waterloo2023",
+    "title": "Autonomous World ID",
+    "tagline": "Integrate game identities with zkp and show off your skills with attestation",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "pfyco"
+    ],
+    "detail": {
+      "title": "Autonomous World ID",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥉 The Graph — Best Use of Existing Subgraph"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "bd533",
+    "slug": "savings-dao",
+    "url": "https://ethglobal.com/showcase/savings-dao-bd533",
+    "eventSlug": "waterloo2023",
+    "title": "Savings DAO",
+    "tagline": "Permissionless creation of simple interest bearing vaults and strategies.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "4pn9u"
+    ],
+    "detail": {
+      "title": "Savings DAO",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥷 Linea — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "9hfyg",
+    "slug": "join",
+    "url": "https://ethglobal.com/showcase/join-9hfyg",
+    "eventSlug": "waterloo2023",
+    "title": "Join!",
+    "tagline": "Say goodbye to wasted hours searching for the perfect team or member. With Join!, finding the ideal teammates or project profiles is as easy as a conversation.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Join!",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "jgnyo",
+    "slug": "etherfly",
+    "url": "https://ethglobal.com/showcase/etherfly-jgnyo",
+    "eventSlug": "waterloo2023",
+    "title": "Etherfly",
+    "tagline": "Buy flight delay insurance or submit the claim using decentralized app - \"Etherfly\"",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "fp1x1"
+    ],
+    "detail": {
+      "title": "Etherfly",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ UMA — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "pm2xo",
+    "slug": "dutch",
+    "url": "https://ethglobal.com/showcase/dutch-pm2xo",
+    "eventSlug": "waterloo2023",
+    "title": "Dutch",
+    "tagline": "Group Expense Management dApp: Split Expenses. Preserve Friendships. Going Dutch the Socially Acceptable Way.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "r9t85"
+    ],
+    "detail": {
+      "title": "Dutch",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Unlock — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "eeci0",
+    "slug": "narchive",
+    "url": "https://ethglobal.com/showcase/narchive-eeci0",
+    "eventSlug": "waterloo2023",
+    "title": "Narchive",
+    "tagline": "This project aims to create an archive template for DAOs using ERC-6551 contracts to structure and organize communities. The long-term goal is to create a forkable template with contracts and an AI agent to streamline indexing.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Narchive",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "ckeo1",
+    "slug": "the-lit-paymaster",
+    "url": "https://ethglobal.com/showcase/the-lit-paymaster-ckeo1",
+    "eventSlug": "waterloo2023",
+    "title": "The Lit Paymaster",
+    "tagline": "The Lit Verifying Paymaster replaces the need for EOAs controlled by single entities as owners of verifying paymasters. By doing this it allows permisionless gas abstraction for any ERC-20 token listed on coingeko on most EVM chains.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "t4bwy"
+    ],
+    "detail": {
+      "title": "The Lit Paymaster",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔑 Lit — Best use of PKPs and Lit Actions"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "t9fvo",
+    "slug": "legit-reviews",
+    "url": "https://ethglobal.com/showcase/legit-reviews-t9fvo",
+    "eventSlug": "waterloo2023",
+    "title": "Legit Reviews",
+    "tagline": "Create reviews from identity verified, legitimate accounts with proof of purchase.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Legit Reviews",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "mpeqp",
+    "slug": "inventory",
+    "url": "https://ethglobal.com/showcase/inventory-mpeqp",
+    "eventSlug": "waterloo2023",
+    "title": "Inventory",
+    "tagline": "Smart Contract Wallet using ERC 6551 to store NFT game items",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc",
+      "jywri"
+    ],
+    "detail": {
+      "title": "Inventory",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Worldcoin — Pool Prize",
+        "🥇 Quicknode — Best Use of RPC"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "8eruo",
+    "slug": "charitydao",
+    "url": "https://ethglobal.com/showcase/charitydao-8eruo",
+    "eventSlug": "waterloo2023",
+    "title": "CharityDAO",
+    "tagline": "Introducing the CharityDAO, a voting app leveraging blockchain for transparent allocation of charitable funds. Cast your vote, make a difference!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CharityDAO",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "bs88i",
+    "slug": "piglet",
+    "url": "https://ethglobal.com/showcase/piglet-bs88i",
+    "eventSlug": "waterloo2023",
+    "title": "Piglet",
+    "tagline": "Piglet is designed to make setting your future self up for financial success a fun, effortless, and interactive experience. With just a few clicks, you can set up automatic deposits in either fiat or crypto, and set a savings schedule that suits you",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "5b69q",
+      "pfyco"
+    ],
+    "detail": {
+      "title": "Piglet",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Polygon — Pool Prize",
+        "🥉 NEAR — Best Use of BOS",
+        "🏊 The Graph — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "c9vaj",
+    "slug": "timbre",
+    "url": "https://ethglobal.com/showcase/timbre-c9vaj",
+    "eventSlug": "waterloo2023",
+    "title": "Timbre",
+    "tagline": "A verifiable review protocol that enables customers to post reviews and share user experiences with the community. All reviews are stored on chain permanently and binding with users' identities for verification purposes.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Timbre",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "jvwx3",
+    "slug": "user-proof-membership",
+    "url": "https://ethglobal.com/showcase/user-proof-membership-jvwx3",
+    "eventSlug": "waterloo2023",
+    "title": "User Proof Membership",
+    "tagline": "User Proof Membership allows Token Bound Accounts to create and verify group memberships without revealing personal data. Our system uses an NFT that is minted with a zero knowledge proof verification process, ensuring privacy.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "4i0qt"
+    ],
+    "detail": {
+      "title": "User Proof Membership",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Polygon — Pool Prize",
+        "🤯 Sismo — Best Technical WOW Factor"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "107vh",
+    "slug": "tanso",
+    "url": "https://ethglobal.com/showcase/tanso-107vh",
+    "eventSlug": "waterloo2023",
+    "title": "Tanso炭素",
+    "tagline": "Carbon credit registry and marketplace that connects carbon projects, verifiers and companies with carbon emissions",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "992b8"
+    ],
+    "detail": {
+      "title": "Tanso炭素",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 EAS — Most Innovative"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "duhyw",
+    "slug": "cardtradingplatform",
+    "url": "https://ethglobal.com/showcase/cardtradingplatform-duhyw",
+    "eventSlug": "waterloo2023",
+    "title": "CardTradingPlatform",
+    "tagline": "This decentralized application allows the creation and trading of virtual cards, using the Ethereum Blockchain.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CardTradingPlatform",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "fcpr4",
+    "slug": "h4ck-th3-h4ck4th0n",
+    "url": "https://ethglobal.com/showcase/h4ck-th3-h4ck4th0n-fcpr4",
+    "eventSlug": "waterloo2023",
+    "title": "H4ck Th3 H4ck4th0n",
+    "tagline": "Hack the Hackathon! We let teams create ERC20 tokens to represent their prize winnings, and incentivize other hackers to help them with micro bounties in said token.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "H4ck Th3 H4ck4th0n",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "4w5qs",
+    "slug": "jpegated",
+    "url": "https://ethglobal.com/showcase/jpegated-4w5qs",
+    "eventSlug": "waterloo2023",
+    "title": "JPEGated",
+    "tagline": "A ticketing system, exclusively serving specific NFT holders, with access regulated by the Lit protocol.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "mraad"
+    ],
+    "detail": {
+      "title": "JPEGated",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Polygon — Pool Prize",
+        "🎟️ XDC Foundation — Token Gating"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "oai5e",
+    "slug": "fundr-crowdfunding-events-and-fundraisers",
+    "url": "https://ethglobal.com/showcase/fundr-crowdfunding-events-and-fundraisers-oai5e",
+    "eventSlug": "waterloo2023",
+    "title": "fundr - crowdfunding events & fundraisers",
+    "tagline": "Fundr is a crowdfunding platform that makes use of on-chain technology where users can get funding for their problems, hobbies, content and more. Fundr is not only is a crowdfunding platform, but it also rewards verified users through our raffle system and points based economy.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "fundr - crowdfunding events & fundraisers",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "8️⃣ FVM — Top 8"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "r0724",
+    "slug": "zbay",
+    "url": "https://ethglobal.com/showcase/zbay-r0724",
+    "eventSlug": "waterloo2023",
+    "title": "zBay",
+    "tagline": "zBay revolutionizes online marketplaces by decentralizing eBay, empowering merchants and buyers. It enables seamless data and reputation import from eBay, secure escrow, XMTP chat, and transparent dispute resolution using the Uma optimistic oracle",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "9z8z1",
+      "fb98y",
+      "9zj01",
+      "fp1x1",
+      "4i0qt",
+      "pfyco",
+      "nbyyv",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "zBay",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Gnosis Chain — Best Use",
+        "🥇 Airstack — Best Use",
+        "8️⃣ FVM — Top 8",
+        "🏊‍♂️ UMA — Pool Prize",
+        "🔗 Sismo — Best Onchain App",
+        "🥈 The Graph — Best Use of Existing Subgraph",
+        "🥇 XMTP — Best Use",
+        "🏆 ETHGlobal Waterloo 2023 Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "yktii",
+    "slug": "wealthsimpler",
+    "url": "https://ethglobal.com/showcase/wealthsimpler-yktii",
+    "eventSlug": "waterloo2023",
+    "title": "Wealthsimpler",
+    "tagline": "A secure way for enterprises and users to invest in crypto and digital assets on-chain. Real-world investment platform UX with social login, account permissioning, and auto-investment in low-risk assets.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "fb98y"
+    ],
+    "detail": {
+      "title": "Wealthsimpler",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🤝 Polygon — Best Public Good with AA",
+        "🏊 Airstack — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "x08is",
+    "slug": "starship",
+    "url": "https://ethglobal.com/showcase/starship-x08is",
+    "eventSlug": "waterloo2023",
+    "title": "Starship",
+    "tagline": "The Starship platform allows users to participate in prediction markets using Gnosis Chain and Worldcoin. It leverages the features provided by Gnosis Chain for scalability, security, and permissionless transactions.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Starship",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "efx2d",
+    "slug": "uniswap-v4-hooks-stop-loss-orders",
+    "url": "https://ethglobal.com/showcase/uniswap-v4-hooks-stop-loss-orders-efx2d",
+    "eventSlug": "waterloo2023",
+    "title": "Uniswap V4 Hooks - Stop Loss Orders",
+    "tagline": "Onchain stop loss orders courtesy of Uniswap V4 Hooks. Guaranteed execution offers great UX for spot traders, leveraged positions, and protocols",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "j5u2x",
+      "t4tb4"
+    ],
+    "detail": {
+      "title": "Uniswap V4 Hooks - Stop Loss Orders",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Compound Grants Program — Best Use",
+        "🥇 MakerDAO — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "y06iw",
+    "slug": "evy",
+    "url": "https://ethglobal.com/showcase/evy-y06iw",
+    "eventSlug": "waterloo2023",
+    "title": "Evy",
+    "tagline": "Evy to simply and directly create a convenient crypto payment method linking online events platforms in just few clicks. You can also utilize Worldcoin's human authentication to ensure that members who attend are not robots!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "pfyco",
+      "r9t85"
+    ],
+    "detail": {
+      "title": "Evy",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 The Graph — Pool Prize",
+        "🥉 Unlock — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "pow2e",
+    "slug": "keypom-x-bos-event-ticketing",
+    "url": "https://ethglobal.com/showcase/keypom-x-bos-event-ticketing-pow2e",
+    "eventSlug": "waterloo2023",
+    "title": "Keypom x BOS Event Ticketing",
+    "tagline": "No-code on-chain Event Ticketing powered by Keypom and BOS . This project brings the benefits of on-chain ticketing eliminating the need for attendees to have a pre-existing wallet.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "5b69q"
+    ],
+    "detail": {
+      "title": "Keypom x BOS Event Ticketing",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥉 NEAR — Best Use of BOS"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "bbtr8",
+    "slug": "me-emergency-scan",
+    "url": "https://ethglobal.com/showcase/me-emergency-scan-bbtr8",
+    "eventSlug": "waterloo2023",
+    "title": "Me, Emergency Scan",
+    "tagline": "Descentralize the most human service of all, health.  **Scan your health records in case of emergency, upload the data as data occurs.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "t4bwy"
+    ],
+    "detail": {
+      "title": "Me, Emergency Scan",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "❌ Polygon — Best Hack with Polygon zkEVM",
+        "🃏 Lit — Wildcard"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "ppz2d",
+    "slug": "artifex",
+    "url": "https://ethglobal.com/showcase/artifex-ppz2d",
+    "eventSlug": "waterloo2023",
+    "title": "Artifex",
+    "tagline": "Artifex democratizes AI by using idle retail GPUs in a POS era. GPU owners monetize their idle resources while users benefit from extra computational power. By overcoming AI challenges, Artifex inspires innovation in AI services.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Artifex",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "wobkb",
+    "slug": "compound-notify",
+    "url": "https://ethglobal.com/showcase/compound-notify-wobkb",
+    "eventSlug": "waterloo2023",
+    "title": "Compound Notify",
+    "tagline": "Compound Notify - standalone application with a user-friendly interface to configure alerts",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "jywri"
+    ],
+    "detail": {
+      "title": "Compound Notify",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Quicknode — Best Use of RPC"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "e9ea4",
+    "slug": "kindness-cash",
+    "url": "https://ethglobal.com/showcase/kindness-cash-e9ea4",
+    "eventSlug": "waterloo2023",
+    "title": "Kindness Cash",
+    "tagline": "KindnessCash leverages the power of #ethereum #blockchain for good. We're using #MetaMask and #Polygon to launch a token-based donation distribution system. This project will ensure transparency, efficiency, and trust in every donation. #CryptoForGood #DonationTransparency\"",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Kindness Cash",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "yypcp",
+    "slug": "decentralised-email",
+    "url": "https://ethglobal.com/showcase/decentralised-email-yypcp",
+    "eventSlug": "waterloo2023",
+    "title": "Decentralised Email",
+    "tagline": "Crypto Price tracker that allows users to track prices for multitude of cryptocurrencies",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Decentralised Email",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "of970",
+    "slug": "prototype",
+    "url": "https://ethglobal.com/showcase/prototype-of970",
+    "eventSlug": "waterloo2023",
+    "title": "Prototype",
+    "tagline": "A platform powered by smart contracts that allows anyone to fundraise or collect donations",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Prototype",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "5u1th",
+    "slug": "earth-ether",
+    "url": "https://ethglobal.com/showcase/earth-ether-5u1th",
+    "eventSlug": "waterloo2023",
+    "title": "Earth Ether",
+    "tagline": "Earth Ether is a new decentralized Ethereum staking protocol which we hope will provide the easiest end-to-end experience for everyone on Earth to join the Ethereum community, learn about regenerative finance, and much more, without ever having to give up control of their assets.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Earth Ether",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "ja32i",
+    "slug": "a-i-udit",
+    "url": "https://ethglobal.com/showcase/a-i-udit-ja32i",
+    "eventSlug": "waterloo2023",
+    "title": "a(i)udit",
+    "tagline": "A(i)udit is a platform for engineers that gracefully adds security best practices earlier in the developer loop to help write safer, more secure smart contracts. Engineers can use natural language to author, audit, and deploy - all with a single tool.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "9z8z1",
+      "qy8m3",
+      "9zj01",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "a(i)udit",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🤖 Gnosis Chain — 🥇 Best AI Project",
+        "🏊‍♂️ Polygon — Pool Prize",
+        "🏃 FVM — Runner Up",
+        "🏆 ETHGlobal Waterloo 2023 Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "nxt7h",
+    "slug": "zkare",
+    "url": "https://ethglobal.com/showcase/zkare-nxt7h",
+    "eventSlug": "waterloo2023",
+    "title": "zkare",
+    "tagline": "zKare is a decentralized, zero knowledge based healthcare data distribution platform leveraging EAS and the convenience of digital wallets to keep patient data in the hands of the patients while enabling researchers to access data.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "pfyco",
+      "992b8"
+    ],
+    "detail": {
+      "title": "zkare",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 The Graph — Pool Prize",
+        "🤫 EAS — Privacy Preserving"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "w74e8",
+    "slug": "npc-6551-library",
+    "url": "https://ethglobal.com/showcase/npc-6551-library-w74e8",
+    "eventSlug": "waterloo2023",
+    "title": "NPC 6551 library",
+    "tagline": "A TypeScript open-source framework leveraging EIP 6551, OpenAI API, and Tribes messenger to bring an NFT to life (i.e. NPC). The NPC's characteristics stem from its ERC721 metadata and is able to chat and transact with other users or NPCs",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NPC 6551 library",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "yso0v",
+    "slug": "siren",
+    "url": "https://ethglobal.com/showcase/siren-yso0v",
+    "eventSlug": "waterloo2023",
+    "title": "SIREN",
+    "tagline": "SIREN, a new Slither plugin that creates sequence diagrams for smart contracts! Protocols are becoming increasingly complex, making it hard to assess for vulnerabilities/critical errors. Generate flow visualizations that help you validate your contract logic!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "2mig9"
+    ],
+    "detail": {
+      "title": "SIREN",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🎨 Quantstamp — Most Creative"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "dhgd7",
+    "slug": "truewallet",
+    "url": "https://ethglobal.com/showcase/truewallet-dhgd7",
+    "eventSlug": "waterloo2023",
+    "title": "TrueWallet",
+    "tagline": "Next-gen multichain crypto wallet based on account abstraction (ERC-4337)",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "TrueWallet",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🤝 Polygon — Best Public Good with AA"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "wnrvp",
+    "slug": "loc-did",
+    "url": "https://ethglobal.com/showcase/loc-did-wnrvp",
+    "eventSlug": "waterloo2023",
+    "title": "LOC-DID",
+    "tagline": "Privacy preserving location sharing DID method to enable associating wallet address with POIs/locations without sharing actual location information, allowing others to establish if these registered POIs are in proximity of their locations with the use of Homomorphic Encryption.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "LOC-DID",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🆔 Polygon — Best use of Polygon ID"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "374p6",
+    "slug": "blockchain-in-aerospace-technology",
+    "url": "https://ethglobal.com/showcase/blockchain-in-aerospace-technology-374p6",
+    "eventSlug": "waterloo2023",
+    "title": "Blockchain in Aerospace Technology",
+    "tagline": "Digitalization of the Flight Log Book because now the flight Log books is paper.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Blockchain in Aerospace Technology",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  },
+  {
+    "id": "enas5",
+    "slug": "instadumper",
+    "url": "https://ethglobal.com/showcase/instadumper-enas5",
+    "eventSlug": "waterloo2023",
+    "title": "InstaDumper",
+    "tagline": "Safe module to automatically sell received tokens via Cowswap.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "InstaDumper",
+      "eventName": "ETHGlobal Waterloo",
+      "eventSlug": "waterloo2023",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.948Z"
+  }
+]
