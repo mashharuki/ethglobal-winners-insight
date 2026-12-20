@@ -15,7 +15,8 @@
             "in": "path",
             "required": true,
             "schema": {
-              "type": "string"
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9-]{0,99}$"
             }
           }
         ],
@@ -54,6 +55,34 @@
                 "example": {
                   "code": "EVENT_NOT_FOUND",
                   "message": "大会が見つかりません"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "大会の識別子が不正です",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                },
+                "example": {
+                  "code": "INVALID_EVENT_SLUG",
+                  "message": "大会の識別子が不正です"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "大会の集計を取得できませんでした",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                },
+                "example": {
+                  "code": "INTERNAL_ERROR",
+                  "message": "大会の集計を取得できませんでした"
                 }
               }
             }
