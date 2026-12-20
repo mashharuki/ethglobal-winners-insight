@@ -1,0 +1,991 @@
+{
+  "summary": {
+    "events": 72,
+    "submissions": 20142,
+    "winners": 7796,
+    "finalists": 605,
+    "sponsors": 254,
+    "prizes": 6367
+  },
+  "events": [
+    {
+      "eventSlug": "agenticmarkets",
+      "name": "Agentic Markets",
+      "startedOn": "2026-12-03",
+      "submissions": 595,
+      "winners": 25,
+      "finalists": 0
+    },
+    {
+      "eventSlug": "mumbai",
+      "name": "ETHGlobal Mumbai",
+      "startedOn": "2026-11-05",
+      "submissions": 623,
+      "winners": 77,
+      "finalists": 8
+    },
+    {
+      "eventSlug": "tokyo2026",
+      "name": "ETHGlobal Tokyo 2026",
+      "startedOn": "2026-09-25",
+      "submissions": 254,
+      "winners": 29,
+      "finalists": 8
+    },
+    {
+      "eventSlug": "ethonline2026",
+      "name": "ETHOnline 2026",
+      "startedOn": "2026-09-04",
+      "submissions": 812,
+      "winners": 63,
+      "finalists": 8
+    },
+    {
+      "eventSlug": "lisbon2026",
+      "name": "ETHGlobal Lisbon 2026",
+      "startedOn": "2026-07-24",
+      "submissions": 173,
+      "winners": 55,
+      "finalists": 10
+    },
+    {
+      "eventSlug": "newyork2026",
+      "name": "ETHGlobal New York 2026",
+      "startedOn": "2026-06-12",
+      "submissions": 232,
+      "winners": 99,
+      "finalists": 10
+    },
+    {
+      "eventSlug": "openagents",
+      "name": "Open Agents",
+      "startedOn": "2026-04-24",
+      "submissions": 468,
+      "winners": 32,
+      "finalists": 7
+    },
+    {
+      "eventSlug": "cannes2026",
+      "name": "ETHGlobal Cannes 2026",
+      "startedOn": "2026-04-03",
+      "submissions": 265,
+      "winners": 67,
+      "finalists": 10
+    },
+    {
+      "eventSlug": "hackmoney2026",
+      "name": "HackMoney 2026",
+      "startedOn": "2026-01-30",
+      "submissions": 620,
+      "winners": 166,
+      "finalists": 10
+    },
+    {
+      "eventSlug": "buenosaires",
+      "name": "ETHGlobal Buenos Aires",
+      "startedOn": "2025-11-21",
+      "submissions": 473,
+      "winners": 200,
+      "finalists": 9
+    },
+    {
+      "eventSlug": "ethonline2025",
+      "name": "ETHOnline 2025",
+      "startedOn": "2025-10-10",
+      "submissions": 633,
+      "winners": 62,
+      "finalists": 10
+    },
+    {
+      "eventSlug": "newdelhi",
+      "name": "ETHGlobal New Delhi",
+      "startedOn": "2025-09-26",
+      "submissions": 614,
+      "winners": 88,
+      "finalists": 10
+    },
+    {
+      "eventSlug": "newyork2025",
+      "name": "ETHGlobal New York 2025",
+      "startedOn": "2025-08-15",
+      "submissions": 275,
+      "winners": 130,
+      "finalists": 10
+    },
+    {
+      "eventSlug": "unite",
+      "name": "Unite Defi",
+      "startedOn": "2025-07-25",
+      "submissions": 400,
+      "winners": 48,
+      "finalists": 7
+    },
+    {
+      "eventSlug": "cannes",
+      "name": "ETHGlobal Cannes",
+      "startedOn": "2025-07-04",
+      "submissions": 333,
+      "winners": 137,
+      "finalists": 10
+    },
+    {
+      "eventSlug": "prague",
+      "name": "ETHGlobal Prague",
+      "startedOn": "2025-05-30",
+      "submissions": 217,
+      "winners": 124,
+      "finalists": 10
+    },
+    {
+      "eventSlug": "taipei",
+      "name": "ETHGlobal Taipei",
+      "startedOn": "2025-04-04",
+      "submissions": 226,
+      "winners": 129,
+      "finalists": 8
+    },
+    {
+      "eventSlug": "agents",
+      "name": "Agentic Ethereum",
+      "startedOn": "2025-01-31",
+      "submissions": 517,
+      "winners": 304,
+      "finalists": 10
+    },
+    {
+      "eventSlug": "bangkok",
+      "name": "ETHGlobal Bangkok",
+      "startedOn": "2024-11-15",
+      "submissions": 713,
+      "winners": 461,
+      "finalists": 10
+    },
+    {
+      "eventSlug": "sanfrancisco2024",
+      "name": "ETHGlobal San Francisco",
+      "startedOn": "2024-10-18",
+      "submissions": 225,
+      "winners": 104,
+      "finalists": 10
+    },
+    {
+      "eventSlug": "singapore2024",
+      "name": "ETHGlobal Singapore",
+      "startedOn": "2024-09-20",
+      "submissions": 309,
+      "winners": 144,
+      "finalists": 10
+    },
+    {
+      "eventSlug": "ethonline2024",
+      "name": "ETHOnline 2024",
+      "startedOn": "2024-08-23",
+      "submissions": 417,
+      "winners": 161,
+      "finalists": 8
+    },
+    {
+      "eventSlug": "superhack2024",
+      "name": "Superhack 2024",
+      "startedOn": "2024-08-02",
+      "submissions": 291,
+      "winners": 163,
+      "finalists": 8
+    },
+    {
+      "eventSlug": "brussels",
+      "name": "ETHGlobal Brussels",
+      "startedOn": "2024-07-12",
+      "submissions": 353,
+      "winners": 204,
+      "finalists": 10
+    },
+    {
+      "eventSlug": "starkhack",
+      "name": "StarkHack",
+      "startedOn": "2024-06-13",
+      "submissions": 152,
+      "winners": 68,
+      "finalists": 7
+    },
+    {
+      "eventSlug": "hackfs2024",
+      "name": "HackFS 2024",
+      "startedOn": "2024-05-17",
+      "submissions": 157,
+      "winners": 77,
+      "finalists": 7
+    },
+    {
+      "eventSlug": "sydney",
+      "name": "ETHGlobal Sydney",
+      "startedOn": "2024-05-03",
+      "submissions": 66,
+      "winners": 41,
+      "finalists": 8
+    },
+    {
+      "eventSlug": "scaling2024",
+      "name": "Scaling Ethereum 2024",
+      "startedOn": "2024-04-05",
+      "submissions": 198,
+      "winners": 109,
+      "finalists": 8
+    },
+    {
+      "eventSlug": "frameworks",
+      "name": "Frameworks",
+      "startedOn": "2024-03-22",
+      "submissions": 209,
+      "winners": 108,
+      "finalists": 10
+    },
+    {
+      "eventSlug": "london2024",
+      "name": "ETHGlobal London",
+      "startedOn": "2024-03-15",
+      "submissions": 239,
+      "winners": 155,
+      "finalists": 10
+    },
+    {
+      "eventSlug": "circuitbreaker",
+      "name": "Circuit Breaker",
+      "startedOn": "2024-02-02",
+      "submissions": 109,
+      "winners": 23,
+      "finalists": 7
+    },
+    {
+      "eventSlug": "lfgho",
+      "name": "LFGHO",
+      "startedOn": "2024-01-12",
+      "submissions": 254,
+      "winners": 78,
+      "finalists": 10
+    },
+    {
+      "eventSlug": "ethindia2023",
+      "name": "ETHIndia 2023",
+      "startedOn": "2023-12-08",
+      "submissions": 479,
+      "winners": 227,
+      "finalists": 13
+    },
+    {
+      "eventSlug": "istanbul",
+      "name": "ETHGlobal Istanbul",
+      "startedOn": "2023-11-17",
+      "submissions": 428,
+      "winners": 294,
+      "finalists": 10
+    },
+    {
+      "eventSlug": "ethonline2023",
+      "name": "ETHOnline 2023",
+      "startedOn": "2023-10-06",
+      "submissions": 515,
+      "winners": 282,
+      "finalists": 11
+    },
+    {
+      "eventSlug": "newyork2023",
+      "name": "ETHGlobal New York",
+      "startedOn": "2023-09-22",
+      "submissions": 303,
+      "winners": 180,
+      "finalists": 12
+    },
+    {
+      "eventSlug": "superhack",
+      "name": "Superhack",
+      "startedOn": "2023-08-04",
+      "submissions": 295,
+      "winners": 136,
+      "finalists": 10
+    },
+    {
+      "eventSlug": "paris2023",
+      "name": "ETHGlobal Paris",
+      "startedOn": "2023-07-21",
+      "submissions": 320,
+      "winners": 191,
+      "finalists": 13
+    },
+    {
+      "eventSlug": "waterloo2023",
+      "name": "ETHGlobal Waterloo",
+      "startedOn": "2023-06-23",
+      "submissions": 167,
+      "winners": 85,
+      "finalists": 10
+    },
+    {
+      "eventSlug": "hackfs2023",
+      "name": "HackFS 2023",
+      "startedOn": "2023-06-02",
+      "submissions": 202,
+      "winners": 81,
+      "finalists": 8
+    },
+    {
+      "eventSlug": "autonomous",
+      "name": "Autonomous Worlds",
+      "startedOn": "2023-05-18",
+      "submissions": 108,
+      "winners": 21,
+      "finalists": 9
+    },
+    {
+      "eventSlug": "lisbon",
+      "name": "ETHGlobal Lisbon",
+      "startedOn": "2023-05-12",
+      "submissions": 185,
+      "winners": 119,
+      "finalists": 10
+    },
+    {
+      "eventSlug": "tokyo",
+      "name": "ETHGlobal Tokyo",
+      "startedOn": "2023-04-14",
+      "submissions": 310,
+      "winners": 201,
+      "finalists": 11
+    },
+    {
+      "eventSlug": "scaling2023",
+      "name": "Scaling Ethereum 2023",
+      "startedOn": "2023-03-10",
+      "submissions": 307,
+      "winners": 165,
+      "finalists": 11
+    },
+    {
+      "eventSlug": "spacewarp",
+      "name": "FVM Space Warp",
+      "startedOn": "2023-01-20",
+      "submissions": 276,
+      "winners": 54,
+      "finalists": 12
+    },
+    {
+      "eventSlug": "ethindia2022",
+      "name": "ETHIndia 2022",
+      "startedOn": "2022-12-02",
+      "submissions": 460,
+      "winners": 253,
+      "finalists": 12
+    },
+    {
+      "eventSlug": "hackfevm",
+      "name": "Hack FEVM",
+      "startedOn": "2022-11-18",
+      "submissions": 117,
+      "winners": 18,
+      "finalists": 8
+    },
+    {
+      "eventSlug": "ethsanfrancisco2022",
+      "name": "ETHSanFrancisco 2022",
+      "startedOn": "2022-11-04",
+      "submissions": 287,
+      "winners": 168,
+      "finalists": 12
+    },
+    {
+      "eventSlug": "ethbogota",
+      "name": "ETHBogotá",
+      "startedOn": "2022-10-07",
+      "submissions": 215,
+      "winners": 147,
+      "finalists": 10
+    },
+    {
+      "eventSlug": "ethonline2022",
+      "name": "ETHOnline 2022",
+      "startedOn": "2022-09-02",
+      "submissions": 363,
+      "winners": 216,
+      "finalists": 13
+    },
+    {
+      "eventSlug": "ethmexico",
+      "name": "ETHMexico",
+      "startedOn": "2022-08-19",
+      "submissions": 94,
+      "winners": 48,
+      "finalists": 9
+    },
+    {
+      "eventSlug": "metabolism",
+      "name": "Metabolism",
+      "startedOn": "2022-08-04",
+      "submissions": 106,
+      "winners": 48,
+      "finalists": 8
+    },
+    {
+      "eventSlug": "hackfs2022",
+      "name": "HackFS 2022",
+      "startedOn": "2022-07-08",
+      "submissions": 195,
+      "winners": 107,
+      "finalists": 9
+    },
+    {
+      "eventSlug": "ethnewyork2022",
+      "name": "ETHNewYork 2022",
+      "startedOn": "2022-06-24",
+      "submissions": 243,
+      "winners": 165,
+      "finalists": 9
+    },
+    {
+      "eventSlug": "ethamsterdam",
+      "name": "ETHAmsterdam",
+      "startedOn": "2022-04-22",
+      "submissions": 167,
+      "winners": 86,
+      "finalists": 12
+    },
+    {
+      "eventSlug": "daohacks",
+      "name": "DAOHacks",
+      "startedOn": "2022-04-08",
+      "submissions": 130,
+      "winners": 55,
+      "finalists": 10
+    },
+    {
+      "eventSlug": "lfgrow",
+      "name": "LFGrow",
+      "startedOn": "2022-03-18",
+      "submissions": 123,
+      "winners": 42,
+      "finalists": 10
+    },
+    {
+      "eventSlug": "buildquest",
+      "name": "BuildQuest",
+      "startedOn": "2022-03-04",
+      "submissions": 138,
+      "winners": 83,
+      "finalists": 9
+    },
+    {
+      "eventSlug": "roadtoweb3",
+      "name": "Road to Web3",
+      "startedOn": "2022-02-03",
+      "submissions": 308,
+      "winners": 200,
+      "finalists": 0
+    },
+    {
+      "eventSlug": "nfthack2022",
+      "name": "NFTHack 2022",
+      "startedOn": "2022-01-14",
+      "submissions": 255,
+      "winners": 117,
+      "finalists": 14
+    },
+    {
+      "eventSlug": "web3jam",
+      "name": "Web3Jam",
+      "startedOn": "2021-11-12",
+      "submissions": 102,
+      "winners": 61,
+      "finalists": 9
+    },
+    {
+      "eventSlug": "unicode",
+      "name": "UniCode",
+      "startedOn": "2021-10-29",
+      "submissions": 58,
+      "winners": 22,
+      "finalists": 8
+    },
+    {
+      "eventSlug": "ethonline2021",
+      "name": "ETHOnline 2021",
+      "startedOn": "2021-09-17",
+      "submissions": 202,
+      "winners": 115,
+      "finalists": 15
+    },
+    {
+      "eventSlug": "hackfs2021",
+      "name": "HackFS 2021",
+      "startedOn": "2021-07-30",
+      "submissions": 130,
+      "winners": 78,
+      "finalists": 10
+    },
+    {
+      "eventSlug": "hackmoney2021",
+      "name": "HackMoney 2021",
+      "startedOn": "2021-06-18",
+      "submissions": 188,
+      "winners": 0,
+      "finalists": 0
+    },
+    {
+      "eventSlug": "web3weekend",
+      "name": "Web3 Weekend",
+      "startedOn": "2021-05-28",
+      "submissions": 89,
+      "winners": 0,
+      "finalists": 0
+    },
+    {
+      "eventSlug": "scaling",
+      "name": "Scaling Ethereum",
+      "startedOn": "2021-04-09",
+      "submissions": 131,
+      "winners": 0,
+      "finalists": 0
+    },
+    {
+      "eventSlug": "nfthack",
+      "name": "NFTHack",
+      "startedOn": "2021-03-19",
+      "submissions": 174,
+      "winners": 0,
+      "finalists": 0
+    },
+    {
+      "eventSlug": "marketmake",
+      "name": "MarketMake",
+      "startedOn": "2021-01-15",
+      "submissions": 129,
+      "winners": 0,
+      "finalists": 0
+    },
+    {
+      "eventSlug": "ethonline",
+      "name": "ETHOnline",
+      "startedOn": "2020-10-01",
+      "submissions": 177,
+      "winners": 0,
+      "finalists": 0
+    },
+    {
+      "eventSlug": "hackfs",
+      "name": "HackFS",
+      "startedOn": "2020-07-07",
+      "submissions": 129,
+      "winners": 0,
+      "finalists": 0
+    },
+    {
+      "eventSlug": "hackmoney",
+      "name": "HackMoney",
+      "startedOn": "2020-04-24",
+      "submissions": 115,
+      "winners": 0,
+      "finalists": 0
+    }
+  ],
+  "trends": [
+    { "year": 2020, "events": 3, "submissions": 421, "winners": 0, "finalists": 0 },
+    { "year": 2021, "events": 9, "submissions": 1203, "winners": 276, "finalists": 42 },
+    { "year": 2022, "events": 15, "submissions": 3201, "winners": 1753, "finalists": 145 },
+    { "year": 2023, "events": 13, "submissions": 3895, "winners": 2036, "finalists": 140 },
+    { "year": 2024, "events": 14, "submissions": 3692, "winners": 1896, "finalists": 123 },
+    { "year": 2025, "events": 9, "submissions": 3688, "winners": 1222, "finalists": 84 },
+    { "year": 2026, "events": 9, "submissions": 4042, "winners": 613, "finalists": 71 }
+  ],
+  "sponsors": [
+    { "id": "blockscout", "name": "Blockscout", "prizes": 552, "projects": 552, "events": 5 },
+    {
+      "id": "coinbase-developer-platform",
+      "name": "Coinbase Developer Platform",
+      "prizes": 381,
+      "projects": 354,
+      "events": 5
+    },
+    { "id": "arbitrum", "name": "Arbitrum", "prizes": 321, "projects": 306, "events": 7 },
+    { "id": "scroll", "name": "Scroll", "prizes": 304, "projects": 284, "events": 5 },
+    { "id": "ens", "name": "ENS", "prizes": 295, "projects": 293, "events": 22 },
+    { "id": "worldcoin", "name": "Worldcoin", "prizes": 283, "projects": 283, "events": 6 },
+    { "id": "world", "name": "World", "prizes": 255, "projects": 255, "events": 12 },
+    { "id": "sign-protocol", "name": "Sign Protocol", "prizes": 145, "projects": 114, "events": 5 },
+    { "id": "1inch", "name": "1inch", "prizes": 141, "projects": 139, "events": 14 },
+    {
+      "id": "uniswap-foundation",
+      "name": "Uniswap Foundation",
+      "prizes": 120,
+      "projects": 120,
+      "events": 18
+    },
+    { "id": "flow", "name": "Flow", "prizes": 115, "projects": 108, "events": 8 },
+    { "id": "polygon", "name": "Polygon", "prizes": 115, "projects": 115, "events": 10 },
+    { "id": "hedera", "name": "Hedera", "prizes": 114, "projects": 112, "events": 16 },
+    { "id": "chiliz", "name": "Chiliz", "prizes": 108, "projects": 102, "events": 6 },
+    { "id": "dynamic", "name": "Dynamic", "prizes": 102, "projects": 97, "events": 10 },
+    { "id": "the-graph", "name": "The Graph", "prizes": 95, "projects": 94, "events": 17 },
+    { "id": "xmtp", "name": "XMTP", "prizes": 93, "projects": 93, "events": 6 },
+    { "id": "chainlink", "name": "Chainlink", "prizes": 85, "projects": 83, "events": 18 },
+    { "id": "celo", "name": "Celo", "prizes": 84, "projects": 84, "events": 8 },
+    { "id": "walletconnect", "name": "WalletConnect", "prizes": 67, "projects": 64, "events": 3 },
+    { "id": "family", "name": "Family", "prizes": 64, "projects": 64, "events": 1 },
+    { "id": "nethermind", "name": "Nethermind", "prizes": 64, "projects": 63, "events": 10 },
+    { "id": "avail", "name": "Avail", "prizes": 63, "projects": 60, "events": 12 },
+    { "id": "lit-protocol", "name": "Lit Protocol", "prizes": 63, "projects": 63, "events": 8 },
+    { "id": "filecoin", "name": "Filecoin", "prizes": 61, "projects": 61, "events": 6 },
+    {
+      "id": "chronicle-protocol",
+      "name": "Chronicle Protocol",
+      "prizes": 58,
+      "projects": 56,
+      "events": 4
+    },
+    { "id": "base", "name": "Base", "prizes": 56, "projects": 56, "events": 9 },
+    { "id": "hyperlane", "name": "Hyperlane", "prizes": 52, "projects": 44, "events": 9 },
+    {
+      "id": "ethereum-foundation",
+      "name": "Ethereum Foundation",
+      "prizes": 48,
+      "projects": 45,
+      "events": 9
+    },
+    { "id": "pyth-network", "name": "Pyth Network", "prizes": 48, "projects": 48, "events": 6 },
+    { "id": "circle", "name": "Circle", "prizes": 43, "projects": 43, "events": 9 },
+    { "id": "evvm", "name": "EVVM", "prizes": 41, "projects": 25, "events": 2 },
+    { "id": "nftport", "name": "🏊‍♂️ NFTPort", "prizes": 41, "projects": 41, "events": 1 },
+    { "id": "0g", "name": "0G", "prizes": 40, "projects": 40, "events": 5 },
+    { "id": "layerzero", "name": "LayerZero", "prizes": 40, "projects": 37, "events": 10 },
+    { "id": "ledger", "name": "Ledger", "prizes": 38, "projects": 37, "events": 9 },
+    { "id": "privy", "name": "Privy", "prizes": 38, "projects": 38, "events": 10 },
+    { "id": "gnosis-chain", "name": "Gnosis Chain", "prizes": 37, "projects": 37, "events": 3 },
+    { "id": "rootstock", "name": "Rootstock", "prizes": 37, "projects": 37, "events": 9 },
+    { "id": "zircuit", "name": "Zircuit", "prizes": 31, "projects": 31, "events": 7 },
+    { "id": "arc", "name": "Arc", "prizes": 30, "projects": 30, "events": 5 },
+    { "id": "1inch-network", "name": "1inch Network", "prizes": 29, "projects": 20, "events": 3 },
+    { "id": "flare-network", "name": "Flare Network", "prizes": 29, "projects": 29, "events": 6 },
+    { "id": "uma", "name": "🏊‍♂️ UMA", "prizes": 29, "projects": 29, "events": 2 },
+    { "id": "mina-protocol", "name": "Mina Protocol", "prizes": 27, "projects": 27, "events": 4 },
+    { "id": "ipfs-filecoin", "name": "IPFS & Filecoin", "prizes": 26, "projects": 13, "events": 1 },
+    { "id": "covalent", "name": "Covalent", "prizes": 23, "projects": 23, "events": 3 },
+    { "id": "mantle", "name": "Mantle", "prizes": 23, "projects": 23, "events": 5 },
+    { "id": "metamask", "name": "MetaMask", "prizes": 23, "projects": 23, "events": 3 },
+    { "id": "safe", "name": "Safe", "prizes": 23, "projects": 23, "events": 4 },
+    { "id": "story", "name": "Story", "prizes": 23, "projects": 22, "events": 1 },
+    { "id": "voyager", "name": "Voyager", "prizes": 23, "projects": 23, "events": 1 },
+    { "id": "curvegrid", "name": "Curvegrid", "prizes": 22, "projects": 21, "events": 6 },
+    { "id": "fleek", "name": "Fleek", "prizes": 22, "projects": 22, "events": 1 },
+    { "id": "morph", "name": "Morph", "prizes": 22, "projects": 22, "events": 6 },
+    { "id": "near-protocol", "name": "NEAR Protocol", "prizes": 22, "projects": 22, "events": 6 },
+    { "id": "airdao", "name": "AirDAO", "prizes": 21, "projects": 19, "events": 2 },
+    { "id": "nillion", "name": "Nillion", "prizes": 21, "projects": 21, "events": 5 },
+    { "id": "fhenix", "name": "Fhenix", "prizes": 20, "projects": 20, "events": 6 },
+    { "id": "oasis-protocol", "name": "Oasis Protocol", "prizes": 19, "projects": 19, "events": 4 },
+    { "id": "protocol-labs", "name": "Protocol Labs", "prizes": 19, "projects": 19, "events": 3 },
+    { "id": "walrus", "name": "Walrus", "prizes": 18, "projects": 18, "events": 4 },
+    { "id": "yellow", "name": "Yellow", "prizes": 18, "projects": 18, "events": 4 },
+    { "id": "neon-evm", "name": "Neon EVM", "prizes": 17, "projects": 17, "events": 5 },
+    { "id": "sui", "name": "Sui", "prizes": 17, "projects": 17, "events": 4 },
+    { "id": "aave", "name": "Aave", "prizes": 16, "projects": 16, "events": 1 },
+    {
+      "id": "artificial-superintelligence-alliance",
+      "name": "Artificial Superintelligence Alliance",
+      "prizes": 16,
+      "projects": 16,
+      "events": 4
+    },
+    {
+      "id": "flow-foundation",
+      "name": "Flow Foundation",
+      "prizes": 16,
+      "projects": 16,
+      "events": 1
+    },
+    { "id": "galadriel", "name": "Galadriel", "prizes": 16, "projects": 16, "events": 4 },
+    { "id": "optimism", "name": "Optimism", "prizes": 16, "projects": 16, "events": 2 },
+    { "id": "skale-network", "name": "SKALE Network", "prizes": 16, "projects": 16, "events": 1 },
+    { "id": "filecoin-ipfs", "name": "Filecoin & IPFS", "prizes": 15, "projects": 15, "events": 1 },
+    { "id": "nounsdao", "name": "NounsDAO", "prizes": 15, "projects": 15, "events": 5 },
+    { "id": "push-protocol", "name": "Push Protocol", "prizes": 15, "projects": 15, "events": 3 },
+    { "id": "tableland", "name": "🏊‍♀️ Tableland", "prizes": 15, "projects": 15, "events": 2 },
+    { "id": "web3auth", "name": "Web3Auth", "prizes": 15, "projects": 15, "events": 3 },
+    { "id": "pyth", "name": "Pyth", "prizes": 14, "projects": 14, "events": 2 },
+    { "id": "superfluid", "name": "Superfluid", "prizes": 14, "projects": 14, "events": 3 },
+    { "id": "waku", "name": "Waku", "prizes": 14, "projects": 14, "events": 2 },
+    { "id": "arkiv", "name": "Arkiv", "prizes": 13, "projects": 12, "events": 1 },
+    { "id": "aztec", "name": "Aztec", "prizes": 13, "projects": 13, "events": 4 },
+    { "id": "flashbots", "name": "Flashbots", "prizes": 13, "projects": 11, "events": 2 },
+    { "id": "gnosis", "name": "Gnosis", "prizes": 13, "projects": 10, "events": 2 },
+    { "id": "kinto", "name": "Kinto", "prizes": 13, "projects": 12, "events": 2 },
+    { "id": "lens-protocol", "name": "Lens Protocol", "prizes": 13, "projects": 13, "events": 2 },
+    { "id": "lighthouse", "name": "🏊‍♀️ Lighthouse", "prizes": 13, "projects": 13, "events": 2 },
+    { "id": "saga", "name": "Saga", "prizes": 13, "projects": 13, "events": 4 },
+    { "id": "apecoin", "name": "ApeCoin", "prizes": 12, "projects": 12, "events": 2 },
+    { "id": "citrea", "name": "Citrea", "prizes": 12, "projects": 12, "events": 3 },
+    { "id": "eigenlayer", "name": "EigenLayer", "prizes": 12, "projects": 12, "events": 1 },
+    { "id": "phala-network", "name": "Phala Network", "prizes": 12, "projects": 12, "events": 3 },
+    { "id": "starkware", "name": "Starkware", "prizes": 12, "projects": 12, "events": 1 },
+    { "id": "unlimit", "name": "UNLIMIT", "prizes": 12, "projects": 12, "events": 3 },
+    { "id": "cartesi", "name": "Cartesi", "prizes": 11, "projects": 9, "events": 2 },
+    { "id": "powerloom", "name": "PowerLoom", "prizes": 11, "projects": 11, "events": 4 },
+    { "id": "envio", "name": "Envio", "prizes": 10, "projects": 10, "events": 2 },
+    { "id": "fluence", "name": "Fluence", "prizes": 10, "projects": 10, "events": 4 },
+    { "id": "hardhat", "name": "Hardhat", "prizes": 10, "projects": 10, "events": 4 },
+    { "id": "inco-network", "name": "Inco Network", "prizes": 10, "projects": 10, "events": 2 },
+    { "id": "risc-zero", "name": "RISC Zero", "prizes": 10, "projects": 10, "events": 1 },
+    { "id": "autonome", "name": "Autonome", "prizes": 9, "projects": 9, "events": 1 },
+    { "id": "cow-protocol", "name": "CoW Protocol", "prizes": 9, "projects": 9, "events": 1 },
+    { "id": "livepeer", "name": "Livepeer", "prizes": 9, "projects": 9, "events": 3 },
+    { "id": "self-protocol", "name": "Self Protocol", "prizes": 9, "projects": 9, "events": 2 },
+    { "id": "vlayer", "name": "vlayer", "prizes": 9, "projects": 9, "events": 2 },
+    { "id": "whitechain", "name": "Whitechain", "prizes": 9, "projects": 9, "events": 1 },
+    { "id": "airstack", "name": "Airstack", "prizes": 8, "projects": 8, "events": 2 },
+    { "id": "aleo", "name": "Aleo", "prizes": 8, "projects": 4, "events": 1 },
+    { "id": "bazantic", "name": "Bazantic", "prizes": 8, "projects": 8, "events": 1 },
+    {
+      "id": "gaia-and-collab-land",
+      "name": "Gaia and Collab.Land",
+      "prizes": 8,
+      "projects": 7,
+      "events": 1
+    },
+    { "id": "katana", "name": "katana", "prizes": 8, "projects": 8, "events": 2 },
+    { "id": "self", "name": "Self", "prizes": 8, "projects": 8, "events": 2 },
+    { "id": "starknet", "name": "Starknet", "prizes": 8, "projects": 8, "events": 2 },
+    {
+      "id": "uniswap-grants-program",
+      "name": "Uniswap Grants Program",
+      "prizes": 8,
+      "projects": 8,
+      "events": 2
+    },
+    { "id": "cartridge", "name": "Cartridge", "prizes": 7, "projects": 6, "events": 1 },
+    { "id": "karma3labs", "name": "Karma3Labs", "prizes": 7, "projects": 7, "events": 1 },
+    { "id": "li-fi", "name": "LI.FI", "prizes": 7, "projects": 7, "events": 2 },
+    { "id": "pancakeswap", "name": "PancakeSwap", "prizes": 7, "projects": 7, "events": 2 },
+    { "id": "bitkub", "name": "Bitkub", "prizes": 6, "projects": 6, "events": 1 },
+    { "id": "blockless", "name": "Blockless", "prizes": 6, "projects": 6, "events": 3 },
+    { "id": "dabl-club", "name": "dabl.club", "prizes": 6, "projects": 6, "events": 1 },
+    { "id": "eas", "name": "EAS", "prizes": 6, "projects": 6, "events": 1 },
+    { "id": "lilypad", "name": "Lilypad", "prizes": 6, "projects": 6, "events": 2 },
+    { "id": "nouns-dao", "name": "Nouns DAO", "prizes": 6, "projects": 6, "events": 2 },
+    { "id": "paypal-usd", "name": "PayPal USD", "prizes": 6, "projects": 6, "events": 2 },
+    { "id": "pocket-network", "name": "Pocket Network", "prizes": 6, "projects": 6, "events": 1 },
+    { "id": "ronin", "name": "Ronin", "prizes": 6, "projects": 6, "events": 2 },
+    { "id": "xdc-network", "name": "XDC Network", "prizes": 6, "projects": 6, "events": 2 },
+    { "id": "alliance", "name": "Alliance", "prizes": 5, "projects": 5, "events": 1 },
+    { "id": "api3", "name": "API3", "prizes": 5, "projects": 5, "events": 1 },
+    { "id": "axiom", "name": "Axiom", "prizes": 5, "projects": 5, "events": 1 },
+    { "id": "brevis", "name": "Brevis", "prizes": 5, "projects": 5, "events": 1 },
+    {
+      "id": "canton-foundation",
+      "name": "Canton Foundation",
+      "prizes": 5,
+      "projects": 5,
+      "events": 1
+    },
+    { "id": "celestia", "name": "Celestia", "prizes": 5, "projects": 5, "events": 1 },
+    { "id": "circles", "name": "Circles", "prizes": 5, "projects": 5, "events": 2 },
+    { "id": "coophive", "name": "CoopHive", "prizes": 5, "projects": 5, "events": 2 },
+    { "id": "cow-dao", "name": "CoW DAO", "prizes": 5, "projects": 5, "events": 1 },
+    { "id": "dimo", "name": "DIMO", "prizes": 5, "projects": 5, "events": 1 },
+    { "id": "essential", "name": "Essential", "prizes": 5, "projects": 5, "events": 2 },
+    { "id": "flare", "name": "Flare", "prizes": 5, "projects": 5, "events": 1 },
+    { "id": "hashkey-chain", "name": "HashKey Chain", "prizes": 5, "projects": 5, "events": 1 },
+    { "id": "keeperhub", "name": "KeeperHub", "prizes": 5, "projects": 5, "events": 1 },
+    { "id": "linea", "name": "Linea", "prizes": 5, "projects": 5, "events": 1 },
+    { "id": "mask-network", "name": "Mask Network", "prizes": 5, "projects": 5, "events": 1 },
+    { "id": "mode", "name": "Mode", "prizes": 5, "projects": 5, "events": 1 },
+    { "id": "near", "name": "NEAR", "prizes": 5, "projects": 5, "events": 1 },
+    { "id": "nodit", "name": "Nodit", "prizes": 5, "projects": 5, "events": 1 },
+    { "id": "nora", "name": "Nora", "prizes": 5, "projects": 5, "events": 1 },
+    { "id": "octav", "name": "Octav", "prizes": 5, "projects": 5, "events": 1 },
+    { "id": "opsec", "name": "OpSec", "prizes": 5, "projects": 5, "events": 1 },
+    {
+      "id": "privacy-scaling-explorations",
+      "name": "Privacy + Scaling Explorations",
+      "prizes": 5,
+      "projects": 4,
+      "events": 1
+    },
+    { "id": "rome-protocol", "name": "Rome Protocol", "prizes": 5, "projects": 5, "events": 1 },
+    { "id": "ssv-network", "name": "SSV Network", "prizes": 5, "projects": 5, "events": 1 },
+    { "id": "stackr-labs", "name": "Stackr Labs", "prizes": 5, "projects": 5, "events": 1 },
+    { "id": "symbiotic", "name": "Symbiotic", "prizes": 5, "projects": 5, "events": 1 },
+    { "id": "unlink", "name": "Unlink", "prizes": 5, "projects": 5, "events": 2 },
+    { "id": "zora", "name": "🥈 Zora", "prizes": 5, "projects": 4, "events": 1 },
+    { "id": "aave-grants-dao", "name": "Aave Grants DAO", "prizes": 4, "projects": 4, "events": 1 },
+    {
+      "id": "anchorage-digital",
+      "name": "Anchorage Digital",
+      "prizes": 4,
+      "projects": 4,
+      "events": 1
+    },
+    { "id": "apecoin-dao", "name": "ApeCoin DAO", "prizes": 4, "projects": 4, "events": 1 },
+    { "id": "arx", "name": "Arx", "prizes": 4, "projects": 4, "events": 1 },
+    {
+      "id": "ethereum-attestation-service",
+      "name": "Ethereum Attestation Service",
+      "prizes": 4,
+      "projects": 4,
+      "events": 1
+    },
+    { "id": "gearbox", "name": "Gearbox", "prizes": 4, "projects": 4, "events": 1 },
+    { "id": "huddle01", "name": "Huddle01", "prizes": 4, "projects": 4, "events": 2 },
+    { "id": "mona", "name": "Mona", "prizes": 4, "projects": 4, "events": 2 },
+    { "id": "sindri", "name": "Sindri", "prizes": 4, "projects": 4, "events": 1 },
+    { "id": "superform", "name": "Superform", "prizes": 4, "projects": 4, "events": 1 },
+    { "id": "tenderly", "name": "Tenderly", "prizes": 4, "projects": 4, "events": 1 },
+    {
+      "id": "threshold-network",
+      "name": "Threshold Network",
+      "prizes": 4,
+      "projects": 4,
+      "events": 1
+    },
+    { "id": "zerion", "name": "Zerion", "prizes": 4, "projects": 4, "events": 1 },
+    { "id": "zondax", "name": "Zondax", "prizes": 4, "projects": 4, "events": 1 },
+    { "id": "alchemy", "name": "Alchemy", "prizes": 3, "projects": 3, "events": 1 },
+    { "id": "arx-research", "name": "Arx Research", "prizes": 3, "projects": 3, "events": 1 },
+    { "id": "axelar", "name": "Axelar", "prizes": 3, "projects": 3, "events": 1 },
+    {
+      "id": "best-use-of-aave",
+      "name": "Best use of Aave",
+      "prizes": 3,
+      "projects": 3,
+      "events": 1
+    },
+    {
+      "id": "best-use-of-moralis",
+      "name": "Best use of Moralis",
+      "prizes": 3,
+      "projects": 3,
+      "events": 1
+    },
+    {
+      "id": "best-use-of-nft-storage",
+      "name": "Best use of NFT.Storage",
+      "prizes": 3,
+      "projects": 3,
+      "events": 1
+    },
+    {
+      "id": "best-use-of-paraswap",
+      "name": "Best use of ParaSwap",
+      "prizes": 3,
+      "projects": 3,
+      "events": 1
+    },
+    {
+      "id": "best-use-of-web3-storage",
+      "name": "Best use of Web3.Storage",
+      "prizes": 3,
+      "projects": 3,
+      "events": 1
+    },
+    { "id": "biconomy", "name": "Biconomy", "prizes": 3, "projects": 3, "events": 1 },
+    { "id": "bitdsm", "name": "BitDSM", "prizes": 3, "projects": 3, "events": 1 },
+    { "id": "blink", "name": "Blink", "prizes": 3, "projects": 3, "events": 1 },
+    { "id": "certora", "name": "Certora", "prizes": 3, "projects": 3, "events": 1 },
+    { "id": "conduit", "name": "Conduit", "prizes": 3, "projects": 3, "events": 1 },
+    { "id": "delv", "name": "DELV", "prizes": 3, "projects": 3, "events": 1 },
+    { "id": "enzyme", "name": "Enzyme", "prizes": 3, "projects": 3, "events": 1 },
+    { "id": "etherlink", "name": "Etherlink", "prizes": 3, "projects": 3, "events": 1 },
+    { "id": "euler", "name": "Euler", "prizes": 3, "projects": 3, "events": 1 },
+    { "id": "farcaster", "name": "Farcaster", "prizes": 3, "projects": 3, "events": 1 },
+    { "id": "fern", "name": "Fern", "prizes": 3, "projects": 3, "events": 1 },
+    { "id": "frames-js", "name": "frames.js", "prizes": 3, "projects": 3, "events": 1 },
+    { "id": "fraxtal", "name": "Fraxtal", "prizes": 3, "projects": 3, "events": 1 },
+    { "id": "gaia", "name": "Gaia", "prizes": 3, "projects": 3, "events": 1 },
+    { "id": "gensyn", "name": "Gensyn", "prizes": 3, "projects": 3, "events": 1 },
+    { "id": "goldsky", "name": "Goldsky", "prizes": 3, "projects": 3, "events": 1 },
+    { "id": "intercepta", "name": "Intercepta", "prizes": 3, "projects": 3, "events": 1 },
+    { "id": "intmax", "name": "INTMAX", "prizes": 3, "projects": 3, "events": 1 },
+    { "id": "iron-fish", "name": "Iron Fish", "prizes": 3, "projects": 3, "events": 1 },
+    { "id": "kadena", "name": "Kadena", "prizes": 3, "projects": 3, "events": 1 },
+    { "id": "makerdao", "name": "MakerDAO", "prizes": 3, "projects": 3, "events": 1 },
+    { "id": "metamask-linea", "name": "MetaMask & Linea", "prizes": 3, "projects": 3, "events": 1 },
+    {
+      "id": "neon-foundation",
+      "name": "🥇 Neon Foundation",
+      "prizes": 3,
+      "projects": 3,
+      "events": 1
+    },
+    { "id": "okto", "name": "Okto", "prizes": 3, "projects": 3, "events": 1 },
+    { "id": "okx", "name": "OKX", "prizes": 3, "projects": 3, "events": 1 },
+    { "id": "op-games", "name": "🥈 OP Games", "prizes": 3, "projects": 3, "events": 1 },
+    { "id": "opensea", "name": "OpenSea", "prizes": 3, "projects": 3, "events": 1 },
+    { "id": "particlecs", "name": "ParticleCS", "prizes": 3, "projects": 3, "events": 1 },
+    { "id": "paypal", "name": "Paypal", "prizes": 3, "projects": 3, "events": 1 },
+    { "id": "pinata", "name": "Pinata", "prizes": 3, "projects": 3, "events": 1 },
+    { "id": "reown", "name": "Reown", "prizes": 3, "projects": 3, "events": 1 },
+    { "id": "spark", "name": "Spark", "prizes": 3, "projects": 3, "events": 1 },
+    { "id": "sqd", "name": "sqd", "prizes": 3, "projects": 3, "events": 1 },
+    { "id": "squid-router", "name": "Squid Router", "prizes": 3, "projects": 3, "events": 1 },
+    { "id": "stellar", "name": "Stellar", "prizes": 3, "projects": 3, "events": 1 },
+    { "id": "tachi", "name": "Tachi", "prizes": 3, "projects": 3, "events": 1 },
+    { "id": "token-flow", "name": "Token Flow", "prizes": 3, "projects": 3, "events": 1 },
+    { "id": "vara", "name": "Vara", "prizes": 3, "projects": 3, "events": 1 },
+    { "id": "weatherxm", "name": "WeatherXM", "prizes": 3, "projects": 3, "events": 1 },
+    { "id": "zetachain", "name": "ZetaChain", "prizes": 3, "projects": 3, "events": 1 },
+    { "id": "argent", "name": "Argent", "prizes": 2, "projects": 2, "events": 1 },
+    { "id": "beraborrow", "name": "Beraborrow", "prizes": 2, "projects": 2, "events": 1 },
+    { "id": "bitgo", "name": "BitGo", "prizes": 2, "projects": 2, "events": 1 },
+    { "id": "definitive", "name": "Definitive", "prizes": 2, "projects": 2, "events": 1 },
+    { "id": "espresso", "name": "Espresso", "prizes": 2, "projects": 2, "events": 1 },
+    { "id": "euler-labs", "name": "Euler Labs", "prizes": 2, "projects": 2, "events": 1 },
+    { "id": "herodotus", "name": "Herodotus", "prizes": 2, "projects": 2, "events": 1 },
+    { "id": "hyperbolic", "name": "Hyperbolic", "prizes": 2, "projects": 2, "events": 1 },
+    {
+      "id": "lighthouse-storage",
+      "name": "Lighthouse.storage",
+      "prizes": 2,
+      "projects": 2,
+      "events": 1
+    },
+    { "id": "liquity", "name": "Liquity", "prizes": 2, "projects": 2, "events": 1 },
+    { "id": "metal", "name": "Metal", "prizes": 2, "projects": 2, "events": 1 },
+    { "id": "polywrap", "name": "Polywrap", "prizes": 2, "projects": 2, "events": 1 },
+    { "id": "thirdweb", "name": "thirdweb", "prizes": 2, "projects": 2, "events": 1 },
+    { "id": "toucan", "name": "🥇 Toucan", "prizes": 2, "projects": 2, "events": 1 },
+    { "id": "witness", "name": "Witness", "prizes": 2, "projects": 2, "events": 1 },
+    { "id": "zksync", "name": "zkSync", "prizes": 2, "projects": 2, "events": 1 },
+    { "id": "aws", "name": "AWS", "prizes": 1, "projects": 1, "events": 1 },
+    { "id": "babylon-labs", "name": "Babylon Labs", "prizes": 1, "projects": 1, "events": 1 },
+    { "id": "capsule", "name": "Capsule", "prizes": 1, "projects": 1, "events": 1 },
+    { "id": "crestal-network", "name": "Crestal Network", "prizes": 1, "projects": 1, "events": 1 },
+    { "id": "ethblockart", "name": "EthBlockArt", "prizes": 1, "projects": 1, "events": 1 },
+    { "id": "google-cloud", "name": "Google Cloud", "prizes": 1, "projects": 1, "events": 1 },
+    { "id": "integra", "name": "Integra", "prizes": 1, "projects": 1, "events": 1 },
+    { "id": "metal-l2", "name": "Metal L2", "prizes": 1, "projects": 1, "events": 1 },
+    { "id": "morpho-labs", "name": "Morpho Labs", "prizes": 1, "projects": 1, "events": 1 },
+    {
+      "id": "most-creative-use-of-ice-cream",
+      "name": "Most Creative Use of Ice Cream",
+      "prizes": 1,
+      "projects": 1,
+      "events": 1
+    },
+    { "id": "nucypher", "name": "NuCypher", "prizes": 1, "projects": 1, "events": 1 },
+    {
+      "id": "openmesh-network",
+      "name": "Openmesh Network",
+      "prizes": 1,
+      "projects": 1,
+      "events": 1
+    },
+    { "id": "poap", "name": "POAP", "prizes": 1, "projects": 1, "events": 1 },
+    { "id": "stackr", "name": "Stackr", "prizes": 1, "projects": 1, "events": 1 },
+    { "id": "tellor", "name": "Tellor", "prizes": 1, "projects": 1, "events": 1 },
+    { "id": "umbrella", "name": "Umbrella", "prizes": 1, "projects": 1, "events": 1 },
+    {
+      "id": "unicef-innovation",
+      "name": "UNICEF Innovation",
+      "prizes": 1,
+      "projects": 1,
+      "events": 1
+    },
+    { "id": "venn", "name": "Venn", "prizes": 1, "projects": 1, "events": 1 },
+    { "id": "yearn", "name": "Yearn", "prizes": 1, "projects": 1, "events": 1 }
+  ]
+}

@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "snapshot": "node scripts/snapshot.mjs && pnpm --workspace-root exec biome format --write apps/frontend/public/dashboard.json",
     "build": "tsc -b && vite build",
     "test": "vitest run",
     "lint": "oxlint",
