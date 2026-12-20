@@ -13,6 +13,9 @@
  */
 
 
+// May contain unused imports in some cases
+// @ts-ignore
+import type { Insights } from './insights.js';
 
 /**
  *
@@ -62,4 +65,10 @@ export interface DashboardSummary {
      * @memberof DashboardSummary
      */
     'prizes': number;
+    /**
+     *
+     * @type {Insights}
+     * @memberof DashboardSummary
+     */
+    'insights'?: Insights;
 }

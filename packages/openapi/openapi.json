@@ -94,7 +94,17 @@
       "get": {
         "operationId": "getDashboardSummary",
         "summary": "全大会の集計",
-        "parameters": [],
+        "parameters": [
+          {
+            "in": "query",
+            "name": "includeInsights",
+            "schema": {
+              "type": "boolean",
+              "default": false
+            },
+            "description": "保存済みのAI採点と受賞結果の比較を含める"
+          }
+        ],
         "responses": {
           "200": {
             "description": "全大会の集計",
@@ -109,7 +119,15 @@
                   "finalists": 1,
                   "events": 1,
                   "sponsors": 1,
-                  "prizes": 3
+                  "prizes": 3,
+                  "insights": {
+                    "eligible": 10,
+                    "reviewed": 0,
+                    "technicalityScored": 0,
+                    "originalityScored": 0,
+                    "difficulty": [],
+                    "originality": []
+                  }
                 }
               }
             }
@@ -787,6 +805,9 @@
           "prizes": {
             "type": "integer",
             "minimum": 0
+          },
+          "insights": {
+            "$ref": "#/components/schemas/Insights"
           }
         }
       },
@@ -1034,6 +1055,12 @@
           "projects": {
             "type": "integer",
             "minimum": 0
+          },
+          "awardNames": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -1173,6 +1200,64 @@
           }
         },
         "required": ["label", "submissions", "winners"]
+      },
+      "ComparisonGroup": {
+        "type": "object",
+        "required": ["label", "sample", "positive"],
+        "properties": {
+          "label": {
+            "type": "string"
+          },
+          "sample": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "positive": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "Insights": {
+        "type": "object",
+        "required": [
+          "eligible",
+          "reviewed",
+          "technicalityScored",
+          "originalityScored",
+          "difficulty",
+          "originality"
+        ],
+        "properties": {
+          "eligible": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "reviewed": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "technicalityScored": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "originalityScored": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "difficulty": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ComparisonGroup"
+            }
+          },
+          "originality": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ComparisonGroup"
+            }
+          }
+        }
       }
     }
   }

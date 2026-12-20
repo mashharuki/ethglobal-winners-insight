@@ -38,4 +38,10 @@ export interface SponsorEvent {
      * @memberof SponsorEvent
      */
     'projects': number;
+    /**
+     *
+     * @type {Array<string>}
+     * @memberof SponsorEvent
+     */
+    'awardNames'?: Array<string>;
 }
