@@ -1,0 +1,18 @@
+{
+  "eventSlug": "superhack",
+  "startedAt": "2026-12-20T04:47:03.707Z",
+  "finishedAt": "2026-12-20T04:47:03.788Z",
+  "listPages": 10,
+  "cards": 295,
+  "winnerCards": 136,
+  "finalistCards": 10,
+  "detailsRequested": 0,
+  "detailsFetched": 295,
+  "detailsFailed": 0,
+  "prizeLines": 207,
+  "prizeLinesParsed": 0,
+  "prizeParseRate": 0,
+  "creditsConsumed": 0,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}
