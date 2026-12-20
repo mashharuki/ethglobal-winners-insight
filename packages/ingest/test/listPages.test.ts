@@ -23,6 +23,7 @@ describe("URL helpers", () => {
       slug: "moonbeam-ledger",
       id: "ab1c2",
     });
+    expect(splitShowcasePath("/showcase/-ab123")).toEqual({ slug: "", id: "ab123" });
     expect(splitShowcasePath("/showcase/not-a-project")).toBeNull();
     expect(splitShowcasePath("/showcase?events=x")).toBeNull();
   });
@@ -77,6 +78,27 @@ describe("crawlEventList", () => {
     expect(saved).toEqual([1, 2]);
     expect(fetcher.requests.every((r) => r.format === "html" && r.includeSelectors)).toBe(true);
   });
+
+  it("末尾の 1 件だけが次ページに残ったら再取得せずに終了する", async () => {
+    const fetcher = new FakeFetcher({
+      [p1]: fixture("list-page-1.html"),
+      [p2]: '<a href="/showcase/quiet-garden-qq111"><h2>Quiet Garden</h2></a><a href="/showcase?events=testville2099&amp;page=1">戻る</a>',
+    });
+    const result = await crawlEventList(fetcher, "testville2099");
+    expect(result.cards).toHaveLength(3);
+    expect(fetcher.requests).toHaveLength(2);
+  });
+
+  it.each(["other&amp;page=1", "testville2099&amp;page=3", "testville2099&amp;page=8"])(
+    "前ページへのリンクが不正なら重複を拒否する %s",
+    async (query) => {
+      const fetcher = new FakeFetcher({
+        [p1]: fixture("list-page-1.html"),
+        [p2]: `<a href="/showcase/quiet-garden-qq111"><h2>Quiet Garden</h2></a><a href="/showcase?events=${query}">移動</a>`,
+      });
+      await expect(crawlEventList(fetcher, "testville2099")).rejects.toThrow(/既出/);
+    },
+  );
 
   it("maxPages で止まる", async () => {
     const fetcher = new FakeFetcher({

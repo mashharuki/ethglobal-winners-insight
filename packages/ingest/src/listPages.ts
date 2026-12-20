@@ -15,8 +15,9 @@ export function buildListUrl(eventSlug: string, page: number): string {
 
 /** `/showcase/arcbook-twp2a` → { slug: "arcbook", id: "twp2a" } */
 export function splitShowcasePath(path: string): { slug: string; id: string } | null {
-  const m = /^\/showcase\/([a-z0-9-]+)-([a-z0-9]{5})\/?$/i.exec(path);
-  if (!m?.[1] || !m[2]) return null;
+  const m = /^\/showcase\/([a-z0-9-]*)-([a-z0-9]{5})\/?$/i.exec(path);
+  // 作品名に英数字を含まない場合、slug が空の /showcase/-<id> もある。
+  if (m?.[1] === undefined || !m[2]) return null;
   return { slug: m[1].toLowerCase(), id: m[2].toLowerCase() };
 }
 
@@ -30,6 +31,7 @@ export interface ParsedListPage {
   cards: ListCard[];
   /** 次のページへのリンクがあったか */
   hasNextPage: boolean;
+  previousEvent: string | null;
 }
 
 export function parseListHtml(html: string, currentPage: number): ParsedListPage {
@@ -69,16 +71,13 @@ export function parseListHtml(html: string, currentPage: number): ParsedListPage
     );
   });
 
-  const nextPage = currentPage + 1;
-  const hasNextPage = $('a[href*="page="]')
+  const links = $('a[href*="page="]')
     .toArray()
-    .some((el) => {
-      const href = $(el).attr("href") ?? "";
-      const page = new URL(href, ETHGLOBAL_ORIGIN).searchParams.get("page");
-      return page !== null && Number(page) === nextPage;
-    });
-
-  return { cards, hasNextPage };
+    .map((el) => new URL($(el).attr("href") ?? "", ETHGLOBAL_ORIGIN).searchParams);
+  const hasNextPage = links.some((params) => Number(params.get("page")) === currentPage + 1);
+  const previousEvent =
+    links.find((params) => Number(params.get("page")) === currentPage - 1)?.get("events") ?? null;
+  return { cards, hasNextPage, previousEvent };
 }
 
 export class ListPageError extends Error {}
@@ -106,6 +105,7 @@ export async function crawlEventList(
   const seen = new Set<string>();
   const pages: ScrapeResult[] = [];
   let readPage = opts.readPage;
+  let previousLastId: string | undefined;
 
   for (let page = 1; page <= maxPages; page++) {
     const url = buildListUrl(eventSlug, page);
@@ -131,18 +131,27 @@ export async function crawlEventList(
     if (!saved) readPage = undefined;
     let parsed = parseResult(result, page);
     const hasNewId = (card: ListCard) => !seen.has(card.id);
-    if (!parsed.cards.some(hasNewId)) {
+    // 32 件ずつ進む一覧では、前ページ末尾の 1 件だけが最終ページに残ることがある。
+    const validPage = (p: ParsedListPage) =>
+      p.cards.some(hasNewId) ||
+      (page > 1 &&
+        !p.hasNextPage &&
+        p.previousEvent === eventSlug &&
+        p.cards.length === 1 &&
+        p.cards[0]?.id === previousLastId);
+    if (!validPage(parsed)) {
       readPage = undefined;
       const retry = await request(true);
       retry.creditsConsumed += result.creditsConsumed;
       retry.cacheHit ||= result.cacheHit;
       result = retry;
       parsed = parseResult(result, page);
-      if (!parsed.cards.some(hasNewId)) {
+      if (!validPage(parsed)) {
         const reason = parsed.cards.length ? "既出の作品だけです" : "カードが 1 枚もありません";
         throw new ListPageError(`一覧 ${page} ページ目に${reason}（event=${eventSlug}）`);
       }
     }
+    previousLastId = parsed.cards.at(-1)?.id;
     pages.push(result);
     if (!readPage) await opts.onPage?.(page, result);
     for (const card of parsed.cards) {
