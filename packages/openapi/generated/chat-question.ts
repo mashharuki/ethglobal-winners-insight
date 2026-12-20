@@ -32,4 +32,17 @@ export interface ChatQuestion {
      * @memberof ChatQuestion
      */
     'question': string;
+    /**
+     *
+     * @type {string}
+     * @memberof ChatQuestion
+     */
+    'language'?: ChatQuestionLanguageEnum;
 }
+
+export const ChatQuestionLanguageEnum = {
+    Ja: 'ja',
+    En: 'en'
+} as const;
+
+export type ChatQuestionLanguageEnum = typeof ChatQuestionLanguageEnum[keyof typeof ChatQuestionLanguageEnum];

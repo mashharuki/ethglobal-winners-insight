@@ -41,6 +41,12 @@ export interface ChatChart {
      * @memberof ChatChart
      */
     'points': Array<ChatPoint>;
+    /**
+     *
+     * @type {string}
+     * @memberof ChatChart
+     */
+    'kind'?: ChatChartKindEnum;
 }
 
 export const ChatChartDisplayEnum = {
@@ -49,3 +55,9 @@ export const ChatChartDisplayEnum = {
 } as const;
 
 export type ChatChartDisplayEnum = typeof ChatChartDisplayEnum[keyof typeof ChatChartDisplayEnum];
+export const ChatChartKindEnum = {
+    Topics: 'topics',
+    Years: 'years'
+} as const;
+
+export type ChatChartKindEnum = typeof ChatChartKindEnum[keyof typeof ChatChartKindEnum];

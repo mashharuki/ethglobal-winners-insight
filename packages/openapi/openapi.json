@@ -1082,6 +1082,11 @@
             "type": "string",
             "minLength": 1,
             "maxLength": 300
+          },
+          "language": {
+            "type": "string",
+            "enum": ["ja", "en"],
+            "default": "ja"
           }
         },
         "required": ["question"]
@@ -1144,6 +1149,10 @@
             "items": {
               "$ref": "#/components/schemas/ChatPoint"
             }
+          },
+          "kind": {
+            "type": "string",
+            "enum": ["topics", "years"]
           }
         },
         "required": ["title", "display", "points"]
