@@ -1,0 +1,4083 @@
+[
+  {
+    "id": "y2fee",
+    "slug": "glsl-onchainarts",
+    "url": "https://ethglobal.com/showcase/glsl-onchainarts-y2fee",
+    "eventSlug": "ethamsterdam",
+    "title": "GLSL-onChainArts",
+    "tagline": "Onchain Arts using GLSL on webgl in Animation_URL DATAURI TEXT TEXT TEXT TEXT TEXT TEXT TEXT TEXT",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GLSL-onChainArts",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "vn1j1",
+    "slug": "vitalik-number",
+    "url": "https://ethglobal.com/showcase/vitalik-number-vn1j1",
+    "eventSlug": "ethamsterdam",
+    "title": "Vitalik Number",
+    "tagline": "Erdos Number, but for Vitalik and using github commits (calculating distance from vitalik on github contributions)",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Vitalik Number",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "94bj7",
+    "slug": "deadswit-ch",
+    "url": "https://ethglobal.com/showcase/deadswit-ch-94bj7",
+    "eventSlug": "ethamsterdam",
+    "title": "deadswit.ch",
+    "tagline": "dead person switch for your crypto. send keys to family when you get hit by  a bus.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "deadswit.ch",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "ohy7q",
+    "slug": "atlas-collection-sharing",
+    "url": "https://ethglobal.com/showcase/atlas-collection-sharing-ohy7q",
+    "eventSlug": "ethamsterdam",
+    "title": "Atlas Collection Sharing",
+    "tagline": "Save crypto articles you find on the internet and share with others using IPFS.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Atlas Collection Sharing",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥉 Best use of IPFS or Filecoin"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "55xmj",
+    "slug": "prototyping-web3-citizens-assemblies",
+    "url": "https://ethglobal.com/showcase/prototyping-web3-citizens-assemblies-55xmj",
+    "eventSlug": "ethamsterdam",
+    "title": "Prototyping Web3 Citizens' Assemblies",
+    "tagline": "Solving persistent and future governence issues in DAOs and bringing that forward to broader society. Citizens’ assemblies with web3 technologies for and of the future",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Prototyping Web3 Citizens' Assemblies",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "eymko",
+    "slug": "poolping",
+    "url": "https://ethglobal.com/showcase/poolping-eymko",
+    "eventSlug": "ethamsterdam",
+    "title": "PoolPing",
+    "tagline": "It is a yield notification system and stop loss mechanism where a user can protect farming positions against heavy losses",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PoolPing",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "8zfui",
+    "slug": "hacking-on-primedao-pls-don-t-judge",
+    "url": "https://ethglobal.com/showcase/hacking-on-primedao-pls-don-t-judge-8zfui",
+    "eventSlug": "ethamsterdam",
+    "title": "Hacking on PrimeDAO [pls don't judge]",
+    "tagline": "Hacking Weekend for PrimeDAO [Please don't put the project up for Judging]",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Hacking on PrimeDAO \\[pls don't judge\\]",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "moakr",
+    "slug": "jamerative",
+    "url": "https://ethglobal.com/showcase/jamerative-moakr",
+    "eventSlug": "ethamsterdam",
+    "title": "Jamerative",
+    "tagline": "Jamerative is a platform that encourages generative artists to collaborate by sharing their code in the form of NFT and earn a revenue share from other NFTs that are generated with their code.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Jamerative",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "y6f7k",
+    "slug": "xnfts-crosschain-nfts",
+    "url": "https://ethglobal.com/showcase/xnfts-crosschain-nfts-y6f7k",
+    "eventSlug": "ethamsterdam",
+    "title": "xNFTs - Crosschain NFTs -",
+    "tagline": "xNFTs is crosschain NFTs. It utilize the Connext as crosschain messaging protocol, and it can make NFT as crosschain NFT.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "xNFTs - Crosschain NFTs -",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Connext — Best xApp",
+        "🥇 WalletConnect — DeFi Track"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "94dxe",
+    "slug": "truststaking",
+    "url": "https://ethglobal.com/showcase/truststaking-94dxe",
+    "eventSlug": "ethamsterdam",
+    "title": "TrustStaking",
+    "tagline": "A Staking & Betting layer on-top a Web-of-Trust library to incentivize the creation of a user-owned social graph.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "TrustStaking",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "7stxo",
+    "slug": "poc-land",
+    "url": "https://ethglobal.com/showcase/poc-land-7stxo",
+    "eventSlug": "ethamsterdam",
+    "title": "poc.land",
+    "tagline": "The land of Proof of Comunity tokens. An alternative to POAPs with multichain and money-streaming capabilities, coupled with permissionless minting  and IPFS storage of metadata.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "poc.land",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🏊‍♂️ Superfluid — Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "dih8u",
+    "slug": "raffle-party",
+    "url": "https://ethglobal.com/showcase/raffle-party-dih8u",
+    "eventSlug": "ethamsterdam",
+    "title": "Raffle Party",
+    "tagline": "Raffle Party provides liquidity for your JPEGs. Pool your NFTs with others, raffle, and earn.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Raffle Party",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "aek3f",
+    "slug": "optimistic-erigon",
+    "url": "https://ethglobal.com/showcase/optimistic-erigon-aek3f",
+    "eventSlug": "ethamsterdam",
+    "title": "optimistic-erigon",
+    "tagline": "A fork of the Erigon client for Optimism with only one diff on top!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "optimistic-erigon",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Optimism — Best Ecosystem Contribution"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "z4hsq",
+    "slug": "ethflix",
+    "url": "https://ethglobal.com/showcase/ethflix-z4hsq",
+    "eventSlug": "ethamsterdam",
+    "title": "EthFlix",
+    "tagline": "On-demand Video Platform built on Livepeer's VOD MVP         .",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "EthFlix",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Superfluid — Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "igfps",
+    "slug": "parasat-learn2earn",
+    "url": "https://ethglobal.com/showcase/parasat-learn2earn-igfps",
+    "eventSlug": "ethamsterdam",
+    "title": "Parasat Learn2Earn",
+    "tagline": "First business model of the learn2earn system. Tried to build a DAO at first, did not work out",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Parasat Learn2Earn",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "2snpy",
+    "slug": "impacto",
+    "url": "https://ethglobal.com/showcase/impacto-2snpy",
+    "eventSlug": "ethamsterdam",
+    "title": "IMPACTO",
+    "tagline": "IMPACTO books  &  goods. BUY ONE  .  GIVE ONE  .  IMPACT.   We're providing a simple, secure and transparent way to connect backers with underserved communities to maximize impact by buying your favorite books & goods with no extra cost.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "IMPACTO",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 SkillWallet — ID (H)Activist Track"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "b1f35",
+    "slug": "minaft",
+    "url": "https://ethglobal.com/showcase/minaft-b1f35",
+    "eventSlug": "ethamsterdam",
+    "title": "MinaFT",
+    "tagline": "First ERC721 like smart contract on Mina Protocol with basic NFT minting and transferring UI",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MinaFT",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥉 Mina Protocol — Best use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "iikda",
+    "slug": "lensterdam",
+    "url": "https://ethglobal.com/showcase/lensterdam-iikda",
+    "eventSlug": "ethamsterdam",
+    "title": "Lensterdam",
+    "tagline": "Engaging push notifications for The Lens Protocol with EPNS, TheGraph and POAP",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Lensterdam",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🧩 EPNS — Best Use of Backend SDK"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "9ao56",
+    "slug": "floan-cross-chain-debt-teleporter",
+    "url": "https://ethglobal.com/showcase/floan-cross-chain-debt-teleporter-9ao56",
+    "eventSlug": "ethamsterdam",
+    "title": "FLOAN - Cross-chain Debt Teleporter",
+    "tagline": "1-click to beam the user's debt position to their desired chain.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FLOAN - Cross-chain Debt Teleporter",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 ETHAmsterdam Finalist",
+        "🥈 Connext — Best xApp",
+        "💎 AAVE Grants DAO — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "q7323",
+    "slug": "temp",
+    "url": "https://ethglobal.com/showcase/temp-q7323",
+    "eventSlug": "ethamsterdam",
+    "title": "Temp",
+    "tagline": null,
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Temp",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "3x85c",
+    "slug": "twitter-eth-price-oracle",
+    "url": "https://ethglobal.com/showcase/twitter-eth-price-oracle-3x85c",
+    "eventSlug": "ethamsterdam",
+    "title": "Twitter ETH Price Oracle",
+    "tagline": "Updates an ETH price oracle from twitter posts! First steps towards real time decentralized data validated easily over tweets.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Twitter ETH Price Oracle",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Flux — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "p2ahe",
+    "slug": "supernft",
+    "url": "https://ethglobal.com/showcase/supernft-p2ahe",
+    "eventSlug": "ethamsterdam",
+    "title": "SuperNFT",
+    "tagline": "A dynamic NFT whose image gets updated in real time to represent a Supefluid Stream position",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SuperNFT",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Superfluid — Most Futuristic",
+        "✨ EPNS — Best Use of Frontend SDK"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "szvvb",
+    "slug": "raise",
+    "url": "https://ethglobal.com/showcase/raise-szvvb",
+    "eventSlug": "ethamsterdam",
+    "title": "Raise",
+    "tagline": "Decentralise your child’s way of  learning. The foundation phase is an important aspect of your learners' education growth as it impacts their way of learning throughout their education. Give your learners’ a head start in learning confidently and comfortability.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Raise",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ SKALE — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "xxhme",
+    "slug": "holdim",
+    "url": "https://ethglobal.com/showcase/holdim-xxhme",
+    "eventSlug": "ethamsterdam",
+    "title": "Holdím",
+    "tagline": "Holdim is a user-friendly governance aggregator in a form of mobile app with AI optimised proposal descriptions with a customisable watchlist of DAOs",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Holdím",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 1Inch — Best Use",
+        "🥇 Zerion — Best Use",
+        "🥈 Gelato — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "112wc",
+    "slug": "candlekeep",
+    "url": "https://ethglobal.com/showcase/candlekeep-112wc",
+    "eventSlug": "ethamsterdam",
+    "title": "Candlekeep",
+    "tagline": "A distributed platform for publishing research papers governed by a DAO",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "pfyco"
+    ],
+    "detail": {
+      "title": "Candlekeep",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [
+        {
+          "sponsor": "🥉 The Graph",
+          "prizeName": "Best New Subgraph",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🥉 The Graph - Best New Subgraph"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "3uu3q",
+    "slug": "together",
+    "url": "https://ethglobal.com/showcase/together-3uu3q",
+    "eventSlug": "ethamsterdam",
+    "title": "Together",
+    "tagline": "Smart Contract to split your earnings with someone to support them",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Together",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "y9agk",
+    "slug": "cyborgs",
+    "url": "https://ethglobal.com/showcase/cyborgs-y9agk",
+    "eventSlug": "ethamsterdam",
+    "title": "cyborgs",
+    "tagline": "gnosis module for the legacy module. scared your crypto will follow you to your grave?",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "2gzxu"
+    ],
+    "detail": {
+      "title": "cyborgs",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔒 Gnosis Safe — Best use of Safe Legacy Module"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "6km8y",
+    "slug": "donft",
+    "url": "https://ethglobal.com/showcase/donft-6km8y",
+    "eventSlug": "ethamsterdam",
+    "title": "DoNFT",
+    "tagline": "Selfy stylist with bundling NFTs mechanics (with minting nfts with selfy ans choosen style)",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "t5on2",
+      "t5on2",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "DoNFT",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🎮 SKALE — Metaverse/P2E/NFT",
+        "🏊‍♂️ SKALE — Pool Prize",
+        "🏊‍♂️ IPFS/Filecoin Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "xnxf4",
+    "slug": "tempra",
+    "url": "https://ethglobal.com/showcase/tempra-xnxf4",
+    "eventSlug": "ethamsterdam",
+    "title": "Tempra",
+    "tagline": "Messages are temporary, but connections are forever. Tempra is your all-in-one instant messaging platform on-chain. Inspired by Snapchat, upload ephemeral photos and videos, or private message your frens.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5",
+      "46q4i",
+      "mdb6w",
+      "vxwti"
+    ],
+    "detail": {
+      "title": "Tempra",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 ETHAmsterdam Finalist",
+        "🏊‍♂️ WalletConnect — Pool Prize",
+        "🎥 Livepeer — Best video-centric application",
+        "🥇 Lens Protocol — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "69p0s",
+    "slug": "soul-protocol",
+    "url": "https://ethglobal.com/showcase/soul-protocol-69p0s",
+    "eventSlug": "ethamsterdam",
+    "title": "Soul Protocol",
+    "tagline": "A DAO-owned protocol and dynamic NFT primitive that captures the holder’s constantly unfolding “self” on-chain.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Soul Protocol",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "k2koq",
+    "slug": "spamdao",
+    "url": "https://ethglobal.com/showcase/spamdao-k2koq",
+    "eventSlug": "ethamsterdam",
+    "title": "SpamDAO",
+    "tagline": "SpamDAO, democratizing spam. Propose a silly message and have fellow followers of the DAO vote to post them",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SpamDAO",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "kycbz",
+    "slug": "filmine-v0-0-2-filecoin-liquid-staking",
+    "url": "https://ethglobal.com/showcase/filmine-v0-0-2-filecoin-liquid-staking-kycbz",
+    "eventSlug": "ethamsterdam",
+    "title": "Filmine v0.0.2 - Filecoin liquid staking",
+    "tagline": "Filecoin liquid staking, allows miners on the Filecoin network to tap into liqudity provided by FIL token holders staking into the protocol",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Filmine v0.0.2 - Filecoin liquid staking",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "w4dt8",
+    "slug": "squadgoals",
+    "url": "https://ethglobal.com/showcase/squadgoals-w4dt8",
+    "eventSlug": "ethamsterdam",
+    "title": "SquadGoals",
+    "tagline": "Rewards for your Public Good squad's achievements, distributed as a tradeable SuperFluid IDA share, enforced by the UMA Optimistic Oracle!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "fp1x1",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "SquadGoals",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 UMA — Best Use",
+        "🏊‍♂️ Superfluid — Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "7xb1u",
+    "slug": "goldencircle",
+    "url": "https://ethglobal.com/showcase/goldencircle-7xb1u",
+    "eventSlug": "ethamsterdam",
+    "title": "GoldenCircle",
+    "tagline": "A flexible lens module allowing  custom follower tiers  using harberger tax. Creators can now have followers and the golden circle, unlocking an entire new forms of monetization.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "0k3eo",
+      "vxwti",
+      "x59d1",
+      "10a1v"
+    ],
+    "detail": {
+      "title": "GoldenCircle",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Gelato — Best Use",
+        "🥈 Lens Protocol — Best Use",
+        "🤝 Superfluid — Integration with Another Sponsor",
+        "✨ EPNS — Best Use of Frontend SDK"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "3ww3e",
+    "slug": "rugpolice",
+    "url": "https://ethglobal.com/showcase/rugpolice-3ww3e",
+    "eventSlug": "ethamsterdam",
+    "title": "RugPolice",
+    "tagline": "Label Malicious tokens on Uniswap V3. Moreover, we provide  Machine Learning algorithm to predict potential rug pulls.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "026zc",
+      "if0ri"
+    ],
+    "detail": {
+      "title": "RugPolice",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Uniswap — Most Innovative",
+        "🥇 1Inch — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "p0q8r",
+    "slug": "dali",
+    "url": "https://ethglobal.com/showcase/dali-p0q8r",
+    "eventSlug": "ethamsterdam",
+    "title": "DALi",
+    "tagline": "DALi extends Mina ZK Apps on-chain storage with a off-chain data availability layer using FileCoin.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DALi",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "ijm81",
+    "slug": "daodom",
+    "url": "https://ethglobal.com/showcase/daodom-ijm81",
+    "eventSlug": "ethamsterdam",
+    "title": "daodom",
+    "tagline": "Propose a job which has to be done inside a DAO and get paid in real-time, every second",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x59d1"
+    ],
+    "detail": {
+      "title": "daodom",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Superfluid — Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "xu3i6",
+    "slug": "whl",
+    "url": "https://ethglobal.com/showcase/whl-xu3i6",
+    "eventSlug": "ethamsterdam",
+    "title": "whl",
+    "tagline": "Whl is a decentralized calendar dapp for mapping astrological and symbols to meaningful contributions for learning esoterics using a proof-of-lore approach.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "whl",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "pxr1u",
+    "slug": "the-bridge-message-standard",
+    "url": "https://ethglobal.com/showcase/the-bridge-message-standard-pxr1u",
+    "eventSlug": "ethamsterdam",
+    "title": "the-bridge-message-standard",
+    "tagline": "PoC for TheBridge Message Standard connecting Polygon Toucan protocol with Regen Ledger",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "my3b7"
+    ],
+    "detail": {
+      "title": "the-bridge-message-standard",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🧩 Toucan — 🥇 Best Integration"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "au1wc",
+    "slug": "daora",
+    "url": "https://ethglobal.com/showcase/daora-au1wc",
+    "eventSlug": "ethamsterdam",
+    "title": "DAOra",
+    "tagline": "DAOra is a project management and DAO analytics tracker. Think of it as a decentralized, multi-tenancy Jira board where you can track your tasks across DAOs and receive contributor rewards to simply the process of community-driven project completion in web3.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5",
+      "46q4i",
+      "juzwo",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "DAOra",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 ETHAmsterdam Finalist",
+        "🥉 WalletConnect — Social Track",
+        "🥇 Dune — Best Use",
+        "🥇 Best use of IPFS or Filecoin"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "b5t3r",
+    "slug": "placeholder-empty-project",
+    "url": "https://ethglobal.com/showcase/placeholder-empty-project-b5t3r",
+    "eventSlug": "ethamsterdam",
+    "title": "Placeholder Empty Project",
+    "tagline": "Couldn't find a team, did some learning anyway, hoping for the staked eth!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Placeholder Empty Project",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "j09u9",
+    "slug": "fairymint-the-fair-mint-raffle",
+    "url": "https://ethglobal.com/showcase/fairymint-the-fair-mint-raffle-j09u9",
+    "eventSlug": "ethamsterdam",
+    "title": "Fairymint – the fair mint raffle",
+    "tagline": "Fully on-chain allowlist raffle system on LENS with Chainlink VRF",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Fairymint – the fair mint raffle",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "gw4vi",
+    "slug": "carbon-pool-demand-analytics",
+    "url": "https://ethglobal.com/showcase/carbon-pool-demand-analytics-gw4vi",
+    "eventSlug": "ethamsterdam",
+    "title": "Carbon Pool Demand Analytics",
+    "tagline": "Identify the best candidates for new carbon pools by comparing off-chain demand with available on-chain supply",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "my3b7"
+    ],
+    "detail": {
+      "title": "Carbon Pool Demand Analytics",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "📈 Toucan —🥈 Protocol Improvement or Extension"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "qpgnv",
+    "slug": "hexagons-protocol",
+    "url": "https://ethglobal.com/showcase/hexagons-protocol-qpgnv",
+    "eventSlug": "ethamsterdam",
+    "title": "Hexagons Protocol",
+    "tagline": "A protocol and framework to build social-media driven smart contracts",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Hexagons Protocol",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 ETHAmsterdam Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "9r2pj",
+    "slug": "stroopwallet",
+    "url": "https://ethglobal.com/showcase/stroopwallet-9r2pj",
+    "eventSlug": "ethamsterdam",
+    "title": "StroopWallet",
+    "tagline": "A yield infused smart contract wallet with relaying, disposable EOAs",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "mt1md"
+    ],
+    "detail": {
+      "title": "StroopWallet",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🥈 TribeDAO — Best use of ERC-4626"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "urkyn",
+    "slug": "omnii",
+    "url": "https://ethglobal.com/showcase/omnii-urkyn",
+    "eventSlug": "ethamsterdam",
+    "title": "Omnii",
+    "tagline": "Omnii is a flexible oracle that uses real-time satellite and other environmental data to scale the verification of carbon credit awards.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "my3b7"
+    ],
+    "detail": {
+      "title": "Omnii",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "📈 Toucan —🥇 Protocol Improvement or Extension"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "2fz35",
+    "slug": "team-pemma",
+    "url": "https://ethglobal.com/showcase/team-pemma-2fz35",
+    "eventSlug": "ethamsterdam",
+    "title": "Team Pemma",
+    "tagline": "Low risk, capital efficient and automated strategy for APY futures.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "0k3eo",
+      "d09ed",
+      "ta05h"
+    ],
+    "detail": {
+      "title": "Team Pemma",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Gelato — Best Use",
+        "🥇 APWine — Best use",
+        "🥚 Gearbox — Most Complex Strategy"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "wvx6d",
+    "slug": "whaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "url": "https://ethglobal.com/showcase/whaaaaaaaaaaaaaaaaaaaaaaaaaaaa-wvx6d",
+    "eventSlug": "ethamsterdam",
+    "title": "Whaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "tagline": "Analysing Dune Analytics data using GTP-3 to produce a verbal report.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "juzwo"
+    ],
+    "detail": {
+      "title": "Whaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Dune — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "sbrrr",
+    "slug": "collective-action",
+    "url": "https://ethglobal.com/showcase/collective-action-sbrrr",
+    "eventSlug": "ethamsterdam",
+    "title": "Collective Action",
+    "tagline": "Collective Action is a donation platform enabling individuals to take social action. Donators can create a prize pool specifying a task and individuals can complete it and upload a proof.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5",
+      "zxd3n",
+      "0k3eo",
+      "fbyii",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Collective Action",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 ETHAmsterdam Finalist",
+        "🥇 Web3Auth — Best Use",
+        "🥈 Gelato — Best Use",
+        "🌠 Tatum — Best NFT Project",
+        "🥈 Best use of IPFS or Filecoin"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "99ue9",
+    "slug": "swarm-city-shortcodes",
+    "url": "https://ethglobal.com/showcase/swarm-city-shortcodes-99ue9",
+    "eventSlug": "ethamsterdam",
+    "title": "Swarm City - Shortcodes",
+    "tagline": "Protocol to establish a fairly secure way to get someone’s account information using only a short code of 5 digits.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Swarm City - Shortcodes",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "zvkps",
+    "slug": "dydx-analytics-dashboard",
+    "url": "https://ethglobal.com/showcase/dydx-analytics-dashboard-zvkps",
+    "eventSlug": "ethamsterdam",
+    "title": "dYdX Analytics Dashboard",
+    "tagline": "Analytics dashboard examining dYdX's daily and trading league results with publicly available API data.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "zjspv"
+    ],
+    "detail": {
+      "title": "dYdX Analytics Dashboard",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 dYdX Grants — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "8v4ju",
+    "slug": "decentr-api",
+    "url": "https://ethglobal.com/showcase/decentr-api-8v4ju",
+    "eventSlug": "ethamsterdam",
+    "title": "Decentr-Api",
+    "tagline": "Decentr-API is autonomous decentralized load balancing for web3 transactions",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "2gzxu",
+      "t5on2",
+      "t5on2",
+      "t5on2"
+    ],
+    "detail": {
+      "title": "Decentr-Api",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🆕 Gnosis Safe — Best Novel Implementation of a Safe",
+        "🥇 SKALE — Grand Prize",
+        "🤝 SKALE — Partner Integration",
+        "🏊‍♂️ SKALE — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "gb4ob",
+    "slug": "decarbon",
+    "url": "https://ethglobal.com/showcase/decarbon-gb4ob",
+    "eventSlug": "ethamsterdam",
+    "title": "♻️ DeCarbon",
+    "tagline": "DeCarbon: The first service that enables you to compensate your ETH carbon footprint in a single click !",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "46q4i"
+    ],
+    "detail": {
+      "title": "♻️ DeCarbon",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥉 WalletConnect — DeFi Track"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "bgbvk",
+    "slug": "mana-more-anonymous-name-anchor",
+    "url": "https://ethglobal.com/showcase/mana-more-anonymous-name-anchor-bgbvk",
+    "eventSlug": "ethamsterdam",
+    "title": "Mana: More Anonymous Name Anchor",
+    "tagline": "With zero knowledge, Mana  allows you to anonymously name web resources and provide a concise proof to users. It's zkENS.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Mana: More Anonymous Name Anchor",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "on8f2",
+    "slug": "positional-protocol",
+    "url": "https://ethglobal.com/showcase/positional-protocol-on8f2",
+    "eventSlug": "ethamsterdam",
+    "title": "Positional Protocol",
+    "tagline": "Create NFT bids and listings that update dynamically, relative to the floor price",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Positional Protocol",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "jxuyk",
+    "slug": "beaconpulse",
+    "url": "https://ethglobal.com/showcase/beaconpulse-jxuyk",
+    "eventSlug": "ethamsterdam",
+    "title": "Beaconpulse",
+    "tagline": "A daily push notification showing the ETH winnings of your Ethereum Beaconchain validator.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "10a1v"
+    ],
+    "detail": {
+      "title": "Beaconpulse",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🧩 EPNS — Best Use of Backend SDK"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "ym2gk",
+    "slug": "parto",
+    "url": "https://ethglobal.com/showcase/parto-ym2gk",
+    "eventSlug": "ethamsterdam",
+    "title": "Parto",
+    "tagline": "Turn future streaming revenue of your song into a token and sell it on a DEX",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "zxd3n",
+      "fp1x1",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "Parto",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "💼 Web3Auth — Business Case Prize",
+        "🥈 UMA — Best Use",
+        "🏊‍♂️ Superfluid — Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "bgf0n",
+    "slug": "globalframes-web3-powered-video",
+    "url": "https://ethglobal.com/showcase/globalframes-web3-powered-video-bgf0n",
+    "eventSlug": "ethamsterdam",
+    "title": "globalframes - web3 powered video",
+    "tagline": "Globalframes presents a convenient, web3 powered video service, for both Streaming and Video on Demand. No more deplatforming risk of centralized solutions. Globalframes is built on the shoulders of proven web3 solutions. Now catering to your DAO’s special needs.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "mdb6w",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "globalframes - web3 powered video",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "💿 Livepeer — Best VOD Application",
+        "🏊‍♂️ Superfluid — Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "zjxpr",
+    "slug": "zkrep",
+    "url": "https://ethglobal.com/showcase/zkrep-zjxpr",
+    "eventSlug": "ethamsterdam",
+    "title": "ZKRep",
+    "tagline": "A way to track a user's reputation with an organization without disclosing it to others",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ZKRep",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "564q0",
+    "slug": "manftesto-dapp",
+    "url": "https://ethglobal.com/showcase/manftesto-dapp-564q0",
+    "eventSlug": "ethamsterdam",
+    "title": "MaNFTesto Dapp",
+    "tagline": "Collaborative Writing  and Ranking DApp to create trans-national papers and constitutions",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MaNFTesto Dapp",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "ibq9x",
+    "slug": "one-vote-per-wallet",
+    "url": "https://ethglobal.com/showcase/one-vote-per-wallet-ibq9x",
+    "eventSlug": "ethamsterdam",
+    "title": "one-vote-per-wallet",
+    "tagline": "sybil resistant signal voting to replace traditional forum voting",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "one-vote-per-wallet",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "7su6d",
+    "slug": "marbel",
+    "url": "https://ethglobal.com/showcase/marbel-7su6d",
+    "eventSlug": "ethamsterdam",
+    "title": "Marbel",
+    "tagline": "A \"hacker news\" like board for every DAO with built in incentives and rewards.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Marbel",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS/Filecoin Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "39vi0",
+    "slug": "raritypfs",
+    "url": "https://ethglobal.com/showcase/raritypfs-39vi0",
+    "eventSlug": "ethamsterdam",
+    "title": "Raritypfs",
+    "tagline": "A permissionless and decentralized rarity checker tool that uses IPFS",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Raritypfs",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "i31i9",
+    "slug": "decentralized-ipfs-discovery-directory",
+    "url": "https://ethglobal.com/showcase/decentralized-ipfs-discovery-directory-i31i9",
+    "eventSlug": "ethamsterdam",
+    "title": "Decentralized IPFS Discovery Directory",
+    "tagline": "Keeping track of files on IPFS is hard. Our projects enables binding of custom metadata to any IPFS dataset (IPFS Hash) for easier tracking & discovery.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Decentralized IPFS Discovery Directory",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "dg3sv",
+    "slug": "thebridge",
+    "url": "https://ethglobal.com/showcase/thebridge-dg3sv",
+    "eventSlug": "ethamsterdam",
+    "title": "TheBridge",
+    "tagline": "A lot of people find it confusing and intimidating when joining a DAO for the first time. We bridge the gap by providing recommendations of DAOs for based on interests and expertise, series of quests and issue reputation NFTs upon completion of quests.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rki5z"
+    ],
+    "detail": {
+      "title": "TheBridge",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ SkillWallet — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "8bp6j",
+    "slug": "ced",
+    "url": "https://ethglobal.com/showcase/ced-8bp6j",
+    "eventSlug": "ethamsterdam",
+    "title": "ćeD",
+    "tagline": "Enabling leveraged LPing on UniswapV2-like DEXes with the help of the Gearbox protocol.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "ta05h"
+    ],
+    "detail": {
+      "title": "ćeD",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥋 Gearbox — Sensei's Favorite"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "tn9yx",
+    "slug": "social-link",
+    "url": "https://ethglobal.com/showcase/social-link-tn9yx",
+    "eventSlug": "ethamsterdam",
+    "title": "Social Link",
+    "tagline": "Social Link is a bot that copies your follows on Social Media Platforms, such as Twitter to your decentralised Lens Profile.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Social Link",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "t2nbk",
+    "slug": "nfteaser",
+    "url": "https://ethglobal.com/showcase/nfteaser-t2nbk",
+    "eventSlug": "ethamsterdam",
+    "title": "NFTeaser",
+    "tagline": "NFTeaser is a rental platform for NFTs. Whether you wanna join a BAYC event or try out a skin in-game, you don't wanna risk buying it because of illiquidity. With NFTeaser, you can just rent them!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "0k3eo"
+    ],
+    "detail": {
+      "title": "NFTeaser",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Gelato — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "eu8zq",
+    "slug": "lending-and-borrowing-protocol-for-nfts",
+    "url": "https://ethglobal.com/showcase/lending-and-borrowing-protocol-for-nfts-eu8zq",
+    "eventSlug": "ethamsterdam",
+    "title": "Lending and Borrowing protocol for NFTs",
+    "tagline": "A protocol that let NFT Holders access instant liquidity without selling their assets",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Lending and Borrowing protocol for NFTs",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "zh7pp",
+    "slug": "degenbox",
+    "url": "https://ethglobal.com/showcase/degenbox-zh7pp",
+    "eventSlug": "ethamsterdam",
+    "title": "DegenBox",
+    "tagline": "Welcome to degen.bar where you steal the degenbox from your frens",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "10a1v",
+      "mnb9g"
+    ],
+    "detail": {
+      "title": "DegenBox",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "✨ EPNS — Best Use of Frontend SDK",
+        "🥇 Boba Network — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "ee3we",
+    "slug": "oidc-siwe-app",
+    "url": "https://ethglobal.com/showcase/oidc-siwe-app-ee3we",
+    "eventSlug": "ethamsterdam",
+    "title": "oidc-siwe-app",
+    "tagline": "A graphical attempt at understanding a bit more the process when using OpenID Connect and Sign-in with Ethereum",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x566a"
+    ],
+    "detail": {
+      "title": "oidc-siwe-app",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Spruce — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "gjuzf",
+    "slug": "regen-dao-builder",
+    "url": "https://ethglobal.com/showcase/regen-dao-builder-gjuzf",
+    "eventSlug": "ethamsterdam",
+    "title": "Regen DAO Builder",
+    "tagline": "We can launch DAOs with distinct contributor pools, each with a shared set percentage so that each season provides value to contributors directly related to the season contribution",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Regen DAO Builder",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS/Filecoin Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "2p73o",
+    "slug": "retr0x",
+    "url": "https://ethglobal.com/showcase/retr0x-2p73o",
+    "eventSlug": "ethamsterdam",
+    "title": "Retr0x",
+    "tagline": "Fully on-chain retro-generative public goods funding app deployed with Optimism. Our implementation includes funding initiation with a curated whitelist, a smart contract that executes quadratic voting and fund disbursement logic and a  dashboard to access on-chain data.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "rmkrz",
+      "xdat5",
+      "x59d1",
+      "x566a",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Retr0x",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Optimism — Best Ecosystem Contribution",
+        "🏆 ETHAmsterdam Finalist",
+        "🚀 Superfluid — Most Futuristic",
+        "🥇 Spruce — Best Use",
+        "🏊‍♂️ IPFS/Filecoin Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "wyxvh",
+    "slug": "valaxy",
+    "url": "https://ethglobal.com/showcase/valaxy-wyxvh",
+    "eventSlug": "ethamsterdam",
+    "title": "Valaxy",
+    "tagline": "Valaxy is an earn-to-learn DAO onboarding platform where users are awarded on-chain credentials - and if applicable native tokens - by watching videos and completing quizzes.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Valaxy",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "p0cre",
+    "slug": "threshold-staking-subgraph",
+    "url": "https://ethglobal.com/showcase/threshold-staking-subgraph-p0cre",
+    "eventSlug": "ethamsterdam",
+    "title": "Threshold Staking Subgraph",
+    "tagline": "A project that uses The Graph technology which retrieves information about Threshold Network staking.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Threshold Staking Subgraph",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "rx3gy",
+    "slug": "hacklens",
+    "url": "https://ethglobal.com/showcase/hacklens-rx3gy",
+    "eventSlug": "ethamsterdam",
+    "title": "Hacklens",
+    "tagline": "A decentralised social network that allows hackathon organizers, builders & sponsors to form lasting creative relationships and support each other as they build the future of Web3 together",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Hacklens",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "cur1o",
+    "slug": "pixelpeaks",
+    "url": "https://ethglobal.com/showcase/pixelpeaks-cur1o",
+    "eventSlug": "ethamsterdam",
+    "title": "PixelPeaks",
+    "tagline": "on-chain svg nft that changes its content and metadata as the chain goes on",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PixelPeaks",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "mq7et",
+    "slug": "zk-maia",
+    "url": "https://ethglobal.com/showcase/zk-maia-mq7et",
+    "eventSlug": "ethamsterdam",
+    "title": "zk-maia",
+    "tagline": "Zk-maia is a private zk proof cross-chain bridge that allows user to transfer their assets at low cost and earn interest during the process",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "ygz83",
+      "t5on2",
+      "oiv32"
+    ],
+    "detail": {
+      "title": "zk-maia",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🥉 Connext — Best xApp",
+        "🏊‍♂️ SKALE — Pool Prize",
+        "🥉 AAVE Grants DAO — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "o8g12",
+    "slug": "the-daoverse",
+    "url": "https://ethglobal.com/showcase/the-daoverse-o8g12",
+    "eventSlug": "ethamsterdam",
+    "title": "The DAOVerse",
+    "tagline": "The DAOVerse is a 3D Web & VR-enabled metaverse platform facilitating community onboarding & engagement. DAOs, NFTs & Web3 communities can create their own gamified experiences for the earning of tokens/rewards/NFT Badges in tailored community virtual spaces.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "zxd3n",
+      "r7x1c",
+      "qy8m3",
+      "fbyii",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "The DAOVerse",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "💪 Web3Auth — UX Prize",
+        "🥇 Coinbase Wallet — Best Use",
+        "🥈 Polygon — Best Use",
+        "📈 Tatum — Projects with Huge Potential",
+        "🏊‍♂️ IPFS/Filecoin Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "qbj90",
+    "slug": "ethams-bayc-subgraph-api",
+    "url": "https://ethglobal.com/showcase/ethams-bayc-subgraph-api-qbj90",
+    "eventSlug": "ethamsterdam",
+    "title": "EthAms - BAYC subgraph API",
+    "tagline": "I created a basic subgraph which got the meta information of BAYC from IPFS and can get queried using the explorer.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "EthAms - BAYC subgraph API",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "kkhd9",
+    "slug": "walzee",
+    "url": "https://ethglobal.com/showcase/walzee-kkhd9",
+    "eventSlug": "ethamsterdam",
+    "title": "Walzee",
+    "tagline": "Walzee is a way to curate content and make revenue from people following you for the content you're curating",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Walzee",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "0e2as",
+    "slug": "leibniz-protocol",
+    "url": "https://ethglobal.com/showcase/leibniz-protocol-0e2as",
+    "eventSlug": "ethamsterdam",
+    "title": "Leibniz Protocol",
+    "tagline": "Asset Management protocol that users can easily invest in options while maintaining their principal",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Leibniz Protocol",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "janox",
+    "slug": "love-it-hate-it-review-it",
+    "url": "https://ethglobal.com/showcase/love-it-hate-it-review-it-janox",
+    "eventSlug": "ethamsterdam",
+    "title": "Love It? Hate It? Review  It!",
+    "tagline": "We write reviews for all the products that we use! Wouldn't it be great if we can get paid for it in tokens!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Love It? Hate It? Review It!",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "609kv",
+    "slug": "dapplace-xyz",
+    "url": "https://ethglobal.com/showcase/dapplace-xyz-609kv",
+    "eventSlug": "ethamsterdam",
+    "title": "dAPPlace.xyz",
+    "tagline": "dAPPlace is a canvas for infinite social art. People can place one colored pixel at a time, collaborating or competing in art battles. An auction happens while the canvas is being edited. Every 100 edits an NFT of the whole canvas is minted and awarded to the highest bidder",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "fbyii",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "dAPPlace.xyz",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "📈 Tatum — Projects with Huge Potential",
+        "🏊‍♂️ IPFS/Filecoin Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "ppok6",
+    "slug": "nimi-eth",
+    "url": "https://ethglobal.com/showcase/nimi-eth-ppok6",
+    "eventSlug": "ethamsterdam",
+    "title": "Nimi.eth",
+    "tagline": "Build and deploy your web3 profile page to your .eth domain in just a few clicks - with Nimi!",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Nimi.eth",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 ETHAmsterdam Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "k3mj0",
+    "slug": "distro",
+    "url": "https://ethglobal.com/showcase/distro-k3mj0",
+    "eventSlug": "ethamsterdam",
+    "title": "Distro",
+    "tagline": "Split crypto payments with your friends! Efficiency, ease of use, and peace of mind when it comes to managing many payments. Just connect wallet, add your friends, and relax!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Distro",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "1p7v2",
+    "slug": "ethglobalxopera-account-abstraction",
+    "url": "https://ethglobal.com/showcase/ethglobalxopera-account-abstraction-1p7v2",
+    "eventSlug": "ethamsterdam",
+    "title": "ETHGlobalxOpera  - Account abstraction",
+    "tagline": "Making wallets smarter, using ERC-4337 account abstraction helping with recoverability",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ETHGlobalxOpera - Account abstraction",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "36u9q",
+    "slug": "protocol-analytics",
+    "url": "https://ethglobal.com/showcase/protocol-analytics-36u9q",
+    "eventSlug": "ethamsterdam",
+    "title": "Protocol Analytics",
+    "tagline": "Analytics dashboards for Gearbox Protocol and Polygon DEX activity",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "ta05h"
+    ],
+    "detail": {
+      "title": "Protocol Analytics",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🧮 Gearbox — Best Analytics Dashboard"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "pqpb2",
+    "slug": "ethereum-weekly",
+    "url": "https://ethglobal.com/showcase/ethereum-weekly-pqpb2",
+    "eventSlug": "ethamsterdam",
+    "title": "Ethereum Weekly",
+    "tagline": "Ethereum weekly Dashboard on Dune Analytics: Covering the most important metrics in any week",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "juzwo",
+      "zjspv"
+    ],
+    "detail": {
+      "title": "Ethereum Weekly",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Dune — Best Use",
+        "🥈 dYdX Grants — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "u37b7",
+    "slug": "splitconnect",
+    "url": "https://ethglobal.com/showcase/splitconnect-u37b7",
+    "eventSlug": "ethamsterdam",
+    "title": "SplitConnect",
+    "tagline": "Less stress when sharing expenses with frens. SplitConnect has all your expenses covered.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SplitConnect",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "kisdh",
+    "slug": "sellary",
+    "url": "https://ethglobal.com/showcase/sellary-kisdh",
+    "eventSlug": "ethamsterdam",
+    "title": "Sellary",
+    "tagline": "Sellary allows freelancers, DAO contributors or employees to claim their streamed income instantly - by wrapping the future value of SuperFluid money streams into tradable NFTs.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x59d1"
+    ],
+    "detail": {
+      "title": "Sellary",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Superfluid — Best Overall"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "dk7as",
+    "slug": "kindred",
+    "url": "https://ethglobal.com/showcase/kindred-dk7as",
+    "eventSlug": "ethamsterdam",
+    "title": "kindred",
+    "tagline": "Kindred is a social recovery multisig dapp built on the gnosis safe that enables users to distribute funds from their wallets to family members, loved ones and friends for when they pass away.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "2gzxu",
+      "mnb9g"
+    ],
+    "detail": {
+      "title": "kindred",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔒 Gnosis Safe — Best use of Safe Legacy Module",
+        "🥉 Boba Network — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "20gu2",
+    "slug": "stake-frens",
+    "url": "https://ethglobal.com/showcase/stake-frens-20gu2",
+    "eventSlug": "ethamsterdam",
+    "title": "stake-frens",
+    "tagline": "Social task manager helping you to commit to your goals. The idea is that you and your peers stake together, and if one person doesn't finish the task all money is lost.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "stake-frens",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "jo5sf",
+    "slug": "primetime",
+    "url": "https://ethglobal.com/showcase/primetime-jo5sf",
+    "eventSlug": "ethamsterdam",
+    "title": "Primetime",
+    "tagline": "Tired of people showing up late to meetings? Use Primetime to get rewarded for being on time and let late showers pay for being late. Depending on the delay, their stake is distributed among all others.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "0k3eo"
+    ],
+    "detail": {
+      "title": "Primetime",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Gelato — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "if7tb",
+    "slug": "serenity-pool",
+    "url": "https://ethglobal.com/showcase/serenity-pool-if7tb",
+    "eventSlug": "ethamsterdam",
+    "title": "Serenity Pool",
+    "tagline": "Serenity pool encourages collective presence and allows you to connect IRL to your environment. The more time you & others in your pool spend attentively, the more you can earn collectively.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x59d1"
+    ],
+    "detail": {
+      "title": "Serenity Pool",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Superfluid — Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "uvyyi",
+    "slug": "intellectualdao",
+    "url": "https://ethglobal.com/showcase/intellectualdao-uvyyi",
+    "eventSlug": "ethamsterdam",
+    "title": "IntellectualDAO",
+    "tagline": "Intellectual Property Proof Protocol. Let Artist, Developers, Designers and Authors prove their work is their own",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "IntellectualDAO",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🎨 Polygon — Best Use of Finity Design System"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "ntj4k",
+    "slug": "watch-my-signing",
+    "url": "https://ethglobal.com/showcase/watch-my-signing-ntj4k",
+    "eventSlug": "ethamsterdam",
+    "title": "Watch my signing",
+    "tagline": "Using an Apple Watch we will be able to send transactions or sign messages offline. The watch will send signings to a terminal which will send payments to the chain or validate signatures.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz"
+    ],
+    "detail": {
+      "title": "Watch my signing",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "jr34e",
+    "slug": "dating-dapp",
+    "url": "https://ethglobal.com/showcase/dating-dapp-jr34e",
+    "eventSlug": "ethamsterdam",
+    "title": "Dating dApp",
+    "tagline": "A dating app for NFT community. Community is all about relationship and is there a stronger relationship than love?",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Dating dApp",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "4ejgj",
+    "slug": "alphaleek",
+    "url": "https://ethglobal.com/showcase/alphaleek-4ejgj",
+    "eventSlug": "ethamsterdam",
+    "title": "AlphaLeek",
+    "tagline": "Welcome  Hacker. Connect your GitHub, show your shadowy super skills   and claim an on-chain proof of your developer prowess.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AlphaLeek",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "r4bc9",
+    "slug": "f3bridge",
+    "url": "https://ethglobal.com/showcase/f3bridge-r4bc9",
+    "eventSlug": "ethamsterdam",
+    "title": "F3Bridge",
+    "tagline": "Web2 to Web3 Social media bridge dapp that helps transfer smoothly from Web2 to Web3",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "mdb6w",
+      "rki5z",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "F3Bridge",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🖼 Livepeer — Best use of NFT Video Minting SDK",
+        "🏊‍♂️ SkillWallet — Pool Prize",
+        "🏊‍♂️ Superfluid — Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "f10d4",
+    "slug": "minataur",
+    "url": "https://ethglobal.com/showcase/minataur-f10d4",
+    "eventSlug": "ethamsterdam",
+    "title": "Minataur",
+    "tagline": "Private, fair and secure zero-knowledge voting system on Mina network",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "6wi0d"
+    ],
+    "detail": {
+      "title": "Minataur",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Mina Protocol — Best use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "q655w",
+    "slug": "flexergy",
+    "url": "https://ethglobal.com/showcase/flexergy-q655w",
+    "eventSlug": "ethamsterdam",
+    "title": "Flexergy",
+    "tagline": "Our energy system must quickly decarbonize, yet the challenge to maintain the balance of supply and demand still remains. Our mission is to provide a decentralized marketplace for trading flexibility electricity services towards the transition to a smart, flexible power grid.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "6wi0d",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Flexergy",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥉 Mina Protocol — Best use",
+        "🏊‍♂️ IPFS/Filecoin Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "xghts",
+    "slug": "krystal-unfinished",
+    "url": "https://ethglobal.com/showcase/krystal-unfinished-xghts",
+    "eventSlug": "ethamsterdam",
+    "title": "Krystal (unfinished)",
+    "tagline": "(Unfinished) Zero-knowledge whitelist application running on top of Mina Protocol (a.k.a. proof of group chat)",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Krystal (unfinished)",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "h1ck5",
+    "slug": "ensrental",
+    "url": "https://ethglobal.com/showcase/ensrental-h1ck5",
+    "eventSlug": "ethamsterdam",
+    "title": "ENSRental",
+    "tagline": "Secondary rental market for ens domains. Increase liquidity for ENS domain owners and decrease capital barriers for renters.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ENSRental",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "8rofk",
+    "slug": "decentralized-human",
+    "url": "https://ethglobal.com/showcase/decentralized-human-8rofk",
+    "eventSlug": "ethamsterdam",
+    "title": "Decentralized Human",
+    "tagline": "Decentralized Human is a depository of personalized human assets in the form of NFTs, for the development of synthetic media.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Decentralized Human",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "7md7g",
+    "slug": "herd-of-cows",
+    "url": "https://ethglobal.com/showcase/herd-of-cows-7md7g",
+    "eventSlug": "ethamsterdam",
+    "title": "Herd of Cows",
+    "tagline": "Upgrade COW swap mechanism to do cross chain coincidence of wants as the engine that optimizes the path in a cross chain swapping.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "026zc",
+      "ygz83"
+    ],
+    "detail": {
+      "title": "Herd of Cows",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Uniswap — Most Innovative",
+        "🥉 Connext — Best xApp"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "uh99e",
+    "slug": "looking-for-party",
+    "url": "https://ethglobal.com/showcase/looking-for-party-uh99e",
+    "eventSlug": "ethamsterdam",
+    "title": "Looking for Party",
+    "tagline": "Value- and skills-based matchmaker for teams that want to build together!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz"
+    ],
+    "detail": {
+      "title": "Looking for Party",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "avt5d",
+    "slug": "nftw",
+    "url": "https://ethglobal.com/showcase/nftw-avt5d",
+    "eventSlug": "ethamsterdam",
+    "title": "NFTW",
+    "tagline": "News For The Win, a censorship resistant news portal with mechanisms to reduce fake news",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "t5on2"
+    ],
+    "detail": {
+      "title": "NFTW",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ SKALE — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "1asmi",
+    "slug": "decentralized-electronic-health-record-dehr",
+    "url": "https://ethglobal.com/showcase/decentralized-electronic-health-record-dehr-1asmi",
+    "eventSlug": "ethamsterdam",
+    "title": "Decentralized Electronic Health Record (DEHR)",
+    "tagline": "A health record is a sensitive information , and the patient should be the owner of his records. For this reason we built a decentralized electronic health record tracker.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Decentralized Electronic Health Record (DEHR)",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🏊‍♂️ IPFS/Filecoin Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "k02yv",
+    "slug": "ppfinance",
+    "url": "https://ethglobal.com/showcase/ppfinance-k02yv",
+    "eventSlug": "ethamsterdam",
+    "title": "PPfinance",
+    "tagline": "Directly purchasable onchain NFTs represented on an interactive pixel canvas",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz"
+    ],
+    "detail": {
+      "title": "PPfinance",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "xj0x0",
+    "slug": "etherforms",
+    "url": "https://ethglobal.com/showcase/etherforms-xj0x0",
+    "eventSlug": "ethamsterdam",
+    "title": "EtherForms",
+    "tagline": "EtherForms is a plugin that can be used on any web builder or a CMS framework to build a web3 website without having the knowledge of blockchain Technology.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "zxd3n"
+    ],
+    "detail": {
+      "title": "EtherForms",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Web3Auth — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "4z0qy",
+    "slug": "defitorch",
+    "url": "https://ethglobal.com/showcase/defitorch-4z0qy",
+    "eventSlug": "ethamsterdam",
+    "title": "DeFiTorch",
+    "tagline": "Multichain Crypto & Stablecoins Portfolio Tracking with investment suggestions",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DeFiTorch",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "xkk8o",
+    "slug": "swapify",
+    "url": "https://ethglobal.com/showcase/swapify-xkk8o",
+    "eventSlug": "ethamsterdam",
+    "title": "Swapify",
+    "tagline": "Swapify makes swapping NFTs with a friend as easy as sending money on CashApp. This saves you both gas and marketplace fees.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "i6xez",
+      "mnb9g",
+      "t5on2"
+    ],
+    "detail": {
+      "title": "Swapify",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🥇 Findora — Best Use",
+        "🥈 Boba Network — Best Use",
+        "🏊‍♂️ SKALE — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "q0dz3",
+    "slug": "mint-trees",
+    "url": "https://ethglobal.com/showcase/mint-trees-q0dz3",
+    "eventSlug": "ethamsterdam",
+    "title": "mint trees",
+    "tagline": "Mint trees makes planting trees programmable. We enable web3 projects to integrate planting trees easily. #1swap1tree #1post1tree #1mint1tree #1booking1tree",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "mint trees",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "ksqav",
+    "slug": "limedjv",
+    "url": "https://ethglobal.com/showcase/limedjv-ksqav",
+    "eventSlug": "ethamsterdam",
+    "title": "LimeDJV",
+    "tagline": "LimeDJV is a framework for decentralized joint ventures between DAOs.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "LimeDJV",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "a4wsc",
+    "slug": "daodash",
+    "url": "https://ethglobal.com/showcase/daodash-a4wsc",
+    "eventSlug": "ethamsterdam",
+    "title": "DaoDash",
+    "tagline": "A  dashboard to keep track of governance within and between DAOs",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DaoDash",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "1uf2y",
+    "slug": "penft",
+    "url": "https://ethglobal.com/showcase/penft-1uf2y",
+    "eventSlug": "ethamsterdam",
+    "title": "peNFT",
+    "tagline": "partially-encryptedNFT: Proof-of-concept of partial encryption of image NFTs, to display and prove ownership while avoiding the artwork being stolen",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "peNFT",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ IPFS/Filecoin Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "aum84",
+    "slug": "superelectro",
+    "url": "https://ethglobal.com/showcase/superelectro-aum84",
+    "eventSlug": "ethamsterdam",
+    "title": "SuperElectro",
+    "tagline": "Liquidation interface, built on top of the Voltz protocol, displaying positions allowing for easy liquidation of under margined ones. Additionally, if you own leveraged positions, you can fund them further to mitigate the risk of liquidation.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "10a1v",
+      "r3g5r"
+    ],
+    "detail": {
+      "title": "SuperElectro",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "✨ EPNS — Best Use of Frontend SDK",
+        "💪 Voltz — Most Useful"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "3k037",
+    "slug": "degen-heaven",
+    "url": "https://ethglobal.com/showcase/degen-heaven-3k037",
+    "eventSlug": "ethamsterdam",
+    "title": "😇 😈 Degen Heaven",
+    "tagline": "Degen Heaven is the protocol, that empowers defi degens to create and manage vaults, that other users can invest in.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "zxd3n",
+      "fp1x1",
+      "mt1md"
+    ],
+    "detail": {
+      "title": "😇 😈 Degen Heaven",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "💼 Web3Auth — Business Case Prize",
+        "🥇 UMA — Best Use",
+        "🥈 TribeDAO — Best use of ERC-4626"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "mhkf5",
+    "slug": "aavegotchi-tt",
+    "url": "https://ethglobal.com/showcase/aavegotchi-tt-mhkf5",
+    "eventSlug": "ethamsterdam",
+    "title": "Aavegotchi-TT",
+    "tagline": "Aavegotchi Card Game on Polygon that leverages Aave deposit vaults to generate yield while users play on a wager game.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "oiv32"
+    ],
+    "detail": {
+      "title": "Aavegotchi-TT",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 AAVE Grants DAO — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "234tq",
+    "slug": "peerstream",
+    "url": "https://ethglobal.com/showcase/peerstream-234tq",
+    "eventSlug": "ethamsterdam",
+    "title": "PeerStream",
+    "tagline": "Live Stream Platform on web3  with LivePeer (API ,mobile app, website)",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PeerStream",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "mu1yz",
+    "slug": "niftyrewards",
+    "url": "https://ethglobal.com/showcase/niftyrewards-mu1yz",
+    "eventSlug": "ethamsterdam",
+    "title": "NiftyRewards",
+    "tagline": "Providing real world utility for NFTS with a simple platform",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "zxd3n"
+    ],
+    "detail": {
+      "title": "NiftyRewards",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥉 Web3Auth — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "05bma",
+    "slug": "democrazy",
+    "url": "https://ethglobal.com/showcase/democrazy-05bma",
+    "eventSlug": "ethamsterdam",
+    "title": "Democrazy",
+    "tagline": "Democrazy enables privacy-preserving off-chain governance voting. Individual votes are encrypted, and only the total result is revealed. Think Snapshot but anonymous. Powered by zero-knowledge magic.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "rmkrz",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Democrazy",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🏆 ETHAmsterdam Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "7jox1",
+    "slug": "lens-booster",
+    "url": "https://ethglobal.com/showcase/lens-booster-7jox1",
+    "eventSlug": "ethamsterdam",
+    "title": "Lens Booster",
+    "tagline": "Lens Booster allows you to boost your Lens content and skyrocket your audience reach",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x59d1"
+    ],
+    "detail": {
+      "title": "Lens Booster",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Superfluid — Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "k7cti",
+    "slug": "trebuchet",
+    "url": "https://ethglobal.com/showcase/trebuchet-k7cti",
+    "eventSlug": "ethamsterdam",
+    "title": "Trebuchet",
+    "tagline": "Trebuchet is a simple implementation of a flashloan on Aave.  Setup in Remix IDE on the Kovan test-network it will flash-borrow a million ($1'000'000) DAI.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Trebuchet",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "d1gqe",
+    "slug": "basketh",
+    "url": "https://ethglobal.com/showcase/basketh-d1gqe",
+    "eventSlug": "ethamsterdam",
+    "title": "basketh",
+    "tagline": "Basketh: a crypto ETF token that lets you diversify your crypto investment",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "r7x1c"
+    ],
+    "detail": {
+      "title": "basketh",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥉 Coinbase Wallet — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "xc7zd",
+    "slug": "archimedes",
+    "url": "https://ethglobal.com/showcase/archimedes-xc7zd",
+    "eventSlug": "ethamsterdam",
+    "title": "Archimedes",
+    "tagline": "Distribution layer of investment strategies tokenized using ERC-4626 standard",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "ta05h",
+      "zhkg5",
+      "mt1md"
+    ],
+    "detail": {
+      "title": "Archimedes",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Gearbox — Best Use",
+        "🥇 Yearn — Best Use",
+        "🥇 TribeDAO — Best use of ERC-4626"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "k1us2",
+    "slug": "contractalyze",
+    "url": "https://ethglobal.com/showcase/contractalyze-k1us2",
+    "eventSlug": "ethamsterdam",
+    "title": "Contractalyze",
+    "tagline": "Analyse smart contract logs to give devs and users an idea about the state of the contract",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Contractalyze",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "75r3o",
+    "slug": "zapspot",
+    "url": "https://ethglobal.com/showcase/zapspot-75r3o",
+    "eventSlug": "ethamsterdam",
+    "title": "ZapSpot",
+    "tagline": "Multi cross-chain bridges and transaction batching on destination chain.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ZapSpot",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "et4ox",
+    "slug": "horcrux",
+    "url": "https://ethglobal.com/showcase/horcrux-et4ox",
+    "eventSlug": "ethamsterdam",
+    "title": "Horcrux",
+    "tagline": "Extend staking-deposit-cli to allow Shamir Secret Sharing of mnemonic words. This enables beaconchain Validators to distribute the risk of maintaining the backup of their keys.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Horcrux",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "4h4s3",
+    "slug": "minasnap",
+    "url": "https://ethglobal.com/showcase/minasnap-4h4s3",
+    "eventSlug": "ethamsterdam",
+    "title": "MinaSnap",
+    "tagline": "Metamask snap for interacting with Mina Protocol. With this snap you can use Metamask like any other Mina wallet.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "6wi0d"
+    ],
+    "detail": {
+      "title": "MinaSnap",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Mina Protocol — Best use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "g2fqu",
+    "slug": "verifried-strategy",
+    "url": "https://ethglobal.com/showcase/verifried-strategy-g2fqu",
+    "eventSlug": "ethamsterdam",
+    "title": "VeriFried-Strategy",
+    "tagline": "Backtesting and deploy decentralized - automated investment strategies",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "ta05h",
+      "zhkg5"
+    ],
+    "detail": {
+      "title": "VeriFried-Strategy",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Gearbox — Best Use",
+        "🥇 Yearn — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "fudny",
+    "slug": "placeth",
+    "url": "https://ethglobal.com/showcase/placeth-fudny",
+    "eventSlug": "ethamsterdam",
+    "title": "placeth",
+    "tagline": "Placeth is a crowd-sourced pixel art board where the community coordinates entirely on-chain. In placeth, art is collaborative; and, like a graffiti wall, the pixels are ephemeral",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "pfyco"
+    ],
+    "detail": {
+      "title": "placeth",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [
+        {
+          "sponsor": "🥈 The Graph",
+          "prizeName": "Best Existing Subgraph",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🥈 The Graph - Best Existing Subgraph"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "d9q3n",
+    "slug": "creatorsight",
+    "url": "https://ethglobal.com/showcase/creatorsight-d9q3n",
+    "eventSlug": "ethamsterdam",
+    "title": "Creatorsight",
+    "tagline": "Helping Web3 creators learn more about their collectors with easy to use dashboards and analytics.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Creatorsight",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 ETHAmsterdam Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "vnp4k",
+    "slug": "medifind",
+    "url": "https://ethglobal.com/showcase/medifind-vnp4k",
+    "eventSlug": "ethamsterdam",
+    "title": "MediFind",
+    "tagline": "A tokenised prescription NFT that will counteract fake or counterfeit prescriptions.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MediFind",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "hiftk",
+    "slug": "instant-market",
+    "url": "https://ethglobal.com/showcase/instant-market-hiftk",
+    "eventSlug": "ethamsterdam",
+    "title": "Instant Market",
+    "tagline": "Dapp that puts your nft on the market in less than 5 minutes using the fractionalization, Instant Market",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "026zc",
+      "qy8m3",
+      "46q4i"
+    ],
+    "detail": {
+      "title": "Instant Market",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Uniswap — Best Scaling Solution",
+        "🥇 Polygon — Best Use",
+        "🥈 WalletConnect — DeFi Track"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "uoqi1",
+    "slug": "verift",
+    "url": "https://ethglobal.com/showcase/verift-uoqi1",
+    "eventSlug": "ethamsterdam",
+    "title": "VeriFT",
+    "tagline": "Dapp for distributing and managing tickets for owners of particular NFT collections.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "46q4i",
+      "fbyii"
+    ],
+    "detail": {
+      "title": "VeriFT",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 WalletConnect — Social Track",
+        "📈 Tatum — Projects with Huge Potential"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "80de8",
+    "slug": "ngmi-protocol",
+    "url": "https://ethglobal.com/showcase/ngmi-protocol-80de8",
+    "eventSlug": "ethamsterdam",
+    "title": "ngmi Protocol",
+    "tagline": "ngmi Protocol is a Decentralized Finance Trust Fund aimed at serving your interest irrespective of making it or not.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x59d1"
+    ],
+    "detail": {
+      "title": "ngmi Protocol",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Superfluid — Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "d5qwv",
+    "slug": "superfluid-vortex",
+    "url": "https://ethglobal.com/showcase/superfluid-vortex-d5qwv",
+    "eventSlug": "ethamsterdam",
+    "title": "Superfluid Vortex",
+    "tagline": "Vortex is a domain-specific language for Superfluid batch calls. It  allows you to perform multiple steps in a single transaction, including calls for Super Tokens, Super Apps, and both at the same time.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "Superfluid Vortex",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🥇 Superfluid — Best Overall"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "pb25u",
+    "slug": "recobee",
+    "url": "https://ethglobal.com/showcase/recobee-pb25u",
+    "eventSlug": "ethamsterdam",
+    "title": "Recobee",
+    "tagline": "Recobee is a use-case agnostic Recommendation-as-a-Service (RaaS) protocol layer that complements the Lens Protocol to enable personalized, social-graph based recommendations.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Recobee",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "yu4eu",
+    "slug": "scroll",
+    "url": "https://ethglobal.com/showcase/scroll-yu4eu",
+    "eventSlug": "ethamsterdam",
+    "title": "Scroll",
+    "tagline": "Allow people to own and easily share their digital diploma, certificate or any kind of credentials without going through the tediously long verification process every time. I'll use smart contract, IPFS and chainlink to store data, prove identity and access off-chain data.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Scroll",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "9xxu1",
+    "slug": "whitelist-tool",
+    "url": "https://ethglobal.com/showcase/whitelist-tool-9xxu1",
+    "eventSlug": "ethamsterdam",
+    "title": "Whitelist Tool",
+    "tagline": "Cleanly log, manage and organize your whitelists in a transparent way.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Whitelist Tool",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "43443",
+    "slug": "web3hunt",
+    "url": "https://ethglobal.com/showcase/web3hunt-43443",
+    "eventSlug": "ethamsterdam",
+    "title": "Web3Hunt",
+    "tagline": "DappHunter is for finding the coolest new dapps and/or for showcasing and receiving feedback on your dapps. Made without special backends, only smartcontracts, ipfs, and thegraph.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "pfyco"
+    ],
+    "detail": {
+      "title": "Web3Hunt",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [
+        {
+          "sponsor": "🥇 The Graph",
+          "prizeName": "Best Existing Subgraph",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🥇 The Graph - Best Existing Subgraph"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "gx4jr",
+    "slug": "rad-drip",
+    "url": "https://ethglobal.com/showcase/rad-drip-gx4jr",
+    "eventSlug": "ethamsterdam",
+    "title": "> rad drip",
+    "tagline": "Start crowdfunding straight from rad cli and get notified when u receive funds",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "pfyco",
+      "46q4i",
+      "oa4ef"
+    ],
+    "detail": {
+      "title": "\\> rad drip",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [
+        {
+          "sponsor": "🥈 The Graph",
+          "prizeName": "Best New Subgraph",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🥈 The Graph - Best New Subgraph"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ WalletConnect — Pool Prize",
+        "🥇 Radicle — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "qidfq",
+    "slug": "test-project",
+    "url": "https://ethglobal.com/showcase/test-project-qidfq",
+    "eventSlug": "ethamsterdam",
+    "title": "TEST PROJECT",
+    "tagline": "test test test test test test test test test test test test test test test test",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "TEST PROJECT",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "9s90r",
+    "slug": "stark-mfers",
+    "url": "https://ethglobal.com/showcase/stark-mfers-9s90r",
+    "eventSlug": "ethamsterdam",
+    "title": "stark mfers",
+    "tagline": "We provide a Cairo library for creators to list their NFTs via a Gradual Dutch Auction. We also provide a proof of concept front-end using a flipped mfers collection.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "stark mfers",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "8oj9d",
+    "slug": "nftwin",
+    "url": "https://ethglobal.com/showcase/nftwin-8oj9d",
+    "eventSlug": "ethamsterdam",
+    "title": "NFTwin",
+    "tagline": "NFTwin is a dApp tool that can be used to track the authenticity of physical goods using blockchain technology.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFTwin",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "5z1fz",
+    "slug": "unionquest",
+    "url": "https://ethglobal.com/showcase/unionquest-5z1fz",
+    "eventSlug": "ethamsterdam",
+    "title": "UnionQuest",
+    "tagline": "a new fully on-chain MMORPG based around credit, built atop of Union, hosted on IPFS & utilising a subgraph for data.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "owr9j",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "UnionQuest",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Union Protocol — Best Use",
+        "🏊‍♂️ IPFS/Filecoin Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "jvsrr",
+    "slug": "pfpnative",
+    "url": "https://ethglobal.com/showcase/pfpnative-jvsrr",
+    "eventSlug": "ethamsterdam",
+    "title": "PFPnative",
+    "tagline": "PFPnative is a no-code tool to generate unique PFPs for your community. It helps you bootstrap your treasury, create a unique community brand, and token-gate access.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "rmkrz",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "PFPnative",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🏆 ETHAmsterdam Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "49vua",
+    "slug": "bidwatcher",
+    "url": "https://ethglobal.com/showcase/bidwatcher-49vua",
+    "eventSlug": "ethamsterdam",
+    "title": "Bidwatcher",
+    "tagline": "NFT marketplace with gated livestreams accessible only by the holders or bidders of any NFT",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Bidwatcher",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "ce21a",
+    "slug": "detris",
+    "url": "https://ethglobal.com/showcase/detris-ce21a",
+    "eventSlug": "ethamsterdam",
+    "title": "Detris",
+    "tagline": "Detris  is a playful combination of a playable NFT and a prospective puzzle game. You mint an NFT that serves as an interface to play Tetris. This NFT is an interface that will allow the owner to create several L2 transaction and eternalise your ENDGAME and high score.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "rmkrz",
+      "xdat5",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Detris",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🏆 ETHAmsterdam Finalist",
+        "🏊‍♂️ IPFS/Filecoin Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "b6i7u",
+    "slug": "0xbots",
+    "url": "https://ethglobal.com/showcase/0xbots-b6i7u",
+    "eventSlug": "ethamsterdam",
+    "title": "0xBOTS",
+    "tagline": "0xBOTS.eth is an ENS-mediated protocol that enables web2 & web3 frontends to have lightweight compute-enabled distributed backends.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x566a"
+    ],
+    "detail": {
+      "title": "0xBOTS",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Spruce — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "2mn54",
+    "slug": "activitydao",
+    "url": "https://ethglobal.com/showcase/activitydao-2mn54",
+    "eventSlug": "ethamsterdam",
+    "title": "ActivityDAO",
+    "tagline": "We try to implement a costless DAO to facilitate the creation and the manipulation of sub-communities around activities.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5",
+      "t5on2",
+      "t5on2"
+    ],
+    "detail": {
+      "title": "ActivityDAO",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 ETHAmsterdam Finalist",
+        "🎮 SKALE — Metaverse/P2E/NFT",
+        "🏊‍♂️ SKALE — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "eb8p3",
+    "slug": "nftguru",
+    "url": "https://ethglobal.com/showcase/nftguru-eb8p3",
+    "eventSlug": "ethamsterdam",
+    "title": "NFTGuru",
+    "tagline": "NFTGuru is a off-chain NFT valuation oracle allowing your NFTs to be used as collateral for DeFi.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFTGuru",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "75zyb",
+    "slug": "fujiflashloans",
+    "url": "https://ethglobal.com/showcase/fujiflashloans-75zyb",
+    "eventSlug": "ethamsterdam",
+    "title": "FujiFlashLoans",
+    "tagline": "Analytics on AAVE protocol on-chain data using GraphQL, Analytics on 3 flash loan cyber attacks, proposal to AAVE on algorithms to prevent flash loan cyber crimes",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "pfyco"
+    ],
+    "detail": {
+      "title": "FujiFlashLoans",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [
+        {
+          "sponsor": "🥇 The Graph",
+          "prizeName": "Best New Subgraph",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🥇 The Graph - Best New Subgraph"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "895w9",
+    "slug": "power-perp-peeps",
+    "url": "https://ethglobal.com/showcase/power-perp-peeps-895w9",
+    "eventSlug": "ethamsterdam",
+    "title": "Power Perp Peeps",
+    "tagline": "FlatPerp enables retail traders to mint and short Squeeth via an ERC-4646 vault. Users make money when ETH stays flat or goes does, via a funding rate and delta-negative price exposure.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "026zc",
+      "mt1md"
+    ],
+    "detail": {
+      "title": "Power Perp Peeps",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Uniswap — Best Scaling Solution",
+        "🥇 TribeDAO — Best use of ERC-4626"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "cnprz",
+    "slug": "multibridge",
+    "url": "https://ethglobal.com/showcase/multibridge-cnprz",
+    "eventSlug": "ethamsterdam",
+    "title": "MultiBridge",
+    "tagline": "MultiBridge is a smart contract platform that allows users to bridge multiple tokens from their L1 wallet to Optimistic Rollups in one transaction.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "MultiBridge",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🤝 Superfluid — Integration with Another Sponsor"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "urj73",
+    "slug": "tandem",
+    "url": "https://ethglobal.com/showcase/tandem-urj73",
+    "eventSlug": "ethamsterdam",
+    "title": "Tandem",
+    "tagline": "DAO to DAO TokenSwap Protocol: Allowing DAOs to align insensitives and create synergy with others",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Tandem",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "xzx02",
+    "slug": "diffusion",
+    "url": "https://ethglobal.com/showcase/diffusion-xzx02",
+    "eventSlug": "ethamsterdam",
+    "title": "Diffusion",
+    "tagline": "The first auto compounder for Osmosis Liquidity Providers. Boosting Osmosis user's APY by automatically compounding rewards daily.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Diffusion",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "rd2rz",
+    "slug": "adrenaline-finance",
+    "url": "https://ethglobal.com/showcase/adrenaline-finance-rd2rz",
+    "eventSlug": "ethamsterdam",
+    "title": "Adrenaline Finance",
+    "tagline": "Defi platform providing real-world assets exposure without letting go of crypto; with an LP pool between assets in the same class, allowing yield without having to trust one oracle/custodian.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Adrenaline Finance",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "q9g9o",
+    "slug": "yieldgate",
+    "url": "https://ethglobal.com/showcase/yieldgate-q9g9o",
+    "eventSlug": "ethamsterdam",
+    "title": "Yieldgate",
+    "tagline": "Yieldgate is a tool to receive donations, or to support projects and creators, with yield. No NFTs or tokens, just good old MATIC! Built with ❤️ on top of Aave, Polygon, Coinbase, and WalletConnect",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5",
+      "r7x1c",
+      "qy8m3",
+      "46q4i",
+      "oiv32"
+    ],
+    "detail": {
+      "title": "Yieldgate",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 ETHAmsterdam Finalist",
+        "🥈 Coinbase Wallet — Best Use",
+        "🥉 Polygon — Best Use",
+        "🏊‍♂️ WalletConnect — Pool Prize",
+        "🥇 AAVE Grants DAO — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "2wmsd",
+    "slug": "klim-sala-bim",
+    "url": "https://ethglobal.com/showcase/klim-sala-bim-2wmsd",
+    "eventSlug": "ethamsterdam",
+    "title": "Klim Sala Bim",
+    "tagline": "KlimSalaBim enables users to reduce their carbon footprint by buying Carbon certificates and retiring them using Toucan smart contracts.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "my3b7"
+    ],
+    "detail": {
+      "title": "Klim Sala Bim",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🧩 Toucan — 🥈 Best Integration"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "kns5i",
+    "slug": "jp-coin-on-optimism-kovan-and-mainnet",
+    "url": "https://ethglobal.com/showcase/jp-coin-on-optimism-kovan-and-mainnet-kns5i",
+    "eventSlug": "ethamsterdam",
+    "title": "JP coin on optimism kovan and mainnet",
+    "tagline": "TL;DR I aimed to use Superfluid and Optimism to shape a bottom-up economy. #fail. But to be Optimistic: I learned Hardhat!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "JP coin on optimism kovan and mainnet",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "u1jfn",
+    "slug": "join-t-research",
+    "url": "https://ethglobal.com/showcase/join-t-research-u1jfn",
+    "eventSlug": "ethamsterdam",
+    "title": "join(T)research",
+    "tagline": "Using Voltz Protocol, join(T) enabling pooled, tokenized, and potentially continuous IRS positions. Our contracts enable seamlessly entering and closing liquid positions without yield earning downtime.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "r3g5r"
+    ],
+    "detail": {
+      "title": "join(T)research",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🎨 Voltz — Most Creative"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "c1ukj",
+    "slug": "stakeoverflow",
+    "url": "https://ethglobal.com/showcase/stakeoverflow-c1ukj",
+    "eventSlug": "ethamsterdam",
+    "title": "StakeOverflow",
+    "tagline": "StakeOverflow allows users to post community questions and rewards for potential answers.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "pfyco",
+      "46q4i"
+    ],
+    "detail": {
+      "title": "StakeOverflow",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [
+        {
+          "sponsor": "🥉 The Graph",
+          "prizeName": "Best Existing Subgraph",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🥉 The Graph - Best Existing Subgraph"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🥈 WalletConnect — Social Track"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "650ik",
+    "slug": "health-wealth",
+    "url": "https://ethglobal.com/showcase/health-wealth-650ik",
+    "eventSlug": "ethamsterdam",
+    "title": "Health.Wealth",
+    "tagline": "Health.Wealth leverages biometric wearables and Web3 to empower users to achieve their health and wealth goals by investing in themselves.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "46q4i",
+      "fbyii"
+    ],
+    "detail": {
+      "title": "Health.Wealth",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🏊‍♂️ WalletConnect — Pool Prize",
+        "🥇 Tatum — Best Overall"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  },
+  {
+    "id": "zka2w",
+    "slug": "sign-in-with-ethereum-plugin-for-fastify",
+    "url": "https://ethglobal.com/showcase/sign-in-with-ethereum-plugin-for-fastify-zka2w",
+    "eventSlug": "ethamsterdam",
+    "title": "Sign In with Ethereum plugin for Fastify",
+    "tagline": "A plugin that allows painless setup of Sign in with Ethereum on Fastify",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x566a"
+    ],
+    "detail": {
+      "title": "Sign In with Ethereum plugin for Fastify",
+      "eventName": "ETHAmsterdam",
+      "eventSlug": "ethamsterdam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "📚 Spruce — SiwE Contribution"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.093Z"
+  }
+]

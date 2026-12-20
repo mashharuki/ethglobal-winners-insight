@@ -1,0 +1,18 @@
+{
+  "eventSlug": "ethamsterdam",
+  "startedAt": "2026-12-20T04:47:05.051Z",
+  "finishedAt": "2026-12-20T04:47:05.093Z",
+  "listPages": 6,
+  "cards": 167,
+  "winnerCards": 86,
+  "finalistCards": 12,
+  "detailsRequested": 0,
+  "detailsFetched": 167,
+  "detailsFailed": 0,
+  "prizeLines": 185,
+  "prizeLinesParsed": 6,
+  "prizeParseRate": 0.032432432432432434,
+  "creditsConsumed": 0,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}
