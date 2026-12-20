@@ -63,9 +63,6 @@ h1 {
   line-height: 1.8;
   text-wrap: balance;
 }
-.intro span {
-  display: inline-block;
-}
 form {
   padding: 21px 20px 15px 24px;
   background: white;
@@ -158,7 +155,7 @@ h2 {
 .conversation {
   display: flex;
   flex-direction: column;
-  min-height: calc(100dvh - 76px);
+  flex: 1;
 }
 .thread {
   flex: 1;
@@ -266,6 +263,7 @@ small {
     width: 146px;
   }
   .intro {
+    white-space: pre-line;
     font-size: 13px;
   }
   .welcome form {
@@ -286,7 +284,7 @@ small {
     font-size: 13px;
   }
   .conversation {
-    min-height: calc(100dvh - 64px);
+    flex: 1;
   }
   .answer {
     gap: 7px;
@@ -422,5 +420,64 @@ small {
     display: block;
     width: 90%;
     margin: 0 0 4px auto;
+  }
+}
+
+#root {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.controls select {
+  font: inherit;
+  font-size: 13px;
+  color: #454064;
+  border: 1px solid #dbdeeb;
+  background: white;
+  border-radius: 10px;
+  padding: 9px;
+}
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 18px;
+  color: #60647a;
+  padding: 14px 4%;
+  font-size: 12px;
+  text-align: center;
+}
+footer a {
+  color: #5143ce;
+}
+.actions svg,
+.send {
+  flex-shrink: 0;
+}
+.intro {
+  text-wrap: balance;
+  line-break: strict;
+}
+@media (max-width: 560px) {
+  .brand b {
+    display: none;
+  }
+  .controls {
+    gap: 6px;
+  }
+  .controls select {
+    font-size: 12px;
+    padding: 6px 3px;
+  }
+}
+@media (max-width: 370px) {
+  .brand {
+    font-size: 0;
+    gap: 0;
   }
 }
