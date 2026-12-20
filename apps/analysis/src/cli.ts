@@ -4,9 +4,9 @@ import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
 import { connect, migrate } from "@ewi/db";
 import { ProjectRecordSchema } from "@ewi/shared";
-import { modelId, region } from "./agent.js";
-import { analyze, tagsFor } from "./batch.js";
-import { checkProject, save } from "./store.js";
+import { modelId, region } from "./config/bedrock.js";
+import { analyze, tagsFor } from "./projects/batch.js";
+import { checkProject, save } from "./projects/store.js";
 
 const data = fileURLToPath(new URL("../../../data/", import.meta.url));
 const flag = { type: "boolean" } as const;

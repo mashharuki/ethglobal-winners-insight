@@ -3,7 +3,8 @@ import { mkdir, readFile, rename, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import type { ProjectRecord } from "@ewi/shared";
 import { z } from "zod";
-import { infer, instructions, modelId, region } from "./agent.js";
+import { modelId, region } from "../config/bedrock.js";
+import { infer, instructions } from "./agent.js";
 import { Analysis, classify, contextFor, kinds } from "./classify.js";
 
 const Result = z.object({

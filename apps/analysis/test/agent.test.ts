@@ -6,10 +6,10 @@ import { connect, loadEvent, migrate } from "@ewi/db";
 import { readQuery } from "@ewi/db/query";
 import type { ProjectRecord } from "@ewi/shared";
 import { expect, it, vi } from "vitest";
-import { instructions, parseOutput } from "../src/agent.js";
-import { analyze, tagsFor } from "../src/batch.js";
-import { contextFor } from "../src/classify.js";
-import { checkProject, save } from "../src/store.js";
+import { instructions, parseOutput } from "../src/projects/agent.js";
+import { analyze, tagsFor } from "../src/projects/batch.js";
+import { contextFor } from "../src/projects/classify.js";
+import { checkProject, save } from "../src/projects/store.js";
 
 const record: ProjectRecord = {
   id: "ab123",

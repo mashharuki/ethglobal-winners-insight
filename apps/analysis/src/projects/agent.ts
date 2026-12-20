@@ -2,15 +2,14 @@ import { fileURLToPath } from "node:url";
 import { Agent } from "@strands-agents/sdk";
 import { BedrockModel } from "@strands-agents/sdk/models/bedrock";
 import { Skill } from "@strands-agents/sdk/vended-plugins/skills";
+import { modelId, region } from "../config/bedrock.js";
 import { Analysis, type Context, vocabulary } from "./classify.js";
-
-export const region = process.env.AWS_REGION || "ap-northeast-1";
-export const modelId = process.env.BEDROCK_MODEL_ID || "jp.amazon.nova-2-lite-v1:0";
 
 /** 固定のスキルを事前に読み込み、スキル選択のための追加推論を不要にする。 */
 export function instructions(judge: boolean, score = false) {
+  // 実行時の作業ディレクトリに依存しないよう、スキルの場所はこのモジュールを基準にする。
   const skill = judge
-    ? Skill.fromFile(fileURLToPath(new URL("../skills/ethglobal-judge", import.meta.url)), {
+    ? Skill.fromFile(fileURLToPath(new URL("../../skills/ethglobal-judge", import.meta.url)), {
         strict: true,
       })
     : null;
