@@ -44,7 +44,11 @@ export async function handler(event: Event) {
   return handleRequest(event);
 }
 
-export async function handleRequest(event: Event, analyst?: Analyst) {
+export async function handleRequest(
+  event: Event,
+  analyst?: Analyst,
+  progress?: Parameters<Analyst>[3],
+) {
   const { eventSlug, id } = event.pathParameters ?? {};
   try {
     switch (event.routeKey) {
@@ -66,7 +70,7 @@ export async function handleRequest(event: Event, analyst?: Analyst) {
           history.some((x) => typeof x !== "string" || x.length > 400)
         )
           return invalid();
-        return json(200, await ask(question.trim(), history, analyst));
+        return json(200, await ask(question.trim(), history, analyst, progress));
       }
       case "GET /v1/events/{eventSlug}/summary": {
         if (!eventSlug || !slugPattern.test(eventSlug))

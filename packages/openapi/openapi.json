@@ -632,6 +632,12 @@
           "200": {
             "description": "集計結果または回答できない理由",
             "content": {
+              "application/x-ndjson": {
+                "schema": {
+                  "type": "string",
+                  "description": "ローカルのAgent利用時のみ。各行はdelta（本文の断片）、最後の行はresult（ChatAnswer）またはerror（true）。本文がない場合は通常のJSON。"
+                }
+              },
               "application/json": {
                 "schema": {
                   "$ref": "#/components/schemas/ChatAnswer"

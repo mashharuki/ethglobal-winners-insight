@@ -88,6 +88,7 @@ export async function ask(
   question: string,
   history: string[] = [],
   analyst?: Analyst,
+  progress?: Parameters<Analyst>[3],
 ): Promise<ChatAnswer> {
   if (!analyst) return statistics(intent(question));
   // 出典はリクエストごとに分離し、モデルが生成したリンクを使わない。
@@ -165,7 +166,7 @@ export async function ask(
       };
     },
   };
-  const answer = await analyst(question, history, db);
+  const answer = await analyst(question, history, db, progress);
   return reply(
     answer,
     ["AIによる分析です。取得時点のデータで、結果未反映の大会もあります。", ...evidence].join(" "),
