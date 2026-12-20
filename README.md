@@ -285,8 +285,18 @@ DATABASE_URL_TEST=postgres://localhost:5432/<使い捨てのDB名> pnpm test
 
 ```
 apps/
-  analysis/   辞書分類と Strands・Bedrock による作品分析
-  api/        公開 API、データ投入 Lambda とローカル HTTP サーバー
+  analysis/
+    src/cli.ts      作品分析コマンドの入口
+    src/projects/   辞書分類、Bedrock による審査、キャッシュと DB 保存
+    src/chat/       Strands Agent、検索・集計ツールの定義と回答の逐次配信
+    src/config/     作品分析とチャットで共有する Bedrock のモデルとリージョン
+  api/
+    src/handler.ts  公開 API の Lambda ハンドラーとルーティング
+    src/import.ts   公開データを投入する管理用 Lambda
+    src/local.ts    ローカル開発用の起動処理
+    src/http/       リクエスト検証とローカル HTTP サーバー
+    src/chat/       チャットの回答生成、定型集計、日英の文言
+    src/db/         DB 接続と packages/db/query/api/ の SQL 実行
   frontend/   React + Vite
   cdk/        AWS CDK アプリ
 packages/
