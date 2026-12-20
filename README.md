@@ -146,9 +146,13 @@ pnpm analyze --event lisbon2026 --project wbx5i --cache-only --judge --save-db
 
 最初にダッシュボードが開きます。年別グラフの点にカーソルを合わせるか、キーボードでフォーカスすると、その年の件数を確認できます。受賞作にはファイナリストを含みます。受賞記録がない場合は率を未確定として扱い、折れ線をつなぎません。結果が一部未反映の年もあるため、数値は取得時点の記録です。
 
+大会名とスポンサー名からそれぞれの詳細を開けます。作品検索（`#projects`）では作品名・概要、大会、スポンサー、タグ、受賞条件を組み合わせられます。タグ候補が空なら、公開データの投入後に開発用 DB を指定して `pnpm analyze --public --all-events --save-db` で辞書分類を登録します。Bedrock の呼び出しはありません。
+
+AI Insights（`#insights`）は受賞記録のある大会を対象に、保存済みの採点結果から技術難易度別の受賞率とスポンサー別の独自性の分布を表示します。各グループ5作品以上、2グループ以上が必要です。技術難易度では受賞作と未受賞作の両方が必要です。画面から新規採点は行いません。
+
 メニューから大会一覧（`#hackathons`）、スポンサー一覧（`#partners`）、年別内訳（`#annual`）、チャット（`#chat`）に移動できます。ページの再読み込みまでは、画面を切り替えても会話と下書きが残ります。
 
-`VITE_API_BASE_URL` が未設定でローカル API を取得できない場合、ダッシュボードのみ [保存済みの集計](apps/frontend/public/dashboard.json) で閲覧できます。公開データを更新したら、公開用の DB に接続したローカル API を起動し、`pnpm --filter frontend snapshot` で保存版を更新できます。チャットには API が必要です。
+`VITE_API_BASE_URL` が未設定でローカル API を取得できない場合、ダッシュボードのみ [保存済みの集計](apps/frontend/public/dashboard.json) で閲覧できます。公開データを更新したら、公開用の DB に接続したローカル API を起動し、`pnpm --filter frontend snapshot` で保存版を更新できます。詳細画面、作品検索、AI Insights、チャットには API が必要です。
 
 開発用 PostgreSQL に `pnpm ingest load --all-events --out data/public` で公開データを投入すると、新しい集計ビューも作成されます。ローカルの別々のターミナルで以下の 2 プロセスを起動し、Vite が表示するアドレスを開きます。
 
@@ -193,13 +197,13 @@ CHAT_BEDROCK=1 DATABASE_URL=postgres://postgres@127.0.0.1:55433/ethglobal_winner
 
 | パス | 取得内容 |
 |---|---|
-| `/v1/dashboard/summary` | 全大会の提出・受賞・ファイナリスト数、スポンサー数と賞の件数 |
+| `/v1/dashboard/summary` | 全大会の提出・受賞・ファイナリスト数、スポンサー数と賞の件数。`?includeInsights=true` で AI 評価の集計を追加 |
 | `/v1/events` | 大会名、開催日、提出・受賞・ファイナリスト数 |
 | `/v1/events/{eventSlug}/summary` | 大会別の集計、複数受賞作品数とスポンサー別内訳 |
 | `/v1/projects` | 条件に一致する作品と総件数 |
 | `/v1/projects/{id}` | 公開情報、賞とタグ |
 | `/v1/sponsors` | スポンサー別の賞・作品・大会数 |
-| `/v1/sponsors/{id}/summary` | スポンサー別の大会内訳 |
+| `/v1/sponsors/{id}/summary` | スポンサー別の大会内訳と賞名 |
 | `/v1/trends` | 開催年別の提出・受賞・ファイナリスト数 |
 | `/v1/tags` | タグ別の作品数。タグ付け前は空配列 |
 
