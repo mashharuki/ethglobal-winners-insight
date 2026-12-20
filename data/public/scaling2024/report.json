@@ -1,0 +1,18 @@
+{
+  "eventSlug": "scaling2024",
+  "startedAt": "2026-12-20T04:47:02.946Z",
+  "finishedAt": "2026-12-20T04:47:02.991Z",
+  "listPages": 7,
+  "cards": 198,
+  "winnerCards": 97,
+  "finalistCards": 8,
+  "detailsRequested": 0,
+  "detailsFetched": 198,
+  "detailsFailed": 0,
+  "prizeLines": 162,
+  "prizeLinesParsed": 162,
+  "prizeParseRate": 1,
+  "creditsConsumed": 0,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}

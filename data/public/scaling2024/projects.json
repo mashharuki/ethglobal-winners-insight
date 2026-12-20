@@ -1,0 +1,5648 @@
+[
+  {
+    "id": "gvaa8",
+    "slug": "football",
+    "url": "https://ethglobal.com/showcase/football-gvaa8",
+    "eventSlug": "scaling2024",
+    "title": "Football",
+    "tagline": "on-chain football manager game that leverages the privacy that TEN Protocol provides to hide players' strategies from opponents.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Football",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "5xkcw",
+    "slug": "thegen",
+    "url": "https://ethglobal.com/showcase/thegen-5xkcw",
+    "eventSlug": "scaling2024",
+    "title": "TheGen",
+    "tagline": "Farcaster Frame for creators with temporary 'stories' gated by paid monthly membership.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "TheGen",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "44uec",
+    "slug": "concordia",
+    "url": "https://ethglobal.com/showcase/concordia-44uec",
+    "eventSlug": "scaling2024",
+    "title": "🤜🏻Concordia🤛🏻",
+    "tagline": "Concordia, whose name is  inspired by the god of peace, agreement, well-being and harmony in Roman Mythology, is a project announcement platform that aims to bring together people working in different fields in web3 in the most harmonious and easiest way.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "🤜🏻Concordia🤛🏻",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "43q2j",
+    "slug": "smartcompiler",
+    "url": "https://ethglobal.com/showcase/smartcompiler-43q2j",
+    "eventSlug": "scaling2024",
+    "title": "SmartCompiler",
+    "tagline": "With a focus on the user, SmartCompiler transforms Solidity compilation by providing a feature-rich suite that prioritizes security, performance, and accessibility. With a paymaster system, account abstraction, and one-click deployment across several chains.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SmartCompiler",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "orhg3",
+    "slug": "verifylearning",
+    "url": "https://ethglobal.com/showcase/verifylearning-orhg3",
+    "eventSlug": "scaling2024",
+    "title": "VerifyLearning",
+    "tagline": "Machine Learning data should be private. It requires high computation and hence not scalable",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "VerifyLearning",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "8hj73",
+    "slug": "z0wallet",
+    "url": "https://ethglobal.com/showcase/z0wallet-8hj73",
+    "eventSlug": "scaling2024",
+    "title": "z0Wallet",
+    "tagline": "Z0Wallet Is a privacy focused multi sig wallet powered by the risc0 stack",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "z0Wallet",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "RISC Zero",
+          "prizeName": "ZK Coprocessor Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "RISC Zero - ZK Coprocessor Bounty"
+        },
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "61m9b",
+    "slug": "authchain-fhe-auth",
+    "url": "https://ethglobal.com/showcase/authchain-fhe-auth-61m9b",
+    "eventSlug": "scaling2024",
+    "title": "AuthChain:FHE Auth",
+    "tagline": "AuthChain is a decentralized authentication app leveraging blockchain, passkeys, and Fully Homomorphic Encryption (FHE).",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AuthChain:FHE Auth",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "97dk1",
+    "slug": "onchain-data-frame",
+    "url": "https://ethglobal.com/showcase/onchain-data-frame-97dk1",
+    "eventSlug": "scaling2024",
+    "title": "onchain data frame",
+    "tagline": "A frame generator for on chain data , starting with trx hash details and accoutn details on that network summarized onto a frame",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "onchain data frame",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "ic7ss",
+    "slug": "conwal",
+    "url": "https://ethglobal.com/showcase/conwal-ic7ss",
+    "eventSlug": "scaling2024",
+    "title": "ConWal",
+    "tagline": "ConWall is a protocol enabling secure connections between decentralized applications (dApps) and cryptocurrency wallets. It facilitates seamless interaction by scanning QR codes, allowing users to securely access their funds",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ConWal",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "6x1tw",
+    "slug": "verificador",
+    "url": "https://ethglobal.com/showcase/verificador-6x1tw",
+    "eventSlug": "scaling2024",
+    "title": "Verificador",
+    "tagline": "Deep-fake verification platform using C2PA protocol to verify media file's metadata",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Verificador",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "gh1uf",
+    "slug": "token-wizard",
+    "url": "https://ethglobal.com/showcase/token-wizard-gh1uf",
+    "eventSlug": "scaling2024",
+    "title": "Token Wizard",
+    "tagline": "TokenWizard lets users to effortlessly Mint and Deploy their ERC-20 or ERC-1115 Tokens on Arbitrum Blockchain – No Coding Skills Required! 😉",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Token Wizard",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "mbb7q",
+    "slug": "rollup-attest",
+    "url": "https://ethglobal.com/showcase/rollup-attest-mbb7q",
+    "eventSlug": "scaling2024",
+    "title": "Rollup Attest",
+    "tagline": "Redefining attestation storage with micro rollup through Sign Protocol integration",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Rollup Attest",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "v116g",
+    "slug": "neonpay-sdk",
+    "url": "https://ethglobal.com/showcase/neonpay-sdk-v116g",
+    "eventSlug": "scaling2024",
+    "title": "NeonPay (SDK)",
+    "tagline": "Integrate payments seamlessly on your website with NeonPay SDK. Accept transactions via EVM and Solana with blazing-fast speed.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NeonPay (SDK)",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "na7ob",
+    "slug": "blobmerger",
+    "url": "https://ethglobal.com/showcase/blobmerger-na7ob",
+    "eventSlug": "scaling2024",
+    "title": "BlobMerger",
+    "tagline": "Blob submission service to allow payments as per your data usage",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "BlobMerger",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Avail",
+          "prizeName": "Best appchain/rollup/project built with Avail DA",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Avail - Best appchain/rollup/project built with Avail DA"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "jcec7",
+    "slug": "ecourt",
+    "url": "https://ethglobal.com/showcase/ecourt-jcec7",
+    "eventSlug": "scaling2024",
+    "title": "ECourt",
+    "tagline": "Blockchain justice: eCourt cuts costs & delays. Sign Protocol verifies verdicts.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ECourt",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Sign Protocol",
+          "prizeName": "Technical Excellence",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Sign Protocol - Technical Excellence 2nd place"
+        },
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "hnkbo",
+    "slug": "restakesafe",
+    "url": "https://ethglobal.com/showcase/restakesafe-hnkbo",
+    "eventSlug": "scaling2024",
+    "title": "RestakeSafe",
+    "tagline": "Explore blockchain security with our Decentralized Safety Factor Calculator on Bacalhau! It dynamically evaluates economic vulnerabilities by calculating Safety Factor in real-time.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "RestakeSafe",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "q1b7z",
+    "slug": "zksocial",
+    "url": "https://ethglobal.com/showcase/zksocial-q1b7z",
+    "eventSlug": "scaling2024",
+    "title": "zkSocial",
+    "tagline": "This project introduces a novel approach by integrating Zero-Knowledge Machine Learning (ZKML) into social media interactions",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "zkSocial",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "ke4se",
+    "slug": "shadow-pay",
+    "url": "https://ethglobal.com/showcase/shadow-pay-ke4se",
+    "eventSlug": "scaling2024",
+    "title": "Shadow Pay",
+    "tagline": "Shadow Pay is a privacy preserving p2p transaction platform where only the parties directly involved have knowledge of the transfer details, i.e., the receiver's details is only known to the sender and the receiver",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Shadow Pay",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "q9gmv",
+    "slug": "anti-sandwich",
+    "url": "https://ethglobal.com/showcase/anti-sandwich-q9gmv",
+    "eventSlug": "scaling2024",
+    "title": "Anti-Sandwich 🚫🥪",
+    "tagline": "Anti-Sandwich: Verifying canonical order of transactions in a multicall execution using RISC Zero proofs.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Anti-Sandwich 🚫🥪",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "ovyyv",
+    "slug": "pixelpulse",
+    "url": "https://ethglobal.com/showcase/pixelpulse-ovyyv",
+    "eventSlug": "scaling2024",
+    "title": "PixelPulse",
+    "tagline": "An innovative social media platform where your experiences come to life through text and AI-generated images. Each post becomes an memory through NFT masterpiece shared across social media platforms!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PixelPulse",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "gc864",
+    "slug": "witnessbase",
+    "url": "https://ethglobal.com/showcase/witnessbase-gc864",
+    "eventSlug": "scaling2024",
+    "title": "WitnessBase",
+    "tagline": "WitnessBase: Creates proofs for unregistered product innovations with blockchain verification. Say goodbye to lengthy registration processes and hello to streamlined authenticity protection.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "WitnessBase",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "j91hz",
+    "slug": "warrlord",
+    "url": "https://ethglobal.com/showcase/warrlord-j91hz",
+    "eventSlug": "scaling2024",
+    "title": "Warrlord",
+    "tagline": "Warlord is a game inspired by COC and built around Defi + Account Abstraction + RISC0-ZKVM",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Warrlord",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "o95re",
+    "slug": "cryptocrep",
+    "url": "https://ethglobal.com/showcase/cryptocrep-o95re",
+    "eventSlug": "scaling2024",
+    "title": "cryptoCrep",
+    "tagline": "CryptoCrep is an AI-driven investment platform offering smart contract auditing, user-friendly interfaces, and automated copy trading",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "cryptoCrep",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "0z0tn",
+    "slug": "arbitrum-polling",
+    "url": "https://ethglobal.com/showcase/arbitrum-polling-0z0tn",
+    "eventSlug": "scaling2024",
+    "title": "Arbitrum Polling",
+    "tagline": "SimplePoll manages poll creation, voting, and tallying. It enforces a minimum contribution for voting, thus, poll creators can earn.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Arbitrum Polling",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "v28je",
+    "slug": "fleetfaceoff",
+    "url": "https://ethglobal.com/showcase/fleetfaceoff-v28je",
+    "eventSlug": "scaling2024",
+    "title": "FleetFaceoff",
+    "tagline": "classic Battleship game that leverages zero-knowledge proofs and blockchain technology",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FleetFaceoff",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "hnkd0",
+    "slug": "gnosis-social",
+    "url": "https://ethglobal.com/showcase/gnosis-social-hnkd0",
+    "eventSlug": "scaling2024",
+    "title": "Gnosis-Social",
+    "tagline": "Gnosis Social: Simplifying DAO creation and management with innovative features, seamless integration, and enhanced security for decentralized collaboration.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "spp1v"
+    ],
+    "detail": {
+      "title": "Gnosis-Social",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "99mi9",
+    "slug": "rollup-records",
+    "url": "https://ethglobal.com/showcase/rollup-records-99mi9",
+    "eventSlug": "scaling2024",
+    "title": "Rollup Records",
+    "tagline": "Revolutionizing DeFi with our tailored micro-rollup, empowered by Stackr's SDK and RiscZero zkVM for efficient order matching",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Rollup Records",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "xs9q2",
+    "slug": "zkcraft",
+    "url": "https://ethglobal.com/showcase/zkcraft-xs9q2",
+    "eventSlug": "scaling2024",
+    "title": "zkCraft",
+    "tagline": "Own and evolve unique AI-powered fighters in a revolutionary game with dynamic NFTs",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "spp1v"
+    ],
+    "detail": {
+      "title": "zkCraft",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "0b003",
+    "slug": "greendotpush",
+    "url": "https://ethglobal.com/showcase/greendotpush-0b003",
+    "eventSlug": "scaling2024",
+    "title": "GreenDotPush",
+    "tagline": "Addressing the challenge of renewable energy integration, our project incentivizes individual contributions to the grid, making sustainable energy more accessible and rewarding.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GreenDotPush",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "3iyxh",
+    "slug": "fhe-vickrey-auction",
+    "url": "https://ethglobal.com/showcase/fhe-vickrey-auction-3iyxh",
+    "eventSlug": "scaling2024",
+    "title": "FHE Vickrey Auction",
+    "tagline": "We implements a Vickrey auction, a type of sealed-bid second-price auction, using fully homomorphic encryption (FHE) with Zama's Fhevm library. FHE allows data to be computed while encrypted, providing privacy for bidders while maintaining accurate auction results.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FHE Vickrey Auction",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "q0peq",
+    "slug": "memester",
+    "url": "https://ethglobal.com/showcase/memester-q0peq",
+    "eventSlug": "scaling2024",
+    "title": "Memester",
+    "tagline": "Memester: Create, Share, and  Earn — Where Your Memes Matter",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Memester",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "03763",
+    "slug": "greenlink",
+    "url": "https://ethglobal.com/showcase/greenlink-03763",
+    "eventSlug": "scaling2024",
+    "title": "GreenLink",
+    "tagline": "GreenLink is a revolutionary project that aims to transform waste recycling practices by leveraging blockchain technology and sustainability principles.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "spp1v"
+    ],
+    "detail": {
+      "title": "GreenLink",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "s8ion",
+    "slug": "econotrust",
+    "url": "https://ethglobal.com/showcase/econotrust-s8ion",
+    "eventSlug": "scaling2024",
+    "title": "EconoTrust",
+    "tagline": "EconoTrust Layer: Enhancing Filecoin's ecosystem with a secure cryptographic framework. We're pioneering trust via Restaking, optimizing capital with IPC Subnets, and boosting network integrity and growth. #Blockchain #Filecoin #Cryptoeconomics",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "EconoTrust",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "dacph",
+    "slug": "quadfund",
+    "url": "https://ethglobal.com/showcase/quadfund-dacph",
+    "eventSlug": "scaling2024",
+    "title": "QuadFund",
+    "tagline": "Open platform for project funding and support, where individuals can present their projects, and each person gets one vote per project.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "QuadFund",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "9tfiz",
+    "slug": "loyaltylinx",
+    "url": "https://ethglobal.com/showcase/loyaltylinx-9tfiz",
+    "eventSlug": "scaling2024",
+    "title": "LoyaltyLinx",
+    "tagline": "LoyaltyLinx demonstrates how blockchain technology can be leveraged to create innovative loyalty market systems that reward user engagement and foster community interaction.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "LoyaltyLinx",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "7gnec",
+    "slug": "novastride",
+    "url": "https://ethglobal.com/showcase/novastride-7gnec",
+    "eventSlug": "scaling2024",
+    "title": "NovaStride",
+    "tagline": "DAO for managing hackathons where the community plans the pre-hackathon phase.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NovaStride",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "ai1d9",
+    "slug": "omnichain-deployer",
+    "url": "https://ethglobal.com/showcase/omnichain-deployer-ai1d9",
+    "eventSlug": "scaling2024",
+    "title": "Omnichain Deployer",
+    "tagline": "A hardhat plugin that allows developers to deploy contracts to exact same addresses and verify them on multiple networks (Layer 2 or any EVM compatible network) with few commands.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "vy7pe"
+    ],
+    "detail": {
+      "title": "Omnichain Deployer",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Morph",
+          "prizeName": "Runner Ups",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Morph - Runner Ups"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "q5x5t",
+    "slug": "zkode",
+    "url": "https://ethglobal.com/showcase/zkode-q5x5t",
+    "eventSlug": "scaling2024",
+    "title": "zKode",
+    "tagline": "Revolutionizing Code Verification and Work Trust in Development",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "zKode",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "zf59k",
+    "slug": "prepaidgas",
+    "url": "https://ethglobal.com/showcase/prepaidgas-zf59k",
+    "eventSlug": "scaling2024",
+    "title": "prepaidGas",
+    "tagline": "PrepaidGas allows to buy Gas in advance and use it later. First ETH Gas futures market",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "prepaidGas",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "mytji",
+    "slug": "txfusion",
+    "url": "https://ethglobal.com/showcase/txfusion-mytji",
+    "eventSlug": "scaling2024",
+    "title": "TxFusion",
+    "tagline": "TxFusion is a platform that allows users to perform multiple transactions in a single call and signature using the new EIP5792",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "spp1v",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "TxFusion",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "Scaling Ethereum Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 Scaling Ethereum Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "tjm5t",
+    "slug": "pompom-protocol",
+    "url": "https://ethglobal.com/showcase/pompom-protocol-tjm5t",
+    "eventSlug": "scaling2024",
+    "title": "Pompom Protocol",
+    "tagline": "Borrow money for your hackathon stake with your credit score",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Pompom Protocol",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "dofn3",
+    "slug": "caramel",
+    "url": "https://ethglobal.com/showcase/caramel-dofn3",
+    "eventSlug": "scaling2024",
+    "title": "Caramel",
+    "tagline": "Our tool automates the deployment of Rust smart contracts across blockchain networks by translating them into multiple languages using AI, streamlining development and enhancing scalability.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Caramel",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "26ima",
+    "slug": "coincast",
+    "url": "https://ethglobal.com/showcase/coincast-26ima",
+    "eventSlug": "scaling2024",
+    "title": "Coincast",
+    "tagline": "Empowering creators to deploy and distribute ERC1155 NFT collections via Farcaster Frames, leveraging multi-chain support and Farcaster's 50k+ DAU distribution layer for audience growth.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "spp1v"
+    ],
+    "detail": {
+      "title": "Coincast",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "ihd8a",
+    "slug": "sage-wallet",
+    "url": "https://ethglobal.com/showcase/sage-wallet-ihd8a",
+    "eventSlug": "scaling2024",
+    "title": "Sage Wallet",
+    "tagline": "Sage is an ERC 4337 wallet with MPC(TSS) key management that uses attestation, device and Oauth factors for better UX and a highly secure experience",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9z8z1",
+      "5e2gc"
+    ],
+    "detail": {
+      "title": "Sage Wallet",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Gnosis Chain",
+          "prizeName": "Build consumer focused products on Gnosis Chain for web3 users",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "Gnosis Chain - Build consumer focused products on Gnosis Chain for web3 users 3rd place"
+        },
+        {
+          "sponsor": "Curvegrid",
+          "prizeName": "The Curvegrid Prize",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Curvegrid - The Curvegrid Prize 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "1jjg5",
+    "slug": "zkproof-portal",
+    "url": "https://ethglobal.com/showcase/zkproof-portal-1jjg5",
+    "eventSlug": "scaling2024",
+    "title": "ZkProof Portal",
+    "tagline": "ZKProof Portal  is a decentralized marketplace where developers can list zero-knowledge proof tasks and provers can bid to complete them.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "910t9"
+    ],
+    "detail": {
+      "title": "ZkProof Portal",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Avail",
+          "prizeName": "Best appchain/rollup/project built with Avail DA",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Avail - Best appchain/rollup/project built with Avail DA"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "f8t38",
+    "slug": "next-pay",
+    "url": "https://ethglobal.com/showcase/next-pay-f8t38",
+    "eventSlug": "scaling2024",
+    "title": "Next Pay",
+    "tagline": "Next pay enables Buy Now Pay Later financing on top of Gnosis Pay card.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9z8z1"
+    ],
+    "detail": {
+      "title": "Next Pay",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Gnosis Chain",
+          "prizeName": "Build cross chain application using Hashi",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Gnosis Chain - Build cross chain application using Hashi"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "t8yjp",
+    "slug": "fi",
+    "url": "https://ethglobal.com/showcase/fi-t8yjp",
+    "eventSlug": "scaling2024",
+    "title": "FI",
+    "tagline": "Welcome to Finance! Report errors, earn rewards 💰, drive digital innovation.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FI",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "9vs0x",
+    "slug": "ghostpay",
+    "url": "https://ethglobal.com/showcase/ghostpay-9vs0x",
+    "eventSlug": "scaling2024",
+    "title": "GhostPay",
+    "tagline": "Defi application that let you send and receive funds anonymously with just a link",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GhostPay",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "nbi9f",
+    "slug": "signkaleidoscope",
+    "url": "https://ethglobal.com/showcase/signkaleidoscope-nbi9f",
+    "eventSlug": "scaling2024",
+    "title": "SignKaleidoscope",
+    "tagline": "Explore attestations on Sign Protocol with a dynamic graph visualization!",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "qdgjh",
+      "qdgjh",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "SignKaleidoscope",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Sign Protocol",
+          "prizeName": "Overall Best Project",
+          "placement": "4th place",
+          "isFinalist": false,
+          "raw": "Sign Protocol - Overall Best Project 4th place"
+        },
+        {
+          "sponsor": "Sign Protocol",
+          "prizeName": "Best UX (User Experience)",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Sign Protocol - Best UX (User Experience) 1st place"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "Scaling Ethereum Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 Scaling Ethereum Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "2cpmv",
+    "slug": "tradier",
+    "url": "https://ethglobal.com/showcase/tradier-2cpmv",
+    "eventSlug": "scaling2024",
+    "title": "Tradier",
+    "tagline": "A decentralized algorithmic trading bot marketplace and platform.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Tradier",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "40wjr",
+    "slug": "zkpoapcommunities",
+    "url": "https://ethglobal.com/showcase/zkpoapcommunities-40wjr",
+    "eventSlug": "scaling2024",
+    "title": "zkPoapCommunities",
+    "tagline": "Prove you own a POAP from a specific event, without revealing your wallet address!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "axdu9"
+    ],
+    "detail": {
+      "title": "zkPoapCommunities",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "RISC Zero",
+          "prizeName": "ZK Coprocessor Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "RISC Zero - ZK Coprocessor Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "71hzt",
+    "slug": "emulated-pairings",
+    "url": "https://ethglobal.com/showcase/emulated-pairings-71hzt",
+    "eventSlug": "scaling2024",
+    "title": "🔥 Emulated pairings",
+    "tagline": "Fiat-Shamir and Schwartz-Zippel for Faster Emulated Pairings",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "🔥 Emulated pairings",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "7hsu0",
+    "slug": "eventpass",
+    "url": "https://ethglobal.com/showcase/eventpass-7hsu0",
+    "eventSlug": "scaling2024",
+    "title": "EventPass",
+    "tagline": "The EventPass is used to issue event tickets for your event using blockchain.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "EventPass",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "5gr8d",
+    "slug": "caos",
+    "url": "https://ethglobal.com/showcase/caos-5gr8d",
+    "eventSlug": "scaling2024",
+    "title": "CAOS",
+    "tagline": "Web3 All-in-one property management software to cultivate a more integrated and transparent environment through improved resource management practices.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CAOS",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "62cjn",
+    "slug": "tokenforge",
+    "url": "https://ethglobal.com/showcase/tokenforge-62cjn",
+    "eventSlug": "scaling2024",
+    "title": "TokenForge",
+    "tagline": "TokenForge: Forge Your ERC20 on Polygon Mumbai This is Faucet platform for ERC20 Token Called Avalon which is on Polygon-mumbai chain and It is also Your ERC20 Token maker Dapp fully compatible with polygon-mumbai chain now But in future it will compatible with most of chains",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "TokenForge",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "redop",
+    "slug": "onlypics",
+    "url": "https://ethglobal.com/showcase/onlypics-redop",
+    "eventSlug": "scaling2024",
+    "title": "OnlyPics",
+    "tagline": "Social Network made by humans, to humans. We believe in human interactions and a little bit on fun in the bidding of pictures.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "OnlyPics",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "u1902",
+    "slug": "dukkan",
+    "url": "https://ethglobal.com/showcase/dukkan-u1902",
+    "eventSlug": "scaling2024",
+    "title": "Dukkan",
+    "tagline": "Smart Contract Debuger. A modern, clean version of Scaffold-ETH with NextJS, RainbowKit, Wagmi and Typescript.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Dukkan",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "39kps",
+    "slug": "reuwu",
+    "url": "https://ethglobal.com/showcase/reuwu-39kps",
+    "eventSlug": "scaling2024",
+    "title": "Reuwu",
+    "tagline": "Platform to post reviews about movies and earn tip for quality reviews.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Reuwu",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "krzdn",
+    "slug": "privpay",
+    "url": "https://ethglobal.com/showcase/privpay-krzdn",
+    "eventSlug": "scaling2024",
+    "title": "PrivPay",
+    "tagline": "Priv-Pay, the DeFi application to receive and send payments with just simple Link, no need to reveal your address. Make Payments with Privacy",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PrivPay",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "h9ujj",
+    "slug": "hi",
+    "url": "https://ethglobal.com/showcase/hi-h9ujj",
+    "eventSlug": "scaling2024",
+    "title": "hi",
+    "tagline": "NAhttps://bruh.xyzhttps://bruh.xyzhttps://bruh.xyzhttps://bruh.xyzhttps://bruh.xyz",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "hi",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "0fmr0",
+    "slug": "delegate",
+    "url": "https://ethglobal.com/showcase/delegate-0fmr0",
+    "eventSlug": "scaling2024",
+    "title": "DeleGate",
+    "tagline": "DeleGate is a smart contract wallet that leverages Sign Protocol’s attestation for role-based access management, enhancing automation, team management, and transparency in decentralized operations.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qdgjh",
+      "spp1v"
+    ],
+    "detail": {
+      "title": "DeleGate",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Sign Protocol",
+          "prizeName": "Technical Excellence",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "Sign Protocol - Technical Excellence 3rd place"
+        },
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "nou06",
+    "slug": "promise",
+    "url": "https://ethglobal.com/showcase/promise-nou06",
+    "eventSlug": "scaling2024",
+    "title": "Promise",
+    "tagline": "A Reliable Digital Promise Verification Platform where 2 users can create promises",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Promise",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "fn7xw",
+    "slug": "cryptowebgen",
+    "url": "https://ethglobal.com/showcase/cryptowebgen-fn7xw",
+    "eventSlug": "scaling2024",
+    "title": "CryptoWebGen",
+    "tagline": "Decentralized Website Generator with Ethereum Integration, Decentralized Website Generator with Ethereum Integration is a groundbreaking platform that empowers users to create, deploy, and manage custom websites in a decentralized manner.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CryptoWebGen",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "v65cs",
+    "slug": "ethereuml10nservice",
+    "url": "https://ethglobal.com/showcase/ethereuml10nservice-v65cs",
+    "eventSlug": "scaling2024",
+    "title": "EthereumL10nService",
+    "tagline": "decentralized translation network with AI & human attestors, to onboard next billion users of Ethereum",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "9zj01",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "EthereumL10nService",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Filecoin",
+          "prizeName": "Decentralize your dApps with Filecoin - Runner Ups",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Filecoin - Decentralize your dApps with Filecoin - Runner Ups"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "Scaling Ethereum Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 Scaling Ethereum Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "syy57",
+    "slug": "ai-chain",
+    "url": "https://ethglobal.com/showcase/ai-chain-syy57",
+    "eventSlug": "scaling2024",
+    "title": "AI CHAIN",
+    "tagline": "This project is a basic React application integrated with Ethereum, enabling users to manage AI model states via a blockchain interface developed in Rust using the Stylus SDK.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "spp1v"
+    ],
+    "detail": {
+      "title": "AI CHAIN",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "fh3ka",
+    "slug": "waves",
+    "url": "https://ethglobal.com/showcase/waves-fh3ka",
+    "eventSlug": "scaling2024",
+    "title": "Waves",
+    "tagline": "Waves is a Decentralised Social Network built on Arbitrum Sepolia",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "spp1v"
+    ],
+    "detail": {
+      "title": "Waves",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "4b9fr",
+    "slug": "handshake",
+    "url": "https://ethglobal.com/showcase/handshake-4b9fr",
+    "eventSlug": "scaling2024",
+    "title": "Handshake",
+    "tagline": "Handshake allows two parties to engage in secure chat sessions and sign the conversation as a proof of their interaction. Once the chat is signed, it is stored on the blockchain, providing an immutable and verifiable record of the conversation.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Handshake",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Filecoin",
+          "prizeName": "Decentralize your dApps with Filecoin - Runner Ups",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Filecoin - Decentralize your dApps with Filecoin - Runner Ups"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "xyw8p",
+    "slug": "balancecraft",
+    "url": "https://ethglobal.com/showcase/balancecraft-xyw8p",
+    "eventSlug": "scaling2024",
+    "title": "BalanceCraft",
+    "tagline": "BalanceCraft: Send ETH, mint unique NFTs. Each transaction creates personalized NFTs, adjusting attributes based on deposited ETH. Accumulate ETH to unlock prestigious ranks. Withdraw funds anytime.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "spp1v"
+    ],
+    "detail": {
+      "title": "BalanceCraft",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "66f7m",
+    "slug": "certified",
+    "url": "https://ethglobal.com/showcase/certified-66f7m",
+    "eventSlug": "scaling2024",
+    "title": "Certified",
+    "tagline": "Simplifying Certification on Blockchain. Identity infrastructure that facilitate on-chain certificate issuance and management for customers without a wallet, powered by Sign Protocol. Certificates can be shared to LinkedIn, X, and more platforms effortlessly with one click.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Certified",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "aa7q5",
+    "slug": "wasm-ipfs-serverless",
+    "url": "https://ethglobal.com/showcase/wasm-ipfs-serverless-aa7q5",
+    "eventSlug": "scaling2024",
+    "title": "WASM-IPFS-Serverless",
+    "tagline": "WASM-IPFS-Serverless is an innovative framework that seamlessly integrates WebAssembly computing with IPFS storage and retrieval, offering a robust serverless solution for decentralized applications (dApps).",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "WASM-IPFS-Serverless",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Filecoin",
+          "prizeName": "Decentralize your dApps with Filecoin",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Filecoin - Decentralize your dApps with Filecoin 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "d943d",
+    "slug": "styluszeppelin",
+    "url": "https://ethglobal.com/showcase/styluszeppelin-d943d",
+    "eventSlug": "scaling2024",
+    "title": "StylusZeppelin",
+    "tagline": "A Rust Crate for secure smart contract development For Arbitrum Stylus",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "spp1v"
+    ],
+    "detail": {
+      "title": "StylusZeppelin",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "d4xis",
+    "slug": "filfetch",
+    "url": "https://ethglobal.com/showcase/filfetch-d4xis",
+    "eventSlug": "scaling2024",
+    "title": "FilFetch",
+    "tagline": "Tool to download files directly from Filecoin miner to your local system or view file in the browser.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FilFetch",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "30xx6",
+    "slug": "frameecom",
+    "url": "https://ethglobal.com/showcase/frameecom-30xx6",
+    "eventSlug": "scaling2024",
+    "title": "frameEcom",
+    "tagline": "Sellers can sell products on arbsepolia chain by create accounts via Google, upload products with fixed price then get their sharable frame links. Buyers view the product details, purchase items, entering shipping addresses post-payment for seller visibility and for shipping",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "spp1v",
+      "spp1v"
+    ],
+    "detail": {
+      "title": "frameEcom",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "DeSoc",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Arbitrum - DeSoc 1st place"
+        },
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "7uf4m",
+    "slug": "ipme",
+    "url": "https://ethglobal.com/showcase/ipme-7uf4m",
+    "eventSlug": "scaling2024",
+    "title": "ipme",
+    "tagline": "Integrating Story and Sign Protocols ensures the integrity of licensing terms, making it straightforward for creators to monetize their work and for users to trust and verify IP transactions on the blockchain.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qdgjh"
+    ],
+    "detail": {
+      "title": "ipme",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Sign Protocol",
+          "prizeName": "Technical Excellence",
+          "placement": "4th place",
+          "isFinalist": false,
+          "raw": "Sign Protocol - Technical Excellence 4th place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "e3doc",
+    "slug": "neonexus",
+    "url": "https://ethglobal.com/showcase/neonexus-e3doc",
+    "eventSlug": "scaling2024",
+    "title": "NeoNexus",
+    "tagline": "NeoNexus overcomes traditional AMM challenges with a high-performance, fully on-chain order book, enabled by Neon's low-cost, high-volume transaction capabilities. Experience the future of trading with enhanced stability, market depth, and seamless execution.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NeoNexus",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "wtqp7",
+    "slug": "sceth",
+    "url": "https://ethglobal.com/showcase/sceth-wtqp7",
+    "eventSlug": "scaling2024",
+    "title": "sceth",
+    "tagline": "Developing a light client for ethereum , proving the consensus through zero-knowledge , effectively making it a zk-Light Client enabling to make trustless zk-Bridges",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "sceth",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "miw16",
+    "slug": "propshare",
+    "url": "https://ethglobal.com/showcase/propshare-miw16",
+    "eventSlug": "scaling2024",
+    "title": "PropShare",
+    "tagline": "PropShare: Empowering fractional ownership and transparent rentals through blockchain technology and the Sign Protocol",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PropShare",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "p8nva",
+    "slug": "zkbiometric",
+    "url": "https://ethglobal.com/showcase/zkbiometric-p8nva",
+    "eventSlug": "scaling2024",
+    "title": "zkbiometric",
+    "tagline": "Our system enhances authentication by securely verifying biometric onboarding data against a real-time challenge within a zkVM, using zero-knowledge proofs to ensure robust identity confirmation and maintain user privacy.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "axdu9"
+    ],
+    "detail": {
+      "title": "zkbiometric",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "RISC Zero",
+          "prizeName": "On-chain Identity Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "RISC Zero - On-chain Identity Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "2pczu",
+    "slug": "decoupon",
+    "url": "https://ethglobal.com/showcase/decoupon-2pczu",
+    "eventSlug": "scaling2024",
+    "title": "DeCoupon",
+    "tagline": "Get visibility and start marketing by providing coupons based on users on-chain activity",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "spp1v"
+    ],
+    "detail": {
+      "title": "DeCoupon",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "r8c4k",
+    "slug": "tokenbound-6551",
+    "url": "https://ethglobal.com/showcase/tokenbound-6551-r8c4k",
+    "eventSlug": "scaling2024",
+    "title": "TokenBound 6551",
+    "tagline": "ERC6551 Token Bound Account Project enables creation of token-bound accounts associated with ERC721 NFTs on Arbitrum Sepolia. Mint an NFT, then create an account bound to it. Verified contracts deployed.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "spp1v"
+    ],
+    "detail": {
+      "title": "TokenBound 6551",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "0cbx1",
+    "slug": "ascend",
+    "url": "https://ethglobal.com/showcase/ascend-0cbx1",
+    "eventSlug": "scaling2024",
+    "title": "Ascend",
+    "tagline": "Unlocking Social Capital with a Cross-Chain xNFT Marketplace for Tokenized Social Assets",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "spp1v"
+    ],
+    "detail": {
+      "title": "Ascend",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "w9pq7",
+    "slug": "nft-marketplace",
+    "url": "https://ethglobal.com/showcase/nft-marketplace-w9pq7",
+    "eventSlug": "scaling2024",
+    "title": "NFT Marketplace",
+    "tagline": "Revolutionize the art world with our cutting-edge NFT marketplace. Empowering creators to tokenize and sell their digital assets securely and transparently, while offering collectors unparalleled access to unique and authenticated digital art pieces.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFT Marketplace",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "zovqn",
+    "slug": "blockestate",
+    "url": "https://ethglobal.com/showcase/blockestate-zovqn",
+    "eventSlug": "scaling2024",
+    "title": "BlockEstate",
+    "tagline": "Revolutionize renting with our decentralized app! Seamlessly transition from renter to owner through flexible payment options, smart contracts, and transparent processes. Say hello to hassle-free homeownership!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "BlockEstate",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "zn7f2",
+    "slug": "de-bulletin",
+    "url": "https://ethglobal.com/showcase/de-bulletin-zn7f2",
+    "eventSlug": "scaling2024",
+    "title": "De Bulletin",
+    "tagline": "De Bulletin is a decentralised bulletin board of users. Users can publish an article for instance and other users can interact with the article and reward the creator.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "De Bulletin",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "72ooz",
+    "slug": "moonspin",
+    "url": "https://ethglobal.com/showcase/moonspin-72ooz",
+    "eventSlug": "scaling2024",
+    "title": "MoonSpin",
+    "tagline": "Multi-Modal AI Powered Adventure Game! Explore the Dungeons as a Warrior, Fight Demons and Find Treasures (NFTs) that convert into Real world Money!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MoonSpin",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "a3bo2",
+    "slug": "ecouponsweb3",
+    "url": "https://ethglobal.com/showcase/ecouponsweb3-a3bo2",
+    "eventSlug": "scaling2024",
+    "title": "eCouponsWeb3",
+    "tagline": "A webapp to enable vendors to create eCoupons offering discounts on different products/services and enable users to mint eCoupons to be used on e-commerce marketplaces in which products are purchased at a lower price using the minted eCoupon",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "spp1v"
+    ],
+    "detail": {
+      "title": "eCouponsWeb3",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "8adts",
+    "slug": "code-insurance",
+    "url": "https://ethglobal.com/showcase/code-insurance-8adts",
+    "eventSlug": "scaling2024",
+    "title": "Code Insurance",
+    "tagline": "Demonstration of creating proofs for code deployment using Witness",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Code Insurance",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "hin4g",
+    "slug": "eth-garage",
+    "url": "https://ethglobal.com/showcase/eth-garage-hin4g",
+    "eventSlug": "scaling2024",
+    "title": "Eth Garage",
+    "tagline": "Track, trace and record repair work orders, invoices and receipts for vehicles using Sign Protocol, DeSoC using Farcaster on Gnosis Chain and Arbitrum SDK, analytics tools on Filecoin and Arbitrum Stylus Testnet and Web3 ecosystem tools on Avail.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "0p5er",
+      "9zj01",
+      "spp1v"
+    ],
+    "detail": {
+      "title": "Eth Garage",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Neon EVM",
+          "prizeName": "Best Use Case of Neon EVM",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Neon EVM - Best Use Case of Neon EVM 2nd place"
+        },
+        {
+          "sponsor": "Filecoin",
+          "prizeName": "Decentralize your dApps with Filecoin - Runner Ups",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Filecoin - Decentralize your dApps with Filecoin - Runner Ups"
+        },
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "b8t2c",
+    "slug": "nillionhealthcare",
+    "url": "https://ethglobal.com/showcase/nillionhealthcare-b8t2c",
+    "eventSlug": "scaling2024",
+    "title": "NillionHealthcare",
+    "tagline": "Program to showcase blind computation between healthcare datasets.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NillionHealthcare",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "3m8qh",
+    "slug": "hearttofind",
+    "url": "https://ethglobal.com/showcase/hearttofind-3m8qh",
+    "eventSlug": "scaling2024",
+    "title": "HeartToFind",
+    "tagline": "Unlock your word search prowess and earn HeartBits along the way!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9z8z1",
+      "spp1v"
+    ],
+    "detail": {
+      "title": "HeartToFind",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Gnosis Chain",
+          "prizeName": "Build new consumer experiences on Farcaster/Lens/dApps with Fileverse",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Gnosis Chain - Build new consumer experiences on Farcaster/Lens/dApps with Fileverse"
+        },
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "3vfxo",
+    "slug": "neonpay",
+    "url": "https://ethglobal.com/showcase/neonpay-3vfxo",
+    "eventSlug": "scaling2024",
+    "title": "NeonPay",
+    "tagline": "A simple experience to use solana pay on top of neon evm. You can send tokens from neonevm to solana.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "0p5er"
+    ],
+    "detail": {
+      "title": "NeonPay",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Neon EVM",
+          "prizeName": "Use of Neon Transfer SDK",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Neon EVM - Use of Neon Transfer SDK"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "r3dej",
+    "slug": "zkora",
+    "url": "https://ethglobal.com/showcase/zkora-r3dej",
+    "eventSlug": "scaling2024",
+    "title": "zkora",
+    "tagline": "A platform where you can write JS scripts that run in a ZK-VM to offload on-chain Solidity computations.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "axdu9"
+    ],
+    "detail": {
+      "title": "zkora",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "RISC Zero",
+          "prizeName": "Best zkVM Application",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "RISC Zero - Best zkVM Application"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "gd1s1",
+    "slug": "power-probe",
+    "url": "https://ethglobal.com/showcase/power-probe-gd1s1",
+    "eventSlug": "scaling2024",
+    "title": "Power Probe",
+    "tagline": "Power Probe utilizes Power Loom nodes to track performance metrics, offering a user-friendly dashboard for insightful analytics.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "vggw5"
+    ],
+    "detail": {
+      "title": "Power Probe",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "PowerLoom",
+          "prizeName": "Best Use of Powerloom",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "PowerLoom - Best Use of Powerloom 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "5u227",
+    "slug": "trustpoint",
+    "url": "https://ethglobal.com/showcase/trustpoint-5u227",
+    "eventSlug": "scaling2024",
+    "title": "TrustPoint",
+    "tagline": "TrustPoint revolutionizes loyalty programs with blockchain technology. This dApp allows brands to create token-based rewards, supporting permissionless co-branding to attract new customers. Users earn and redeem points across brands, leveraging NFTs for transferable rewards.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "spp1v"
+    ],
+    "detail": {
+      "title": "TrustPoint",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "iixxk",
+    "slug": "colibri",
+    "url": "https://ethglobal.com/showcase/colibri-iixxk",
+    "eventSlug": "scaling2024",
+    "title": "Colibri",
+    "tagline": "Colibri is a tool to create verifiable omni-chain balances.Colibri works with Risc0 and IPC. Users need to create a wrapped token representing the balance of a user for a certain token, then Colibri asks risc0 to create a proof of balance.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "axdu9"
+    ],
+    "detail": {
+      "title": "Colibri",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "RISC Zero",
+          "prizeName": "ZK Coprocessor Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "RISC Zero - ZK Coprocessor Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "509zq",
+    "slug": "locker",
+    "url": "https://ethglobal.com/showcase/locker-509zq",
+    "eventSlug": "scaling2024",
+    "title": "Locker",
+    "tagline": "Smart accounts that automate moving cash when you get paid on-chain.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "spp1v"
+    ],
+    "detail": {
+      "title": "Locker",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "b0904",
+    "slug": "identicall",
+    "url": "https://ethglobal.com/showcase/identicall-b0904",
+    "eventSlug": "scaling2024",
+    "title": "Identicall",
+    "tagline": "a tool designed to assist unique-identity platforms, which depend on social graphs, in fighting small-scale Sybil attacks",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Identicall",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "ht1b0",
+    "slug": "verithereum",
+    "url": "https://ethglobal.com/showcase/verithereum-ht1b0",
+    "eventSlug": "scaling2024",
+    "title": "Verithereum",
+    "tagline": "This project has been created to provide users with attested Gilts",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "spp1v"
+    ],
+    "detail": {
+      "title": "Verithereum",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "qzpnm",
+    "slug": "ai-planet",
+    "url": "https://ethglobal.com/showcase/ai-planet-qzpnm",
+    "eventSlug": "scaling2024",
+    "title": "AI Planet",
+    "tagline": "A crypto platform to launch and monetize AI apps without code",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "spp1v"
+    ],
+    "detail": {
+      "title": "AI Planet",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "kuuxc",
+    "slug": "returnx",
+    "url": "https://ethglobal.com/showcase/returnx-kuuxc",
+    "eventSlug": "scaling2024",
+    "title": "ReturnX",
+    "tagline": "Proof-of-Concept on reinforcement learning based Arbitrage Bot ( Cross-DEXes )",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "910t9",
+      "spp1v"
+    ],
+    "detail": {
+      "title": "ReturnX",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Avail",
+          "prizeName": "Best dApp deployed on Avail-powered Rollup",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Avail - Best dApp deployed on Avail-powered Rollup"
+        },
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "0gc9h",
+    "slug": "battleshipx",
+    "url": "https://ethglobal.com/showcase/battleshipx-0gc9h",
+    "eventSlug": "scaling2024",
+    "title": "BattleshipX",
+    "tagline": "Secure On-chain Battleship using Nillion's Blind Computation and EthSign Attestations",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "0accc",
+      "spp1v"
+    ],
+    "detail": {
+      "title": "BattleshipX",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Nillion",
+          "prizeName": "Best novel use case of blind computation with Nillion",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Nillion - Best novel use case of blind computation with Nillion"
+        },
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "85rfn",
+    "slug": "hashi-xtf",
+    "url": "https://ethglobal.com/showcase/hashi-xtf-85rfn",
+    "eventSlug": "scaling2024",
+    "title": "HASHI-XTF",
+    "tagline": "Integration of Gnosis-Hashi in a multichain protocol of crypto ETF for improving security (RAIHO)",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9z8z1"
+    ],
+    "detail": {
+      "title": "HASHI-XTF",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Gnosis Chain",
+          "prizeName": "Build cross chain application using Hashi",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Gnosis Chain - Build cross chain application using Hashi"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "w7yg3",
+    "slug": "nfl",
+    "url": "https://ethglobal.com/showcase/nfl-w7yg3",
+    "eventSlug": "scaling2024",
+    "title": "nfl",
+    "tagline": "Use Nillion for training federated learning models while keeping datasets private.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "nfl",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "3dqdk",
+    "slug": "gnosis-lounge",
+    "url": "https://ethglobal.com/showcase/gnosis-lounge-3dqdk",
+    "eventSlug": "scaling2024",
+    "title": "Gnosis Lounge",
+    "tagline": "A proof of concept of a loyalty and rewards infrastructure built on top of gnosis pay that allows gnosis pay card holders access airport lounges and other benefits",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9z8z1"
+    ],
+    "detail": {
+      "title": "Gnosis Lounge",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Gnosis Chain",
+          "prizeName": "Build consumer focused products on Gnosis Chain for web3 users",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Gnosis Chain - Build consumer focused products on Gnosis Chain for web3 users 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "nka1v",
+    "slug": "zkwarden",
+    "url": "https://ethglobal.com/showcase/zkwarden-nka1v",
+    "eventSlug": "scaling2024",
+    "title": "zkWarden",
+    "tagline": "The Farcaster tool employs zero-knowledge (zk) proofs for verifying user details like age and location, allowing access to restricted group chats. In a demo, users verify eligibility to receive a soulbound token, granting entry to NFT-gated communities.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "spp1v",
+      "spp1v"
+    ],
+    "detail": {
+      "title": "zkWarden",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "DeSoc",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Arbitrum - DeSoc 2nd place"
+        },
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "5wdue",
+    "slug": "openanalyze",
+    "url": "https://ethglobal.com/showcase/openanalyze-5wdue",
+    "eventSlug": "scaling2024",
+    "title": "OpenAnalyze",
+    "tagline": "OpenAnalyze is a platform where the users get incentivised for sharing analytics on chain",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01",
+      "spp1v"
+    ],
+    "detail": {
+      "title": "OpenAnalyze",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Filecoin",
+          "prizeName": "Most meaningful use of Interplanetary Consensus for scalability",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Filecoin - Most meaningful use of Interplanetary Consensus for scalability 2nd place"
+        },
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "33net",
+    "slug": "filcrm",
+    "url": "https://ethglobal.com/showcase/filcrm-33net",
+    "eventSlug": "scaling2024",
+    "title": "FilCRM",
+    "tagline": "FilCRM is a Decentralized CRM for lead management for businesses.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "FilCRM",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Filecoin",
+          "prizeName": "Decentralize your dApps with Filecoin - Runner Ups",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Filecoin - Decentralize your dApps with Filecoin - Runner Ups"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "7jdzg",
+    "slug": "happy-corn",
+    "url": "https://ethglobal.com/showcase/happy-corn-7jdzg",
+    "eventSlug": "scaling2024",
+    "title": "Happy Corn",
+    "tagline": "A user-friendly Ecommerce Marketplace for Digital Products. Seamlessly integrated with NFT minting capabilities, our platform empowers digital artists, content creators, and collectors to buy, sell, and mint customized digital products as NFTs with ease.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "spp1v"
+    ],
+    "detail": {
+      "title": "Happy Corn",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "i4ghk",
+    "slug": "promptles",
+    "url": "https://ethglobal.com/showcase/promptles-i4ghk",
+    "eventSlug": "scaling2024",
+    "title": "Promptles",
+    "tagline": "Promptles is an onchain game blending AI art with quick-witted guessing ! Create challenges, guess prompts, and compete for a spot on an onchain leaderboard secured by Sign Protocol attestations.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qdgjh",
+      "spp1v"
+    ],
+    "detail": {
+      "title": "Promptles",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Sign Protocol",
+          "prizeName": "Most Creative Use Case",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "Sign Protocol - Most Creative Use Case 3rd place"
+        },
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "8wvd8",
+    "slug": "fundpoint",
+    "url": "https://ethglobal.com/showcase/fundpoint-8wvd8",
+    "eventSlug": "scaling2024",
+    "title": "FundPoint",
+    "tagline": "Mediated proof of fund requests for banking/verification with signature and attestation",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "vy7pe",
+      "9zj01",
+      "spp1v"
+    ],
+    "detail": {
+      "title": "FundPoint",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Morph",
+          "prizeName": "Runner Ups",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Morph - Runner Ups"
+        },
+        {
+          "sponsor": "Filecoin",
+          "prizeName": "Decentralize your dApps with Filecoin",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Filecoin - Decentralize your dApps with Filecoin 2nd place"
+        },
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "mp9hk",
+    "slug": "3metrics",
+    "url": "https://ethglobal.com/showcase/3metrics-mp9hk",
+    "eventSlug": "scaling2024",
+    "title": "3Metrics",
+    "tagline": "3Metrics is a project for Scaling Ethereum, more coming soon...",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "3Metrics",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "pmkfj",
+    "slug": "life-of-game",
+    "url": "https://ethglobal.com/showcase/life-of-game-pmkfj",
+    "eventSlug": "scaling2024",
+    "title": "Life of Game",
+    "tagline": "aims to provide players with an immersive and engaging experience of taking care of a virtual pet cat.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Life of Game",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "xpbr8",
+    "slug": "fruitrush",
+    "url": "https://ethglobal.com/showcase/fruitrush-xpbr8",
+    "eventSlug": "scaling2024",
+    "title": "FruitRush",
+    "tagline": "Easy l3 roll ups deployments with custom DA + F.H.E and Z.K.P secured",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "spp1v"
+    ],
+    "detail": {
+      "title": "FruitRush",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "7v01t",
+    "slug": "complace",
+    "url": "https://ethglobal.com/showcase/complace-7v01t",
+    "eventSlug": "scaling2024",
+    "title": "Complace",
+    "tagline": "This service is a decentralized e-commerce platform built on Web3 technology, offering personalized marketplaces for sellers, secure token-based transactions, and trust verification through blockchain certification.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Complace",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Filecoin",
+          "prizeName": "Decentralize your dApps with Filecoin - Runner Ups",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Filecoin - Decentralize your dApps with Filecoin - Runner Ups"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "jbsc7",
+    "slug": "blisterb",
+    "url": "https://ethglobal.com/showcase/blisterb-jbsc7",
+    "eventSlug": "scaling2024",
+    "title": "BlisterB",
+    "tagline": "This project is for sneaker lovers and creators. Support and create a sneaker project using blockchain.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "BlisterB",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "m9adx",
+    "slug": "telepathy",
+    "url": "https://ethglobal.com/showcase/telepathy-m9adx",
+    "eventSlug": "scaling2024",
+    "title": "Telepathy",
+    "tagline": "Telepathy is an on-chain game built on IPC. It allows users to join in as a subnet validator in order to take part in the game. It is a multiplayer strategy game which uses IPC upgradable subnets",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Telepathy",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Filecoin",
+          "prizeName": "Most meaningful use of Interplanetary Consensus for scalability",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Filecoin - Most meaningful use of Interplanetary Consensus for scalability 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "69jgk",
+    "slug": "project-survivor",
+    "url": "https://ethglobal.com/showcase/project-survivor-69jgk",
+    "eventSlug": "scaling2024",
+    "title": "Project Survivor",
+    "tagline": "Survive Waves, Level Up, Conquer Foes - All with Your NFT using IPC by protocol laps",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01",
+      "spp1v"
+    ],
+    "detail": {
+      "title": "Project Survivor",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Filecoin",
+          "prizeName": "Most meaningful use of Interplanetary Consensus for scalability",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "Filecoin - Most meaningful use of Interplanetary Consensus for scalability 3rd place"
+        },
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "wr60s",
+    "slug": "ethermatch",
+    "url": "https://ethglobal.com/showcase/ethermatch-wr60s",
+    "eventSlug": "scaling2024",
+    "title": "EtherMatch",
+    "tagline": "A web3 dating platform where crypto enthusiasts go to find their true love!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "EtherMatch",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "r6suk",
+    "slug": "stylustools",
+    "url": "https://ethglobal.com/showcase/stylustools-r6suk",
+    "eventSlug": "scaling2024",
+    "title": "StylusTools",
+    "tagline": "A set of EVM smart contracts written in Rust, which make using Arbitrum Stylus much easier",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "StylusTools",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "y0op6",
+    "slug": "fs-hub",
+    "url": "https://ethglobal.com/showcase/fs-hub-y0op6",
+    "eventSlug": "scaling2024",
+    "title": "FS Hub",
+    "tagline": "Building a digital sports engagement hub commonly referred as Fantasy Sports (FS) as a modular and sufficiently decentralised solution using a collection of individual ephemeral micro-rollups representing each real-life match as events built with Stackr SDK on top of AvailDA",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FS Hub",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "vgigx",
+    "slug": "zkt-oracle",
+    "url": "https://ethglobal.com/showcase/zkt-oracle-vgigx",
+    "eventSlug": "scaling2024",
+    "title": "ZKT Oracle",
+    "tagline": "Compliance oracle using on-chain/off-chain consensus integration.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "spp1v"
+    ],
+    "detail": {
+      "title": "ZKT Oracle",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "yqkj4",
+    "slug": "cryptopatrons",
+    "url": "https://ethglobal.com/showcase/cryptopatrons-yqkj4",
+    "eventSlug": "scaling2024",
+    "title": "cryptopatrons",
+    "tagline": "Empower your creativity with CryptoPatrons! 🚀 A unique platform for creators to receive crypto donations instantly and securely, using blockchain technology. Sign up in seconds, get real-time alerts, and engage with your supporters",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "spp1v"
+    ],
+    "detail": {
+      "title": "cryptopatrons",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "dvofo",
+    "slug": "scaleml",
+    "url": "https://ethglobal.com/showcase/scaleml-dvofo",
+    "eventSlug": "scaling2024",
+    "title": "ScaleML",
+    "tagline": "Decentralized machine learning platform on Ethereum, allowing data and model sharing, monetization, and collaboration.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ScaleML",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "wvhwv",
+    "slug": "fuse-pay",
+    "url": "https://ethglobal.com/showcase/fuse-pay-wvhwv",
+    "eventSlug": "scaling2024",
+    "title": "Fuse Pay",
+    "tagline": "Fuse Pay is a decentralized payroll platform that enables businesses to seamlessly make monthly payments to their employees.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Fuse Pay",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "60y5j",
+    "slug": "museum-3",
+    "url": "https://ethglobal.com/showcase/museum-3-60y5j",
+    "eventSlug": "scaling2024",
+    "title": "Museum 3",
+    "tagline": "A Multi-Chain Web3 museum with zero-knowledge proof where users can visit museum and collect artifacts.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "spp1v"
+    ],
+    "detail": {
+      "title": "Museum 3",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "eo7jw",
+    "slug": "scientify",
+    "url": "https://ethglobal.com/showcase/scientify-eo7jw",
+    "eventSlug": "scaling2024",
+    "title": "Scientify",
+    "tagline": "A incentive mechanism for open-source scientific research using ERC 1155",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qdgjh",
+      "qdgjh",
+      "5e2gc",
+      "spp1v"
+    ],
+    "detail": {
+      "title": "Scientify",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Sign Protocol",
+          "prizeName": "Technical Excellence",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Sign Protocol - Technical Excellence 1st place"
+        },
+        {
+          "sponsor": "Sign Protocol",
+          "prizeName": "Overall Best Project",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Sign Protocol - Overall Best Project 1st place"
+        },
+        {
+          "sponsor": "Curvegrid",
+          "prizeName": "The Curvegrid Prize",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Curvegrid - The Curvegrid Prize 2nd place"
+        },
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "h7k7q",
+    "slug": "monadic-dna",
+    "url": "https://ethglobal.com/showcase/monadic-dna-h7k7q",
+    "eventSlug": "scaling2024",
+    "title": "Monadic DNA",
+    "tagline": "Privacy preserving personal genomics for health and ancestry",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "qdgjh",
+      "qdgjh",
+      "0accc",
+      "axdu9",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Monadic DNA",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Sign Protocol",
+          "prizeName": "Most Creative Use Case",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Sign Protocol - Most Creative Use Case 1st place"
+        },
+        {
+          "sponsor": "Sign Protocol",
+          "prizeName": "Overall Best Project",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Sign Protocol - Overall Best Project 2nd place"
+        },
+        {
+          "sponsor": "Nillion",
+          "prizeName": "Best novel use case of blind computation with Nillion",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Nillion - Best novel use case of blind computation with Nillion"
+        },
+        {
+          "sponsor": "RISC Zero",
+          "prizeName": "Best zkVM Application",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "RISC Zero - Best zkVM Application"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "Scaling Ethereum Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 Scaling Ethereum Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "s66cj",
+    "slug": "supply-trace",
+    "url": "https://ethglobal.com/showcase/supply-trace-s66cj",
+    "eventSlug": "scaling2024",
+    "title": "Supply Trace",
+    "tagline": "Transparent tracking and provenance of supply chain. |  Built using sign protocol",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qdgjh",
+      "spp1v"
+    ],
+    "detail": {
+      "title": "Supply Trace",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Sign Protocol",
+          "prizeName": "Best UX (User Experience)",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "Sign Protocol - Best UX (User Experience) 3rd place"
+        },
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "d3fd0",
+    "slug": "timeshare",
+    "url": "https://ethglobal.com/showcase/timeshare-d3fd0",
+    "eventSlug": "scaling2024",
+    "title": "TimeShare",
+    "tagline": "\"TimeShare\" is a revolutionary dApp that brings fractional ownership to everyday high-value items. Through blockchain technology, users can collectively own luxury cars, vacation homes, electronics, and more.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "spp1v"
+    ],
+    "detail": {
+      "title": "TimeShare",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "mz2nm",
+    "slug": "boostx",
+    "url": "https://ethglobal.com/showcase/boostx-mz2nm",
+    "eventSlug": "scaling2024",
+    "title": "BoostX",
+    "tagline": "Bootstrap your community by engaging members through incentives, powered by ERC-20 tokens.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "BoostX",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "5xqqd",
+    "slug": "closedai",
+    "url": "https://ethglobal.com/showcase/closedai-5xqqd",
+    "eventSlug": "scaling2024",
+    "title": "ClosedAI",
+    "tagline": "Store and validate AI training data without a centralized storage. Closed to regulators, open to everyone else.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ClosedAI",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "e3v9t",
+    "slug": "planck",
+    "url": "https://ethglobal.com/showcase/planck-e3v9t",
+    "eventSlug": "scaling2024",
+    "title": "Planck",
+    "tagline": "A pre-market trading platform that lets you trade points and airdrop allocations as ERC-404 tokens",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "spp1v"
+    ],
+    "detail": {
+      "title": "Planck",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "6oy79",
+    "slug": "carbon-credits",
+    "url": "https://ethglobal.com/showcase/carbon-credits-6oy79",
+    "eventSlug": "scaling2024",
+    "title": "Carbon Credits",
+    "tagline": "Tokenized Carbon Credits Trading Platform: This idea has strong potential due to its relevance in today's eco-conscious market. It addresses a real and urgent global need—carbon footprint reduction—while leveraging the blockchain for transparency and security in transactions",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "spp1v"
+    ],
+    "detail": {
+      "title": "Carbon Credits",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "x2wuz",
+    "slug": "sketch-stylus",
+    "url": "https://ethglobal.com/showcase/sketch-stylus-x2wuz",
+    "eventSlug": "scaling2024",
+    "title": "Sketch-stylus",
+    "tagline": "This is a hand written and optimized machine learning library written in Rust using Arbitrum's Stylus consisting of KNN, ML math , etc.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "spp1v",
+      "spp1v"
+    ],
+    "detail": {
+      "title": "Sketch-stylus",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Best Use of Arbitrum Tech/Best Infrastructure",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Arbitrum - Best Use of Arbitrum Tech/Best Infrastructure 1st place"
+        },
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "uy5n3",
+    "slug": "stylus-hook",
+    "url": "https://ethglobal.com/showcase/stylus-hook-uy5n3",
+    "eventSlug": "scaling2024",
+    "title": "Stylus hook",
+    "tagline": "Push back the limits of what's possible with a uniswap hook thanks to arbitrum's stylus technology.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "spp1v",
+      "spp1v",
+      "spp1v"
+    ],
+    "detail": {
+      "title": "Stylus hook",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Stylus Project",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Arbitrum - Stylus Project 1st place"
+        },
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Best Use of Arbitrum Tech/Best Infrastructure",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Arbitrum - Best Use of Arbitrum Tech/Best Infrastructure 2nd place"
+        },
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "ckw6r",
+    "slug": "nocodesol",
+    "url": "https://ethglobal.com/showcase/nocodesol-ckw6r",
+    "eventSlug": "scaling2024",
+    "title": "NoCodeSol",
+    "tagline": "No-code visual design tool for Smart Contracts with no specific technical knowledge required",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9z8z1",
+      "vy7pe",
+      "spp1v"
+    ],
+    "detail": {
+      "title": "NoCodeSol",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Gnosis Chain",
+          "prizeName": "Build developer tool/library/integration",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Gnosis Chain - Build developer tool/library/integration"
+        },
+        {
+          "sponsor": "Morph",
+          "prizeName": "Innovation Track",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Morph - Innovation Track"
+        },
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "sn1y1",
+    "slug": "endorse3",
+    "url": "https://ethglobal.com/showcase/endorse3-sn1y1",
+    "eventSlug": "scaling2024",
+    "title": "endorse3",
+    "tagline": "Anyone can endorse anyone, and the endorsement will be onchain.  The use case is in a project or DAO, it is a decentralized reputation system. Imagine anyone will own a reputation and identity.  And it will be integrated into app.fairsharing.xyz dapp as well.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qdgjh"
+    ],
+    "detail": {
+      "title": "endorse3",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Sign Protocol",
+          "prizeName": "Best UX (User Experience)",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Sign Protocol - Best UX (User Experience) 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "th6j4",
+    "slug": "openweb",
+    "url": "https://ethglobal.com/showcase/openweb-th6j4",
+    "eventSlug": "scaling2024",
+    "title": "OpenWeb",
+    "tagline": "Decentralized & open social media website which integrates zklogin and decentralized storage using filecoin and using witness protocol for timestamping of data.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "OpenWeb",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "o3y4n",
+    "slug": "defi-balance-booster",
+    "url": "https://ethglobal.com/showcase/defi-balance-booster-o3y4n",
+    "eventSlug": "scaling2024",
+    "title": "DeFi Balance Booster",
+    "tagline": "A Gnosis Pay expansion using DeFi protocols like Yearn and Ajna",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9z8z1"
+    ],
+    "detail": {
+      "title": "DeFi Balance Booster",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Gnosis Chain",
+          "prizeName": "Build An Integration With Gnosis Pay",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Gnosis Chain - Build An Integration With Gnosis Pay"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "8jskk",
+    "slug": "defab",
+    "url": "https://ethglobal.com/showcase/defab-8jskk",
+    "eventSlug": "scaling2024",
+    "title": "DeFab",
+    "tagline": "a decentralised fabrication process - we want to bring crypto and blockchain to 3d printig",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DeFab",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "bbbmd",
+    "slug": "memecoin-cooker",
+    "url": "https://ethglobal.com/showcase/memecoin-cooker-bbbmd",
+    "eventSlug": "scaling2024",
+    "title": "Memecoin cooker",
+    "tagline": "Tired of getting scammed while trading memecoins ? Introducing Memecoin cooker, a framework to build safe memecoins, trust our platform to keep your memes spicy and your investments secure. Ready to become the meme chef you were born to be?",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "spp1v"
+    ],
+    "detail": {
+      "title": "Memecoin cooker",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "r4icb",
+    "slug": "marryme",
+    "url": "https://ethglobal.com/showcase/marryme-r4icb",
+    "eventSlug": "scaling2024",
+    "title": "MarryMe",
+    "tagline": "MarryMe is a project for proposing on-chain and obtaining an on-chain marriage certificate, built upon the Sign Protocol.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qdgjh"
+    ],
+    "detail": {
+      "title": "MarryMe",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Sign Protocol",
+          "prizeName": "Most Creative Use Case",
+          "placement": "4th place",
+          "isFinalist": false,
+          "raw": "Sign Protocol - Most Creative Use Case 4th place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "0gr0p",
+    "slug": "forge-flamegraphs",
+    "url": "https://ethglobal.com/showcase/forge-flamegraphs-0gr0p",
+    "eventSlug": "scaling2024",
+    "title": "forge flamegraphs",
+    "tagline": "Flamegraphs for solidity that help to spot optimisation opportunities!",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "9z8z1",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "forge flamegraphs",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Gnosis Chain",
+          "prizeName": "Build developer tool/library/integration",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Gnosis Chain - Build developer tool/library/integration"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "Scaling Ethereum Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 Scaling Ethereum Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "qwtq3",
+    "slug": "easy-key",
+    "url": "https://ethglobal.com/showcase/easy-key-qwtq3",
+    "eventSlug": "scaling2024",
+    "title": "Easy Key",
+    "tagline": "Easy Key is a simple payment solution using phone numbers & zk for authentication. Send and claim low-cost crypto payments with your contacts hassle-free.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "axdu9"
+    ],
+    "detail": {
+      "title": "Easy Key",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "RISC Zero",
+          "prizeName": "On-chain Identity Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "RISC Zero - On-chain Identity Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "ixsn6",
+    "slug": "emaileon",
+    "url": "https://ethglobal.com/showcase/emaileon-ixsn6",
+    "eventSlug": "scaling2024",
+    "title": "EmailEon",
+    "tagline": "A decentralized email marketing platform pioneering the use of Nillion encryption to safeguard user email addresses",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "spp1v"
+    ],
+    "detail": {
+      "title": "EmailEon",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "5urum",
+    "slug": "addressme",
+    "url": "https://ethglobal.com/showcase/addressme-5urum",
+    "eventSlug": "scaling2024",
+    "title": "AddressMe",
+    "tagline": "AddressMe is a private address book which stores encrypted data on the blockchain for data protection and constant availability. Its purpose is to provide an address book for everyday usage of any kind.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "5e2gc",
+      "spp1v"
+    ],
+    "detail": {
+      "title": "AddressMe",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Curvegrid",
+          "prizeName": "The Curvegrid Prize",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "Curvegrid - The Curvegrid Prize 3rd place"
+        },
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "mfhs3",
+    "slug": "proof-of-testimonial",
+    "url": "https://ethglobal.com/showcase/proof-of-testimonial-mfhs3",
+    "eventSlug": "scaling2024",
+    "title": "Proof Of Testimonial",
+    "tagline": "Bringing the power of decentralised verifiable attestations to your testimonials. Ensuring every review is genuine and credible",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "0p5er"
+    ],
+    "detail": {
+      "title": "Proof Of Testimonial",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Neon EVM",
+          "prizeName": "Best Use Case of Neon EVM",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Neon EVM - Best Use Case of Neon EVM 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "73c4m",
+    "slug": "chainsweep",
+    "url": "https://ethglobal.com/showcase/chainsweep-73c4m",
+    "eventSlug": "scaling2024",
+    "title": "ChainSweep",
+    "tagline": "Validate all blocks without bugs in this fully on-chain game",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "spp1v",
+      "spp1v",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "ChainSweep",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Stylus Project",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Arbitrum - Stylus Project 2nd place"
+        },
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "Scaling Ethereum Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 Scaling Ethereum Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "jydjm",
+    "slug": "zknockxi",
+    "url": "https://ethglobal.com/showcase/zknockxi-jydjm",
+    "eventSlug": "scaling2024",
+    "title": "ZKnockXI",
+    "tagline": "A Fully On-Chain Cricket Game Powered by Zero Knowledge Proof",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "fk9gm",
+      "9zj01",
+      "spp1v"
+    ],
+    "detail": {
+      "title": "ZKnockXI",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Witness",
+          "prizeName": "Best Use of Witness Protocol",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Witness - Best Use of Witness Protocol"
+        },
+        {
+          "sponsor": "Filecoin",
+          "prizeName": "Decentralize your dApps with Filecoin",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "Filecoin - Decentralize your dApps with Filecoin 3rd place"
+        },
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "4ej8x",
+    "slug": "zkapi",
+    "url": "https://ethglobal.com/showcase/zkapi-4ej8x",
+    "eventSlug": "scaling2024",
+    "title": "zkAPI",
+    "tagline": "For building onchain applications that can verify offchain api calls.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "zkAPI",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "fjcjd",
+    "slug": "blobfusion",
+    "url": "https://ethglobal.com/showcase/blobfusion-fjcjd",
+    "eventSlug": "scaling2024",
+    "title": "BlobFusion",
+    "tagline": "Ride sharing but for blobs. Make blobspace more affordable for everyone. by combining tiny blobs that don't fill a full EIP-4844 blob into one",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "spp1v",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "BlobFusion",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "Scaling Ethereum Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 Scaling Ethereum Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "euwx0",
+    "slug": "staked-steps",
+    "url": "https://ethglobal.com/showcase/staked-steps-euwx0",
+    "eventSlug": "scaling2024",
+    "title": "Staked Steps",
+    "tagline": "We are building a gamified fitness app where users can join public or private challenges by staking cryptocurrency. Participants aim to meet a minimum step count within a set timeframe to win. Winners receive cryptocurrency prizes and unique NFTs.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Staked Steps",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "i1gub",
+    "slug": "privycal",
+    "url": "https://ethglobal.com/showcase/privycal-i1gub",
+    "eventSlug": "scaling2024",
+    "title": "PrivyCal",
+    "tagline": "PrivyCal allows you to schedule meetings with people, without sharing the entire calender. It's completely decentralized - no middle man needed!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "0accc"
+    ],
+    "detail": {
+      "title": "PrivyCal",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Nillion",
+          "prizeName": "Best application integrating Nillion’s tech",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Nillion - Best application integrating Nillion’s tech"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "1ey02",
+    "slug": "buildfi",
+    "url": "https://ethglobal.com/showcase/buildfi-1ey02",
+    "eventSlug": "scaling2024",
+    "title": "BuildFi",
+    "tagline": "Raise funds for your project from day 1 and discover up and coming protocols to invest in. BuildFi enables small developers who build in public to raise funds from people who believe in the future of their projects",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "axdu9",
+      "spp1v"
+    ],
+    "detail": {
+      "title": "BuildFi",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "RISC Zero",
+          "prizeName": "On-chain Identity Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "RISC Zero - On-chain Identity Bounty"
+        },
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "pkp5d",
+    "slug": "gitsplit",
+    "url": "https://ethglobal.com/showcase/gitsplit-pkp5d",
+    "eventSlug": "scaling2024",
+    "title": "GitSplit",
+    "tagline": "Gitsplit: an open-source crowdfunding platform revolutionizing support for open projects. Having a seamless way to register your projects and and showcase on our beautiful dashboard. Contributors get direct shares from donations via fair algorithms.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GitSplit",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "hru8o",
+    "slug": "odesec",
+    "url": "https://ethglobal.com/showcase/odesec-hru8o",
+    "eventSlug": "scaling2024",
+    "title": "ODESEC",
+    "tagline": "ODESEC stands for On-chain Database of Emergency Security Event Contact. Through this database and the corresponding mechanism, project teams can filter out spam, quickly receive effective emergency vulnerability reports, and make timely responses.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "axdu9"
+    ],
+    "detail": {
+      "title": "ODESEC",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "RISC Zero",
+          "prizeName": "Best zkVM Application",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "RISC Zero - Best zkVM Application"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "6e79a",
+    "slug": "z",
+    "url": "https://ethglobal.com/showcase/z-6e79a",
+    "eventSlug": "scaling2024",
+    "title": "Z",
+    "tagline": "New Social Networking Service with check tool as nft use case",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "spp1v"
+    ],
+    "detail": {
+      "title": "Z",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "car5r",
+    "slug": "marcello-protocol",
+    "url": "https://ethglobal.com/showcase/marcello-protocol-car5r",
+    "eventSlug": "scaling2024",
+    "title": "Marcello Protocol",
+    "tagline": "Simple lending protocol                                            .",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Marcello Protocol",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "u0o0t",
+    "slug": "blueband",
+    "url": "https://ethglobal.com/showcase/blueband-u0o0t",
+    "eventSlug": "scaling2024",
+    "title": "Blueband",
+    "tagline": "Transforming public health information. Blueband delivers swift identification, verification, and response to public health queries on vectorized datasets stored on Filecoin.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Blueband",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "08z95",
+    "slug": "partsign",
+    "url": "https://ethglobal.com/showcase/partsign-08z95",
+    "eventSlug": "scaling2024",
+    "title": "PartSign",
+    "tagline": "PartSign is a project where the authorised dealers can attest a verified bill. If any problem occurs in the parts then the service center can easily verify the attestation and validate that the part was purchased from an authorised dealer.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PartSign",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "gi4bk",
+    "slug": "kiipwallet",
+    "url": "https://ethglobal.com/showcase/kiipwallet-gi4bk",
+    "eventSlug": "scaling2024",
+    "title": "KiipWallet",
+    "tagline": "Send money to everyone and onboard your friends in two secounds",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9z8z1"
+    ],
+    "detail": {
+      "title": "KiipWallet",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Gnosis Chain",
+          "prizeName": "Build consumer focused products on Gnosis Chain for web3 users",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Gnosis Chain - Build consumer focused products on Gnosis Chain for web3 users 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "vi4eu",
+    "slug": "bags",
+    "url": "https://ethglobal.com/showcase/bags-vi4eu",
+    "eventSlug": "scaling2024",
+    "title": "Bags",
+    "tagline": "Bags is an new NFT project built on the ERC-6551 standard, empowering NFTs to have their own wallets. With Bags, users can define asset allocations for their NFTs, enabling automatic splitting and allocation of incoming ETH payments.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "spp1v",
+      "spp1v"
+    ],
+    "detail": {
+      "title": "Bags",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Most Original",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Arbitrum - Most Original 1st place"
+        },
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "7myog",
+    "slug": "web3-spaces",
+    "url": "https://ethglobal.com/showcase/web3-spaces-7myog",
+    "eventSlug": "scaling2024",
+    "title": "Web3 Spaces",
+    "tagline": "Social project that allows you to create fun, personalised page and host it on decentralized web",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Web3 Spaces",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "dz4xg",
+    "slug": "erc7551",
+    "url": "https://ethglobal.com/showcase/erc7551-dz4xg",
+    "eventSlug": "scaling2024",
+    "title": "ERC7551",
+    "tagline": "Our project introduces a novel cross-chain integration protocol specifically designed for TBAs. This protocol addresses the critical need for trustless and secure cross-chain interactions while prioritizing user confidence.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ERC7551",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "fnmj9",
+    "slug": "mindmesh",
+    "url": "https://ethglobal.com/showcase/mindmesh-fnmj9",
+    "eventSlug": "scaling2024",
+    "title": "mindmesh",
+    "tagline": "AI generated content powered social media network that lets users express creatively/",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "spp1v"
+    ],
+    "detail": {
+      "title": "mindmesh",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "gzwt4",
+    "slug": "nft-friends",
+    "url": "https://ethglobal.com/showcase/nft-friends-gzwt4",
+    "eventSlug": "scaling2024",
+    "title": "NFT Friends",
+    "tagline": "Find your NFT Friends, Find and follow users that shared your NFT collections on Farcaster",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFT Friends",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "dtqnb",
+    "slug": "ideating",
+    "url": "https://ethglobal.com/showcase/ideating-dtqnb",
+    "eventSlug": "scaling2024",
+    "title": "Ideating",
+    "tagline": "I have yet to figure out what I'm going to work on. I have yet to figure out what I'm going to work on.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Ideating",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "z42ah",
+    "slug": "report-dao",
+    "url": "https://ethglobal.com/showcase/report-dao-z42ah",
+    "eventSlug": "scaling2024",
+    "title": "Report DAO",
+    "tagline": "ReportDAO is a decentralized crowdfunding platform that empowers users to request and fund web scraping reports",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Report DAO",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "x4ryq",
+    "slug": "attestation-station",
+    "url": "https://ethglobal.com/showcase/attestation-station-x4ryq",
+    "eventSlug": "scaling2024",
+    "title": "Attestation Station",
+    "tagline": "Secure attestation engine for verifiable NFT agreements for use in Defi",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Attestation Station",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "wrc62",
+    "slug": "tipme-melon",
+    "url": "https://ethglobal.com/showcase/tipme-melon-wrc62",
+    "eventSlug": "scaling2024",
+    "title": "TipMe (Melon)",
+    "tagline": "Learn, Pay, Earn. The DeFi experience at one click with Melon Wallet",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "spp1v"
+    ],
+    "detail": {
+      "title": "TipMe (Melon)",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "etnm9",
+    "slug": "notyourjewels",
+    "url": "https://ethglobal.com/showcase/notyourjewels-etnm9",
+    "eventSlug": "scaling2024",
+    "title": "NotYourJewels",
+    "tagline": "Not Your Jewels is a DeFi project based on trusting in students who are one of the most untrusted people in the traditional finance system. This project offers microloans for students for study expenses.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NotYourJewels",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "dbvy2",
+    "slug": "thumper",
+    "url": "https://ethglobal.com/showcase/thumper-dbvy2",
+    "eventSlug": "scaling2024",
+    "title": "Thumper",
+    "tagline": "Creating more structured zk setup ceremonies with trustless coordination, privacy, sybil-resistance, and zk-proven results",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "axdu9"
+    ],
+    "detail": {
+      "title": "Thumper",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "RISC Zero",
+          "prizeName": "ZK Coprocessor Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "RISC Zero - ZK Coprocessor Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "8ewxu",
+    "slug": "dapp-canvas",
+    "url": "https://ethglobal.com/showcase/dapp-canvas-8ewxu",
+    "eventSlug": "scaling2024",
+    "title": "Dapp Canvas",
+    "tagline": "Your Wix for Web3. Seamlessly craft shareable UIs for on-chain contracts with intuitive drag-and-drop tooling.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Dapp Canvas",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "m8xcv",
+    "slug": "quasar",
+    "url": "https://ethglobal.com/showcase/quasar-m8xcv",
+    "eventSlug": "scaling2024",
+    "title": "Quasar",
+    "tagline": "Quasar, an initiative for the Post-Quantum Ethereum Era  Prepare for the Q-day with our Account Abstraction, wallet extension, and three quantum secure signature libraries.  Quasar aims to advance quantum-secure cryptography for production.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "vy7pe",
+      "910t9",
+      "spp1v"
+    ],
+    "detail": {
+      "title": "Quasar",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Morph",
+          "prizeName": "Runner Ups",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Morph - Runner Ups"
+        },
+        {
+          "sponsor": "Avail",
+          "prizeName": "Best dApp deployed on Avail-powered Rollup",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Avail - Best dApp deployed on Avail-powered Rollup"
+        },
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "3fu9p",
+    "slug": "attestcaster",
+    "url": "https://ethglobal.com/showcase/attestcaster-3fu9p",
+    "eventSlug": "scaling2024",
+    "title": "AttestCaster",
+    "tagline": "A feature on Farcaster that allows users to fact-check and add context to casts by issuing attestations.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qdgjh",
+      "qdgjh"
+    ],
+    "detail": {
+      "title": "AttestCaster",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Sign Protocol",
+          "prizeName": "Overall Best Project",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "Sign Protocol - Overall Best Project 3rd place"
+        },
+        {
+          "sponsor": "Sign Protocol",
+          "prizeName": "Best UX (User Experience)",
+          "placement": "4th place",
+          "isFinalist": false,
+          "raw": "Sign Protocol - Best UX (User Experience) 4th place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "wmbdz",
+    "slug": "ipfs-faiss-knn-index",
+    "url": "https://ethglobal.com/showcase/ipfs-faiss-knn-index-wmbdz",
+    "eventSlug": "scaling2024",
+    "title": "IPFS FAISS KNN INDEX",
+    "tagline": "KNN index dataset search, showing how items can be searched without a traditional search engine.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "IPFS FAISS KNN INDEX",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "wrxsq",
+    "slug": "proof-of-location",
+    "url": "https://ethglobal.com/showcase/proof-of-location-wrxsq",
+    "eventSlug": "scaling2024",
+    "title": "Proof of Location",
+    "tagline": "Proof of Location, prove you are within a certain range of a location",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "910t9"
+    ],
+    "detail": {
+      "title": "Proof of Location",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Avail",
+          "prizeName": "Best dApp deployed on Avail-powered Rollup",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Avail - Best dApp deployed on Avail-powered Rollup"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "msx5w",
+    "slug": "ghilli",
+    "url": "https://ethglobal.com/showcase/ghilli-msx5w",
+    "eventSlug": "scaling2024",
+    "title": "ghilli",
+    "tagline": "A web3 bot to attest and verify the transactions on chain, easily!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ghilli",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "ytkbr",
+    "slug": "ai-marketplace",
+    "url": "https://ethglobal.com/showcase/ai-marketplace-ytkbr",
+    "eventSlug": "scaling2024",
+    "title": "AI Marketplace",
+    "tagline": "AI Marketplace, pay per invocation of LLMs with onchain settlement",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AI Marketplace",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "wn32g",
+    "slug": "datafreak",
+    "url": "https://ethglobal.com/showcase/datafreak-wn32g",
+    "eventSlug": "scaling2024",
+    "title": "DataFreak",
+    "tagline": "I created Dao for  Znosis, Morp. Resell  old  Item marketplace for NEON.  Data storage to store  the details of corporates  employees for IPC and One marketplace for Filecoin",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "spp1v"
+    ],
+    "detail": {
+      "title": "DataFreak",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "nqd72",
+    "slug": "keynest",
+    "url": "https://ethglobal.com/showcase/keynest-nqd72",
+    "eventSlug": "scaling2024",
+    "title": "KeyNest",
+    "tagline": "Disrupting Real Estate!  This Web3 & ML platform uses blockchain for secure transactions & ML for personalized searches.  No scams, outdated data, or wasted time!  #realestate #web3 #ML #PropTech",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "KeyNest",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "bh42b",
+    "slug": "lucky-draw",
+    "url": "https://ethglobal.com/showcase/lucky-draw-bh42b",
+    "eventSlug": "scaling2024",
+    "title": "Lucky Draw",
+    "tagline": "Web3 Raffle: Secure & verifiable lucky draws on the blockchain",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "0p5er",
+      "spp1v"
+    ],
+    "detail": {
+      "title": "Lucky Draw",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Neon EVM",
+          "prizeName": "Best Use Case of Neon EVM",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "Neon EVM - Best Use Case of Neon EVM 3rd place"
+        },
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "pp24x",
+    "slug": "bundle",
+    "url": "https://ethglobal.com/showcase/bundle-pp24x",
+    "eventSlug": "scaling2024",
+    "title": "Bundle",
+    "tagline": "Merging multi-step data conditions and on-chain actions into single bundles",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "spp1v"
+    ],
+    "detail": {
+      "title": "Bundle",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "to9t6",
+    "slug": "decent-portfolio",
+    "url": "https://ethglobal.com/showcase/decent-portfolio-to9t6",
+    "eventSlug": "scaling2024",
+    "title": "Decent Portfolio",
+    "tagline": "A decentralized portfolio tracking app utilizing a decentralized database",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Decent Portfolio",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "0fs0f",
+    "slug": "certifieth-4-moodle",
+    "url": "https://ethglobal.com/showcase/certifieth-4-moodle-0fs0f",
+    "eventSlug": "scaling2024",
+    "title": "CertifiETH 4 Moodle",
+    "tagline": "A plugin for LMS to deploy academic certificates based on validations through attestations and NFTs.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qdgjh",
+      "qdgjh",
+      "spp1v"
+    ],
+    "detail": {
+      "title": "CertifiETH 4 Moodle",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Sign Protocol",
+          "prizeName": "Most Creative Use Case",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Sign Protocol - Most Creative Use Case 2nd place"
+        },
+        {
+          "sponsor": "Sign Protocol",
+          "prizeName": "Overall Best Project",
+          "placement": "5th place",
+          "isFinalist": false,
+          "raw": "Sign Protocol - Overall Best Project 5th place"
+        },
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "a8jzr",
+    "slug": "face-in-clouds",
+    "url": "https://ethglobal.com/showcase/face-in-clouds-a8jzr",
+    "eventSlug": "scaling2024",
+    "title": "Face in Clouds",
+    "tagline": "A data commons for open educational resources leveraging IPC & ZK VM",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Face in Clouds",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "34wxh",
+    "slug": "nectarfinance",
+    "url": "https://ethglobal.com/showcase/nectarfinance-34wxh",
+    "eventSlug": "scaling2024",
+    "title": "NectarFinance",
+    "tagline": "RWA-Collateralized Loans secured on the blockchain to unlock the $16T in illiquid assets globally",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "vy7pe",
+      "spp1v"
+    ],
+    "detail": {
+      "title": "NectarFinance",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Morph",
+          "prizeName": "Consumer Centric Track",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Morph - Consumer Centric Track"
+        },
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "p0f2b",
+    "slug": "polar",
+    "url": "https://ethglobal.com/showcase/polar-p0f2b",
+    "eventSlug": "scaling2024",
+    "title": "Polar",
+    "tagline": "A web3 auth provider that privately stores user data in decentralized storage and selectively reveals it to the client app.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Polar",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "qebnp",
+    "slug": "samsar-gg",
+    "url": "https://ethglobal.com/showcase/samsar-gg-qebnp",
+    "eventSlug": "scaling2024",
+    "title": "samsar.gg",
+    "tagline": "Open-source AI enabled image editor with tokenized incentives and verifiability of original-content.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "fk9gm",
+      "spp1v"
+    ],
+    "detail": {
+      "title": "samsar.gg",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Witness",
+          "prizeName": "Best Use of Witness Protocol",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Witness - Best Use of Witness Protocol"
+        },
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "voyi6",
+    "slug": "chainsight",
+    "url": "https://ethglobal.com/showcase/chainsight-voyi6",
+    "eventSlug": "scaling2024",
+    "title": "chAInsight",
+    "tagline": "Decentralized Global events data aggregator and predictor utilising the power of Chainlink Functions and Gemini AI model.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "chAInsight",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "zgo6p",
+    "slug": "certificates",
+    "url": "https://ethglobal.com/showcase/certificates-zgo6p",
+    "eventSlug": "scaling2024",
+    "title": "Certificates",
+    "tagline": "The project gives central authorities a simple framework to issue and revoke certificates, granting anyone the ability to easily verify their legitimacy, leveraging blockchain advantages while abstracting its complexity for a seamless user experience.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Certificates",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "mhz96",
+    "slug": "meme-dao",
+    "url": "https://ethglobal.com/showcase/meme-dao-mhz96",
+    "eventSlug": "scaling2024",
+    "title": "Meme DAO",
+    "tagline": "A project to create a meme VC with DAO. With the m3m3 DAO, anyone can participate in sales like a VC. Any buyer of NFTs can propose a new meme project. Among the proposed meme project  the first place meme token will be presold to the voters.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "spp1v"
+    ],
+    "detail": {
+      "title": "Meme DAO",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "jbxuu",
+    "slug": "mayaverse-dao",
+    "url": "https://ethglobal.com/showcase/mayaverse-dao-jbxuu",
+    "eventSlug": "scaling2024",
+    "title": "MayaVerse DAO",
+    "tagline": "In this game players are thrust into the gritty and dangerous world of organized crime, where alliances are fragile, betrayal is commonplace, and power is the ultimate currency.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MayaVerse DAO",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "jesix",
+    "slug": "regenhands",
+    "url": "https://ethglobal.com/showcase/regenhands-jesix",
+    "eventSlug": "scaling2024",
+    "title": "RegenHands",
+    "tagline": "A powerful vault for users to lock funds until the value 3X, 10X or 100X in fiat terms and/or lock funds until a specific block height (1/5/20 years). It's a contract to remove narrative driven speculators’ capacity to sell their tokens too early.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "RegenHands",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "c60gi",
+    "slug": "adlink",
+    "url": "https://ethglobal.com/showcase/adlink-c60gi",
+    "eventSlug": "scaling2024",
+    "title": "Adlink",
+    "tagline": "Adlink provides an infrastructure for anyone to integrate and display advertisements over their transactions and incentivize users for transacting on-chain.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "spp1v",
+      "910t9",
+      "spp1v"
+    ],
+    "detail": {
+      "title": "Adlink",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Most Original",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Arbitrum - Most Original 2nd place"
+        },
+        {
+          "sponsor": "Avail",
+          "prizeName": "Best dApp deployed on Avail-powered Rollup",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Avail - Best dApp deployed on Avail-powered Rollup"
+        },
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "2fup4",
+    "slug": "smartr-contracts",
+    "url": "https://ethglobal.com/showcase/smartr-contracts-2fup4",
+    "eventSlug": "scaling2024",
+    "title": "Smartr-Contracts",
+    "tagline": "Providing L2 Smart contract developers with tools to develop bug free smart contracts",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "spp1v"
+    ],
+    "detail": {
+      "title": "Smartr-Contracts",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "1t5eh",
+    "slug": "robosaver",
+    "url": "https://ethglobal.com/showcase/robosaver-1t5eh",
+    "eventSlug": "scaling2024",
+    "title": "RoboSaver",
+    "tagline": "RoboSaver turns your Gnosis Pay card into an automated savings account!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9z8z1"
+    ],
+    "detail": {
+      "title": "RoboSaver",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Gnosis Chain",
+          "prizeName": "Build An Integration With Gnosis Pay",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Gnosis Chain - Build An Integration With Gnosis Pay"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  },
+  {
+    "id": "iami5",
+    "slug": "createtoolbelt",
+    "url": "https://ethglobal.com/showcase/createtoolbelt-iami5",
+    "eventSlug": "scaling2024",
+    "title": "CreateToolBelt",
+    "tagline": "A robust suite of tools for Ethereum developers to deploy contracts deterministically across chains, enhancing security against front-running and with our CREATE3DEPLOYER proposal.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "spp1v",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "CreateToolBelt",
+      "eventName": "Scaling Ethereum 2024",
+      "eventSlug": "scaling2024",
+      "prizes": [
+        {
+          "sponsor": "Arbitrum",
+          "prizeName": "Qualifying Arbitrum Submissions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arbitrum - Qualifying Arbitrum Submissions"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "Scaling Ethereum Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 Scaling Ethereum Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.991Z"
+  }
+]
