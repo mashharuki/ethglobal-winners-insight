@@ -15,3 +15,6 @@ raw/
 coverage/
 *.log
 .DS_Store
+
+# AWS CDK の合成結果
+apps/cdk/cdk.out/

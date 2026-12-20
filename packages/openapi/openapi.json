@@ -1,0 +1,136 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "ETHGlobal Winners Insight API",
+    "version": "0.1.0"
+  },
+  "paths": {
+    "/v1/events/{eventSlug}/summary": {
+      "get": {
+        "operationId": "getEventSummary",
+        "summary": "大会の作品数とスポンサー別の受賞数を取得する",
+        "parameters": [
+          {
+            "name": "eventSlug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "大会別集計",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EventSummary"
+                },
+                "example": {
+                  "eventSlug": "testville2099",
+                  "submissions": 10,
+                  "winners": 4,
+                  "finalists": 1,
+                  "multiPrizeWinners": 1,
+                  "sponsors": [
+                    {
+                      "sponsor": "Sample Sponsor",
+                      "prizes": 3,
+                      "projects": 2
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "該当する大会がない",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                },
+                "example": {
+                  "code": "EVENT_NOT_FOUND",
+                  "message": "大会が見つかりません"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "EventSummary": {
+        "type": "object",
+        "required": [
+          "eventSlug",
+          "submissions",
+          "winners",
+          "finalists",
+          "multiPrizeWinners",
+          "sponsors"
+        ],
+        "properties": {
+          "eventSlug": {
+            "type": "string"
+          },
+          "submissions": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "winners": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "finalists": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "multiPrizeWinners": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "sponsors": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SponsorRow"
+            }
+          }
+        }
+      },
+      "SponsorRow": {
+        "type": "object",
+        "required": ["sponsor", "prizes", "projects"],
+        "properties": {
+          "sponsor": {
+            "type": "string"
+          },
+          "prizes": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "projects": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "ApiError": {
+        "type": "object",
+        "required": ["code", "message"],
+        "properties": {
+          "code": {
+            "type": "string"
+          },
+          "message": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

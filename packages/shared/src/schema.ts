@@ -25,7 +25,7 @@ export const ListCardSchema = z.object({
 });
 export type ListCard = z.infer<typeof ListCardSchema>;
 
-/** 
+/**
  * 詳細ページの「Winner of」の 1 行を分解したもの。
  */
 export const PrizeSchema = z.object({
@@ -42,7 +42,7 @@ export const PrizeSchema = z.object({
 });
 export type Prize = z.infer<typeof PrizeSchema>;
 
-/** 
+/**
  * 詳細ページ（/showcase/<slug>-<id>）を解析した結果。
  */
 export const ProjectDetailSchema = z.object({
@@ -57,7 +57,7 @@ export const ProjectDetailSchema = z.object({
 });
 export type ProjectDetail = z.infer<typeof ProjectDetailSchema>;
 
-/** 
+/**
  * 一覧と詳細を合わせた、DB に入れる単位の作品。
  */
 export const ProjectRecordSchema = z.object({
@@ -76,7 +76,7 @@ export const ProjectRecordSchema = z.object({
 });
 export type ProjectRecord = z.infer<typeof ProjectRecordSchema>;
 
-/** 
+/**
  * 1 回の取り込みの実測値（M0 の「クレジット消費」と「分解率」）。
  */
 export const IngestReportSchema = z.object({

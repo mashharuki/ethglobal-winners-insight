@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-ETHGlobal の受賞作を大会ごとに集めて分析するリポジトリ。登録大会の一括取得と再開に対応。ダッシュボード（`apps/web/`）、タグ付け、類似検索は今後追加する。
+ETHGlobal の受賞作を大会ごとに集めて分析するリポジトリ。登録大会の一括取得と再開に対応。ダッシュボード（`apps/frontend/`）、タグ付け、類似検索は今後追加する。
 
 ## コマンド
 
@@ -36,6 +36,9 @@ pnpm db:down   # docker compose down（開発用データは残る。消すと�
 ## 構成と依存の向き
 
 ```
+apps/frontend     React + Vite
+apps/cdk          AWS CDK（pnpm cdk:synth）
+packages/openapi  API 仕様と生成型（pnpm api:generate）、Postman + Newman（pnpm api:test）
 packages/shared   型と Zod スキーマ（データの形の正本）
 packages/db       migrations/*.sql、query/ の SQL と投入処理（migrate, loadEvent）
 packages/ingest   取得・解析・保存・集計と CLI（src/cli.ts）

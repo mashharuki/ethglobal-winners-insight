@@ -1,7 +1,18 @@
 {
   "$schema": "https://biomejs.dev/schemas/2.6.11/schema.json",
   "files": {
-    "includes": ["**", "!**/node_modules", "!**/raw", "!**/data", "!**/coverage", "!**/*.md"]
+    "includes": [
+      "**",
+      "!**/node_modules",
+      "!**/raw",
+      "!**/data",
+      "!**/coverage",
+      "!**/*.md",
+      "!**/cdk.out",
+      "!packages/openapi/generated",
+      "!apps/frontend/dist",
+      "!**/package-lock.json"
+    ]
   },
   "formatter": {
     "enabled": true,

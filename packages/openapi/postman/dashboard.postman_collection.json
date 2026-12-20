@@ -1,0 +1,79 @@
+{
+  "info": {
+    "name": "ETHGlobal Winners Insight",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000"
+    },
+    {
+      "key": "eventSlug",
+      "value": "lisbon2026"
+    }
+  ],
+  "item": [
+    {
+      "name": "大会サマリー",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/v1/events/{{eventSlug}}/summary"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"JSON\", () => pm.response.to.be.json);",
+              "const body = pm.response.json();",
+              "pm.test(\"指定した大会が返る\", () => pm.expect(body.eventSlug).to.eql(pm.variables.get(\"eventSlug\")));",
+              "pm.test(\"作品数と受賞数の関係が正しい\", () => {",
+              "  for (const key of [\"submissions\",\"winners\",\"finalists\",\"multiPrizeWinners\"]) {",
+              "    pm.expect(Number.isInteger(body[key]) && body[key] >= 0, key).to.be.true;",
+              "  }",
+              "  pm.expect(body.winners).to.be.at.most(body.submissions);",
+              "  pm.expect(body.finalists).to.be.at.most(body.winners);",
+              "  pm.expect(body.multiPrizeWinners).to.be.at.most(body.winners);",
+              "});",
+              "pm.test(\"スポンサー別の受賞記録が正しい\", () => {",
+              "  pm.expect(body.sponsors).to.be.an(\"array\");",
+              "  body.sponsors.forEach(row => {",
+              "    pm.expect(row.sponsor).to.be.a(\"string\").and.not.empty;",
+              "    pm.expect(Number.isInteger(row.projects) && row.projects > 0).to.be.true;",
+              "    pm.expect(Number.isInteger(row.prizes) && row.prizes >= row.projects).to.be.true;",
+              "  });",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "存在しない大会",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/v1/events/unknown-event-9999/summary"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 404\", () => pm.response.to.have.status(404));",
+              "pm.test(\"JSON\", () => pm.response.to.be.json);",
+              "const body = pm.response.json();",
+              "pm.test(\"大会未検出のエラーが返る\", () => {",
+              "  pm.expect(body.code).to.eql(\"EVENT_NOT_FOUND\");",
+              "  pm.expect(body.message).to.be.a(\"string\").and.not.empty;",
+              "});"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

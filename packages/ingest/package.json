@@ -18,6 +18,7 @@
   },
   "devDependencies": {
     "tsx": "^4.19.0",
-    "vitest": "^3.2.0"
+    "vitest": "^3.2.0",
+    "@ewi/openapi": "workspace:*"
   }
 }

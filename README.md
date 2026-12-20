@@ -2,7 +2,7 @@
 
 ETHGlobal の受賞作を大会ごとに集め、「どのスポンサーの賞を、どんな作品が取っているか」を分析するためのリポジトリです。
 
-大会単位の取り込みに加えて、登録済みの大会の一括取得と中断後の再開に対応しています。ダッシュボード（`apps/web/`）やタグ付け（M2）、類似検索（拡張）は後のマイルストーンで追加します。
+大会単位の取り込みに加えて、登録済みの大会の一括取得と中断後の再開に対応しています。ダッシュボード（`apps/frontend/`）やタグ付け（M2）、類似検索（拡張）は後のマイルストーンで追加します。
 
 データ出典: [ETHGlobal Showcase](https://ethglobal.com/showcase)
 
@@ -112,6 +112,21 @@ pnpm ingest load --all-events
 
 既定の対象は `lisbon2026` です。2026 年 12 月時点で、それより新しい大会（`tokyo2026`、`ethonline2026`、`mumbai` など）は一覧に賞ロゴがまだ付いておらず、受賞作を見分けられませんでした。受賞発表が反映されたら `--event` で指定してください。詳しくは [docs/m0-findings.md](docs/m0-findings.md) にまとめています。
 
+## API の型生成とテスト
+
+[OpenAPI 仕様](packages/openapi/openapi.json) を変更したら、リポジトリ直下で次のコマンドを実行します。型の生成には Java 17 を使います。初回は Maven Central からジェネレーターを取得します。
+
+```bash
+pnpm api:generate
+pnpm api:test
+pnpm cdk:synth
+```
+
+- `@ewi/openapi` は OpenAPI Generator で TypeScript のモデルだけを生成します。`generated/` と `index.ts` を仕様と一緒にコミットします。CI は再生成して差分を検出します。
+- `GET /v1/events/{eventSlug}/summary` は大会集計をもとにした仮の API です。実際の HTTP バックエンドは未実装です。フロントの `getEventSummary` と既存の集計処理で同じ型を参照します。
+- `pnpm api:test` は OpenAPI の応答例を返す一時サーバーを起動して [Postman コレクション](packages/openapi/postman/dashboard.postman_collection.json) を Newman で実行します。外部 API の検証時は `API_BASE_URL=http://localhost:3000 API_EVENT_SLUG=lisbon2026 pnpm api:test` のように指定します。Postman では同じ JSON をインポートし、変数 `baseUrl` と `eventSlug` を指定します。
+- `pnpm cdk:synth` は CloudFormation テンプレートをローカルで合成します。AWS へのデプロイは行いません。
+
 ## 開発
 
 ```bash
@@ -147,7 +162,11 @@ DATABASE_URL_TEST=postgres://localhost:5432/<使い捨てのDB名> pnpm test
 ## 構成
 
 ```
+apps/
+  frontend/   React + Vite
+  cdk/        AWS CDK アプリ
 packages/
+  openapi/    API 仕様、生成型、Postman コレクション
   shared/     型と Zod スキーマ
   db/
     migrations/  Postgres のスキーマ変更（ファイル名順に実行）

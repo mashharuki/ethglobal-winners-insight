@@ -1,0 +1,21 @@
+{
+  "name": "@ewi/openapi",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "types": "./index.ts",
+  "exports": {
+    ".": {
+      "types": "./index.ts"
+    }
+  },
+  "scripts": {
+    "generate": "node scripts/generate.mjs",
+    "test": "node scripts/test-api.mjs",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "devDependencies": {
+    "@openapitools/openapi-generator-cli": "2.44.1",
+    "newman": "6.2.3"
+  }
+}

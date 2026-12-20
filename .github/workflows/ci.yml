@@ -25,7 +25,19 @@ jobs:
           node-version: 22
           cache: pnpm
       - run: pnpm install --frozen-lockfile
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - run: pnpm api:generate
+      - name: Check generated API types
+        run: |
+          git diff --exit-code -- packages/openapi/generated packages/openapi/index.ts
+          test -z "$(git ls-files --others --exclude-standard packages/openapi/generated)"
       - run: pnpm typecheck
+      - run: pnpm --filter frontend build
+      - run: pnpm --filter cdk build
+      - run: pnpm cdk:synth
       - run: pnpm lint
       - run: pnpm knip
       - run: pnpm run jscpd

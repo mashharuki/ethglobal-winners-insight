@@ -9,7 +9,9 @@
     "**/raw/**",
     "**/data/**",
     "**/coverage/**",
-    "**/test/fixtures/**"
+    "**/test/fixtures/**",
+    "**/cdk.out/**",
+    "packages/openapi/generated/**"
   ],
   "gitignore": true,
   "absolute": false,

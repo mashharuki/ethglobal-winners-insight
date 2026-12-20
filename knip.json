@@ -2,6 +2,17 @@
   "$schema": "https://unpkg.com/knip@6/schema.json",
   "workspaces": {
     ".": {},
-    "packages/*": {}
+    "packages/*": {},
+    "packages/openapi": {
+      "entry": ["scripts/*.mjs"],
+      "project": ["**/*.ts", "scripts/*.mjs"]
+    },
+    "apps/cdk": {
+      "entry": ["bin/*.ts"],
+      "project": ["bin/**/*.ts", "lib/**/*.ts"]
+    },
+    "apps/frontend": {
+      "entry": ["src/api/*.ts"]
+    }
   }
 }

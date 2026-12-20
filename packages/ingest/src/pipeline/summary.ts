@@ -1,10 +1,5 @@
+import type { EventSummary, SponsorRow } from "@ewi/openapi";
 import type { ProjectRecord } from "@ewi/shared";
-
-interface SponsorRow {
-  sponsor: string;
-  prizes: number;
-  projects: number;
-}
 
 /** スポンサー別の受賞数（同じ作品が同じスポンサーの賞を 2 つ取ったら prizes は 2、projects は 1）。 */
 function sponsorRanking(records: ProjectRecord[], includeFinalist = false): SponsorRow[] {
@@ -21,15 +16,6 @@ function sponsorRanking(records: ProjectRecord[], includeFinalist = false): Spon
   return [...rows.entries()]
     .map(([sponsor, v]) => ({ sponsor, prizes: v.prizes, projects: v.projects.size }))
     .sort((a, b) => b.prizes - a.prizes || a.sponsor.localeCompare(b.sponsor));
-}
-
-export interface EventSummary {
-  eventSlug: string;
-  submissions: number;
-  winners: number;
-  finalists: number;
-  multiPrizeWinners: number;
-  sponsors: SponsorRow[];
 }
 
 /** 公開してよい集計だけをまとめる（説明文は含めない）。 */
