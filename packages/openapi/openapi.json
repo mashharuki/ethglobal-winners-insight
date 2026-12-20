@@ -2,7 +2,7 @@
   "openapi": "3.0.3",
   "info": {
     "title": "ETHGlobal Winners Insight API",
-    "version": "0.1.0"
+    "version": "0.2.0"
   },
   "paths": {
     "/v1/events/{eventSlug}/summary": {
@@ -89,6 +89,527 @@
           }
         }
       }
+    },
+    "/v1/dashboard/summary": {
+      "get": {
+        "operationId": "getDashboardSummary",
+        "summary": "全大会の集計",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "全大会の集計",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DashboardSummary"
+                },
+                "example": {
+                  "submissions": 10,
+                  "winners": 4,
+                  "finalists": 1,
+                  "events": 1,
+                  "sponsors": 1,
+                  "prizes": 3
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "内部エラー",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                },
+                "example": {
+                  "code": "INTERNAL_ERROR",
+                  "message": "データを取得できませんでした"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/events": {
+      "get": {
+        "operationId": "listEvents",
+        "summary": "大会一覧（開催日降順）",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "大会一覧（開催日降順）",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/EventRow"
+                  }
+                },
+                "example": [
+                  {
+                    "eventSlug": "testville2099",
+                    "name": "Testville",
+                    "startedOn": "2099-01-01",
+                    "submissions": 10,
+                    "winners": 4,
+                    "finalists": 1
+                  }
+                ]
+              }
+            }
+          },
+          "500": {
+            "description": "内部エラー",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                },
+                "example": {
+                  "code": "INTERNAL_ERROR",
+                  "message": "データを取得できませんでした"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/projects": {
+      "get": {
+        "operationId": "listProjects",
+        "summary": "作品検索（ID 順、条件は AND）",
+        "parameters": [
+          {
+            "name": "eventSlug",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9-]{0,99}$"
+            }
+          },
+          {
+            "name": "sponsorId",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9-]{0,255}$"
+            }
+          },
+          {
+            "name": "tag",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 100
+            }
+          },
+          {
+            "name": "isWinner",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "boolean"
+            }
+          },
+          {
+            "name": "isFinalist",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "boolean"
+            }
+          },
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 100
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100,
+              "default": 20
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000,
+              "default": 0
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "作品検索（ID 順、条件は AND）",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProjectPage"
+                },
+                "example": {
+                  "items": [
+                    {
+                      "id": "abc01",
+                      "eventSlug": "testville2099",
+                      "title": "Sample",
+                      "url": "https://example.org/abc01",
+                      "tagline": null,
+                      "isWinner": true,
+                      "isFinalist": false
+                    }
+                  ],
+                  "limit": 20,
+                  "offset": 0,
+                  "total": 1
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "入力エラー",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                },
+                "example": {
+                  "code": "INVALID_PARAMETER",
+                  "message": "パラメーターが不正です"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "内部エラー",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                },
+                "example": {
+                  "code": "INTERNAL_ERROR",
+                  "message": "データを取得できませんでした"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/projects/{id}": {
+      "get": {
+        "operationId": "getProject",
+        "summary": "作品の公開情報",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9]{5}$"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "作品の公開情報",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProjectDetail"
+                },
+                "example": {
+                  "id": "abc01",
+                  "eventSlug": "testville2099",
+                  "title": "Sample",
+                  "url": "https://example.org/abc01",
+                  "tagline": null,
+                  "isWinner": true,
+                  "isFinalist": false,
+                  "prizes": [],
+                  "tags": []
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "入力エラー",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                },
+                "example": {
+                  "code": "INVALID_PARAMETER",
+                  "message": "パラメーターが不正です"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "未登録",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                },
+                "example": {
+                  "code": "PROJECT_NOT_FOUND",
+                  "message": "該当するデータがありません"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "内部エラー",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                },
+                "example": {
+                  "code": "INTERNAL_ERROR",
+                  "message": "データを取得できませんでした"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/sponsors": {
+      "get": {
+        "operationId": "listSponsors",
+        "summary": "スポンサー賞の集計",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "スポンサー賞の集計",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Sponsor"
+                  }
+                },
+                "example": [
+                  {
+                    "id": "sample",
+                    "name": "Sample Sponsor",
+                    "projects": 2,
+                    "prizes": 3,
+                    "events": 1
+                  }
+                ]
+              }
+            }
+          },
+          "500": {
+            "description": "内部エラー",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                },
+                "example": {
+                  "code": "INTERNAL_ERROR",
+                  "message": "データを取得できませんでした"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/sponsors/{id}/summary": {
+      "get": {
+        "operationId": "getSponsorSummary",
+        "summary": "スポンサー別の大会内訳",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9-]{0,255}$"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "スポンサー別の大会内訳",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SponsorSummary"
+                },
+                "example": {
+                  "id": "sample",
+                  "name": "Sample Sponsor",
+                  "projects": 2,
+                  "prizes": 3,
+                  "events": 1,
+                  "breakdown": [
+                    {
+                      "eventSlug": "testville2099",
+                      "projects": 2,
+                      "prizes": 3
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "入力エラー",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                },
+                "example": {
+                  "code": "INVALID_PARAMETER",
+                  "message": "パラメーターが不正です"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "未登録",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                },
+                "example": {
+                  "code": "SPONSOR_NOT_FOUND",
+                  "message": "該当するデータがありません"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "内部エラー",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                },
+                "example": {
+                  "code": "INTERNAL_ERROR",
+                  "message": "データを取得できませんでした"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/trends": {
+      "get": {
+        "operationId": "getTrends",
+        "summary": "開催年別集計（開催日不明は年が null）",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "開催年別集計（開催日不明は年が null）",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/AnnualTrend"
+                  }
+                },
+                "example": [
+                  {
+                    "year": 2099,
+                    "events": 1,
+                    "submissions": 10,
+                    "winners": 4,
+                    "finalists": 1
+                  }
+                ]
+              }
+            }
+          },
+          "500": {
+            "description": "内部エラー",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                },
+                "example": {
+                  "code": "INTERNAL_ERROR",
+                  "message": "データを取得できませんでした"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/tags": {
+      "get": {
+        "operationId": "listTags",
+        "summary": "タグ別作品数",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "タグ別作品数",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/TagCount"
+                  }
+                },
+                "example": []
+              }
+            }
+          },
+          "500": {
+            "description": "内部エラー",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                },
+                "example": {
+                  "code": "INTERNAL_ERROR",
+                  "message": "データを取得できませんでした"
+                }
+              }
+            }
+          }
+        }
+      }
     }
   },
   "components": {
@@ -157,6 +678,313 @@
           },
           "message": {
             "type": "string"
+          }
+        }
+      },
+      "DashboardSummary": {
+        "type": "object",
+        "required": ["events", "submissions", "winners", "finalists", "sponsors", "prizes"],
+        "properties": {
+          "events": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "submissions": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "winners": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "finalists": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "sponsors": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "prizes": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "EventRow": {
+        "type": "object",
+        "required": ["eventSlug", "name", "startedOn", "submissions", "winners", "finalists"],
+        "properties": {
+          "eventSlug": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "startedOn": {
+            "type": "string",
+            "nullable": true
+          },
+          "submissions": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "winners": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "finalists": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "AnnualTrend": {
+        "type": "object",
+        "required": ["year", "events", "submissions", "winners", "finalists"],
+        "properties": {
+          "year": {
+            "type": "integer",
+            "nullable": true
+          },
+          "events": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "submissions": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "winners": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "finalists": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "Prize": {
+        "type": "object",
+        "required": ["sponsorId", "sponsor", "prizeName", "placement", "isFinalist"],
+        "properties": {
+          "sponsorId": {
+            "type": "string"
+          },
+          "sponsor": {
+            "type": "string"
+          },
+          "prizeName": {
+            "type": "string"
+          },
+          "placement": {
+            "type": "string",
+            "nullable": true
+          },
+          "isFinalist": {
+            "type": "boolean"
+          }
+        }
+      },
+      "ProjectTag": {
+        "type": "object",
+        "required": ["kind", "tag"],
+        "properties": {
+          "kind": {
+            "type": "string"
+          },
+          "tag": {
+            "type": "string"
+          }
+        }
+      },
+      "TagCount": {
+        "type": "object",
+        "required": ["kind", "tag", "projects"],
+        "properties": {
+          "kind": {
+            "type": "string"
+          },
+          "tag": {
+            "type": "string"
+          },
+          "projects": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "ProjectRow": {
+        "type": "object",
+        "required": ["id", "eventSlug", "title", "url", "tagline", "isWinner", "isFinalist"],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "eventSlug": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          },
+          "tagline": {
+            "type": "string",
+            "nullable": true
+          },
+          "isWinner": {
+            "type": "boolean"
+          },
+          "isFinalist": {
+            "type": "boolean"
+          }
+        }
+      },
+      "ProjectDetail": {
+        "type": "object",
+        "required": [
+          "id",
+          "eventSlug",
+          "title",
+          "url",
+          "tagline",
+          "isWinner",
+          "isFinalist",
+          "prizes",
+          "tags"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "eventSlug": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          },
+          "tagline": {
+            "type": "string",
+            "nullable": true
+          },
+          "isWinner": {
+            "type": "boolean"
+          },
+          "isFinalist": {
+            "type": "boolean"
+          },
+          "prizes": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Prize"
+            }
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ProjectTag"
+            }
+          }
+        }
+      },
+      "ProjectPage": {
+        "type": "object",
+        "required": ["items", "total", "limit", "offset"],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ProjectRow"
+            }
+          },
+          "total": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "offset": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "Sponsor": {
+        "type": "object",
+        "required": ["id", "name", "projects", "prizes", "events"],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "projects": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "prizes": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "events": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "SponsorEvent": {
+        "type": "object",
+        "required": ["eventSlug", "prizes", "projects"],
+        "properties": {
+          "eventSlug": {
+            "type": "string"
+          },
+          "prizes": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "projects": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "SponsorSummary": {
+        "type": "object",
+        "required": ["id", "name", "projects", "prizes", "events", "breakdown"],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "projects": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "prizes": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "events": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "breakdown": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SponsorEvent"
+            }
           }
         }
       }

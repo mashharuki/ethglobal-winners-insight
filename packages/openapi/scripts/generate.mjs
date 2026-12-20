@@ -38,7 +38,8 @@ try {
   const dir = join(out, "models");
   const files = readdirSync(dir)
     .filter((name) => name.endsWith(".ts") && name !== "index.ts")
-    .sort();
+    // 拡張子を除いたモデル名で並べ、Sponsor を SponsorRow より前に出力する。
+    .sort((a, b) => (a.slice(0, -3) < b.slice(0, -3) ? -1 : 1));
   if (!files.length) throw new Error("生成されたモデルがありません");
   mkdirSync("generated", { recursive: true });
   for (const file of readdirSync("generated")) {
