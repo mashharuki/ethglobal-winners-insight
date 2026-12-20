@@ -1,0 +1,58 @@
+import { useTranslation } from "react-i18next";
+import type { ChatState } from "../hooks/useChat";
+import { Icon } from "./Icon";
+export function Composer({
+  ask,
+  input,
+  draft,
+  setDraft,
+  summary,
+  pending,
+}: Pick<ChatState, "ask" | "input" | "draft" | "setDraft" | "summary" | "pending">) {
+  const { t, i18n } = useTranslation();
+  return (
+    <form
+      onSubmit={(e) => {
+        e.preventDefault();
+        void ask(draft);
+      }}
+    >
+      <textarea
+        ref={input}
+        aria-label={t("question")}
+        rows={2}
+        maxLength={300}
+        placeholder={t(summary?.agentEnabled ? "agentPlaceholder" : "placeholder")}
+        value={draft}
+        onChange={(e) => setDraft(e.target.value)}
+        onKeyDown={(e) => {
+          // 日本語入力の変換確定や Shift+Enter での改行を、質問の送信と区別する。
+          if (e.key === "Enter" && !e.shiftKey && !e.nativeEvent.isComposing && e.keyCode !== 229) {
+            e.preventDefault();
+            void ask(draft);
+          }
+        }}
+      />
+      <div className="actions">
+        <span>
+          <Icon path="M4 6a8 3 0 1 0 16 0 8 3 0 1 0-16 0v12a8 3 0 0 0 16 0V6M4 12a8 3 0 0 0 16 0" />{" "}
+          {summary?.agentEnabled && t("paid") + " · "}
+          {summary
+            ? t("dataset", {
+                events: summary.events,
+                projects: summary.submissions.toLocaleString(i18n.language),
+              })
+            : "ETHGlobal Showcase"}
+        </span>
+        <button
+          className="send"
+          disabled={pending || !draft.trim()}
+          aria-label={t("send")}
+          type="submit"
+        >
+          <Icon path="M12 20V4m-7 7 7-7 7 7" />
+        </button>
+      </div>
+    </form>
+  );
+}
