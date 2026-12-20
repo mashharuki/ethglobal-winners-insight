@@ -56,21 +56,23 @@ export async function handleRequest(
         if (!event.body || event.isBase64Encoded || Buffer.byteLength(event.body) > 4096)
           return invalid();
         // 履歴はクライアントから受け取るため、質問と別に件数と文字数を検証する。
-        let question: unknown, history: unknown;
+        let question: unknown, history: unknown, language: unknown;
         try {
-          ({ question, history = [] } = JSON.parse(event.body));
+          // 言語指定のない既存クライアントには、従来どおり日本語で回答する。
+          ({ question, history = [], language = "ja" } = JSON.parse(event.body));
         } catch {
           return invalid();
         }
         if (typeof question !== "string" || !question.trim() || question.length > 300)
           return invalid();
         if (
+          (language !== "en" && language !== "ja") ||
           !Array.isArray(history) ||
           history.length > 2 ||
           history.some((x) => typeof x !== "string" || x.length > 400)
         )
           return invalid();
-        return json(200, await ask(question.trim(), history, analyst, progress));
+        return json(200, await ask(question.trim(), history, analyst, progress, language));
       }
       case "GET /v1/events/{eventSlug}/summary": {
         if (!eventSlug || !slugPattern.test(eventSlug))

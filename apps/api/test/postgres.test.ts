@@ -87,12 +87,19 @@ it.skipIf(!url)(
         tag: "infra",
         projects: 1,
       });
-      const chat = (question: string) =>
+      const chat = (question: string, language?: string) =>
         fetch(`${baseUrl}/v1/chat`, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ question }),
+          body: JSON.stringify({ question, language }),
         });
+      expect((await chat("overall", "fr")).status).toBe(400);
+      const english = await (await chat("How have win rates changed by year?", "en")).json();
+      expect(english.charts[0]).toMatchObject({ kind: "years", title: "Win rate by year" });
+      expect(
+        (await (await chat("Which events had the most winners?", "en")).json()).answer,
+      ).toContain("Top five events");
+      expect((await (await chat("overall")).json()).answer).toContain("受賞率");
       expect((await chat("  ")).status).toBe(400);
       expect((await chat("a".repeat(301))).status).toBe(400);
       expect((await (await chat("技術難易度と受賞率の関係は？")).json()).rows).toEqual([]);
