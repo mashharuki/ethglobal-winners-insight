@@ -10,7 +10,7 @@ import {
 import { z } from "zod";
 
 /**
- * 解析済みのデータを data/<大会>/ に書く。説明文の全文を含むので data/ も git 管理外。
+ * 指定した保存先に大会別の解析結果を書く。公開用の項目の除外は exportPublic.ts で行う。
  */
 export async function writeDataset(
   dataDir: string,
