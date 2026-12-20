@@ -1,0 +1,18 @@
+{
+  "eventSlug": "metabolism",
+  "startedAt": "2026-12-20T04:47:04.889Z",
+  "finishedAt": "2026-12-20T04:47:04.918Z",
+  "listPages": 4,
+  "cards": 106,
+  "winnerCards": 48,
+  "finalistCards": 8,
+  "detailsRequested": 0,
+  "detailsFetched": 106,
+  "detailsFailed": 0,
+  "prizeLines": 82,
+  "prizeLinesParsed": 0,
+  "prizeParseRate": 0,
+  "creditsConsumed": 0,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}
