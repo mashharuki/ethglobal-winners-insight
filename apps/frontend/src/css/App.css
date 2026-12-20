@@ -311,3 +311,41 @@ small {
     display: none;
   }
 }
+
+.markdown {
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+  overflow-x: auto;
+}
+.markdown p {
+  color: inherit;
+  font-size: inherit;
+}
+.markdown :is(h1, h2, h3, h4, h5, h6) {
+  margin: 1.2em 0 0.4em;
+  font-size: 1.1em;
+  line-height: 1.5;
+  letter-spacing: normal;
+}
+.markdown > :first-child {
+  margin-top: 0;
+}
+.markdown :is(ul, ol) {
+  padding-left: 1.5em;
+}
+.markdown pre {
+  white-space: pre-wrap;
+}
+.markdown table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 14px;
+}
+.markdown :is(td, th) {
+  padding: 8px;
+  text-align: left;
+  border-bottom: 1px solid #dddfee;
+}
+.markdown th {
+  background: #eeedff;
+}

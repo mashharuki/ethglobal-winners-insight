@@ -1,5 +1,6 @@
 import type { ChatAnswer, ChatQuestion, DashboardSummary } from "@ewi/openapi";
 import { useEffect, useRef, useState } from "react";
+import { AnswerText } from "./Markdown";
 import "./css/App.css";
 
 const base = (import.meta.env.VITE_API_BASE_URL ?? "").replace(/\/+$/, "");
@@ -231,7 +232,7 @@ function App() {
                     <div>
                       {result ? (
                         <>
-                          <strong style={{ whiteSpace: "pre-wrap" }}>{result.answer}</strong>
+                          <AnswerText text={result.answer} />
                           {result.rows.some((x) => x.url) && <p>検索した作品</p>}
                           {result.rows.length > 0 && (
                             <dl>
