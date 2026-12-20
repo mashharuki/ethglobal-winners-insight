@@ -2,7 +2,7 @@
 
 ETHGlobal の受賞作を大会ごとに集め、「どのスポンサーの賞を、どんな作品が取っているか」を分析するためのリポジトリです。
 
-大会単位の取り込みに加えて、登録済みの大会の一括取得と中断後の再開に対応しています。辞書と Amazon Bedrock で作品を分類し、ダッシュボード API からタグを検索できます。画面と類似検索は今後の拡張です。
+大会単位の取り込みに加えて、登録済みの大会の一括取得と中断後の再開に対応しています。辞書と Amazon Bedrock で作品を分類し、ダッシュボード API からタグを検索できます。分析チャットから大会・スポンサーごとの受賞傾向を質問できます。
 
 データ出典: [ETHGlobal Showcase](https://ethglobal.com/showcase)
 
@@ -142,9 +142,45 @@ pnpm analyze --event lisbon2026 --project wbx5i --cache-only --judge --save-db
 - モデルの入力・出力トークン数を集計します。必要に応じて [Bedrock の料金](https://aws.amazon.com/bedrock/pricing/) に合わせ、`BEDROCK_INPUT_USD_PER_MILLION` と `BEDROCK_OUTPUT_USD_PER_MILLION` に 100 万トークンあたりの USD 単価を設定すると、今回成功した新規推論の概算額を表示します。
 - `--save-db` は `DATABASE_URL` のマイグレーションを実行し、取り込み済みの作品ごとにタグと分析結果を保存します。`project_tags` は既存 API に反映され、`project_insights` の要約とレビューは公開されません。AWS の隔離サブネットへの接続や定期実行は含みません。
 
+## 分析チャット
+
+開発用 PostgreSQL に `pnpm ingest load --all-events --out data/public` で公開データを投入すると、新しい集計ビューも作成されます。ローカルの別々のターミナルで以下の 2 プロセスを起動し、Vite が表示するアドレスを開きます。
+
+```bash
+DATABASE_URL=postgres://postgres@127.0.0.1:55433/ethglobal_winners pnpm api:dev
+pnpm --filter frontend dev
+```
+
+開発時は Vite が `/v1` をポート 3000 の API に転送します。別の API を使う場合はフロントエンドのビルド時に `VITE_API_BASE_URL` を設定します。
+
+```bash
+curl http://127.0.0.1:3000/v1/chat -H 'Content-Type: application/json' \
+  -d '{"question":"技術難易度と受賞率の関係は？"}'
+```
+
+通常の `POST /v1/chat` は1〜300文字の質問を受け取り、全体の受賞率、年別の推移、受賞作品数上位の大会・スポンサー、技術難易度、独自性の6種類を追加推論なしで集計します。
+
+### Strands Agentで自由に質問する
+
+Bedrock を利用できる AWS 認証情報を用意し、ローカル API を次のコマンドで起動して画面を再読み込みします。公開 Lambda は定型集計のみです。
+
+```bash
+CHAT_BEDROCK=1 DATABASE_URL=postgres://postgres@127.0.0.1:55433/ethglobal_winners pnpm api:dev
+```
+
+「Tokyoの受賞作を調べて、次回の狙い目を提案して」「その中でファイナリストになった作品は？」のように質問できます。
+
+- 有効時は全質問で有料推論を使います。質問と直近2往復の抜粋、検索した公開データを Bedrock に送信します。新しいチャットを開くと履歴を消去します。
+- `lookup` で大会・スポンサー・タグを探し、`event_summary` で大会別集計、`search_projects` で条件に一致する総数と最大5作品、`project_detail` で賞とタグ、`statistics` で定型集計を取得できます。モデルは任意の SQL を実行できません。
+- 1質問あたり最大5回のモデル呼び出し、8回の検索、45秒を上限とします。表示するリンクは検索した最大10作品です。提案には AI の推測も含むため、作品ページと照合してください。
+
+- 比較用の点数は、詳細データを用意し、分析 CLI に `--bedrock --judge --score --save-db` を指定して取得します（有料）。従来の文章だけのレビューとは別に `-score.json` と DB の `score` モードに保存します。既存の審査メモを採点用キャッシュとしては使いません。
+- 採点は提出文を根拠にした 5 段階の補助指標で、資料不足の項目は除外します。受賞記録のある大会に限定し、技術難易度別に受賞率、スポンサーごとに採点済み受賞作のうち独自性が 4 点以上の割合を返します。受賞作と未受賞作を偏りなく、同じモデル・設定で分析してください。現状はモデルや年度の違いを統計的に調整しません。
+- 比較には各 5 作品以上の集団が 2 つ以上必要です。この表示基準は統計的な有意性を保証しません。スポンサーの選好や因果関係を断定しないでください。個別レビューは API から参照できません。
+
 ## ダッシュボード API
 
-[OpenAPI](packages/openapi/openapi.json) に定義した GET を [Lambda](apps/api/src/handler.ts) で処理します。[集計 SQL](packages/db/query/api/) は説明文や実装方法を取得しません。
+[OpenAPI](packages/openapi/openapi.json) に定義した GET と分析チャットの POST を [Lambda](apps/api/src/handler.ts) で処理します。[集計 SQL](packages/db/query/api/) は説明文や実装方法を取得しません。
 
 | パス | 取得内容 |
 |---|---|
@@ -193,7 +229,7 @@ API_BASE_URL=http://127.0.0.1:3000 API_EVENT_SLUG=lisbon2026 pnpm api:test
 - `pnpm cdk:synth` は 2 つの配布物をビルドし、テンプレートをローカルに生成します。`apps/api/dist/api` は公開用、`apps/api/dist/import` はマイグレーションと公開 JSON を含む管理用です。
 - デプロイ時は予算額 `MonthlyBudgetUsd` と通知先 `BudgetEmail` が必要です。AWS Budgets はアカウント全体の月間実績が 80% を超えた時にメールで通知します。利用を停止する機能はありません。RDS・VPC エンドポイントなどには継続費用が発生します。
 - 初回はスタック出力 `ImportFunctionName` の投入用 Lambda を管理者が空のイベント `{}` で実行します。自動実行や HTTP 公開はしません。スキーマ作成、閲覧ロール設定、全大会の一括投入を行います。再投入は同じ作品 ID を更新します。
-- 投入完了後、出力 `ApiBaseUrl` を `API_BASE_URL` に指定して Newman で疎通確認します。認証不要の GET で全オリジンから読み取れます。API は閲覧用シークレットだけを参照し、管理用接続情報は投入用 Lambda に限定しています。
+- 投入完了後、出力 `ApiBaseUrl` を `API_BASE_URL` に指定して Newman で疎通確認します。GET とチャットの POST は認証不要で全オリジンから利用できます。API は閲覧用シークレットだけを参照し、管理用接続情報は投入用 Lambda に限定しています。
 
 ### API の型生成とテスト
 
