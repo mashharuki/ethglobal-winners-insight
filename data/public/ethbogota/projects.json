@@ -1,0 +1,5553 @@
+[
+  {
+    "id": "sj6o4",
+    "slug": "wilhelmus",
+    "url": "https://ethglobal.com/showcase/wilhelmus-sj6o4",
+    "eventSlug": "ethbogota",
+    "title": "Wilhelmus",
+    "tagline": "Wilhelmus is a backtesting tool for DeFi investment strategies.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Wilhelmus",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🤖 Autonomy — Best Overall Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "2g5n2",
+    "slug": "zerem",
+    "url": "https://ethglobal.com/showcase/zerem-2g5n2",
+    "eventSlug": "ethbogota",
+    "title": "Zerem",
+    "tagline": "I don't have time please let me in I don't have time please let me in",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Zerem",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "ze167",
+    "slug": "deedoo",
+    "url": "https://ethglobal.com/showcase/deedoo-ze167",
+    "eventSlug": "ethbogota",
+    "title": "DEEDOO",
+    "tagline": "DEEDOO helps course creators get funded and launch profitable courses. It is the first Web3 MOOC (Massive Open Online Courses) designed for course creators, investors and students. Investors or backers get a share on each sale students made to course creators",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DEEDOO",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏗 Polygon — Deployed on Polygon",
+        "🥇 Boba Network — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "mtdj0",
+    "slug": "comet",
+    "url": "https://ethglobal.com/showcase/comet-mtdj0",
+    "eventSlug": "ethbogota",
+    "title": "Comet",
+    "tagline": "Comet, is a browser extension that uses the news in addition to pricing data to help you make those once in a lifetime trades. Funds are stored in a staking pool",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Comet",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "7igm0",
+    "slug": "twap-til-the-cows-come-home",
+    "url": "https://ethglobal.com/showcase/twap-til-the-cows-come-home-7igm0",
+    "eventSlug": "ethbogota",
+    "title": "TWAP til the CoWs come home",
+    "tagline": "TWAP orders on CoW Protocol, enabling automated DAO buy-backs  at a steady pace",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "TWAP til the CoWs come home",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "550cg",
+    "slug": "goldberg-calculator",
+    "url": "https://ethglobal.com/showcase/goldberg-calculator-550cg",
+    "eventSlug": "ethbogota",
+    "title": "Goldberg Calculator",
+    "tagline": "The world's most over-engineered calculator: using Filecoin's Bacalhau to add integers.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Goldberg Calculator",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🧮 IPFS/Filecoin — Best use of project Bacalhau with data on IPFS"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "itns0",
+    "slug": "toboro",
+    "url": "https://ethglobal.com/showcase/toboro-itns0",
+    "eventSlug": "ethbogota",
+    "title": "Toboro",
+    "tagline": "Web3 Developer Alerts for issues on their dependent stack (Graph Protocol, Superfluid, ChainLink)",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Toboro",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "oj2ht",
+    "slug": "dijza",
+    "url": "https://ethglobal.com/showcase/dijza-oj2ht",
+    "eventSlug": "ethbogota",
+    "title": "Dijza",
+    "tagline": "On-chain game of pizza delivery using Lens Protocol as social networking",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Dijza",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "embt9",
+    "slug": "world-id-mina",
+    "url": "https://ethglobal.com/showcase/world-id-mina-embt9",
+    "eventSlug": "ethbogota",
+    "title": "World ID @ Mina",
+    "tagline": "Bring World ID to Mina, as a core building block for zkApps, to enable all kinds of use cases from private voting, private transaction and more. It includes a demo UI and mock sequencer.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "World ID @ Mina",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🧞 Worldcoin — Most Creative Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "kdurw",
+    "slug": "chain-statements",
+    "url": "https://ethglobal.com/showcase/chain-statements-kdurw",
+    "eventSlug": "ethbogota",
+    "title": "Chain Statements",
+    "tagline": "A way to generate Statements for your crypto funds using ZK , privately and permissionlessly",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Chain Statements",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "1️⃣9️⃣ IPFS/Filecoin — Top 19",
+        "🏗 Polygon — Deployed on Polygon",
+        "🥇 Boba Network — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "4jbxb",
+    "slug": "aztecattempt",
+    "url": "https://ethglobal.com/showcase/aztecattempt-4jbxb",
+    "eventSlug": "ethbogota",
+    "title": "aztecattempt",
+    "tagline": "spent my time debugging aztec's documentation and repo's which had lots of issues...",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "aztecattempt",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "pce7s",
+    "slug": "hackhub",
+    "url": "https://ethglobal.com/showcase/hackhub-pce7s",
+    "eventSlug": "ethbogota",
+    "title": "HackHub",
+    "tagline": "hackhub allows hackers to build, connect, and grow their onchain resume.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "HackHub",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Pocket Network — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "fo21h",
+    "slug": "porton-wallet",
+    "url": "https://ethglobal.com/showcase/porton-wallet-fo21h",
+    "eventSlug": "ethbogota",
+    "title": "Porton Wallet",
+    "tagline": "An Account Abstraction-based wallet that allows you to sign signature with Touch ID, pay gas fee with ERC20 token, and have gasless interaction with dApps!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Porton Wallet",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔟 Optimism — Top 10 Deployed",
+        "😶‍🌫️ Ethereum Foundation — 🥈 Best Account Abstraction Hack"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "uvbot",
+    "slug": "setonstone",
+    "url": "https://ethglobal.com/showcase/setonstone-uvbot",
+    "eventSlug": "ethbogota",
+    "title": "SetOnStone",
+    "tagline": "Decentralized legal information about gender legal cases. Getting vulnerable women being helped contacting them with gender-specialized institutions.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SetOnStone",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "1️⃣9️⃣ IPFS/Filecoin — Top 19",
+        "🤑 Polygon — Best Local LATAM Public Goods or Refi Project",
+        "🥇 Boba Network — Best Use",
+        "🥇 Push Protocol — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "ux1hk",
+    "slug": "dwitch",
+    "url": "https://ethglobal.com/showcase/dwitch-ux1hk",
+    "eventSlug": "ethbogota",
+    "title": "Dwitch",
+    "tagline": "Dwitch empowers fans to get a closer connection to their favorite creators and provides creators with complete ownership of the communication channel to their most engaged community members.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Dwitch",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "✨ Coinbase — Built on Coinbase Cloud",
+        "🏊‍♂️ Superfluid — Pool Prize",
+        "6️⃣ XMTP — Top 6"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "2b76i",
+    "slug": "nodarpapaya",
+    "url": "https://ethglobal.com/showcase/nodarpapaya-2b76i",
+    "eventSlug": "ethbogota",
+    "title": "NoDarPapaya",
+    "tagline": "Shielded NFT purchases and sales by leveraging Aztec Connect",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NoDarPapaya",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥉 Aztec — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "dn8m9",
+    "slug": "trustless-pilot",
+    "url": "https://ethglobal.com/showcase/trustless-pilot-dn8m9",
+    "eventSlug": "ethbogota",
+    "title": "Trustless Pilot",
+    "tagline": "A developer kit for integrating personalised, reputation-based reviews into marketplaces and small businesses",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Trustless Pilot",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 Worldcoin — Honorable Mention"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "pfyh7",
+    "slug": "interactor",
+    "url": "https://ethglobal.com/showcase/interactor-pfyh7",
+    "eventSlug": "ethbogota",
+    "title": "Interactor",
+    "tagline": "Interactor - authenticated smart token based messaging. Send messages via your NFTs",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Interactor",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "knbjw",
+    "slug": "txn-xyz",
+    "url": "https://ethglobal.com/showcase/txn-xyz-knbjw",
+    "eventSlug": "ethbogota",
+    "title": "txn.xyz",
+    "tagline": "A dedicated page for Ethereum transactions. Never load ethers.js or web3.js again!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "txn.xyz",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 ETHBogota Finalist",
+        "🔟 Optimism — Top 10 Deployed",
+        "👩🏽‍💻 Polygon — Best UX/DX"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "4rvz2",
+    "slug": "dizkreet",
+    "url": "https://ethglobal.com/showcase/dizkreet-4rvz2",
+    "eventSlug": "ethbogota",
+    "title": "diZKreet",
+    "tagline": "diZKreet is a Zero Knowledge Privacy Layer for NFTs, using Aztec’s privacy-first zkRollup on Ethereum.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "diZKreet",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 ETHBogota Finalist",
+        "🧙 IPFS/Filecoin — Best use of nft.storage or web3.storage",
+        "🥇 Aztec — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "q6ksn",
+    "slug": "eco-nft",
+    "url": "https://ethglobal.com/showcase/eco-nft-q6ksn",
+    "eventSlug": "ethbogota",
+    "title": "Eco NFT",
+    "tagline": "Dynamic, interactive NFTs hold attributes about an ecosystem and natural resources enabling games to grow these synthetic ecosystems and players to learn about interactions in the environment.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Eco NFT",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "bfdym",
+    "slug": "bloom",
+    "url": "https://ethglobal.com/showcase/bloom-bfdym",
+    "eventSlug": "ethbogota",
+    "title": "Bloom",
+    "tagline": "Bloom is a solution based platform built by builders for builders. It is meant to minimize time on researching and spend it more on creating.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Bloom",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔟 Optimism — Top 10 Deployed",
+        "📲 Polygon — Best Social Dapp with Lens Protocol",
+        "🗃 Coinbase — 🥈 Best Integration of Coinbase Wallet"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "w4hsb",
+    "slug": "salto",
+    "url": "https://ethglobal.com/showcase/salto-w4hsb",
+    "eventSlug": "ethbogota",
+    "title": "Salto",
+    "tagline": "An exciting Job platform that connects tasks with education so that everyone can start in web3",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Salto",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🗃 Coinbase — 🥈 Best Integration of Coinbase Wallet",
+        "🏊‍♂️ Superfluid — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "8ymh9",
+    "slug": "12web3",
+    "url": "https://ethglobal.com/showcase/12web3-8ymh9",
+    "eventSlug": "ethbogota",
+    "title": "12web3",
+    "tagline": "We are a learning tool for web3 focused on young college students in search of their professional projection, using an easy and practical language so that anyone who is not familiar with the blockchain can learn and thus reduce the knowledge gap for the adoption of blockchain.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "12web3",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🗃 Coinbase — 🥈 Best Integration of Coinbase Wallet"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "pvrbw",
+    "slug": "contributor-streams",
+    "url": "https://ethglobal.com/showcase/contributor-streams-pvrbw",
+    "eventSlug": "ethbogota",
+    "title": "Contributor Streams",
+    "tagline": "Payment system for organizations to pay contributors based on contributions in a recurring way.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "Contributor Streams",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏗 Polygon — Deployed on Polygon",
+        "🏊‍♂️ Superfluid — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "41shj",
+    "slug": "lens-sports-poc",
+    "url": "https://ethglobal.com/showcase/lens-sports-poc-41shj",
+    "eventSlug": "ethbogota",
+    "title": "Lens <> Sports POC",
+    "tagline": "A simple POC of how custom modules can be used to create a sports/fan-centric experience",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Lens <> Sports POC",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "w1fq7",
+    "slug": "zecreyblockchainwar",
+    "url": "https://ethglobal.com/showcase/zecreyblockchainwar-w1fq7",
+    "eventSlug": "ethbogota",
+    "title": "zecreyBlockchainWar",
+    "tagline": "BlockchainWar is a simple online web3 game powered by zecrey gaming sdk. Anyone can join in the game by sending message in a public chatting room.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "zecreyBlockchainWar",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "6nkpj",
+    "slug": "stay-prevent",
+    "url": "https://ethglobal.com/showcase/stay-prevent-6nkpj",
+    "eventSlug": "ethbogota",
+    "title": "Stay_Prevent",
+    "tagline": "Stay away of be drained. Prevent risk for have a metric of be exploited and automate stop the exploit.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Stay\\_Prevent",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "mo3fy",
+    "slug": "skywood",
+    "url": "https://ethglobal.com/showcase/skywood-mo3fy",
+    "eventSlug": "ethbogota",
+    "title": "skywood",
+    "tagline": "Skywood is a satellite ecosystem monitoring service, for save ecologic data to smart decision",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01",
+      "qy8m3",
+      "f8ku2",
+      "rpgqw"
+    ],
+    "detail": {
+      "title": "skywood",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "1️⃣9️⃣ IPFS/Filecoin — Top 19",
+        "🏗 Polygon — Deployed on Polygon",
+        "🥇 Chainlink — Best Use",
+        "🥇 DeGate — Best Solution That Contributes to one of 17 United Nations Sustainable Development Goals"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "rp6x2",
+    "slug": "relmia",
+    "url": "https://ethglobal.com/showcase/relmia-rp6x2",
+    "eventSlug": "ethbogota",
+    "title": "Relmia",
+    "tagline": "Decentralized ownable metaverse billboard protocol with ad auctions and real-time revenue streaming",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "mdb6w",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "Relmia",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Livepeer — Best use of Livepeer Studio",
+        "🏊‍♂️ Superfluid — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "xrttz",
+    "slug": "skyblock",
+    "url": "https://ethglobal.com/showcase/skyblock-xrttz",
+    "eventSlug": "ethbogota",
+    "title": "SkyBlock",
+    "tagline": "DAO/Blockchain Management of ISO Compliant Cloud Computing Accounts",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SkyBlock",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "n9ob8",
+    "slug": "partier",
+    "url": "https://ethglobal.com/showcase/partier-n9ob8",
+    "eventSlug": "ethbogota",
+    "title": "Partier",
+    "tagline": "Partier is a decentralized mobile instagram-like social network that aims to bring together in the same platform parties, social gatherings and meetings of crypto events where you can generate an NFT ticket to your side-event and people can buy it with their crypto wallets.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "r7x1c"
+    ],
+    "detail": {
+      "title": "Partier",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🗃 Coinbase — 🥈 Best Integration of Coinbase Wallet"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "d99t6",
+    "slug": "account-abstraction-gateway-wallet",
+    "url": "https://ethglobal.com/showcase/account-abstraction-gateway-wallet-d99t6",
+    "eventSlug": "ethbogota",
+    "title": "Account Abstraction Gateway Wallet",
+    "tagline": "Account Abstraction Gateway is web wallet app which utilizing the Account Abstraction and add-on social recovery functionality, user can connect any wallet and enjoy the secure account abstraction.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "46q4i"
+    ],
+    "detail": {
+      "title": "Account Abstraction Gateway Wallet",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "5️⃣ WalletConnect — Top 5"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "wuia5",
+    "slug": "itrained",
+    "url": "https://ethglobal.com/showcase/itrained-wuia5",
+    "eventSlug": "ethbogota",
+    "title": "iTrained",
+    "tagline": "Social media dapp that wants to beat the discrimination in recruitment process in LATAM, taking care on what really matters:the abilities",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "iTrained",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏗 Polygon — Deployed on Polygon"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "m1zxc",
+    "slug": "uni8ank",
+    "url": "https://ethglobal.com/showcase/uni8ank-m1zxc",
+    "eventSlug": "ethbogota",
+    "title": "uni8ank",
+    "tagline": "Uni8ank is a divination tool for practitioners to stake ethereum on alchemical pathways from matter.direct light, sourcing instant futures yield using apwine and crystal recommendations for energetic stability",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "uni8ank",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "tr4nt",
+    "slug": "arena-protocol",
+    "url": "https://ethglobal.com/showcase/arena-protocol-tr4nt",
+    "eventSlug": "ethbogota",
+    "title": "Arena protocol",
+    "tagline": "Arena is a P2P communication protocol to exchange temporary hidden information in PvP games",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "43ago"
+    ],
+    "detail": {
+      "title": "Arena protocol",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Klaytn — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "yoybu",
+    "slug": "ready-set-bet",
+    "url": "https://ethglobal.com/showcase/ready-set-bet-yoybu",
+    "eventSlug": "ethbogota",
+    "title": "Ready Set Bet",
+    "tagline": "Ready Set Bet is an online betting platform built on UMA. You can take any position on any open word question.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Ready Set Bet",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "cgqh9",
+    "slug": "zeromath",
+    "url": "https://ethglobal.com/showcase/zeromath-cgqh9",
+    "eventSlug": "ethbogota",
+    "title": "zeromath",
+    "tagline": "zeromath is an interactive blog that helps with number theory, cryptography, and works up to writing zero knowledge circuits",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "zeromath",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "ean64",
+    "slug": "instream",
+    "url": "https://ethglobal.com/showcase/instream-ean64",
+    "eventSlug": "ethbogota",
+    "title": "Instream",
+    "tagline": "The world's most flexible insurance platform built around real-time policy premium payments.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Instream",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "s7msz",
+    "slug": "curved-cow-orders",
+    "url": "https://ethglobal.com/showcase/curved-cow-orders-s7msz",
+    "eventSlug": "ethbogota",
+    "title": "Curved Cow Orders",
+    "tagline": "Curved Orders are a new smart order type for CoW protocol which implement pricing curve logic",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "78tgi"
+    ],
+    "detail": {
+      "title": "Curved Cow Orders",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "1️⃣2️⃣7️⃣1️⃣ CoW Swap — 🥇 Most Creative Demo of ERC-1271"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "1gojv",
+    "slug": "mev-nft",
+    "url": "https://ethglobal.com/showcase/mev-nft-1gojv",
+    "eventSlug": "ethbogota",
+    "title": "🚨 MEV NFT 🚨",
+    "tagline": "The ultimate NFT protection by using MetaMask Snaps! Exposing to the user all the necessary NFT activity data from Coinbase Cloud and QuickNode!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "r7x1c",
+      "4pn9u",
+      "jywri"
+    ],
+    "detail": {
+      "title": "🚨 MEV NFT 🚨",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥉 Coinbase — Built on Coinbase Cloud",
+        "✨ Metamask — Best Metamask Snap Runner Up",
+        "🥈 Quicknode — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "ytmhb",
+    "slug": "goev",
+    "url": "https://ethglobal.com/showcase/goev-ytmhb",
+    "eventSlug": "ethbogota",
+    "title": "goEV",
+    "tagline": "A decentralized market for EV Charging Stations, providing a better experience for EV owners.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rpgqw"
+    ],
+    "detail": {
+      "title": "goEV",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥉 DeGate — Best Solution That Contributes to one of 17 United Nations Sustainable Development Goals"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "v59mq",
+    "slug": "privatemultisig",
+    "url": "https://ethglobal.com/showcase/privatemultisig-v59mq",
+    "eventSlug": "ethbogota",
+    "title": "PrivateMultiSig",
+    "tagline": "Private Multi Signature Wallet Which Enables Private Voting And Custom Transfer Transaction Execution",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "6wi0d"
+    ],
+    "detail": {
+      "title": "PrivateMultiSig",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Mina — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "igh5e",
+    "slug": "anonymous-vickrey-auctions-on-chain",
+    "url": "https://ethglobal.com/showcase/anonymous-vickrey-auctions-on-chain-igh5e",
+    "eventSlug": "ethbogota",
+    "title": "Anonymous Vickrey Auctions On Chain",
+    "tagline": "Maximally private, second price, sealed bid auction aka Vickrey auctions.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5",
+      "rmkrz",
+      "9z8z1"
+    ],
+    "detail": {
+      "title": "Anonymous Vickrey Auctions On Chain",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 ETHBogota Finalist",
+        "🎮 Optimism — Optimism Games & NFT Infrastructure",
+        "🥇 Gnosis Chain — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "ptrzp",
+    "slug": "zkvoice-fighting-plutocrat-dao-communities",
+    "url": "https://ethglobal.com/showcase/zkvoice-fighting-plutocrat-dao-communities-ptrzp",
+    "eventSlug": "ethbogota",
+    "title": "zkVoice - Fighting Plutocrat DAO Communities",
+    "tagline": "zkVoice is a coordination tool that allow community members with less voting power to secretly signal their disaproval and come together to beat the Plutocrat Moloch",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "zkVoice - Fighting Plutocrat DAO Communities",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "b3evi",
+    "slug": "photo-pop-up",
+    "url": "https://ethglobal.com/showcase/photo-pop-up-b3evi",
+    "eventSlug": "ethbogota",
+    "title": "Photo Pop Up",
+    "tagline": "A new innovative market place for nft Photography. It will create community and exposure simultaneously. This will prevent the same photographers from making sells.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Photo Pop Up",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "i2kq1",
+    "slug": "menshen",
+    "url": "https://ethglobal.com/showcase/menshen-i2kq1",
+    "eventSlug": "ethbogota",
+    "title": "Menshen",
+    "tagline": "An app that converts selfies to sybil-resistant NFTs, using zk SNARKs to preserve privacy. Unlike other solutions, it requires no gov-issued IDs or lengthy setup ceremonies, and is accessible to 85% of humans.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz"
+    ],
+    "detail": {
+      "title": "Menshen",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔟 Optimism — Top 10 Deployed"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "8vrm0",
+    "slug": "mypfs",
+    "url": "https://ethglobal.com/showcase/mypfs-8vrm0",
+    "eventSlug": "ethbogota",
+    "title": "MyPFS",
+    "tagline": "There is no easy way for the average user to store private data in a secure and decentralized cloud. MyPFS offers a simplified and user friendly web where any user just need a metamask wallet to upload, delete and access private data on a decentralized cloud.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "4pn9u"
+    ],
+    "detail": {
+      "title": "MyPFS",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏗 Polygon — Deployed on Polygon",
+        "✨ Metamask — Best Metamask Snap Runner Up"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "t748y",
+    "slug": "gogas",
+    "url": "https://ethglobal.com/showcase/gogas-t748y",
+    "eventSlug": "ethbogota",
+    "title": "GoGas",
+    "tagline": "Pay for gas with your credit card.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "vr4u8"
+    ],
+    "detail": {
+      "title": "GoGas",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔟 Optimism — Top 10 Deployed",
+        "🏊‍♂️ Pocket Network — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "x00hj",
+    "slug": "dragon",
+    "url": "https://ethglobal.com/showcase/dragon-x00hj",
+    "eventSlug": "ethbogota",
+    "title": "dragon",
+    "tagline": "Track transactions that fail in the UI and never make to the chain.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "r7x1c"
+    ],
+    "detail": {
+      "title": "dragon",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "👩🏽‍💻 Polygon — Best UX/DX",
+        "🥇 Coinbase — Built on Coinbase Cloud"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "jiv8n",
+    "slug": "allyu",
+    "url": "https://ethglobal.com/showcase/allyu-jiv8n",
+    "eventSlug": "ethbogota",
+    "title": "Allyu",
+    "tagline": "Allyu is a protocol that allows users to issue their own crypto backed paper money by creating a pair of keys that can only be matched by tampering a physical seal on the paper note",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Allyu",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "hqfee",
+    "slug": "portal",
+    "url": "https://ethglobal.com/showcase/portal-hqfee",
+    "eventSlug": "ethbogota",
+    "title": "Portal",
+    "tagline": "Portal is Web3's answer to WeChat. A single source for all web3 services. ````Built for everyone`!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Portal",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "i9w55",
+    "slug": "minihackers",
+    "url": "https://ethglobal.com/showcase/minihackers-i9w55",
+    "eventSlug": "ethbogota",
+    "title": "MiniHackers",
+    "tagline": "Mini hackers would like to organize kid friendly areas with a playground, arcade, and arts and crafts. We want to create workshops to educate young kids on the world of web3.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "MiniHackers",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🤑 Polygon — Best Local LATAM Public Goods or Refi Project"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "aoye3",
+    "slug": "wayback",
+    "url": "https://ethglobal.com/showcase/wayback-aoye3",
+    "eventSlug": "ethbogota",
+    "title": "WayBack",
+    "tagline": "Proof of Screenshot. Prove a site looked a certain way at a certain time.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01",
+      "fp1x1",
+      "9z8z1"
+    ],
+    "detail": {
+      "title": "WayBack",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "1️⃣9️⃣ IPFS/Filecoin — Top 19",
+        "🥉 UMA — Best Use",
+        "🥈 Gnosis Chain — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "3v207",
+    "slug": "freelensers",
+    "url": "https://ethglobal.com/showcase/freelensers-3v207",
+    "eventSlug": "ethbogota",
+    "title": "Freelensers",
+    "tagline": "Freelance in Web3 done the safest way. Find work opportunities through the Lens social media platform. Safe and secure for both parties.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc",
+      "qy8m3",
+      "vr4u8",
+      "zxd3n"
+    ],
+    "detail": {
+      "title": "Freelensers",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Worldcoin — Pool Prize",
+        "🏗 Polygon — Deployed on Polygon",
+        "🏊‍♂️ Pocket Network — Pool Prize",
+        "💡 Web3Auth — Best Use Case"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "wvmhp",
+    "slug": "wealth3",
+    "url": "https://ethglobal.com/showcase/wealth3-wvmhp",
+    "eventSlug": "ethbogota",
+    "title": "Wealth3",
+    "tagline": "On chain dead man switch protocol that allows users to have a saving account with trustless fund transfer to chosen beneficiaries in case of an extended period with no proof of life. The funds are used to create Ethereum validators to help secure the network and users get yield.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "y6na5"
+    ],
+    "detail": {
+      "title": "Wealth3",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏅 ssv.network — Honorable Mention"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "gcmnb",
+    "slug": "verify-me",
+    "url": "https://ethglobal.com/showcase/verify-me-gcmnb",
+    "eventSlug": "ethbogota",
+    "title": "Verify Me!",
+    "tagline": "We want to democratize the verification check mark on social media",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Verify Me!",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "aoaco",
+    "slug": "simplydao",
+    "url": "https://ethglobal.com/showcase/simplydao-aoaco",
+    "eventSlug": "ethbogota",
+    "title": "SimplyDAO",
+    "tagline": "Streaming vested tokens and payrolls to core contributors, effortless.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x59d1"
+    ],
+    "detail": {
+      "title": "SimplyDAO",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Superfluid — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "a51c3",
+    "slug": "accountmask",
+    "url": "https://ethglobal.com/showcase/accountmask-a51c3",
+    "eventSlug": "ethbogota",
+    "title": "AccountMask",
+    "tagline": "Extending Metamask capabilities by allowing users to add description notes (comments) to the transactions they make through MM, alongside options for CSV export, as well as a Watchlist feature :)",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "4pn9u"
+    ],
+    "detail": {
+      "title": "AccountMask",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥉 Metamask — Best Metamask Snap"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "ugprx",
+    "slug": "poay",
+    "url": "https://ethglobal.com/showcase/poay-ugprx",
+    "eventSlug": "ethbogota",
+    "title": "POAY",
+    "tagline": "Subscription Payment Program to support ReFi for Community Conservation in LATAM",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "POAY",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏗 Polygon — Deployed on Polygon",
+        "🌠 Superfluid — Best NFT Hack"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "ajihq",
+    "slug": "snack-fair",
+    "url": "https://ethglobal.com/showcase/snack-fair-ajihq",
+    "eventSlug": "ethbogota",
+    "title": "Snack Fair",
+    "tagline": "DAO focused on food delivery person's problems and facilitate the purchase and sale of food with the use of cryptos.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "zxd3n",
+      "f8ku2"
+    ],
+    "detail": {
+      "title": "Snack Fair",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "👩🏽‍💻 Web3Auth — 🥇 Best Use-Case and UX",
+        "🥇 Chainlink — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "ms4sv",
+    "slug": "zm-zm",
+    "url": "https://ethglobal.com/showcase/zm-zm-ms4sv",
+    "eventSlug": "ethbogota",
+    "title": "zm zm",
+    "tagline": "Chat app using Polygon ID to initiate chats based on desired Polygon ID verifiable credentials over XMTP network.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "zm zm",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🪪 Polygon — Best use of Polygon ID",
+        "🥇 XMTP — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "01tpz",
+    "slug": "vanityfactory",
+    "url": "https://ethglobal.com/showcase/vanityfactory-01tpz",
+    "eventSlug": "ethbogota",
+    "title": "VanityFactory",
+    "tagline": "VanityFactory allow one to issue bounty for vanity address using CREATE2.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "VanityFactory",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "oup09",
+    "slug": "trust-tree",
+    "url": "https://ethglobal.com/showcase/trust-tree-oup09",
+    "eventSlug": "ethbogota",
+    "title": "Trust Tree",
+    "tagline": "A discord Bot that allows  DAOs to create positive reinforcement, curate, validate and monitor trust within their community.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Trust Tree",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "bkfyq",
+    "slug": "smartcow-protocol",
+    "url": "https://ethglobal.com/showcase/smartcow-protocol-bkfyq",
+    "eventSlug": "ethbogota",
+    "title": "SmartCoW Protocol",
+    "tagline": "SmartCow Protocol is an automatic DCA protocol built on top of CowSwap.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "46q4i",
+      "r7x1c",
+      "78tgi",
+      "vr4u8",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "SmartCoW Protocol",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "5️⃣ WalletConnect — Top 5",
+        "🥉 Coinbase — Built on Coinbase Cloud",
+        "1️⃣2️⃣7️⃣1️⃣ CoW Swap — 🥈 Most Creative Demo of ERC-1271",
+        "🏊‍♂️ Pocket Network — Pool Prize",
+        "🏊‍♂️ Superfluid — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "fg1wf",
+    "slug": "eip-3074-on-optimism",
+    "url": "https://ethglobal.com/showcase/eip-3074-on-optimism-fg1wf",
+    "eventSlug": "ethbogota",
+    "title": "EIP-3074 on Optimism",
+    "tagline": "Implementing EIP-3074 on Optimism L2 geth to enable mass adoption through gasless onboarding.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz"
+    ],
+    "detail": {
+      "title": "EIP-3074 on Optimism",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🛠 Optimism — Developer Infrastructure and Tooling"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "mn8ss",
+    "slug": "credible-anonymous-whistleblowers",
+    "url": "https://ethglobal.com/showcase/credible-anonymous-whistleblowers-mn8ss",
+    "eventSlug": "ethbogota",
+    "title": "Credible Anonymous Whistleblowers",
+    "tagline": "Anonymous contributors, vetted by an editor, can submit stories without revealing their identity.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Credible Anonymous Whistleblowers",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔟 Optimism — Top 10 Deployed",
+        "1️⃣9️⃣ IPFS/Filecoin — Top 19"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "i2vo3",
+    "slug": "payforward",
+    "url": "https://ethglobal.com/showcase/payforward-i2vo3",
+    "eventSlug": "ethbogota",
+    "title": "PayForward",
+    "tagline": "A social experiment to \"pay it forward\" and donate funds to a pool.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PayForward",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "2wbd7",
+    "slug": "truth",
+    "url": "https://ethglobal.com/showcase/truth-2wbd7",
+    "eventSlug": "ethbogota",
+    "title": "Truth",
+    "tagline": "Truth is a photo sharing app focused on combating disinformation and providing accessibility through ZKP Account Abstraction.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "362vt",
+      "362vt"
+    ],
+    "detail": {
+      "title": "Truth",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "😶‍🌫️ Ethereum Foundation — 🥈 Best Account Abstraction Hack",
+        "🥷 Ethereum Foundation — Best use of Semaphore Protocol"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "i1xxk",
+    "slug": "doohnibor",
+    "url": "https://ethglobal.com/showcase/doohnibor-i1xxk",
+    "eventSlug": "ethbogota",
+    "title": "DOOHNIBOR",
+    "tagline": "DOOHNIBOR is a 1B fixed supply ERC-20 token implemented with a twist as a fun gimmick – when the max supply is reached, a user can still mint tokens, but when done so, tokens are burnt from a random users wallet",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DOOHNIBOR",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "ixisb",
+    "slug": "the-billion-dollar-homepage",
+    "url": "https://ethglobal.com/showcase/the-billion-dollar-homepage-ixisb",
+    "eventSlug": "ethbogota",
+    "title": "The Billion Dollar Homepage",
+    "tagline": "An advertisement billboard for public goods.  Inspired by \"TheMillionDollarPage\" , but using harberger taxes that fund gitcoin.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "mdb6w",
+      "10a1v",
+      "vr4u8",
+      "x59d1",
+      "pfyco"
+    ],
+    "detail": {
+      "title": "The Billion Dollar Homepage",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Livepeer — Best use of Livepeer Studio",
+        "✨ Push Protocol — Runner Up",
+        "🏊‍♂️ Pocket Network — Pool Prize",
+        "🥇 Superfluid — Best Overall Project",
+        "💡 The Graph — 🥈 Best New Subgraph"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "c1y18",
+    "slug": "minado",
+    "url": "https://ethglobal.com/showcase/minado-c1y18",
+    "eventSlug": "ethbogota",
+    "title": "Minado",
+    "tagline": "We build a Mixer for Mina, it allows private transactions in Mina with just 1 step.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "6wi0d"
+    ],
+    "detail": {
+      "title": "Minado",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Mina — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "5mvxk",
+    "slug": "w2w-chat",
+    "url": "https://ethglobal.com/showcase/w2w-chat-5mvxk",
+    "eventSlug": "ethbogota",
+    "title": "W2W-Chat",
+    "tagline": "Wallet to Wallet Chat. Web3 users can communicate with each other using a simple browser-based chat interface. Users will authenticate with any wallet enabling a cross-chain chat and will also get message notifications.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "vr4u8",
+      "jywri",
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "W2W-Chat",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Pocket Network — Pool Prize",
+        "🥉 Quicknode — Best Use",
+        "6️⃣ XMTP — Top 6"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "fdc7j",
+    "slug": "chimneey-testament",
+    "url": "https://ethglobal.com/showcase/chimneey-testament-fdc7j",
+    "eventSlug": "ethbogota",
+    "title": "Chimneey Testament",
+    "tagline": "Leave a Testament! Select a wallet to inherit your assets in case of loss.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "46q4i"
+    ],
+    "detail": {
+      "title": "Chimneey Testament",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "5️⃣ WalletConnect — Top 5"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "79by3",
+    "slug": "off-chain",
+    "url": "https://ethglobal.com/showcase/off-chain-79by3",
+    "eventSlug": "ethbogota",
+    "title": "Off Chain",
+    "tagline": "The Social Off-Ramp Debit Card. Allowing crypto users to off-ramp conveniently and  Tap & Go.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "Off Chain",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "📲 Polygon — Best Social Dapp with Lens Protocol"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "4n4jz",
+    "slug": "lastbrief",
+    "url": "https://ethglobal.com/showcase/lastbrief-4n4jz",
+    "eventSlug": "ethbogota",
+    "title": "LastBrief",
+    "tagline": "Draft up a “Brief”, write down your most significant words and the most important message, and designate to who you would like to send to. It is encrypted and can be only decrypted by the addressee which will be automatically sent when you are not able to do it yourself.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "vr4u8"
+    ],
+    "detail": {
+      "title": "LastBrief",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏗 Polygon — Deployed on Polygon",
+        "🏊‍♂️ Pocket Network — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "cqtr8",
+    "slug": "zkships",
+    "url": "https://ethglobal.com/showcase/zkships-cqtr8",
+    "eventSlug": "ethbogota",
+    "title": "zkShips",
+    "tagline": "Variety on the game battle ships based on zk proofs (whit options of moving ships)",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nhs1x"
+    ],
+    "detail": {
+      "title": "zkShips",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Aztec — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "dty08",
+    "slug": "pl1",
+    "url": "https://ethglobal.com/showcase/pl1-dty08",
+    "eventSlug": "ethbogota",
+    "title": "PL1",
+    "tagline": "Test - only mentoring this time - lLorem ipsum dolor sit amet",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PL1",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "mca6g",
+    "slug": "crypto-bazaar",
+    "url": "https://ethglobal.com/showcase/crypto-bazaar-mca6g",
+    "eventSlug": "ethbogota",
+    "title": "Crypto bazaar",
+    "tagline": "A dApp for a christmas market using a nfts drop as product representations and presented via a live stream using livepeer.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "Crypto bazaar",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ ENS — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "xm5n7",
+    "slug": "bls-snap",
+    "url": "https://ethglobal.com/showcase/bls-snap-xm5n7",
+    "eventSlug": "ethbogota",
+    "title": "BLS Snap",
+    "tagline": "BLS Snap is a MetaMask Snap which integrates BLS Wallet to MetaMask",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "362vt",
+      "4pn9u"
+    ],
+    "detail": {
+      "title": "BLS Snap",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🗃 Ethereum Foundation — Best use of BLSWallet",
+        "✨ Metamask — Best Metamask Snap Runner Up"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "9byuo",
+    "slug": "hermes-segmented-advertising",
+    "url": "https://ethglobal.com/showcase/hermes-segmented-advertising-9byuo",
+    "eventSlug": "ethbogota",
+    "title": "Hermes: Segmented Advertising",
+    "tagline": "Hermes leverages under-utilization of POAP potential as a segmentation tool that powers an web3 marketing ecosystem. Marketers are now able to reach their selected web3 community within a few clicks for a fee that a portion is distributed to the audience through web3 payments.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "szht8"
+    ],
+    "detail": {
+      "title": "Hermes: Segmented Advertising",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "📊 Data Union — Best Data DAO"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "r69m1",
+    "slug": "slothyfi",
+    "url": "https://ethglobal.com/showcase/slothyfi-r69m1",
+    "eventSlug": "ethbogota",
+    "title": "SlothyFi",
+    "tagline": "SlothyFi is a no-code modular yield workflow automation tool built for lazy DeFi sloths and advanced users alike. It is user friendly, permissionless, trustless and easy to develop extensions for.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "d09ed",
+      "bw7y9",
+      "vr4u8",
+      "fuytu"
+    ],
+    "detail": {
+      "title": "SlothyFi",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏗 Polygon — Deployed on Polygon",
+        "🍷 APWine — Wine Connoisseur",
+        "🏊‍♂️ ENS — Pool Prize",
+        "🏊‍♂️ Pocket Network — Pool Prize",
+        "📤 Autonomy — 🥇 Best Use of AutoStation"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "3t0ur",
+    "slug": "compliance-for-defi",
+    "url": "https://ethglobal.com/showcase/compliance-for-defi-3t0ur",
+    "eventSlug": "ethbogota",
+    "title": "Compliance for DeFi",
+    "tagline": "Solution for DeFi protocols to take a risk based approach on compliance",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "Compliance for DeFi",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏗 Polygon — Deployed on Polygon"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "cksq8",
+    "slug": "namebound-tokens",
+    "url": "https://ethglobal.com/showcase/namebound-tokens-cksq8",
+    "eventSlug": "ethbogota",
+    "title": "Namebound Tokens",
+    "tagline": "Namebound tokens are non-transferrable NFTs that are assigned to an ENS name, instead of being assigned to an Ethereum address.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Namebound Tokens",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "y0n9f",
+    "slug": "l3nd",
+    "url": "https://ethglobal.com/showcase/l3nd-y0n9f",
+    "eventSlug": "ethbogota",
+    "title": "L3ND",
+    "tagline": "A NFT–backed lending solution for the majority of the retail collections, where users obtain instant liquidity from its NFTs by using them as collateral.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x59d1"
+    ],
+    "detail": {
+      "title": "L3ND",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🌠 Superfluid — Best NFT Hack"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "8brdb",
+    "slug": "boomerang",
+    "url": "https://ethglobal.com/showcase/boomerang-8brdb",
+    "eventSlug": "ethbogota",
+    "title": "Boomerang 🪃",
+    "tagline": "Decentralized expense manager that creates disposable wallets so members of an organization can use a budget in designated expenses",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "vr4u8",
+      "x59d1",
+      "fuytu"
+    ],
+    "detail": {
+      "title": "Boomerang 🪃",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏗 Polygon — Deployed on Polygon",
+        "🏊‍♂️ Pocket Network — Pool Prize",
+        "🏊‍♂️ Superfluid — Pool Prize",
+        "📤 Autonomy — 🥇 Best Use of AutoStation"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "qc4nq",
+    "slug": "metaguides",
+    "url": "https://ethglobal.com/showcase/metaguides-qc4nq",
+    "eventSlug": "ethbogota",
+    "title": "MetaGuides",
+    "tagline": "We built a mobile-first dapp in which people can share their reviews and advices, receiving a reputational score that can later be translated to monetary benefits. .",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MetaGuides",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "d811m",
+    "slug": "cosecha",
+    "url": "https://ethglobal.com/showcase/cosecha-d811m",
+    "eventSlug": "ethbogota",
+    "title": "Cosecha",
+    "tagline": "Accelerating colombian farmers entry to the cannabis industry through blockchain validation.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "362vt"
+    ],
+    "detail": {
+      "title": "Cosecha",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏗 Polygon — Deployed on Polygon",
+        "🫶 Ethereum Foundation — 🥇 Inclusion and Tangible Local Impact"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "agroc",
+    "slug": "privo",
+    "url": "https://ethglobal.com/showcase/privo-agroc",
+    "eventSlug": "ethbogota",
+    "title": "PRIVO",
+    "tagline": "A private voting zkApp on Mina Protocol to enable groups such as DAOs to vote on proposals anonymously.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "6wi0d"
+    ],
+    "detail": {
+      "title": "PRIVO",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Mina — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "ty99s",
+    "slug": "zkgov",
+    "url": "https://ethglobal.com/showcase/zkgov-ty99s",
+    "eventSlug": "ethbogota",
+    "title": "ZkGov",
+    "tagline": "DAOs or any organization can do a vote process without revealing who voted in who",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ZkGov",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "dm880",
+    "slug": "nocadena",
+    "url": "https://ethglobal.com/showcase/nocadena-dm880",
+    "eventSlug": "ethbogota",
+    "title": "nocadena",
+    "tagline": "A “decentralised Coinbase”, offering the same great UX as CeFi does like instant transactions, secure custody of keys and no exposure to technical details, but still enabling users to take advantage of the composability of DeFi.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "zxd3n",
+      "d09ed",
+      "gt566",
+      "vr4u8",
+      "vr4u8",
+      "6absf"
+    ],
+    "detail": {
+      "title": "nocadena",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "📲 Web3Auth — Best Overall App",
+        "🎓 APWine — Wine Scholar",
+        "💸 Hyperlane — Best Use (DeFi)",
+        "🥉 Pocket Network — Best Use",
+        "🏊‍♂️ Pocket Network — Pool Prize",
+        "🥇 Moonbeam — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "mx3ch",
+    "slug": "commit",
+    "url": "https://ethglobal.com/showcase/commit-mx3ch",
+    "eventSlug": "ethbogota",
+    "title": "Commit",
+    "tagline": "Commit to the projects and people that matter to you most. Commit inverts traditional fundraising by combining the power of founders and their early supporters from day 1, creating regenerative capital networks that reward net-new solutions in communities around the world.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc",
+      "r7x1c",
+      "bw7y9",
+      "vr4u8",
+      "pfyco"
+    ],
+    "detail": {
+      "title": "Commit",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 Worldcoin — Honorable Mention",
+        "🗃 Coinbase — 🥈 Best Integration of Coinbase Wallet",
+        "🏊‍♂️ ENS — Pool Prize",
+        "🏊‍♂️ Pocket Network — Pool Prize",
+        "💡 The Graph — 🥇 Best New Subgraph"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "fiaew",
+    "slug": "degen-demons",
+    "url": "https://ethglobal.com/showcase/degen-demons-fiaew",
+    "eventSlug": "ethbogota",
+    "title": "Degen Demons",
+    "tagline": "A hypothesis based of Laplace Demon on chain application on how we could predict future probabilities of bytes and TX inside Ethereum.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Degen Demons",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "p8qb0",
+    "slug": "medellin",
+    "url": "https://ethglobal.com/showcase/medellin-p8qb0",
+    "eventSlug": "ethbogota",
+    "title": "Medellín",
+    "tagline": "The fair, privacy-preserving raffle tool built on Mina Protocol",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "6wi0d"
+    ],
+    "detail": {
+      "title": "Medellín",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Mina — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "9oyz7",
+    "slug": "ens-snap",
+    "url": "https://ethglobal.com/showcase/ens-snap-9oyz7",
+    "eventSlug": "ethbogota",
+    "title": "ENS Snap",
+    "tagline": "App to create Push Notifications when it's time to snap up expired ENS Domains",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9",
+      "bw7y9",
+      "10a1v",
+      "pfyco"
+    ],
+    "detail": {
+      "title": "ENS Snap",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 ENS — Best Use",
+        "🏊‍♂️ ENS — Pool Prize",
+        "✨ Push Protocol — Runner Up",
+        "🕸 The Graph — 🥈 Best Use of Existing Subgraph"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "ztoes",
+    "slug": "terrarium",
+    "url": "https://ethglobal.com/showcase/terrarium-ztoes",
+    "eventSlug": "ethbogota",
+    "title": "Terrarium",
+    "tagline": "Protecting Endangered Species from poachers, Easter Delicacies and Enabling Wildlife Conservation",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "buucz",
+      "vr4u8",
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "Terrarium",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥉 Cartesi — Best Use",
+        "🏊‍♂️ Pocket Network — Pool Prize",
+        "6️⃣ XMTP — Top 6"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "opmek",
+    "slug": "mashmesh-on-lens",
+    "url": "https://ethglobal.com/showcase/mashmesh-on-lens-opmek",
+    "eventSlug": "ethbogota",
+    "title": "MashMesh on Lens",
+    "tagline": "Our project \"Lens on MashMesh\" is a Lens extension (but independent effort) on MashMesh.knn3.xyz. MashMesh is a web3 search engine for EVM users, which is fully backed by EVM user's multi-chain user data. In this Hackathon, we built a new extension specifically for Lens user.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "vxwti"
+    ],
+    "detail": {
+      "title": "MashMesh on Lens",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "📲 Polygon — Best Social Dapp with Lens Protocol",
+        "📲 Lens Protocol — 🥈 Best Mobile UX"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "uyf03",
+    "slug": "zkp-block-headers",
+    "url": "https://ethglobal.com/showcase/zkp-block-headers-uyf03",
+    "eventSlug": "ethbogota",
+    "title": "zkp_block_headers",
+    "tagline": "We present single hash and recursive zk-SNARKs in circom for proving historical block headers.  A first application brings RanDAO values into L1 execution for RNG.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "zkp\\_block\\_headers",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "y7ruw",
+    "slug": "checky-dapp",
+    "url": "https://ethglobal.com/showcase/checky-dapp-y7ruw",
+    "eventSlug": "ethbogota",
+    "title": "Checky dApp",
+    "tagline": "Checky is a web3 dApp that uses a consensus mechanism to verify if news sources are legitimate, users are incentivized through staking and earn token rewards for sharing and accurately reporting true sources of information.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "fp1x1"
+    ],
+    "detail": {
+      "title": "Checky dApp",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "📲 Polygon — Best Social Dapp with Lens Protocol",
+        "🥇 UMA — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "tkbum",
+    "slug": "zkzak",
+    "url": "https://ethglobal.com/showcase/zkzak-tkbum",
+    "eventSlug": "ethbogota",
+    "title": "zkZak",
+    "tagline": "Anonymous social media platform that uses zero knowledge verifiable credentials to onboard creators to the platform.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc",
+      "r7x1c",
+      "r7x1c"
+    ],
+    "detail": {
+      "title": "zkZak",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Worldcoin — Pool Prize",
+        "🥈 Coinbase — Built on Coinbase Cloud",
+        "🗃 Coinbase — 🥈 Best Integration of Coinbase Wallet"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "isxjg",
+    "slug": "dhorado",
+    "url": "https://ethglobal.com/showcase/dhorado-isxjg",
+    "eventSlug": "ethbogota",
+    "title": "Dhorado",
+    "tagline": "Dhorado is a gamified IRL web3 project that will onboard the next billion users while bootstrapping a decentralized mapping system.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "Dhorado",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏗 Polygon — Deployed on Polygon"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "i8rh1",
+    "slug": "mutually-covered",
+    "url": "https://ethglobal.com/showcase/mutually-covered-i8rh1",
+    "eventSlug": "ethbogota",
+    "title": "Mutually Covered",
+    "tagline": "Mutual fund to protect protocols from smart contracts hacks and operating risks. The protocol uses an index of the protocol tokens as the currency of the system and a liquidity pool to collect solvency capital to back up the underline risks.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "fuytu"
+    ],
+    "detail": {
+      "title": "Mutually Covered",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "📤 Autonomy — 🥈 Best Use of AutoStation"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "9mazn",
+    "slug": "funds-flow",
+    "url": "https://ethglobal.com/showcase/funds-flow-9mazn",
+    "eventSlug": "ethbogota",
+    "title": "Funds Flow",
+    "tagline": "Funds Flow is an innovative way to stream a grant to chosen builders, and reward them based on their work/involvement within the community. Community members with a voting NFT will be able to assess them, which will be reflected on each builder’s stream flow",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x59d1"
+    ],
+    "detail": {
+      "title": "Funds Flow",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Superfluid — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "0sap0",
+    "slug": "slip",
+    "url": "https://ethglobal.com/showcase/slip-0sap0",
+    "eventSlug": "ethbogota",
+    "title": "SLiP",
+    "tagline": "SLiP is Short Liquidity Pool, the first protocol to short DEX LP tokens, changing Impermanent Loss in Impermanent Gain and allowing to build new unique products (depeg protection, antifragile stablecoin, …), making it a new primitive for volatility-based solutions.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "026zc"
+    ],
+    "detail": {
+      "title": "SLiP",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Uniswap Foundation — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "cp31q",
+    "slug": "denetwork",
+    "url": "https://ethglobal.com/showcase/denetwork-cp31q",
+    "eventSlug": "ethbogota",
+    "title": "Denetwork",
+    "tagline": "Building decentralized and inclusive job opportunities for the creators of the future.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "r7x1c",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "Denetwork",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🗃 Coinbase — 🥈 Best Integration of Coinbase Wallet",
+        "🏊‍♂️ Superfluid — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "wmbz7",
+    "slug": "the-final-frontier",
+    "url": "https://ethglobal.com/showcase/the-final-frontier-wmbz7",
+    "eventSlug": "ethbogota",
+    "title": "the final frontier",
+    "tagline": "The worst threat to life itself is making bad decisions.  The final frontier seeks to generate awareness of decision-making by building a model of conscious exchange.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "the final frontier",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "c6c2g",
+    "slug": "snarkybaras",
+    "url": "https://ethglobal.com/showcase/snarkybaras-c6c2g",
+    "eventSlug": "ethbogota",
+    "title": "SnarkyBaras",
+    "tagline": "a Zero-knowledge 'Capybara' themed Battleships using SnarkyJS & Mina",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "6wi0d"
+    ],
+    "detail": {
+      "title": "SnarkyBaras",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥉 Mina — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "ogub2",
+    "slug": "avengers-pocketdb",
+    "url": "https://ethglobal.com/showcase/avengers-pocketdb-ogub2",
+    "eventSlug": "ethbogota",
+    "title": "avengers pocketdb",
+    "tagline": "Avengers Pocketdb is a crypto-native database designed for individuals who are *privacy-conscious* & who like to keep their crypto data *organized*. It’s delivered as a web app, & the hardware it needs is designed to fit in your pocket - great for the *security-conscious*!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "avengers pocketdb",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "nu5pd",
+    "slug": "tesoro",
+    "url": "https://ethglobal.com/showcase/tesoro-nu5pd",
+    "eventSlug": "ethbogota",
+    "title": "Tesoro",
+    "tagline": "Tesoro is the paypal for cash and delivery. A checkout button merchants can integrate into their web applications to offer cash on delivery with the shipping cost as collateral.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Tesoro",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "v6nrw",
+    "slug": "3create",
+    "url": "https://ethglobal.com/showcase/3create-v6nrw",
+    "eventSlug": "ethbogota",
+    "title": "3Create",
+    "tagline": "1st Educational Platform nurturing the next generation of web3 leaders by enagaging learning tracks for kids ages 8-14.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "qy8m3",
+      "46q4i"
+    ],
+    "detail": {
+      "title": "3Create",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔟 Optimism — Top 10 Deployed",
+        "🤑 Polygon — Best Local LATAM Public Goods or Refi Project",
+        "2️⃣ WalletConnect — 🥉 v2.0 Track"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "6saqd",
+    "slug": "cyclone",
+    "url": "https://ethglobal.com/showcase/cyclone-6saqd",
+    "eventSlug": "ethbogota",
+    "title": "Cyclone",
+    "tagline": "Cyclone is an Aztech Noir powered zero knowledge proof of access/subscription framework. It can be used to quickly build and deploy modular zk apps.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nhs1x"
+    ],
+    "detail": {
+      "title": "Cyclone",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥉 Aztec — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "wuus8",
+    "slug": "shrimps-farm",
+    "url": "https://ethglobal.com/showcase/shrimps-farm-wuus8",
+    "eventSlug": "ethbogota",
+    "title": "Shrimps.farm",
+    "tagline": "Simple no nonsense dev tooling for Optimism - Transaction Tracer, State + Bytecode Overrides",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz"
+    ],
+    "detail": {
+      "title": "Shrimps.farm",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🛠 Optimism — Developer Infrastructure and Tooling"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "d8c55",
+    "slug": "account-abstraction-on-zksync-with-apeworx",
+    "url": "https://ethglobal.com/showcase/account-abstraction-on-zksync-with-apeworx-d8c55",
+    "eventSlug": "ethbogota",
+    "title": "Account Abstraction on zkSync with ApeWorx",
+    "tagline": "An integration of the zkSync network into Ape framework, with support for Account Abstraction (AA) aware transactions",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Account Abstraction on zkSync with ApeWorx",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "pijwv",
+    "slug": "reefi-jelly",
+    "url": "https://ethglobal.com/showcase/reefi-jelly-pijwv",
+    "eventSlug": "ethbogota",
+    "title": "ReeFi-Jelly",
+    "tagline": "A ReFi and DAO project to fund, restore and manage ecosystem services such as the Mesoamerican Coral Reef",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ReeFi-Jelly",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "vp2d4",
+    "slug": "blackbelt",
+    "url": "https://ethglobal.com/showcase/blackbelt-vp2d4",
+    "eventSlug": "ethbogota",
+    "title": "blackbelt",
+    "tagline": "Blackbelt is your self-defence against scams, directly in your wallet and in real-time. It provides an easy-to-understand security assessment of smart contract interactions and reverting transactions so that users, especially non-tech savvy ones, are protected against exploits.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01",
+      "qy8m3",
+      "r7x1c",
+      "4pn9u",
+      "vr4u8",
+      "vr4u8"
+    ],
+    "detail": {
+      "title": "blackbelt",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "1️⃣9️⃣ IPFS/Filecoin — Top 19",
+        "🏗 Polygon — Deployed on Polygon",
+        "🥇 Coinbase — Built on Coinbase Cloud",
+        "🥈 Metamask — Best Metamask Snap",
+        "🥇 Pocket Network — Best Use",
+        "🏊‍♂️ Pocket Network — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "6dzzm",
+    "slug": "sava",
+    "url": "https://ethglobal.com/showcase/sava-6dzzm",
+    "eventSlug": "ethbogota",
+    "title": "Sava",
+    "tagline": "Descentralized Collaborative Savings For Latam: a gamified savings pool platform where users can save money collaboratively and compete with each other to be the best saver and win rewards.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Sava",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "qz97s",
+    "slug": "earth3",
+    "url": "https://ethglobal.com/showcase/earth3-qz97s",
+    "eventSlug": "ethbogota",
+    "title": "earth3",
+    "tagline": "earth3 makes web3 simple through an all-in-one dapp for web2 users.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc",
+      "vr4u8",
+      "szht8"
+    ],
+    "detail": {
+      "title": "earth3",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Worldcoin — Pool Prize",
+        "🏊‍♂️ Pocket Network — Pool Prize",
+        "✨ Streamr — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "s3ds7",
+    "slug": "tap-contacts",
+    "url": "https://ethglobal.com/showcase/tap-contacts-s3ds7",
+    "eventSlug": "ethbogota",
+    "title": "Tap Contacts",
+    "tagline": "Making web3 transactions familiar using NFC tap-to-transfer and contact lists.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "Tap Contacts",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Worldcoin — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "5bmqk",
+    "slug": "blobscan-explorer",
+    "url": "https://ethglobal.com/showcase/blobscan-explorer-5bmqk",
+    "eventSlug": "ethbogota",
+    "title": "Blobscan Explorer",
+    "tagline": "A forthcoming upgrade to Ethereum will allow the publishing of temporary blobs of data in the beacon chain. Blobscan is the first blockchain explorer that helps to navigate and visualize those blobs, providing the necessary infrastructure to scale Ethereum.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5",
+      "rmkrz",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "Blobscan Explorer",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 ETHBogota Finalist",
+        "🧑‍⚖️ Optimism — Governance and Community Infrastructure",
+        "🏊‍♂️ Superfluid — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "i90s7",
+    "slug": "bet-streams",
+    "url": "https://ethglobal.com/showcase/bet-streams-i90s7",
+    "eventSlug": "ethbogota",
+    "title": "Bet Streams 🤑",
+    "tagline": "Bet Streams is the pay-per-view live stream platform, enabling viewers to bet on the results that are streamed in real time, all based on the Web3 stack @Livepeer @Superfluid_HQ @UMAprotocol @optimismFND - watch games & TV-shows betting with friends on their outcomes!",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5",
+      "mdb6w",
+      "vr4u8",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "Bet Streams 🤑",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 ETHBogota Finalist",
+        "🥇 Livepeer — Best use of Livepeer Studio",
+        "🏊‍♂️ Pocket Network — Pool Prize",
+        "🏊‍♂️ Superfluid — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "qbsbh",
+    "slug": "lotto-loco",
+    "url": "https://ethglobal.com/showcase/lotto-loco-qbsbh",
+    "eventSlug": "ethbogota",
+    "title": "Lotto Loco",
+    "tagline": "Lotto Loco is a classic lottery game played on the blockchain. It’s popular latino edition is similar to bingo, but it uses images from deck of cards instead of numbered ping pong balls. A new set of rules and strategies are brought through smart contracts and NFTs.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "Lotto Loco",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏗 Polygon — Deployed on Polygon"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "e89jh",
+    "slug": "sign-eip-1492",
+    "url": "https://ethglobal.com/showcase/sign-eip-1492-e89jh",
+    "eventSlug": "ethbogota",
+    "title": "Sign EIP-1492",
+    "tagline": "Token Protocol that Guarantees total ownership, relationship, authenticity and control with an experience revolutionary Social Network use case.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9",
+      "vr4u8"
+    ],
+    "detail": {
+      "title": "Sign EIP-1492",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ ENS — Pool Prize",
+        "🏊‍♂️ Pocket Network — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "zrgmm",
+    "slug": "umbrelladao",
+    "url": "https://ethglobal.com/showcase/umbrelladao-zrgmm",
+    "eventSlug": "ethbogota",
+    "title": "UmbrellaDAO",
+    "tagline": "Providing disenfranchised builders and social entrepreneurs access to web3 grant funding for public goods.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "vr4u8"
+    ],
+    "detail": {
+      "title": "UmbrellaDAO",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Pocket Network — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "v5fr1",
+    "slug": "nomard",
+    "url": "https://ethglobal.com/showcase/nomard-v5fr1",
+    "eventSlug": "ethbogota",
+    "title": "Nomard",
+    "tagline": "Normad is SplitWise for web3, where users pay what everyone agrees on. We are a Travel dapp for splitting expenses with your friends and colleagues for events, holidays, work and nomading.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "Nomard",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏗 Polygon — Deployed on Polygon"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "tk4fu",
+    "slug": "coedia-network",
+    "url": "https://ethglobal.com/showcase/coedia-network-tk4fu",
+    "eventSlug": "ethbogota",
+    "title": "Coedia Network",
+    "tagline": "Decentralized social network to solved high-priority code issues using a help-and-earn open-source framework to build a wider, stronger and united Dev community.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Coedia Network",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 ETHBogota Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "zgyo0",
+    "slug": "demuse",
+    "url": "https://ethglobal.com/showcase/demuse-zgyo0",
+    "eventSlug": "ethbogota",
+    "title": "DeMuse",
+    "tagline": "We bring web3 to the music industry by providing investment and distribution in novel ways",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "DeMuse",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "👩🏽‍💻 Polygon — Best UX/DX"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "bfx1i",
+    "slug": "pulp",
+    "url": "https://ethglobal.com/showcase/pulp-bfx1i",
+    "eventSlug": "ethbogota",
+    "title": "PULP",
+    "tagline": "To change the microlending narrative, the concept of uncollateralised lending using Self-sovereign identification seems to be an ideal alternative to the extant DeFi lending model.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5",
+      "qy8m3",
+      "362vt",
+      "9z8z1"
+    ],
+    "detail": {
+      "title": "PULP",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 ETHBogota Finalist",
+        "🪪 Polygon — Best use of Polygon ID",
+        "🫶 Ethereum Foundation — 🥈 Inclusion and Tangible Local Impact",
+        "🥉 Gnosis Chain — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "0oanq",
+    "slug": "proof-of-mentorship-protocol-pomp",
+    "url": "https://ethglobal.com/showcase/proof-of-mentorship-protocol-pomp-0oanq",
+    "eventSlug": "ethbogota",
+    "title": "Proof of Mentorship Protocol POMP",
+    "tagline": "Gated platform to connect community members who are open to mentoring other members based on specific topics and skills.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01",
+      "buucz",
+      "mdb6w"
+    ],
+    "detail": {
+      "title": "Proof of Mentorship Protocol POMP",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "1️⃣9️⃣ IPFS/Filecoin — Top 19",
+        "🥈 Cartesi — Best Use",
+        "🥉 Livepeer — Best use of Livepeer Studio"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "snhaw",
+    "slug": "wrapped-usd",
+    "url": "https://ethglobal.com/showcase/wrapped-usd-snhaw",
+    "eventSlug": "ethbogota",
+    "title": "Wrapped USD",
+    "tagline": "Wrapped USD provides liquidity for DeFi protocols and enables innovation in the stablecoin space.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Wrapped USD",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "3mzzj",
+    "slug": "zkvaccination",
+    "url": "https://ethglobal.com/showcase/zkvaccination-3mzzj",
+    "eventSlug": "ethbogota",
+    "title": "ZkVaccination",
+    "tagline": "Private vaccination correctness verifier to stop COVID certificate manipulation",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "6wi0d"
+    ],
+    "detail": {
+      "title": "ZkVaccination",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Mina — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "3neee",
+    "slug": "iris-bound-tokens",
+    "url": "https://ethglobal.com/showcase/iris-bound-tokens-3neee",
+    "eventSlug": "ethbogota",
+    "title": "Iris-Bound Tokens",
+    "tagline": "Iris-bound tokens: Soulbound tokens, that are actually connected to your soul.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc",
+      "9zj01",
+      "bw7y9",
+      "vr4u8"
+    ],
+    "detail": {
+      "title": "Iris-Bound Tokens",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Worldcoin — Best Overall",
+        "1️⃣9️⃣ IPFS/Filecoin — Top 19",
+        "🏊‍♂️ ENS — Pool Prize",
+        "🏊‍♂️ Pocket Network — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "wu40w",
+    "slug": "w3hf",
+    "url": "https://ethglobal.com/showcase/w3hf-wu40w",
+    "eventSlug": "ethbogota",
+    "title": "W3HF",
+    "tagline": "Web3 Hall of Fame (W3HF) is way to accord recognition and financial help to Web3 & FOSS contributors as well as influential figures of the ecosystem.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "W3HF",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏗 Polygon — Deployed on Polygon"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "h6348",
+    "slug": "goodstake",
+    "url": "https://ethglobal.com/showcase/goodstake-h6348",
+    "eventSlug": "ethbogota",
+    "title": "Goodstake",
+    "tagline": "Goodstake is a DeFi solution focused on the implementation of UBI (Universal Basic Income) for people and organizations in Latin America.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc",
+      "y6na5",
+      "r7x1c"
+    ],
+    "detail": {
+      "title": "Goodstake",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 Worldcoin — Honorable Mention",
+        "🏅 ssv.network — Honorable Mention",
+        "🗃 Coinbase — 🥈 Best Integration of Coinbase Wallet"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "wpsv2",
+    "slug": "metablast",
+    "url": "https://ethglobal.com/showcase/metablast-wpsv2",
+    "eventSlug": "ethbogota",
+    "title": "MetaBlast",
+    "tagline": "MetaBlast has been developed for a much better wallet experience with bridge and DAO tools. Users can perform their cross-chain bridge transactions without leaving the wallet interface and can vote for their favorite tokens governance proposals.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "4pn9u"
+    ],
+    "detail": {
+      "title": "MetaBlast",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏗 Polygon — Deployed on Polygon",
+        "✨ Metamask — Best Metamask Snap Runner Up"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "72q6k",
+    "slug": "trustless-ink",
+    "url": "https://ethglobal.com/showcase/trustless-ink-72q6k",
+    "eventSlug": "ethbogota",
+    "title": "Trustless.Ink",
+    "tagline": "Trustless.ink is a launch platform that natively disincentivizes Rug Pulls AND creates better conditions for legitimate projects to rise above the noise.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f8ku2"
+    ],
+    "detail": {
+      "title": "Trustless.Ink",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Chainlink — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "y4rbo",
+    "slug": "musiqu-eth",
+    "url": "https://ethglobal.com/showcase/musiqu-eth-y4rbo",
+    "eventSlug": "ethbogota",
+    "title": "Musiqu.eth",
+    "tagline": "Musiqu.eth is the web3 version of Spotify which allows music artists to connect with their fans. The dApp uses integrations such as Lens Protocol, Polygon, Push Protocol and Wallet Connect to enable seamless communication between an artist and their supporters.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "Musiqu.eth",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏗 Polygon — Deployed on Polygon"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "pmzzr",
+    "slug": "deformed",
+    "url": "https://ethglobal.com/showcase/deformed-pmzzr",
+    "eventSlug": "ethbogota",
+    "title": "DeFormed",
+    "tagline": "DeFormed helps you share forms and surveys for your token-gated, decentralized community",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01",
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "DeFormed",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "1️⃣9️⃣ IPFS/Filecoin — Top 19",
+        "🏗 Polygon — Deployed on Polygon"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "tbn82",
+    "slug": "layer-2-multilanguage-video-and-blog-content",
+    "url": "https://ethglobal.com/showcase/layer-2-multilanguage-video-and-blog-content-tbn82",
+    "eventSlug": "ethbogota",
+    "title": "Layer 2 Multilanguage Video and Blog Content",
+    "tagline": "Youtube videos and dev.to blog posts about Scroll zkRollup Testnet in Spanish, English and French",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Layer 2 Multilanguage Video and Blog Content",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "gjbz3",
+    "slug": "magicstart",
+    "url": "https://ethglobal.com/showcase/magicstart-gjbz3",
+    "eventSlug": "ethbogota",
+    "title": "MagicStart",
+    "tagline": "VR game web3 Steam and VR film web3 Disney(we make lots of VR film ourselves)",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MagicStart",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "3i7hq",
+    "slug": "onboardingfrens",
+    "url": "https://ethglobal.com/showcase/onboardingfrens-3i7hq",
+    "eventSlug": "ethbogota",
+    "title": "OnboardingFrens",
+    "tagline": "Customer Service goes Web3 with OnboardingFrens. This project increases web3 inclusion by enabling blockchain protocols which currently lack support infrastructure to outsource real-time customer service to web3 agents who receive a reputation score and instant payouts.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "46q4i",
+      "r7x1c",
+      "r7x1c",
+      "bw7y9",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "OnboardingFrens",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "5️⃣ WalletConnect — Top 5",
+        "🥉 Coinbase — Built on Coinbase Cloud",
+        "🗃 Coinbase — 🥈 Best Integration of Coinbase Wallet",
+        "🏊‍♂️ ENS — Pool Prize",
+        "🏊‍♂️ Superfluid — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "12fq9",
+    "slug": "insidera",
+    "url": "https://ethglobal.com/showcase/insidera-12fq9",
+    "eventSlug": "ethbogota",
+    "title": "Insidera",
+    "tagline": "Bringing TradFi Insider Data to DeFi for Decentralized Dispute Resolution",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "Insidera",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏗 Polygon — Deployed on Polygon"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "d8sos",
+    "slug": "purum",
+    "url": "https://ethglobal.com/showcase/purum-d8sos",
+    "eventSlug": "ethbogota",
+    "title": "Purum",
+    "tagline": "Purum is a community of land stewards farming gourmet CO2 tokens",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc",
+      "qy8m3",
+      "vr4u8",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "Purum",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Worldcoin — Pool Prize",
+        "🏗 Polygon — Deployed on Polygon",
+        "🏊‍♂️ Pocket Network — Pool Prize",
+        "💡 Superfluid — Most Innovative Hack"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "gq5q4",
+    "slug": "coconnect",
+    "url": "https://ethglobal.com/showcase/coconnect-gq5q4",
+    "eventSlug": "ethbogota",
+    "title": "🥥 coconnect",
+    "tagline": "We help brands save time when launching marketing campaigns with content creators. Thanks to Lens, they can search for specific influencers and contact them quickly in one step.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "zxd3n",
+      "r7x1c",
+      "10a1v",
+      "vxwti",
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "🥥 coconnect",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏗 Polygon — Deployed on Polygon",
+        "👩🏽‍💻 Web3Auth — 🥈 Best Use-Case and UX",
+        "🗃 Coinbase — 🥈 Best Integration of Coinbase Wallet",
+        "🥉 Push Protocol — Best Use",
+        "📲 Lens Protocol — 🥇 Best Mobile UX",
+        "6️⃣ XMTP — Top 6"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "4k4fs",
+    "slug": "veritai",
+    "url": "https://ethglobal.com/showcase/veritai-4k4fs",
+    "eventSlug": "ethbogota",
+    "title": "VERITAI",
+    "tagline": "Veritai ties the ownership of many NFTs to an SBT and allows for its recovery from a wallet using a novel social or personal recovery method. The SBT controls the ownership of the NFTs regardless of the wallet they reside in, solving security, convenience and UX problems.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01",
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "VERITAI",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "1️⃣9️⃣ IPFS/Filecoin — Top 19",
+        "🏗 Polygon — Deployed on Polygon"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "bjerg",
+    "slug": "z-tower",
+    "url": "https://ethglobal.com/showcase/z-tower-bjerg",
+    "eventSlug": "ethbogota",
+    "title": "Z-Tower",
+    "tagline": "Z-Tower is a metaverse, which contributes to education by generating a student scholarship fund.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "nauwe",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "Z-Tower",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏗 Polygon — Deployed on Polygon",
+        "🎮 ChainSafe — Best Game Using web3.unity",
+        "💡 Superfluid — Most Innovative Hack"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "9eona",
+    "slug": "pic-to-peer",
+    "url": "https://ethglobal.com/showcase/pic-to-peer-9eona",
+    "eventSlug": "ethbogota",
+    "title": "Pic-to-Peer",
+    "tagline": "Peer2peer escrow smart contract for NFTs on EVM blockchains using Optimistic oracles.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "fp1x1"
+    ],
+    "detail": {
+      "title": "Pic-to-Peer",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏗 Polygon — Deployed on Polygon",
+        "🥈 UMA — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "pushv",
+    "slug": "multichain-rpc-vrf-fetch",
+    "url": "https://ethglobal.com/showcase/multichain-rpc-vrf-fetch-pushv",
+    "eventSlug": "ethbogota",
+    "title": "Multichain RPC / vrf Fetch",
+    "tagline": "Command line tool for automatically fetching JSON RPC URLs and Chainlink VRF constructor args for specified networks!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "vr4u8",
+      "vr4u8"
+    ],
+    "detail": {
+      "title": "Multichain RPC / vrf Fetch",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Pocket Network — Best Use",
+        "🏊‍♂️ Pocket Network — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "rwbi9",
+    "slug": "super-social",
+    "url": "https://ethglobal.com/showcase/super-social-rwbi9",
+    "eventSlug": "ethbogota",
+    "title": "Super Social",
+    "tagline": "An application for Non-Govermental Organizations (NGOs), bringing efficiency, transparency and privacy to welfare programs.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Super Social",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "q6cbr",
+    "slug": "i-am-self-sovereign-zk-id",
+    "url": "https://ethglobal.com/showcase/i-am-self-sovereign-zk-id-q6cbr",
+    "eventSlug": "ethbogota",
+    "title": "I AM: Self Sovereign zk-ID",
+    "tagline": "“I AM” is the mobile web3 Self-Sovereign NFT ID that helps Latin Americans control their future—enabling access to the quality of life that is currently unavailable for them, making them visible to their countries.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc",
+      "9zj01",
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "I AM: Self Sovereign zk-ID",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Worldcoin — Pool Prize",
+        "1️⃣9️⃣ IPFS/Filecoin — Top 19",
+        "🏗 Polygon — Deployed on Polygon"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "9ipgt",
+    "slug": "zk-vote",
+    "url": "https://ethglobal.com/showcase/zk-vote-9ipgt",
+    "eventSlug": "ethbogota",
+    "title": "ZK Vote",
+    "tagline": "Privacy voting system using Zero-Knowledge Proofs via Polygon ID to ensure user anonymity and uniqueness of the vote.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "vr4u8"
+    ],
+    "detail": {
+      "title": "ZK Vote",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🪪 Polygon — Best use of Polygon ID",
+        "🏊‍♂️ Pocket Network — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "9kwmk",
+    "slug": "ethernal-reviews",
+    "url": "https://ethglobal.com/showcase/ethernal-reviews-9kwmk",
+    "eventSlug": "ethbogota",
+    "title": "ETHernal Reviews",
+    "tagline": "Dapps rating platform. Only users that interacted with a certain Dapp can rate it. User logs in with an ETH address. Users can evaluate a project only if there is an activity at his address with relevant contract addresses. This should guarantee that just real users rate Dapps.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5",
+      "46q4i"
+    ],
+    "detail": {
+      "title": "ETHernal Reviews",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 ETHBogota Finalist",
+        "1️⃣ WalletConnect — 🥈 v1.0 Track"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "rcrn2",
+    "slug": "eth-stake-together",
+    "url": "https://ethglobal.com/showcase/eth-stake-together-rcrn2",
+    "eventSlug": "ethbogota",
+    "title": "ETH Stake Together",
+    "tagline": "ETH Stake Together is a DApp that makes possible to collectively stake ETH in pools to validate nodes with operators, in a trustless and decentralized way, with low risk and without worrying about slashes.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "y6na5"
+    ],
+    "detail": {
+      "title": "ETH Stake Together",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥉 ssv.network — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "3xuss",
+    "slug": "luminat3",
+    "url": "https://ethglobal.com/showcase/luminat3-3xuss",
+    "eventSlug": "ethbogota",
+    "title": "Luminat3",
+    "tagline": "A marketplace for web3 educators to learn, earn and teach by creating content for protocols from an educators lens.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "Luminat3",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏗 Polygon — Deployed on Polygon"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "r1d9n",
+    "slug": "mvc",
+    "url": "https://ethglobal.com/showcase/mvc-r1d9n",
+    "eventSlug": "ethbogota",
+    "title": "MVC",
+    "tagline": "My Video Community (MVC) is a project aiming to allow the creators to manage their customer relationship based in memberships and content",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MVC",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "i1kja",
+    "slug": "defi-vista",
+    "url": "https://ethglobal.com/showcase/defi-vista-i1kja",
+    "eventSlug": "ethbogota",
+    "title": "Defi Vista",
+    "tagline": "DeFi Vista is a DeFi aggregator for users to manage liquidity pool in multiple DeFi protocols in one interface.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "78tgi"
+    ],
+    "detail": {
+      "title": "Defi Vista",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🎨 CoW Swap — Most-creative frontend"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "sch5g",
+    "slug": "superseed",
+    "url": "https://ethglobal.com/showcase/superseed-sch5g",
+    "eventSlug": "ethbogota",
+    "title": "Superseed",
+    "tagline": "Superseed is a simple, automated dollar cost averaging DApp paired with community impact to supercharge your DeFi investment strategy. We put your capital to work, generating yield as your funds await transfer and enable profit sharing options for public goods.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5",
+      "qy8m3",
+      "46q4i",
+      "10a1v",
+      "vr4u8",
+      "x59d1",
+      "9z8z1"
+    ],
+    "detail": {
+      "title": "Superseed",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 ETHBogota Finalist",
+        "🏗 Polygon — Deployed on Polygon",
+        "2️⃣ WalletConnect — 🥈 v2.0 Track",
+        "✨ Push Protocol — Runner Up",
+        "🏊‍♂️ Pocket Network — Pool Prize",
+        "💰 Superfluid — Best DeFi Project",
+        "🥈 Gnosis Chain — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "sbh7o",
+    "slug": "inclusive-dao-framwork",
+    "url": "https://ethglobal.com/showcase/inclusive-dao-framwork-sbh7o",
+    "eventSlug": "ethbogota",
+    "title": "inclusive DAO framwork",
+    "tagline": "This tool add gamification in DAO-member's experience in getting higher levels of DAO's structure to increase their voting power in protocol",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "inclusive DAO framwork",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "qy8w8",
+    "slug": "gates-wtf",
+    "url": "https://ethglobal.com/showcase/gates-wtf-qy8w8",
+    "eventSlug": "ethbogota",
+    "title": "gates.wtf",
+    "tagline": "User verification using decentralised identity and custom conditions. Gates enables dapps, metaverse games, and NFT projects to seamlessly verify users via custom conditions.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "3zpxc",
+      "r7x1c",
+      "r7x1c",
+      "bw7y9",
+      "bw7y9",
+      "pfyco",
+      "96pd9",
+      "jywri"
+    ],
+    "detail": {
+      "title": "gates.wtf",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🧑‍⚖️ Optimism — Governance and Community Infrastructure",
+        "🤝 Worldcoin — Best Social App",
+        "🥈 Coinbase — Built on Coinbase Cloud",
+        "🗃 Coinbase — 🥇 Best Integration of Coinbase Wallet",
+        "👁 ENS — I Saw The Sign",
+        "🏊‍♂️ ENS — Pool Prize",
+        "🕸 The Graph — 🥇 Best Use of Existing Subgraph",
+        "🥇 Ceramic — Best use of Data Composites",
+        "🥇 Quicknode — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "n6euy",
+    "slug": "colombian-snack",
+    "url": "https://ethglobal.com/showcase/colombian-snack-n6euy",
+    "eventSlug": "ethbogota",
+    "title": "Colombian Snack",
+    "tagline": "(SUB)--TestData----TestData----TestData----TestData----TestData----TestData",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Colombian Snack",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "c7au6",
+    "slug": "chalkboard",
+    "url": "https://ethglobal.com/showcase/chalkboard-c7au6",
+    "eventSlug": "ethbogota",
+    "title": "Chalkboard",
+    "tagline": "Chalkboard is a NFT marketplace for artists to sell their chalkboard artwork",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc",
+      "vr4u8",
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "Chalkboard",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Worldcoin — Pool Prize",
+        "🏊‍♂️ Pocket Network — Pool Prize",
+        "6️⃣ XMTP — Top 6"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "q7vkm",
+    "slug": "garuda",
+    "url": "https://ethglobal.com/showcase/garuda-q7vkm",
+    "eventSlug": "ethbogota",
+    "title": "Garuda",
+    "tagline": "It is a backend service that uses SSV solution for Ethereum private keys splitting(DVT) and can be integrated with any staking pool solution.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "y6na5"
+    ],
+    "detail": {
+      "title": "Garuda",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 ssv.network — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "7ybii",
+    "slug": "orchid-wallet",
+    "url": "https://ethglobal.com/showcase/orchid-wallet-7ybii",
+    "eventSlug": "ethbogota",
+    "title": "Orchid Wallet",
+    "tagline": "Orchid Wallet is a smart contract wallet with a zero-knowledge based voting mechanism to allow a pre-defined group of members to vote anonymously to remove control of the wallet from the owner.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "bw7y9",
+      "bw7y9",
+      "vr4u8"
+    ],
+    "detail": {
+      "title": "Orchid Wallet",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🪪 Polygon — Best use of Polygon ID",
+        "💬 ENS — Say My Name",
+        "🏊‍♂️ ENS — Pool Prize",
+        "🏊‍♂️ Pocket Network — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "p7hu6",
+    "slug": "chomp",
+    "url": "https://ethglobal.com/showcase/chomp-p7hu6",
+    "eventSlug": "ethbogota",
+    "title": "Chomp",
+    "tagline": "Chomp is a restaurant point of sale payment flow, built for Ethereum layer 2s. It's designed to help vendors keep more of their money.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "Chomp",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏗 Polygon — Deployed on Polygon"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "duuzr",
+    "slug": "bookinchain",
+    "url": "https://ethglobal.com/showcase/bookinchain-duuzr",
+    "eventSlug": "ethbogota",
+    "title": "BookinChain",
+    "tagline": "BookinChain is a Gamified reading platform that uses the model “read to earn”, aiming to create and stimulate a flourishing ecosystem through incentives and value distribution to the communit",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f8ku2"
+    ],
+    "detail": {
+      "title": "BookinChain",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Chainlink — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "zjxtb",
+    "slug": "konoha",
+    "url": "https://ethglobal.com/showcase/konoha-zjxtb",
+    "eventSlug": "ethbogota",
+    "title": "Konoha",
+    "tagline": "Omni-Chain Yield Aggregator. Bridge, swap and deposit all automatically.We constantly compare the highest APYs across multiple chains and optimally invest in them.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "Konoha",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏗 Polygon — Deployed on Polygon"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "dj0yo",
+    "slug": "pricetrust",
+    "url": "https://ethglobal.com/showcase/pricetrust-dj0yo",
+    "eventSlug": "ethbogota",
+    "title": "PriceTrust",
+    "tagline": "Who hasn't realized too late that they've been overpaying for a product when they later decided to ask elsewhere?  Not all of us have time to go through several sites in search of the best offer; surely we could do it but time is gold and it is not a good idea to waste it",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PriceTrust",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "2b7f7",
+    "slug": "sigcure",
+    "url": "https://ethglobal.com/showcase/sigcure-2b7f7",
+    "eventSlug": "ethbogota",
+    "title": "Sigcure",
+    "tagline": "Sigcure is a gasless multisignature-protected password manager.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01",
+      "46q4i",
+      "r7x1c",
+      "rpgqw"
+    ],
+    "detail": {
+      "title": "Sigcure",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "1️⃣9️⃣ IPFS/Filecoin — Top 19",
+        "2️⃣ WalletConnect — 🥇 v2.0 Track",
+        "🗃 Coinbase — 🥇 Best Integration of Coinbase Wallet",
+        "🥈 DeGate — Best Solution That Contributes to one of 17 United Nations Sustainable Development Goals"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "kj67q",
+    "slug": "lotus-dapp",
+    "url": "https://ethglobal.com/showcase/lotus-dapp-kj67q",
+    "eventSlug": "ethbogota",
+    "title": "LOTUS DAPP",
+    "tagline": "Dapp for Mexican women where they can receive a UBI that allows them to develop their professional career and escalate their socioeconomic status.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "LOTUS DAPP",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "gkrct",
+    "slug": "virtual-study-groups-app",
+    "url": "https://ethglobal.com/showcase/virtual-study-groups-app-gkrct",
+    "eventSlug": "ethbogota",
+    "title": "Virtual Study Groups App",
+    "tagline": "Meet new people from Latin America who share your interests in crypto. Become a crypto developer, supporter, or investor through online events. It’s free to create an account.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc",
+      "qy8m3",
+      "vr4u8",
+      "x59d1",
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "Virtual Study Groups App",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Worldcoin — Pool Prize",
+        "🏗 Polygon — Deployed on Polygon",
+        "🏊‍♂️ Pocket Network — Pool Prize",
+        "🏊‍♂️ Superfluid — Pool Prize",
+        "6️⃣ XMTP — Top 6"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "ocuoa",
+    "slug": "emprendedoras-3-0",
+    "url": "https://ethglobal.com/showcase/emprendedoras-3-0-ocuoa",
+    "eventSlug": "ethbogota",
+    "title": "Emprendedoras 3.0",
+    "tagline": "We connect women entrepreneurs with the crypto world. With your purchase you help more women join the crypto ecosystem and build a circular economy of solidarity and empowerment",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "Emprendedoras 3.0",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏗 Polygon — Deployed on Polygon"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "u20fe",
+    "slug": "unblockreceipts",
+    "url": "https://ethglobal.com/showcase/unblockreceipts-u20fe",
+    "eventSlug": "ethbogota",
+    "title": "UnblockReceipts",
+    "tagline": "UnblockReceipts gives you a receipt for your gas fees on Ethereum that you can use in expense reports. It helps those exploring web3 who still have to report to web≤2 accounting or tax authorities.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "r7x1c",
+      "r7x1c",
+      "bw7y9",
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "UnblockReceipts",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Coinbase — Built on Coinbase Cloud",
+        "🗃 Coinbase — 🥈 Best Integration of Coinbase Wallet",
+        "💬 ENS — Say My Name",
+        "🏊‍♂️ ENS — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "w5g7o",
+    "slug": "humanoid",
+    "url": "https://ethglobal.com/showcase/humanoid-w5g7o",
+    "eventSlug": "ethbogota",
+    "title": "Humanoid",
+    "tagline": "An Account Abstraction wallet and DApp that aims to solve ownership problems in Latin America.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "46q4i",
+      "vr4u8",
+      "szht8",
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "Humanoid",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "1️⃣ WalletConnect — 🥉 v1.0 Track",
+        "🏊‍♂️ Pocket Network — Pool Prize",
+        "🥉 Streamr — Best Use",
+        "🥈 XMTP — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "kcvyp",
+    "slug": "instant-fx-for-emerging-markets-currencies",
+    "url": "https://ethglobal.com/showcase/instant-fx-for-emerging-markets-currencies-kcvyp",
+    "eventSlug": "ethbogota",
+    "title": "Instant fx for emerging markets currencies",
+    "tagline": "A new payment infrastructure to replace SWIFT for emerging markets.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "r7x1c"
+    ],
+    "detail": {
+      "title": "Instant fx for emerging markets currencies",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏗 Polygon — Deployed on Polygon",
+        "🗃 Coinbase — 🥈 Best Integration of Coinbase Wallet"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "fp7y3",
+    "slug": "dappstop",
+    "url": "https://ethglobal.com/showcase/dappstop-fp7y3",
+    "eventSlug": "ethbogota",
+    "title": "DappStop",
+    "tagline": "DappStop is a censorship-resistant mobile app distribution platform. Unlike the existing app stores, DappStop empowers creators by removing any form of restrictions on in-app monetization. Everyone will have the freedom to access any of these apps regardless of region!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "9zj01",
+      "qy8m3",
+      "43ago",
+      "10a1v"
+    ],
+    "detail": {
+      "title": "DappStop",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🎮 Optimism — Optimism Games & NFT Infrastructure",
+        "1️⃣9️⃣ IPFS/Filecoin — Top 19",
+        "🏗 Polygon — Deployed on Polygon",
+        "🥉 Klaytn — Best Use",
+        "🥈 Push Protocol — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "tte4i",
+    "slug": "daokeeper",
+    "url": "https://ethglobal.com/showcase/daokeeper-tte4i",
+    "eventSlug": "ethbogota",
+    "title": "DAOkeeper",
+    "tagline": "DAO tooling for sustainable governance / Pre-scheduled airdrop platform based on token vesting",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "43ago"
+    ],
+    "detail": {
+      "title": "DAOkeeper",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Klaytn — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "p7vu6",
+    "slug": "nf2u",
+    "url": "https://ethglobal.com/showcase/nf2u-p7vu6",
+    "eventSlug": "ethbogota",
+    "title": "NF2U",
+    "tagline": "NF2U is a bundle of developer tools that helps non specialized builders create and manage simplified NFT’s, using familiar infrastructure like API calls, via a simple and open-source SDK.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "r7x1c",
+      "6wi0d",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "NF2U",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏗 Polygon — Deployed on Polygon",
+        "🥉 Coinbase — Built on Coinbase Cloud",
+        "🏊‍♂️ Mina — Pool Prize",
+        "🏊‍♂️ Superfluid — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "wbo0i",
+    "slug": "missions4good-eth",
+    "url": "https://ethglobal.com/showcase/missions4good-eth-wbo0i",
+    "eventSlug": "ethbogota",
+    "title": "missions4good.eth",
+    "tagline": "Web page to mobilize actions in favor of the planet, people and animals with crypto rewards.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "missions4good.eth",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏗 Polygon — Deployed on Polygon"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "9n7qf",
+    "slug": "givefire-the-collective-giving-protocol",
+    "url": "https://ethglobal.com/showcase/givefire-the-collective-giving-protocol-9n7qf",
+    "eventSlug": "ethbogota",
+    "title": "GiveFire - The Collective Giving Protocol",
+    "tagline": "GiveFire is a web3 protocol that makes the ritual of consistent collective giving go viral. Donate up to $10 to a non-profit of your choice with a group of friends, every week. Browse + donate to a social feed of trending nonprofits. Receive rewards and updates from non-profits.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "3zpxc",
+      "46q4i",
+      "zxd3n",
+      "bw7y9",
+      "bw7y9",
+      "bw7y9",
+      "10a1v"
+    ],
+    "detail": {
+      "title": "GiveFire - The Collective Giving Protocol",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🧑‍⚖️ Optimism — Governance and Community Infrastructure",
+        "🏊‍♂️ Worldcoin — Pool Prize",
+        "1️⃣ WalletConnect — 🥇 v1.0 Track",
+        "👩🏽‍💻 Web3Auth — 🥈 Best Use-Case and UX",
+        "🥇 ENS — Best Use",
+        "👁 ENS — I Saw The Sign",
+        "🏊‍♂️ ENS — Pool Prize",
+        "✨ Push Protocol — Runner Up"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "d52hs",
+    "slug": "webb-cross-chain-bridge",
+    "url": "https://ethglobal.com/showcase/webb-cross-chain-bridge-d52hs",
+    "eventSlug": "ethbogota",
+    "title": "Webb Cross-chain Bridge",
+    "tagline": "A cross-chain bridge that offers the potential for a single tx transfer flow for users to move assets across chain. The bridge will also allow additional smart contract calls after transferring assets across chain for interacting with DeFi protocols.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Webb Cross-chain Bridge",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "kocxy",
+    "slug": "sequi",
+    "url": "https://ethglobal.com/showcase/sequi-kocxy",
+    "eventSlug": "ethbogota",
+    "title": "Sequi",
+    "tagline": "A protocol that allows for internet users to share ideas and build a following without fear of cancellation, demonetization or deplatforming.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nhs1x"
+    ],
+    "detail": {
+      "title": "Sequi",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Aztec — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "5qq7h",
+    "slug": "frens",
+    "url": "https://ethglobal.com/showcase/frens-5qq7h",
+    "eventSlug": "ethbogota",
+    "title": "frens",
+    "tagline": "Frens helps you mitigate the risks of solo staking while bonding with your Ethereum friends. Built on top of SSV to ensure fault tolerance and performance. Invite friends to pool 32 ETH and spin up a distributed validator. A unique Frens-NFT represents your share in the pool.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5",
+      "y6na5",
+      "bw7y9",
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "frens",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 ETHBogota Finalist",
+        "🥇 ssv.network — Best Use",
+        "🥈 ENS — Best Use",
+        "🏊‍♂️ ENS — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "pbatg",
+    "slug": "audio-xyz",
+    "url": "https://ethglobal.com/showcase/audio-xyz-pbatg",
+    "eventSlug": "ethbogota",
+    "title": "Audio.xyz",
+    "tagline": "Audio.xyz is a web3 content platform that brings creators and fans closer together through Proof of Fandom SBTs.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "mdb6w",
+      "szht8",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "Audio.xyz",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥉 Livepeer — Best use of Livepeer Studio",
+        "🥈 Streamr — Best Use",
+        "🏊‍♂️ Superfluid — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "xm37h",
+    "slug": "anzen",
+    "url": "https://ethglobal.com/showcase/anzen-xm37h",
+    "eventSlug": "ethbogota",
+    "title": "Anzen",
+    "tagline": "Anzen is a smart contract wallet secured by Two-Factor Authentication.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "46q4i",
+      "r7x1c",
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "Anzen",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "👩🏽‍💻 Polygon — Best UX/DX",
+        "5️⃣ WalletConnect — Top 5",
+        "🗃 Coinbase — 🥈 Best Integration of Coinbase Wallet",
+        "🏊‍♂️ ENS — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "gwt57",
+    "slug": "ethereum-social-contract",
+    "url": "https://ethglobal.com/showcase/ethereum-social-contract-gwt57",
+    "eventSlug": "ethbogota",
+    "title": "Ethereum Social Contract",
+    "tagline": "The Ethereum Social Contract proposes a decentralized and compliant justice system for web3.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "Ethereum Social Contract",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏗 Polygon — Deployed on Polygon"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "1iegy",
+    "slug": "cocodrop",
+    "url": "https://ethglobal.com/showcase/cocodrop-1iegy",
+    "eventSlug": "ethbogota",
+    "title": "Cocodrop",
+    "tagline": "Airdrops made simple. Select a token, an amount, and a strategy. One click, and you will deploy a Merkle Tree airdrop.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "Cocodrop",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏗 Polygon — Deployed on Polygon"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "qfyku",
+    "slug": "zenmo",
+    "url": "https://ethglobal.com/showcase/zenmo-qfyku",
+    "eventSlug": "ethbogota",
+    "title": "Zenmo",
+    "tagline": "Venmo style app that allows private transactions and group chats to manage expenses",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01",
+      "nhs1x",
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "Zenmo",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "1️⃣9️⃣ IPFS/Filecoin — Top 19",
+        "🥉 Aztec — Best Use",
+        "🏊‍♂️ ENS — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "6a9sq",
+    "slug": "zk-nullifier-snap",
+    "url": "https://ethglobal.com/showcase/zk-nullifier-snap-6a9sq",
+    "eventSlug": "ethbogota",
+    "title": "ZK-Nullifier Snap",
+    "tagline": "Using MetaMask snaps to generate ZK nullifier in privacy-preserving way",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "4pn9u"
+    ],
+    "detail": {
+      "title": "ZK-Nullifier Snap",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Metamask — Best Metamask Snap"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "op3si",
+    "slug": "warmtokengate",
+    "url": "https://ethglobal.com/showcase/warmtokengate-op3si",
+    "eventSlug": "ethbogota",
+    "title": "WarmTokenGate",
+    "tagline": "Token gate service provider to make it easier for websites or apps to unlock features or content based on owning specific NFTS. Do you normally keep your high value NFTs in a cold wallet? That's why we also support warm.xyz.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "WarmTokenGate",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "z7b5y",
+    "slug": "flex-loan",
+    "url": "https://ethglobal.com/showcase/flex-loan-z7b5y",
+    "eventSlug": "ethbogota",
+    "title": "Flex Loan",
+    "tagline": "Flex Loan is a DApp that allows NFT owners to get liquidity without loss the nft rights.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "4i0qt"
+    ],
+    "detail": {
+      "title": "Flex Loan",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🧰 Sismo — ZK Builder"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "05w8k",
+    "slug": "zipline",
+    "url": "https://ethglobal.com/showcase/zipline-05w8k",
+    "eventSlug": "ethbogota",
+    "title": "Zipline",
+    "tagline": "A trustless bridge from Eth2 to any EVM chain using provable execution",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5",
+      "rmkrz",
+      "9z8z1"
+    ],
+    "detail": {
+      "title": "Zipline",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 ETHBogota Finalist",
+        "🛠 Optimism — Developer Infrastructure and Tooling",
+        "🥇 Gnosis Chain — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "cwzqx",
+    "slug": "clubspace",
+    "url": "https://ethglobal.com/showcase/clubspace-cwzqx",
+    "eventSlug": "ethbogota",
+    "title": "ClubSpace",
+    "tagline": "ClubSpace is a live listening party for creators to share their curated music NFTs with their Lens frens",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5",
+      "qy8m3",
+      "vr4u8",
+      "szht8"
+    ],
+    "detail": {
+      "title": "ClubSpace",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 ETHBogota Finalist",
+        "🏗 Polygon — Deployed on Polygon",
+        "🏊‍♂️ Pocket Network — Pool Prize",
+        "🥇 Streamr — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "z65cb",
+    "slug": "p2pnft",
+    "url": "https://ethglobal.com/showcase/p2pnft-z65cb",
+    "eventSlug": "ethbogota",
+    "title": "p2pNFT",
+    "tagline": "a p2pNFT protocol that help people mint mutually soul-bound NFTs together when all attendees aggree",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "qy8m3",
+      "r7x1c"
+    ],
+    "detail": {
+      "title": "p2pNFT",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔟 Optimism — Top 10 Deployed",
+        "🏗 Polygon — Deployed on Polygon",
+        "✨ Coinbase — Built on Coinbase Cloud"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "8tysb",
+    "slug": "olympus",
+    "url": "https://ethglobal.com/showcase/olympus-8tysb",
+    "eventSlug": "ethbogota",
+    "title": "Olympus",
+    "tagline": "OlympusGaming. We allow you to generate income by playing traditional video games as if they were web3 through tournaments and leagues. Where the professional career of gamers is boosted with a patronage system through NFTs. And where the community and its idols can play together",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "vr4u8",
+      "acypq"
+    ],
+    "detail": {
+      "title": "Olympus",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏗 Polygon — Deployed on Polygon",
+        "🏊‍♂️ Pocket Network — Pool Prize",
+        "🥇 Ripio — Best Use of Ripio SDK"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "ubgw5",
+    "slug": "just-commit",
+    "url": "https://ethglobal.com/showcase/just-commit-ubgw5",
+    "eventSlug": "ethbogota",
+    "title": "Just Commit",
+    "tagline": "Just Commit is a decentralized application that leverages close-relationship accountability and strong monetary incentive mechanisms to motivate users to build healthy habits.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Just Commit",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "wozag",
+    "slug": "zipchain",
+    "url": "https://ethglobal.com/showcase/zipchain-wozag",
+    "eventSlug": "ethbogota",
+    "title": "ZipChain",
+    "tagline": "ZipChain is a cross-chain NFT marketplace that supports buying NFT from any chains, any tokens. No more tedious steps to buy NFT!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "r7x1c",
+      "gt566",
+      "vr4u8",
+      "6absf"
+    ],
+    "detail": {
+      "title": "ZipChain",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏗 Polygon — Deployed on Polygon",
+        "🗃 Coinbase — 🥈 Best Integration of Coinbase Wallet",
+        "🎨 Hyperlane — Best Use (NFT)",
+        "🏊‍♂️ Pocket Network — Pool Prize",
+        "🥈 Moonbeam — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "dad3s",
+    "slug": "zmorph",
+    "url": "https://ethglobal.com/showcase/zmorph-dad3s",
+    "eventSlug": "ethbogota",
+    "title": "zmorph",
+    "tagline": "zmorpheus delivers a pseudonymous, seamless zk-based token-gating solution for real-world use cases of proving  ownership of NFTs with privacy with IoT Devices.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "362vt",
+      "yip67"
+    ],
+    "detail": {
+      "title": "zmorph",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏗 Polygon — Deployed on Polygon",
+        "🥷 Ethereum Foundation — Best use of Semaphore Protocol",
+        "🚀 Scroll — Best ZK DApp"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "o37vd",
+    "slug": "shape-address-fun-memorable-wallet-address",
+    "url": "https://ethglobal.com/showcase/shape-address-fun-memorable-wallet-address-o37vd",
+    "eventSlug": "ethbogota",
+    "title": "Shape Address :: Fun Memorable Wallet Address",
+    "tagline": "Shape-Address makes wallets cute 😍, distinguishable, memorizable, easily transmittable via a voice..",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "Shape Address :: Fun Memorable Wallet Address",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ ENS — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "2obp2",
+    "slug": "ephere-football",
+    "url": "https://ethglobal.com/showcase/ephere-football-2obp2",
+    "eventSlug": "ethbogota",
+    "title": "Ephere Football",
+    "tagline": "Ephere Football crafts empowering blockchain gaming experiences for football fans ⚽️",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Ephere Football",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "b2vb6",
+    "slug": "networking-dapp-for-web3-events",
+    "url": "https://ethglobal.com/showcase/networking-dapp-for-web3-events-b2vb6",
+    "eventSlug": "ethbogota",
+    "title": "Networking dapp for Web3 events",
+    "tagline": "Digital business cards to help people connect easier while attending web3 conferences and events. The end goal is to create a reputation ecosystem to replace web2 platforms like LinkedIn and Eventbright.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01",
+      "qy8m3",
+      "4i0qt"
+    ],
+    "detail": {
+      "title": "Networking dapp for Web3 events",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "1️⃣9️⃣ IPFS/Filecoin — Top 19",
+        "🏗 Polygon — Deployed on Polygon",
+        "🥷 Sismo — Privacy Fighter"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "v1gr8",
+    "slug": "frmandy",
+    "url": "https://ethglobal.com/showcase/frmandy-v1gr8",
+    "eventSlug": "ethbogota",
+    "title": "Frmandy",
+    "tagline": "A Fully on-chain NFT mint using Cartesi and Ethereum smart contracts",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "buucz"
+    ],
+    "detail": {
+      "title": "Frmandy",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Cartesi — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "d1kzw",
+    "slug": "perpetual-motion-protocol",
+    "url": "https://ethglobal.com/showcase/perpetual-motion-protocol-d1kzw",
+    "eventSlug": "ethbogota",
+    "title": "Perpetual Motion Protocol",
+    "tagline": "Perpetual Motion Protocol enables individuals to make perpetual micro-donations: Pick a cause, choose a donation method, and continue your normal on-chain life. Perpetual Motion’s first project aims to drive continuous funding to impact and ReFi projects in Latin America.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01",
+      "qy8m3",
+      "362vt",
+      "yip67",
+      "bw7y9",
+      "vr4u8",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "Perpetual Motion Protocol",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "1️⃣9️⃣ IPFS/Filecoin — Top 19",
+        "🤑 Polygon — Best Local LATAM Public Goods or Refi Project",
+        "🫶 Ethereum Foundation — 🥇 Inclusion and Tangible Local Impact",
+        "💡 Scroll — Most Innovative DApp",
+        "🏊‍♂️ ENS — Pool Prize",
+        "🏊‍♂️ Pocket Network — Pool Prize",
+        "🏊‍♂️ Superfluid — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "xd4g1",
+    "slug": "viio-social-recovery-key-dapp",
+    "url": "https://ethglobal.com/showcase/viio-social-recovery-key-dapp-xd4g1",
+    "eventSlug": "ethbogota",
+    "title": "VIIO - Social Recovery Key (Dapp)",
+    "tagline": "Social recovery key accessible through wallet connect, simplifying the self-custody process of seed-phrases based on a social recovery method leveraging trust mediated by a Dapp/web2 app and a Trust Contract with which any wallet will be able to interact with.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "VIIO - Social Recovery Key (Dapp)",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏗 Polygon — Deployed on Polygon"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "5srye",
+    "slug": "soul-wallet",
+    "url": "https://ethglobal.com/showcase/soul-wallet-5srye",
+    "eventSlug": "ethbogota",
+    "title": "Soul Wallet",
+    "tagline": "The future of the Ethereum wallet is here. We provide a new way to explore Ethereum. ERC-4337 compatible.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "362vt",
+      "9z8z1"
+    ],
+    "detail": {
+      "title": "Soul Wallet",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "😶‍🌫️ Ethereum Foundation — 🥇 Best Account Abstraction Hack",
+        "🥉 Gnosis Chain — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "9hxb6",
+    "slug": "regens",
+    "url": "https://ethglobal.com/showcase/regens-9hxb6",
+    "eventSlug": "ethbogota",
+    "title": "Regens",
+    "tagline": "A #REGEN game to collect Bogota's public places and incentivize citizen coordination to solve public needs..",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "9zj01",
+      "r7x1c"
+    ],
+    "detail": {
+      "title": "Regens",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔟 Optimism — Top 10 Deployed",
+        "🧙 IPFS/Filecoin — Best use of nft.storage or web3.storage",
+        "🗃 Coinbase — 🥈 Best Integration of Coinbase Wallet"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "15s2v",
+    "slug": "nephw-decentralized-wallet-with-a-twist",
+    "url": "https://ethglobal.com/showcase/nephw-decentralized-wallet-with-a-twist-15s2v",
+    "eventSlug": "ethbogota",
+    "title": "NEPHW: Decentralized Wallet With a Twist",
+    "tagline": "NEPHW is a decentralized wallet standard which uses non-ephemeral 'transaction requests' as a base unit for execution. This provides notable usability and UX benefits when compared to traditional wallets. The wallet and tx requests are fully decentralized and hosted on IPFS!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "NEPHW: Decentralized Wallet With a Twist",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "1️⃣9️⃣ IPFS/Filecoin — Top 19"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "5c8hn",
+    "slug": "a-private-trading-zk-shielded-pool-on-op",
+    "url": "https://ethglobal.com/showcase/a-private-trading-zk-shielded-pool-on-op-5c8hn",
+    "eventSlug": "ethbogota",
+    "title": "A private trading ZK shielded pool on OP",
+    "tagline": "A ZK shielded pool with programmability for derivative trading on Optimism",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz"
+    ],
+    "detail": {
+      "title": "A private trading ZK shielded pool on OP",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔟 Optimism — Top 10 Deployed"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "y12yg",
+    "slug": "opencord",
+    "url": "https://ethglobal.com/showcase/opencord-y12yg",
+    "eventSlug": "ethbogota",
+    "title": "Opencord",
+    "tagline": "Opencord is a Web 3.0 social platform built for DAOs. We make it easy for you to discover and manage your favorite DAOs by connecting easy-to-use DAO tools and DApps to power up your DAO workflow.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01",
+      "qy8m3",
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "Opencord",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "1️⃣9️⃣ IPFS/Filecoin — Top 19",
+        "🏗 Polygon — Deployed on Polygon",
+        "🏊‍♂️ ENS — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "7ka6i",
+    "slug": "decentral-ez",
+    "url": "https://ethglobal.com/showcase/decentral-ez-7ka6i",
+    "eventSlug": "ethbogota",
+    "title": "Decentral EZ",
+    "tagline": "A decentralized launchpad for DAOs. From education to tools this is made for everyone.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "Decentral EZ",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏗 Polygon — Deployed on Polygon"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "yyad1",
+    "slug": "cm-wallchain",
+    "url": "https://ethglobal.com/showcase/cm-wallchain-yyad1",
+    "eventSlug": "ethbogota",
+    "title": "CM Wallchain",
+    "tagline": "The Cryptomurals wallchain aims to be a living archive in the Ethereum blockchain that allows navigating the history of all the layers of murals painted over the years on the same wall - we call it \"The Wallchain\".",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01",
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "CM Wallchain",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "1️⃣9️⃣ IPFS/Filecoin — Top 19",
+        "🏗 Polygon — Deployed on Polygon"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "4o44u",
+    "slug": "web3-coffee",
+    "url": "https://ethglobal.com/showcase/web3-coffee-4o44u",
+    "eventSlug": "ethbogota",
+    "title": "Web3 Coffee",
+    "tagline": "Web3 Coffee DAO – The Future Of Web3 Networking! We aim to make Web3 networking simple and productive for everyone. Powered with Lens profiles and XMTP communication, we enable meaningful matches between Web3 builders 1:1 on a weekly basis and facilitate their communication.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "r7x1c",
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "Web3 Coffee",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏗 Polygon — Deployed on Polygon",
+        "🗃 Coinbase — 🥈 Best Integration of Coinbase Wallet",
+        "🥉 XMTP — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "6gqf0",
+    "slug": "brick2brick",
+    "url": "https://ethglobal.com/showcase/brick2brick-6gqf0",
+    "eventSlug": "ethbogota",
+    "title": "brick2brick",
+    "tagline": "schedule savings program to housing with raffle to participants",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "brick2brick",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "6uj5w",
+    "slug": "cosmos-nft",
+    "url": "https://ethglobal.com/showcase/cosmos-nft-6uj5w",
+    "eventSlug": "ethbogota",
+    "title": "Cosmos NFT",
+    "tagline": "Cosmos NFT is a decentralized social platform and marketplace focused on Latin American creators.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "vr4u8"
+    ],
+    "detail": {
+      "title": "Cosmos NFT",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Pocket Network — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "c542a",
+    "slug": "checkoutdao",
+    "url": "https://ethglobal.com/showcase/checkoutdao-c542a",
+    "eventSlug": "ethbogota",
+    "title": "CheckoutDAO",
+    "tagline": "A peer to peer decentralised payments network for commerce.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "mnb9g",
+      "10a1v"
+    ],
+    "detail": {
+      "title": "CheckoutDAO",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏗 Polygon — Deployed on Polygon",
+        "🥇 Boba Network — Best Use",
+        "✨ Push Protocol — Runner Up"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "r27bf",
+    "slug": "apwinery",
+    "url": "https://ethglobal.com/showcase/apwinery-r27bf",
+    "eventSlug": "ethbogota",
+    "title": "APWinery",
+    "tagline": "AP Winery is a permission-less winery - a no loss lottery based on stETH yield derivatives from AP-Wine utilizing Chainlink VRF.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "d09ed",
+      "f8ku2"
+    ],
+    "detail": {
+      "title": "APWinery",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🍷 APWine — Wine Connoisseur",
+        "🥇 Chainlink — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  },
+  {
+    "id": "6511s",
+    "slug": "post2help",
+    "url": "https://ethglobal.com/showcase/post2help-6511s",
+    "eventSlug": "ethbogota",
+    "title": "Post2Help",
+    "tagline": "post2help is a marketing coordination mechanism for non-profits. Our post2help primitive allows posters to donate/get paid for their social media content contribution. Spreading the word about important causes brings in awareness and change.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Post2Help",
+      "eventName": "ETHBogotá",
+      "eventSlug": "ethbogota",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.753Z"
+  }
+]
