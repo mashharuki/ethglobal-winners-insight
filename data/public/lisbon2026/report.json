@@ -1,0 +1,18 @@
+{
+  "eventSlug": "lisbon2026",
+  "startedAt": "2026-12-20T04:46:46.970Z",
+  "finishedAt": "2026-12-20T04:46:47.021Z",
+  "listPages": 6,
+  "cards": 173,
+  "winnerCards": 52,
+  "finalistCards": 9,
+  "detailsRequested": 0,
+  "detailsFetched": 173,
+  "detailsFailed": 0,
+  "prizeLines": 68,
+  "prizeLinesParsed": 68,
+  "prizeParseRate": 1,
+  "creditsConsumed": 0,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}
