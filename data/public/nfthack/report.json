@@ -1,0 +1,18 @@
+{
+  "eventSlug": "nfthack",
+  "startedAt": "2026-12-20T04:47:05.659Z",
+  "finishedAt": "2026-12-20T04:47:05.707Z",
+  "listPages": 6,
+  "cards": 174,
+  "winnerCards": 0,
+  "finalistCards": 0,
+  "detailsRequested": 0,
+  "detailsFetched": 174,
+  "detailsFailed": 0,
+  "prizeLines": 0,
+  "prizeLinesParsed": 0,
+  "prizeParseRate": null,
+  "creditsConsumed": 0,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}
