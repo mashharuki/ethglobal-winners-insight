@@ -1,0 +1,18 @@
+{
+  "eventSlug": "autonomous",
+  "startedAt": "2026-12-20T04:47:04.019Z",
+  "finishedAt": "2026-12-20T04:47:04.053Z",
+  "listPages": 4,
+  "cards": 108,
+  "winnerCards": 21,
+  "finalistCards": 9,
+  "detailsRequested": 0,
+  "detailsFetched": 108,
+  "detailsFailed": 0,
+  "prizeLines": 29,
+  "prizeLinesParsed": 0,
+  "prizeParseRate": 0,
+  "creditsConsumed": 0,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}
