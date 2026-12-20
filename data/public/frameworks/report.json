@@ -1,0 +1,18 @@
+{
+  "eventSlug": "frameworks",
+  "startedAt": "2026-12-20T04:47:02.995Z",
+  "finishedAt": "2026-12-20T04:47:03.041Z",
+  "listPages": 7,
+  "cards": 209,
+  "winnerCards": 97,
+  "finalistCards": 10,
+  "detailsRequested": 0,
+  "detailsFetched": 209,
+  "detailsFailed": 0,
+  "prizeLines": 152,
+  "prizeLinesParsed": 152,
+  "prizeParseRate": 1,
+  "creditsConsumed": 0,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}

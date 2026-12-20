@@ -1,0 +1,5801 @@
+[
+  {
+    "id": "uhhbx",
+    "slug": "taik-frames",
+    "url": "https://ethglobal.com/showcase/taik-frames-uhhbx",
+    "eventSlug": "frameworks",
+    "title": "Taik-Frames",
+    "tagline": "A frame made where users can see the hackathons at the taikai platform",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Taik-Frames",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "m4nkg",
+    "slug": "medifund",
+    "url": "https://ethglobal.com/showcase/medifund-m4nkg",
+    "eventSlug": "frameworks",
+    "title": "MediFund",
+    "tagline": "A crowfunding App on which you can fund people who need medical help",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MediFund",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "pynw0",
+    "slug": "video-caster",
+    "url": "https://ethglobal.com/showcase/video-caster-pynw0",
+    "eventSlug": "frameworks",
+    "title": "Video Caster",
+    "tagline": "Project enables developers to effortlessly create and share customizable Farcaster frames supporting live video streaming, leveraging Pinata API for user casts.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Video Caster",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "8n1z7",
+    "slug": "farchive",
+    "url": "https://ethglobal.com/showcase/farchive-8n1z7",
+    "eventSlug": "frameworks",
+    "title": "Farchive",
+    "tagline": "Farchive: Comprehensive User Cast Archiving Solution  Introduction In the rapidly evolving world of digital content creation, preserving and organizing user-generated content has become increasingly important. Farchive is an innovative solution",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Farchive",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "vs6dq",
+    "slug": "social-connector",
+    "url": "https://ethglobal.com/showcase/social-connector-vs6dq",
+    "eventSlug": "frameworks",
+    "title": "social-connector",
+    "tagline": "Randomly connecting Farcaster users with each other to build the community",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "social-connector",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "5jhwp",
+    "slug": "framescout",
+    "url": "https://ethglobal.com/showcase/framescout-5jhwp",
+    "eventSlug": "frameworks",
+    "title": "FrameScout",
+    "tagline": "Discover and create trending frames with our easy-to-use platform. Explore top trending frames or craft your unique minting frame in our Creator Studio, designed for both enthusiasts and creators.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FrameScout",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "Karma3Labs",
+          "prizeName": "Top 3 Clients or Apps built using OpenRank APIs",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Karma3Labs - Top 3 Clients or Apps built using OpenRank APIs"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "nvx2g",
+    "slug": "toss-frame",
+    "url": "https://ethglobal.com/showcase/toss-frame-nvx2g",
+    "eventSlug": "frameworks",
+    "title": "toss-frame",
+    "tagline": "A \"Toss\" frame allows users to flip a virtual coin or perform a random selection between two options. It's a fun and interactive way to make decisions or settle disputes. Users can simply click or tap on the frame to initiate the toss, and the result (heads o",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "toss-frame",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "w3rn0",
+    "slug": "frame-transact",
+    "url": "https://ethglobal.com/showcase/frame-transact-w3rn0",
+    "eventSlug": "frameworks",
+    "title": "frame-transact",
+    "tagline": "A frame that interacts with an example contract with multiple parameters by utilizing states and finally the tx directly on the frame, also adheres to the openframe standard",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "frame-transact",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "0kgms",
+    "slug": "ethglobal-frame",
+    "url": "https://ethglobal.com/showcase/ethglobal-frame-0kgms",
+    "eventSlug": "frameworks",
+    "title": "ETHGlobal Frame",
+    "tagline": "ETHGlobal frames allow users to go to frames and checkout ethglobal hackathons in a cast and then go to external websites to checkout the hackathon",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ETHGlobal Frame",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "58e96",
+    "slug": "op-cast",
+    "url": "https://ethglobal.com/showcase/op-cast-58e96",
+    "eventSlug": "frameworks",
+    "title": "OP Cast",
+    "tagline": "Move your Axelar Interchain token usnig a Frame from Optimism to base and vice-versa",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "OP Cast",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "qs5zk",
+    "slug": "frame-start",
+    "url": "https://ethglobal.com/showcase/frame-start-qs5zk",
+    "eventSlug": "frameworks",
+    "title": "Frame Start",
+    "tagline": "FrameJS is a lightweight JavaScript library that allows you to easily track prices on web pages. With just a few lines of code, you can extract and monitor price information from any website.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Frame Start",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "bcse8",
+    "slug": "superframe",
+    "url": "https://ethglobal.com/showcase/superframe-bcse8",
+    "eventSlug": "frameworks",
+    "title": "SuperFrame",
+    "tagline": "Frame that enables content creator to receive streams through superfluid on base network, also a no code frame development tools to facilitate creation and sharing on farcaster clients.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SuperFrame",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "dnbdj",
+    "slug": "framecaster",
+    "url": "https://ethglobal.com/showcase/framecaster-dnbdj",
+    "eventSlug": "frameworks",
+    "title": "Framecaster",
+    "tagline": "An interactive client for Farcaster with support for videos and games",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Framecaster",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "Optimism",
+          "prizeName": "Super Frame Discovery",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Optimism - Super Frame Discovery"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "esnho",
+    "slug": "kanan",
+    "url": "https://ethglobal.com/showcase/kanan-esnho",
+    "eventSlug": "frameworks",
+    "title": "Kanan",
+    "tagline": "Frames as a service. A p[latform that leverages frames for creator economy.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Kanan",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "The Graph",
+          "prizeName": "Best use of The Graph Network Grand Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "The Graph - Best use of The Graph Network Grand Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "dfzrr",
+    "slug": "flames",
+    "url": "https://ethglobal.com/showcase/flames-dfzrr",
+    "eventSlug": "frameworks",
+    "title": "Flames",
+    "tagline": "No-code tool for creating instant checkout ecommerce frames. Flames if the fastest way to go from idea to income on Farcaster!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Flames",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "feitk",
+    "slug": "worldwide-hub",
+    "url": "https://ethglobal.com/showcase/worldwide-hub-feitk",
+    "eventSlug": "frameworks",
+    "title": "Worldwide Hub",
+    "tagline": "This initiative enhances online communication by offering embeddable comment and live chat frames, using blockchain for uncensored, aggregated discussions. It streamlines app development and enriches user interaction with customizable features, addressing scalability.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Worldwide Hub",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "h6ikf",
+    "slug": "zendad",
+    "url": "https://ethglobal.com/showcase/zendad-h6ikf",
+    "eventSlug": "frameworks",
+    "title": "ZenDad",
+    "tagline": "Buzzfeed meets self-awareness in this social interaction that is meant to evoke authenticity online",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ZenDad",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "y6i7m",
+    "slug": "suggestme-frame",
+    "url": "https://ethglobal.com/showcase/suggestme-frame-y6i7m",
+    "eventSlug": "frameworks",
+    "title": "SuggestMe Frame",
+    "tagline": "A frame which is suggesting a music based on your unique choice!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SuggestMe Frame",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "1m56c",
+    "slug": "far-away",
+    "url": "https://ethglobal.com/showcase/far-away-1m56c",
+    "eventSlug": "frameworks",
+    "title": "Far-away",
+    "tagline": "It is a frame that create an AA wallet for any user. It is easy to use fast and nice",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Far-away",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "pe1fs",
+    "slug": "quizchain",
+    "url": "https://ethglobal.com/showcase/quizchain-pe1fs",
+    "eventSlug": "frameworks",
+    "title": "QuizChain",
+    "tagline": "QuizChain harnesses video learning with blockchain rewards. Watch educational content, take quizzes, earn NFTs, and climb leaderboards—all in one platform.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "QuizChain",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "gusp4",
+    "slug": "framemint",
+    "url": "https://ethglobal.com/showcase/framemint-gusp4",
+    "eventSlug": "frameworks",
+    "title": "framemint",
+    "tagline": "Frame Mint allows anyone to create and mint NFTs on Farcaster.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "framemint",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "k5h2t",
+    "slug": "qubix",
+    "url": "https://ethglobal.com/showcase/qubix-k5h2t",
+    "eventSlug": "frameworks",
+    "title": "Qubix",
+    "tagline": "Qubix is an app that revolutionizes game development and ownership in web3. It is an innovative platform where users craft games using intuitive drag-and-drop tools, and publish as a farcaster frame",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Qubix",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "jv03n",
+    "slug": "memester",
+    "url": "https://ethglobal.com/showcase/memester-jv03n",
+    "eventSlug": "frameworks",
+    "title": "Memester",
+    "tagline": "Introducing Memster: Your Ultimate Meme Creation and Casting Platform!  Join the Memster community and unleash your creativity by crafting hilarious and relatable memes.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Memester",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "2tonx",
+    "slug": "muse",
+    "url": "https://ethglobal.com/showcase/muse-2tonx",
+    "eventSlug": "frameworks",
+    "title": "Muse",
+    "tagline": "At a recent hackathon event At a recent hackathon event, I developed a novel solution",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Muse",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "85itq",
+    "slug": "the-token-8-ball",
+    "url": "https://ethglobal.com/showcase/the-token-8-ball-85itq",
+    "eventSlug": "frameworks",
+    "title": "The Token 8 Ball",
+    "tagline": "The Token 8 Ball frame recommends tokens from its list and let's you buy them easily!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "The Token 8 Ball",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "4t1af",
+    "slug": "frame-charts",
+    "url": "https://ethglobal.com/showcase/frame-charts-4t1af",
+    "eventSlug": "frameworks",
+    "title": "frame-charts",
+    "tagline": "no-code tool for creating Analytics Charts inside Frames on Farcaster",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv",
+      "pfyco"
+    ],
+    "detail": {
+      "title": "frame-charts",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        },
+        {
+          "sponsor": "The Graph",
+          "prizeName": "Best use of The Graph Network Pool",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "The Graph - Best use of The Graph Network Pool"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "9392k",
+    "slug": "faxcaster",
+    "url": "https://ethglobal.com/showcase/faxcaster-9392k",
+    "eventSlug": "frameworks",
+    "title": "Faxcaster",
+    "tagline": "An exploration into generating Farcaster frames and decoding Frame post actions",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Faxcaster",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "orjwp",
+    "slug": "sybil-daddy",
+    "url": "https://ethglobal.com/showcase/sybil-daddy-orjwp",
+    "eventSlug": "frameworks",
+    "title": "Sybil Daddy",
+    "tagline": "Sybil Daddy is a new to way to fight against sybil attacks for Airdrops",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Sybil Daddy",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "6wjn5",
+    "slug": "no-project",
+    "url": "https://ethglobal.com/showcase/no-project-6wjn5",
+    "eventSlug": "frameworks",
+    "title": "No project -_-",
+    "tagline": "create a game for frames it more of a car managment sim game",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "No project -\\_-",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "w77f9",
+    "slug": "frames-hub",
+    "url": "https://ethglobal.com/showcase/frames-hub-w77f9",
+    "eventSlug": "frameworks",
+    "title": "Frames Hub",
+    "tagline": "FrameHub analyzes Farcaster Frame trends & engagement, aiding project decisions. We also have our Farcaster account which provides daily updates. Stay informed, make better choices.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "nbyyv",
+      "rmkrz",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Frames Hub",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        },
+        {
+          "sponsor": "Optimism",
+          "prizeName": "Super Frame Discovery",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Optimism - Super Frame Discovery"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "Frameworks Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 Frameworks Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "hifh1",
+    "slug": "ranked-auction-frame",
+    "url": "https://ethglobal.com/showcase/ranked-auction-frame-hifh1",
+    "eventSlug": "frameworks",
+    "title": "Ranked Auction Frame",
+    "tagline": "A ranked auction frame to participate in the a group NFT auction",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Ranked Auction Frame",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "axab0",
+    "slug": "cocoframe",
+    "url": "https://ethglobal.com/showcase/cocoframe-axab0",
+    "eventSlug": "frameworks",
+    "title": "CocoFrame",
+    "tagline": "CocoFrame allows you to create your own frames without code.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "CocoFrame",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "ivayb",
+    "slug": "framepixel",
+    "url": "https://ethglobal.com/showcase/framepixel-ivayb",
+    "eventSlug": "frameworks",
+    "title": "FramePixel",
+    "tagline": "This is a game where everyone can paint each pixel with blue, yellow, red colors. After 1 day players can mint it as nft",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "FramePixel",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "n5kom",
+    "slug": "allowlist-builder",
+    "url": "https://ethglobal.com/showcase/allowlist-builder-n5kom",
+    "eventSlug": "frameworks",
+    "title": "Allowlist Builder",
+    "tagline": "Generate an allowlist of users (with their wallets connected on Farcaster) from the likes or comments on a specific cast.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Allowlist Builder",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "q1b38",
+    "slug": "adventure",
+    "url": "https://ethglobal.com/showcase/adventure-q1b38",
+    "eventSlug": "frameworks",
+    "title": "Adventure",
+    "tagline": "Dynamic, versatile, nostalgic - enjoy this fresh new adventure integrated into Web3 social!!!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Adventure",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "iw2tb",
+    "slug": "knowledge-cards",
+    "url": "https://ethglobal.com/showcase/knowledge-cards-iw2tb",
+    "eventSlug": "frameworks",
+    "title": "Knowledge Cards",
+    "tagline": "Discover and learn new information through Knowledge Cards directly inside frames",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "Knowledge Cards",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "pucwj",
+    "slug": "onlyframes",
+    "url": "https://ethglobal.com/showcase/onlyframes-pucwj",
+    "eventSlug": "frameworks",
+    "title": "OnlyFrames",
+    "tagline": "It is a platform for creators to sell digital products (videos, e-books, images) via Farcaster Frames.  Users can discover and purchase these digital assets by minting Access NFTs, which grant them access to the purchased content.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "ijybm",
+      "xrzks"
+    ],
+    "detail": {
+      "title": "OnlyFrames",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "Privy",
+          "prizeName": "Infrastructure wizard",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Privy - Infrastructure wizard"
+        },
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Best Integration",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Best Integration"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "6a5go",
+    "slug": "livecaster",
+    "url": "https://ethglobal.com/showcase/livecaster-6a5go",
+    "eventSlug": "frameworks",
+    "title": "LiveCaster",
+    "tagline": "Create, configure and watch live stream on the go using Farcaster frames, fully powered by livepeer.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "LiveCaster",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "bzgxd",
+    "slug": "fc-portfolio",
+    "url": "https://ethglobal.com/showcase/fc-portfolio-bzgxd",
+    "eventSlug": "frameworks",
+    "title": "FC Portfolio",
+    "tagline": "Fc Portfolio is a frame that  fetches Farcaster user details via Pinata API  to create personalized portfolios.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "FC Portfolio",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "p4xtb",
+    "slug": "payrennial",
+    "url": "https://ethglobal.com/showcase/payrennial-p4xtb",
+    "eventSlug": "frameworks",
+    "title": "Payrennial",
+    "tagline": "WeChat's success hinged on WeChat Pay. Warpcast needs a payment feature to be the all-in-one crypto app, and this is what payrennial is doing: warpcast native payment frames.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Payrennial",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "Frameworks Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 Frameworks Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "071hz",
+    "slug": "0-code-sound-frames",
+    "url": "https://ethglobal.com/showcase/0-code-sound-frames-071hz",
+    "eventSlug": "frameworks",
+    "title": "0-Code Sound Frames",
+    "tagline": "Frames shoudnt only be developer friendly, even as a developer it is stressful to code and deploy a frame. My project allows you to make a frame in 15 seconds !",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "0-Code Sound Frames",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "9mbrn",
+    "slug": "roulette-6",
+    "url": "https://ethglobal.com/showcase/roulette-6-9mbrn",
+    "eventSlug": "frameworks",
+    "title": "roulette-6",
+    "tagline": "roulette-6 is a roulette game framee ulette Game Frame\" is a customizable framework designed for creating a simulated version of the notorious Russian roulette game within a web environment. In this game, players face the risk of a single bullet being loa",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "roulette-6",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "h50ae",
+    "slug": "livestream-nft",
+    "url": "https://ethglobal.com/showcase/livestream-nft-h50ae",
+    "eventSlug": "frameworks",
+    "title": "LiveStream NFT",
+    "tagline": "A farcaster frame which converts the amazing moments of any livestream into an NFT.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "LiveStream NFT",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "v60qe",
+    "slug": "pinat",
+    "url": "https://ethglobal.com/showcase/pinat-v60qe",
+    "eventSlug": "frameworks",
+    "title": "Pinat",
+    "tagline": "A Farcaster frame that gives the information of some the best bridges in web3 that support Optimism",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "Pinat",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "3yyed",
+    "slug": "put-on-ur-sholder",
+    "url": "https://ethglobal.com/showcase/put-on-ur-sholder-3yyed",
+    "eventSlug": "frameworks",
+    "title": "Put 🐱 on ur sholder",
+    "tagline": "You can put a cat on your PFP on Farcaster using this frame. You can control the position of the cat is in the image and download or mint as NFT. We can use this frame for another meme image such as DEGEN hat, nouns glasses, ENJOY ball. What would like to put on your PFP?",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "Put 🐱 on ur sholder",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "9njv6",
+    "slug": "votecaster",
+    "url": "https://ethglobal.com/showcase/votecaster-9njv6",
+    "eventSlug": "frameworks",
+    "title": "voteCaster",
+    "tagline": "We have built a frame for interactive online role games. The game master can create a frame with the session streaming and a vote poll where the Farcaster audience can interact with the game setting the actions difficulty.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "voteCaster",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "b2bno",
+    "slug": "framecoiner",
+    "url": "https://ethglobal.com/showcase/framecoiner-b2bno",
+    "eventSlug": "frameworks",
+    "title": "FrameCoiner",
+    "tagline": "FrameCoiner-  create gasless trading accounts and perform trades in single click using FRAMES !!!!!!!!!!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz"
+    ],
+    "detail": {
+      "title": "FrameCoiner",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "Optimism",
+          "prizeName": "Seamless Bridge Frame",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Optimism - Seamless Bridge Frame"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "ckaos",
+    "slug": "bezl",
+    "url": "https://ethglobal.com/showcase/bezl-ckaos",
+    "eventSlug": "frameworks",
+    "title": "Bezl",
+    "tagline": "A Chrome Extension that allows you to discover and engage with Frames while you browse.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "4v3qj"
+    ],
+    "detail": {
+      "title": "Bezl",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "Karma3Labs",
+          "prizeName": "Top 3 Clients or Apps built using OpenRank APIs",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Karma3Labs - Top 3 Clients or Apps built using OpenRank APIs"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "7dpif",
+    "slug": "bamba-stars",
+    "url": "https://ethglobal.com/showcase/bamba-stars-7dpif",
+    "eventSlug": "frameworks",
+    "title": "bamba-stars",
+    "tagline": "a platform that allows the creator to advertise their projects and has their followers as a social validator",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "bamba-stars",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "dyy1k",
+    "slug": "frame-maker",
+    "url": "https://ethglobal.com/showcase/frame-maker-dyy1k",
+    "eventSlug": "frameworks",
+    "title": "Frame Maker",
+    "tagline": "Users can generate Farcaster Frames from templates with no coding necessary mint tickets, nfts, and more",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Frame Maker",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "d1dv0",
+    "slug": "hearmeout",
+    "url": "https://ethglobal.com/showcase/hearmeout-d1dv0",
+    "eventSlug": "frameworks",
+    "title": "HearMeOut",
+    "tagline": "A Farcaster frame engineered for live music insights: seamlessly share your current Spotify track and access comprehensive real-time statistics. Elevate your musical experience.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv",
+      "ijybm"
+    ],
+    "detail": {
+      "title": "HearMeOut",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        },
+        {
+          "sponsor": "Privy",
+          "prizeName": "Most engaging use of frames",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Privy - Most engaging use of frames"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "kau8i",
+    "slug": "smart-frames",
+    "url": "https://ethglobal.com/showcase/smart-frames-kau8i",
+    "eventSlug": "frameworks",
+    "title": "Smart-frames",
+    "tagline": "Empowering Developers with Rapid AA Frame Development for Onchain Transactions",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "Smart-frames",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "y1zc3",
+    "slug": "framelife",
+    "url": "https://ethglobal.com/showcase/framelife-y1zc3",
+    "eventSlug": "frameworks",
+    "title": "FrameLife",
+    "tagline": "Introducing FrameLife: Answer a few questions, and through your life choices guiding you through your journey, get a personalized NFT avatar generated by AI! Enter the metaverse uniquely with FrameLife's frame-based avatars.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "FrameLife",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "msp47",
+    "slug": "serendipity-engine",
+    "url": "https://ethglobal.com/showcase/serendipity-engine-msp47",
+    "eventSlug": "frameworks",
+    "title": "Serendipity Engine",
+    "tagline": "Turn chance encounters into meaningful connections. Let Serendipity Engine guide you through the Farcasterverse.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "nbyyv",
+      "4v3qj",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Serendipity Engine",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        },
+        {
+          "sponsor": "Karma3Labs",
+          "prizeName": "2nd place",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Karma3Labs - 2nd place"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "Frameworks Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 Frameworks Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "gv4xf",
+    "slug": "yoki-subscriptions",
+    "url": "https://ethglobal.com/showcase/yoki-subscriptions-gv4xf",
+    "eventSlug": "frameworks",
+    "title": "Yoki subscriptions",
+    "tagline": "Frame for crypto-native subscriptions to creators/influencers in Farcaster feed",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Yoki subscriptions",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "j0uo3",
+    "slug": "ai-quest",
+    "url": "https://ethglobal.com/showcase/ai-quest-j0uo3",
+    "eventSlug": "frameworks",
+    "title": "AI Quest",
+    "tagline": "Craft your own RPG universe and elevate your social gaming experience with your blockchain activities! AI Quest, a text-based RPG built on the Farcaster framework, offers an evolving adventure shaped by your on-chain and Farcaster interactions.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv",
+      "mdb6w"
+    ],
+    "detail": {
+      "title": "AI Quest",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        },
+        {
+          "sponsor": "Livepeer",
+          "prizeName": "Video ❤️ Frames",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Livepeer - Video ❤️ Frames 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "3t4q6",
+    "slug": "no-code-frames",
+    "url": "https://ethglobal.com/showcase/no-code-frames-3t4q6",
+    "eventSlug": "frameworks",
+    "title": "NO-CODE-FRAMES",
+    "tagline": "A no code platform to remove the hassle of write code each time you want to cast a frame. We provide you with various options to create your frames, add buttons, take input, and customise your POST if you have your own backend.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NO-CODE-FRAMES",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "x9gqu",
+    "slug": "auctioneer-frame",
+    "url": "https://ethglobal.com/showcase/auctioneer-frame-x9gqu",
+    "eventSlug": "frameworks",
+    "title": "Auctioneer Frame",
+    "tagline": "NFT Auctions in Frames! Sell with increased reach over all your channels!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Auctioneer Frame",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "ofpqa",
+    "slug": "not-ai-hotdog",
+    "url": "https://ethglobal.com/showcase/not-ai-hotdog-ofpqa",
+    "eventSlug": "frameworks",
+    "title": "Not AI Hotdog",
+    "tagline": "AI Hotdog or Not? A Farcaster Frame that inverts Silicon Valleys infamous hotdog id app but using humans to identify AI instead of AI to identify hotdogs",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "Not AI Hotdog",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "kuz4s",
+    "slug": "linkhub",
+    "url": "https://ethglobal.com/showcase/linkhub-kuz4s",
+    "eventSlug": "frameworks",
+    "title": "LinkHub",
+    "tagline": "Create your unique web3-native linktree with our project, combining privy for easy social logins, frames.js for custom layouts, Next.js for a sleek frontend, serverless functions for seamless backend integration, and neon.db for a robust database. #web3 #Nextjs #serverless",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "ijybm"
+    ],
+    "detail": {
+      "title": "LinkHub",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "Privy",
+          "prizeName": "Honorable Mentions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Privy - Honorable Mentions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "6kpfp",
+    "slug": "slay-caster",
+    "url": "https://ethglobal.com/showcase/slay-caster-6kpfp",
+    "eventSlug": "frameworks",
+    "title": "slay⚡caster",
+    "tagline": "Using Privy, connect to your Farcaster account and start casting!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "slay⚡caster",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "yht7b",
+    "slug": "govcaster",
+    "url": "https://ethglobal.com/showcase/govcaster-yht7b",
+    "eventSlug": "frameworks",
+    "title": "Govcaster",
+    "tagline": "AI-powered governance frames for voter engagement on Warpcast",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Govcaster",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "u1xrq",
+    "slug": "auctioneerx",
+    "url": "https://ethglobal.com/showcase/auctioneerx-u1xrq",
+    "eventSlug": "frameworks",
+    "title": "AuctioneerX",
+    "tagline": "AuctioneerX is a Duction Auction Dapp but bids are now streamed.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "AuctioneerX",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "xcwi1",
+    "slug": "pollcaster",
+    "url": "https://ethglobal.com/showcase/pollcaster-xcwi1",
+    "eventSlug": "frameworks",
+    "title": "PollCaster",
+    "tagline": "PollCaster is a free no-code poll creation tool that allows for making customizable, extendable polls compatible with Open Frames standard.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "PollCaster",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "kf6ae",
+    "slug": "typecast",
+    "url": "https://ethglobal.com/showcase/typecast-kf6ae",
+    "eventSlug": "frameworks",
+    "title": "Typecast",
+    "tagline": "A social-network Farcaster client for developers that hands the power of transaction frames to its users. It allows them to create dynamic 'hire-me' cards, to enhance their visibility and spark collaborations in the dev market, using Pinata SDK and Frame.js.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Typecast",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "pahhq",
+    "slug": "farconversations",
+    "url": "https://ethglobal.com/showcase/farconversations-pahhq",
+    "eventSlug": "frameworks",
+    "title": "FarConversations",
+    "tagline": "Helps you strike conversations from people in your extended network and also find warm connects to them",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "FarConversations",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "35cax",
+    "slug": "codecaster",
+    "url": "https://ethglobal.com/showcase/codecaster-35cax",
+    "eventSlug": "frameworks",
+    "title": "CodeCaster",
+    "tagline": "A comprehensive library for generating frames in one step and obtaining detailed analytics for them",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CodeCaster",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "r1g0y",
+    "slug": "funddao",
+    "url": "https://ethglobal.com/showcase/funddao-r1g0y",
+    "eventSlug": "frameworks",
+    "title": "FundDao",
+    "tagline": "FundDAO Club allows you to manage investment clubs, and to spread access to participate in investment funds to anyone, decentralized, agile, and without bureaucracy.Implementing a comprehensive on-chain governance system",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FundDao",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "4kezs",
+    "slug": "awesome-frame",
+    "url": "https://ethglobal.com/showcase/awesome-frame-4kezs",
+    "eventSlug": "frameworks",
+    "title": "Awesome Frame",
+    "tagline": "Manage your ERC20/See trend tokens/Buy Degen from multichain",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv",
+      "fb98y"
+    ],
+    "detail": {
+      "title": "Awesome Frame",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        },
+        {
+          "sponsor": "Airstack",
+          "prizeName": "Best use of Airstack",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Airstack - Best use of Airstack"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "s3y8w",
+    "slug": "memeswap",
+    "url": "https://ethglobal.com/showcase/memeswap-s3y8w",
+    "eventSlug": "frameworks",
+    "title": "MemeSwap",
+    "tagline": "MemeSwap allows Farcaster users to buy/sell popular meme tokens inside frame.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MemeSwap",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "qdish",
+    "slug": "tvl-history",
+    "url": "https://ethglobal.com/showcase/tvl-history-qdish",
+    "eventSlug": "frameworks",
+    "title": "TVL_HISTORY",
+    "tagline": "Total Value Locked in Timeswap Liquidity Pool. Charts of All the chains can be shown in the frames by selecting it",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "TVL\\_HISTORY",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "2b76a",
+    "slug": "sr-degen",
+    "url": "https://ethglobal.com/showcase/sr-degen-2b76a",
+    "eventSlug": "frameworks",
+    "title": "Sr Degen",
+    "tagline": "Sr Degen, the Mexican bartender, loves hearing and gossiping about your tales. With a passion for cocktails, he's the ultimate listener and wingman, where each drink tells a unique customer story.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Sr Degen",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "sjeaz",
+    "slug": "framesgpt",
+    "url": "https://ethglobal.com/showcase/framesgpt-sjeaz",
+    "eventSlug": "frameworks",
+    "title": "FramesGPT",
+    "tagline": "Accessing ChatGPT in Farcaster Frames for interactive conversations in the social feed",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FramesGPT",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "5ihsk",
+    "slug": "phishframe",
+    "url": "https://ethglobal.com/showcase/phishframe-5ihsk",
+    "eventSlug": "frameworks",
+    "title": "PhishFrame",
+    "tagline": "Security tool to check if a dapp URL is safe to use and report scams to ChainPatrol",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PhishFrame",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "x5jxn",
+    "slug": "vericast",
+    "url": "https://ethglobal.com/showcase/vericast-x5jxn",
+    "eventSlug": "frameworks",
+    "title": "Vericast",
+    "tagline": "Empowering Trust and Engagement on Farcaster through a reputation engine",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "4v3qj",
+      "fb98y"
+    ],
+    "detail": {
+      "title": "Vericast",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "Karma3Labs",
+          "prizeName": "2nd place",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Karma3Labs - 2nd place"
+        },
+        {
+          "sponsor": "Airstack",
+          "prizeName": "Best use of Airstack",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Airstack - Best use of Airstack"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "m0j4k",
+    "slug": "handle-factor",
+    "url": "https://ethglobal.com/showcase/handle-factor-m0j4k",
+    "eventSlug": "frameworks",
+    "title": "Handle Factor",
+    "tagline": "No-code tool to build personalised frames based on user profile and activity",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "pfyco"
+    ],
+    "detail": {
+      "title": "Handle Factor",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "The Graph",
+          "prizeName": "Best use of The Graph Network Pool",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "The Graph - Best use of The Graph Network Pool"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "fndbt",
+    "slug": "santa-bot",
+    "url": "https://ethglobal.com/showcase/santa-bot-fndbt",
+    "eventSlug": "frameworks",
+    "title": "Santa Bot",
+    "tagline": "Santa bot is a Farcaster bot that allows casters to drop gifts for their audience that has engaged properly with the cast. It also provides supreme UX with the integration of Farcaster Frames.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Santa Bot",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "4at3y",
+    "slug": "farsight",
+    "url": "https://ethglobal.com/showcase/farsight-4at3y",
+    "eventSlug": "frameworks",
+    "title": "Farsight",
+    "tagline": "Empowering Farcaster Influencers with Data Insights and Monetization Tools",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "Farsight",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "tbqxp",
+    "slug": "sharesphere",
+    "url": "https://ethglobal.com/showcase/sharesphere-tbqxp",
+    "eventSlug": "frameworks",
+    "title": "ShareSphere",
+    "tagline": "This dynamic tool enhances the way content creators and artists engage with their communities. With this extension, feedback is instant. It allows you to effortlessly gauge fan reactions to thumbnails, teasers of upcoming projects, and breathtaking artwork.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "ShareSphere",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "43vt5",
+    "slug": "farcircle-frame",
+    "url": "https://ethglobal.com/showcase/farcircle-frame-43vt5",
+    "eventSlug": "frameworks",
+    "title": "Farcircle Frame",
+    "tagline": "Generate your Farcaster Circle image and mint it on blockchain.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Farcircle Frame",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "wdddp",
+    "slug": "castcentralperk",
+    "url": "https://ethglobal.com/showcase/castcentralperk-wdddp",
+    "eventSlug": "frameworks",
+    "title": "CastCentralPerk",
+    "tagline": "A simple farcaster frame on warpcast that tells you which friends character you cast like",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CastCentralPerk",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "vajks",
+    "slug": "framalytics",
+    "url": "https://ethglobal.com/showcase/framalytics-vajks",
+    "eventSlug": "frameworks",
+    "title": "Framalytics",
+    "tagline": "Framalytics is a versatile platform that offers in-depth analytics, interactive data tools,  scoring and ranking thats regards Frames.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "5neyp"
+    ],
+    "detail": {
+      "title": "Framalytics",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "Pinata",
+          "prizeName": "Best Client for Frames",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Pinata - Best Client for Frames"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "frp2j",
+    "slug": "precog",
+    "url": "https://ethglobal.com/showcase/precog-frp2j",
+    "eventSlug": "frameworks",
+    "title": "Precog",
+    "tagline": "Prediction market frame where users can bet on different outcomes within Farcaster",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Precog",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "yx3z4",
+    "slug": "memecoinsnipeframe",
+    "url": "https://ethglobal.com/showcase/memecoinsnipeframe-yx3z4",
+    "eventSlug": "frameworks",
+    "title": "MemeCoinSnipeFrame",
+    "tagline": "We enable meme coin sniping through farcaster, so buying meme coin can be more accessible to farcaster users.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "MemeCoinSnipeFrame",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "78fd2",
+    "slug": "pooltogether-frames",
+    "url": "https://ethglobal.com/showcase/pooltogether-frames-78fd2",
+    "eventSlug": "frameworks",
+    "title": "PoolTogether Frames",
+    "tagline": "View PoolTogether balance, deposit and withdraw on Optimism... all within a frame!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PoolTogether Frames",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "kyuhx",
+    "slug": "bello-frames",
+    "url": "https://ethglobal.com/showcase/bello-frames-kyuhx",
+    "eventSlug": "frameworks",
+    "title": "Bello Frames",
+    "tagline": "Enhanced Bello with Frames for interactive blockchain insights, facilitating dynamic and engaging exploration of on-chain data.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "Bello Frames",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "zzrfh",
+    "slug": "magic-maker",
+    "url": "https://ethglobal.com/showcase/magic-maker-zzrfh",
+    "eventSlug": "frameworks",
+    "title": "Magic Maker",
+    "tagline": "🌟✨ Magic Maker is an enchanting web app that lets you craft your own fairy tales! Select a genre, choose your hero, and guide them through an immersive choose-your-own-adventure story. Get a unique tale based on your choices, leading to a satisfying conclusion.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "fb98y"
+    ],
+    "detail": {
+      "title": "Magic Maker",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "Airstack",
+          "prizeName": "Best use of Airstack",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Airstack - Best use of Airstack"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "yve0y",
+    "slug": "farchurch",
+    "url": "https://ethglobal.com/showcase/farchurch-yve0y",
+    "eventSlug": "frameworks",
+    "title": "FarChurch",
+    "tagline": "FarChurch: A bot and frame to track and share your daily thanksgiving reflections on Threads. Complete a 5-day quest and earn an NFT badge! Encouraging faith sharing and progress tracking.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FarChurch",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "4dd41",
+    "slug": "ofsmma",
+    "url": "https://ethglobal.com/showcase/ofsmma-4dd41",
+    "eventSlug": "frameworks",
+    "title": "OFSMMA",
+    "tagline": "FSMMA Frame converted to OpenFrames standard making it available on XMTP",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "OFSMMA",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "qt6d3",
+    "slug": "chessmates",
+    "url": "https://ethglobal.com/showcase/chessmates-qt6d3",
+    "eventSlug": "frameworks",
+    "title": "chessmates",
+    "tagline": "Team up for this gambit! Choose black or white, vote for moves, and rack up points for your side. Chess with a twist!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "xrzks",
+      "xrzks",
+      "zerib"
+    ],
+    "detail": {
+      "title": "chessmates",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "$100 and 3 months advanced plan",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - $100 and 3 months advanced plan"
+        },
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Most innovative use of frames",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Most innovative use of frames"
+        },
+        {
+          "sponsor": "frames.js",
+          "prizeName": "Best Frame using Frames.js",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "frames.js - Best Frame using Frames.js 3rd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "6inis",
+    "slug": "framesea",
+    "url": "https://ethglobal.com/showcase/framesea-6inis",
+    "eventSlug": "frameworks",
+    "title": "FrameSea",
+    "tagline": "FrameSea is an NFT Auctions dApp that runs entirely in Farcaster by using Frames Transactions. Expand the audience for your best sales by keeping the action where it’s hot: right in Warpcast, not in yet another closed ecosystem.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FrameSea",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "7vx2m",
+    "slug": "my-first-frame",
+    "url": "https://ethglobal.com/showcase/my-first-frame-7vx2m",
+    "eventSlug": "frameworks",
+    "title": "My First Frame",
+    "tagline": "I wanted to do more but happy that I started the ball rolling with frames.  I used frog to load the open source demo frame.  So pleased that it worked.  Looking forward to using my own content in the future.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "My First Frame",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "yc9fh",
+    "slug": "become-agi",
+    "url": "https://ethglobal.com/showcase/become-agi-yc9fh",
+    "eventSlug": "frameworks",
+    "title": "become{AGI}",
+    "tagline": "A Frames powered game where the social interactions are at it's core to leverage Farcaster being a social protocol. The goal is to train an AI model into AGI while distributing Knowledge or Noise with other players.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "nbyyv",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "become{AGI}",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "Frameworks Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 Frameworks Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "if9e5",
+    "slug": "graphframe",
+    "url": "https://ethglobal.com/showcase/graphframe-if9e5",
+    "eventSlug": "frameworks",
+    "title": "GraphFrame",
+    "tagline": "We are giving the address from ENS Domain . We are using The Graph",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GraphFrame",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "ymirh",
+    "slug": "cast-picker",
+    "url": "https://ethglobal.com/showcase/cast-picker-ymirh",
+    "eventSlug": "frameworks",
+    "title": "Cast Picker",
+    "tagline": "Cast Picker is an inframe onchain tool for creating giveaways and selecting winners from users who follow and like your cast.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Cast Picker",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "edwmj",
+    "slug": "channel-digest",
+    "url": "https://ethglobal.com/showcase/channel-digest-edwmj",
+    "eventSlug": "frameworks",
+    "title": "Channel Digest",
+    "tagline": "Created a Farcaster frame for trending channels and to get casts and statistics for the channel",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Channel Digest",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "3uzey",
+    "slug": "farcasteruserdungeon",
+    "url": "https://ethglobal.com/showcase/farcasteruserdungeon-3uzey",
+    "eventSlug": "frameworks",
+    "title": "FarcasterUserDungeon",
+    "tagline": "A Crafted a roguelite ASCII game using rot.js with a twist: a custom SVG renderer for Farcaster frames & saved world states. Unoptimized but scalable, it’s a playable demo with blockchain integration on the horizon.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "FarcasterUserDungeon",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "p2q8v",
+    "slug": "helloframe",
+    "url": "https://ethglobal.com/showcase/helloframe-p2q8v",
+    "eventSlug": "frameworks",
+    "title": "helloframe",
+    "tagline": "a read-only no-framework hello-world frame featuring an image",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "helloframe",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "851kx",
+    "slug": "n8n-nodes-farcaster",
+    "url": "https://ethglobal.com/showcase/n8n-nodes-farcaster-851kx",
+    "eventSlug": "frameworks",
+    "title": "n8n-nodes-farcaster",
+    "tagline": "n8n nodes designed to allow the easy creation of Farcaster frames",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "n8n-nodes-farcaster",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "veih4",
+    "slug": "gmcasts",
+    "url": "https://ethglobal.com/showcase/gmcasts-veih4",
+    "eventSlug": "frameworks",
+    "title": "GMCasts",
+    "tagline": "Project contains infrastructure to render videos in frames as well as a new type of frame client which can render video elements",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GMCasts",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "xpwo0",
+    "slug": "dynamic-boy",
+    "url": "https://ethglobal.com/showcase/dynamic-boy-xpwo0",
+    "eventSlug": "frameworks",
+    "title": "Dynamic Boy",
+    "tagline": "Dynamic Boy is a platform where users can upload games, check ranking information, and share on social media, fostering interaction and competition within the gaming community.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "xrzks"
+    ],
+    "detail": {
+      "title": "Dynamic Boy",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "$100 and 3 months advanced plan",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - $100 and 3 months advanced plan"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "ebcm4",
+    "slug": "frame-town",
+    "url": "https://ethglobal.com/showcase/frame-town-ebcm4",
+    "eventSlug": "frameworks",
+    "title": "frame.town",
+    "tagline": "Single file val.town demo of creating a Farcaster frame in a single file",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv",
+      "xrzks"
+    ],
+    "detail": {
+      "title": "frame.town",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        },
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "$100 and 3 months advanced plan",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - $100 and 3 months advanced plan"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "oorsf",
+    "slug": "pesto-bowl",
+    "url": "https://ethglobal.com/showcase/pesto-bowl-oorsf",
+    "eventSlug": "frameworks",
+    "title": "Pesto Bowl",
+    "tagline": "An NFT creation tool that lets your community mint a unique NFT by choosing a set of ingredients via a Farcaster Frame.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Pesto Bowl",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "z4um1",
+    "slug": "meetframes",
+    "url": "https://ethglobal.com/showcase/meetframes-z4um1",
+    "eventSlug": "frameworks",
+    "title": "MeetFrames",
+    "tagline": "Empower your expertise by auctioning your time on Farcaster. Create event frames in 4 easy steps, discover your true value, and connect directly with followers eager to learn from you. Test your popularity, set your price, and transform connections into meaningful mentorships.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MeetFrames",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "pjjmq",
+    "slug": "3lemetry",
+    "url": "https://ethglobal.com/showcase/3lemetry-pjjmq",
+    "eventSlug": "frameworks",
+    "title": "3lemetry",
+    "tagline": "Telemetry dashboard DApps allowing Chain and Graph data to be interacted with in a Frame.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv",
+      "xrzks"
+    ],
+    "detail": {
+      "title": "3lemetry",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        },
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "$100 and 3 months advanced plan",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - $100 and 3 months advanced plan"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "1pmho",
+    "slug": "craigscast",
+    "url": "https://ethglobal.com/showcase/craigscast-1pmho",
+    "eventSlug": "frameworks",
+    "title": "CraigsCast",
+    "tagline": "Collaborative tools for Landlords to enable listing and maintenance of rental properties on Farcaster, receive active rental NFT badges, maintain CRM of prospective buyers and share receipts to tenants.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv",
+      "xrzks"
+    ],
+    "detail": {
+      "title": "CraigsCast",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        },
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "$100 and 3 months advanced plan",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - $100 and 3 months advanced plan"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "g0xbw",
+    "slug": "shopframe",
+    "url": "https://ethglobal.com/showcase/shopframe-g0xbw",
+    "eventSlug": "frameworks",
+    "title": "ShopFrame",
+    "tagline": "Farcaster Shopping frame for easy to find and buy products .",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv",
+      "xrzks"
+    ],
+    "detail": {
+      "title": "ShopFrame",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        },
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "$100 and 3 months advanced plan",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - $100 and 3 months advanced plan"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "ft8gx",
+    "slug": "check-in-caster",
+    "url": "https://ethglobal.com/showcase/check-in-caster-ft8gx",
+    "eventSlug": "frameworks",
+    "title": "Check-In Caster",
+    "tagline": "Foursquare on Farcaster: 'Check-in and Earn' with just a tap. Check into spots to share your moments, explore what's nearby, and connect with your friends on the go!",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "nbyyv",
+      "h5ps8",
+      "zerib",
+      "ijybm",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Check-In Caster",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        },
+        {
+          "sponsor": "Base",
+          "prizeName": "Most Creative Frame",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Base - Most Creative Frame"
+        },
+        {
+          "sponsor": "frames.js",
+          "prizeName": "Best Frame using Frames.js",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "frames.js - Best Frame using Frames.js 1st place"
+        },
+        {
+          "sponsor": "Privy",
+          "prizeName": "Honorable Mentions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Privy - Honorable Mentions"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "Frameworks Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 Frameworks Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "1hv89",
+    "slug": "flashback",
+    "url": "https://ethglobal.com/showcase/flashback-1hv89",
+    "eventSlug": "frameworks",
+    "title": "Flashback",
+    "tagline": "This is an unusual frame that allow users to request for answers to stuffs that happened far back. Friends are expected to crack their memory by selecting the right answer to the question.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv",
+      "xrzks"
+    ],
+    "detail": {
+      "title": "Flashback",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        },
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "$100 and 3 months advanced plan",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - $100 and 3 months advanced plan"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "avmve",
+    "slug": "www",
+    "url": "https://ethglobal.com/showcase/www-avmve",
+    "eventSlug": "frameworks",
+    "title": "WWW",
+    "tagline": "W.W.W or Warpcast Wallet Wrapped  is a frame that lets user generate a yearly recap of their on-chain actions.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "WWW",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "hzv4z",
+    "slug": "infocast",
+    "url": "https://ethglobal.com/showcase/infocast-hzv4z",
+    "eventSlug": "frameworks",
+    "title": "InfoCast",
+    "tagline": "Make inline conversations with AI assistant for  businesses you care about on Farcaster.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv",
+      "ijybm"
+    ],
+    "detail": {
+      "title": "InfoCast",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        },
+        {
+          "sponsor": "Privy",
+          "prizeName": "Honorable Mentions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Privy - Honorable Mentions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "0zb4r",
+    "slug": "wuw-fi-whatever",
+    "url": "https://ethglobal.com/showcase/wuw-fi-whatever-0zb4r",
+    "eventSlug": "frameworks",
+    "title": "WUW Fi Whatever",
+    "tagline": "Frames for Questing Farcaster (Follow) and more soon, Feed and Ads.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "WUW Fi Whatever",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "coihq",
+    "slug": "lemon-juice",
+    "url": "https://ethglobal.com/showcase/lemon-juice-coihq",
+    "eventSlug": "frameworks",
+    "title": "LEMON JUICE",
+    "tagline": "Introducing Feed Takeover Rights to enable a decentralised advertising primitive on Farcaster",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "LEMON JUICE",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "w5ryn",
+    "slug": "nofy",
+    "url": "https://ethglobal.com/showcase/nofy-w5ryn",
+    "eventSlug": "frameworks",
+    "title": "Nofy",
+    "tagline": "Nofy merges collectibles and competition where users have to collect and compete to complete albums to mint.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Nofy",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "nnxfg",
+    "slug": "ticketcast",
+    "url": "https://ethglobal.com/showcase/ticketcast-nnxfg",
+    "eventSlug": "frameworks",
+    "title": "TicketCast",
+    "tagline": "TicketCast in an NFT ticketing frame for browsing and minting tickets right from the frame.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "TicketCast",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "34qsd",
+    "slug": "fundcaster",
+    "url": "https://ethglobal.com/showcase/fundcaster-34qsd",
+    "eventSlug": "frameworks",
+    "title": "Fundcaster",
+    "tagline": "A frame to create fundraising campaigns in Farcaster post.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv",
+      "h5ps8"
+    ],
+    "detail": {
+      "title": "Fundcaster",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        },
+        {
+          "sponsor": "Base",
+          "prizeName": "Best No Code Frame tool",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Base - Best No Code Frame tool"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "3q55r",
+    "slug": "liveframes",
+    "url": "https://ethglobal.com/showcase/liveframes-3q55r",
+    "eventSlug": "frameworks",
+    "title": "LiveFrames",
+    "tagline": "Usage of video frames for showing stream clips powered by Livepeer.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "mdb6w"
+    ],
+    "detail": {
+      "title": "LiveFrames",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "Livepeer",
+          "prizeName": "Video ❤️ Frames",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "Livepeer - Video ❤️ Frames 3rd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "ro8tt",
+    "slug": "brian-frame",
+    "url": "https://ethglobal.com/showcase/brian-frame-ro8tt",
+    "eventSlug": "frameworks",
+    "title": "Brian Frame",
+    "tagline": "Brian Frame is a Farcaster frame allowing users to make transaction by prompting such as \"Swap 10 usdc to eth on base\" and execute it from their connected wallet",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz"
+    ],
+    "detail": {
+      "title": "Brian Frame",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "Optimism",
+          "prizeName": "Seamless Bridge Frame",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Optimism - Seamless Bridge Frame"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "6tqdi",
+    "slug": "warpmonsters",
+    "url": "https://ethglobal.com/showcase/warpmonsters-6tqdi",
+    "eventSlug": "frameworks",
+    "title": "WarpMonsters",
+    "tagline": "Multiplayer virtual gameboy running pokemon blue that picks the next input based on everyone's actions",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "WarpMonsters",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "mymzm",
+    "slug": "fib",
+    "url": "https://ethglobal.com/showcase/fib-mymzm",
+    "eventSlug": "frameworks",
+    "title": "FIB",
+    "tagline": "A Madlibs style AI card game. Fill in the Blanks to complete the story and win prizes for the best results. You don't have to tell the truth, you just have to FIB.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FIB",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "jymvh",
+    "slug": "all-aboard",
+    "url": "https://ethglobal.com/showcase/all-aboard-jymvh",
+    "eventSlug": "frameworks",
+    "title": "All Aboard",
+    "tagline": "Embedded Wallet introduction to blockchain and rewarded with a slideshow of memes to celebrate",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv",
+      "xrzks"
+    ],
+    "detail": {
+      "title": "All Aboard",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        },
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "$100 and 3 months advanced plan",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - $100 and 3 months advanced plan"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "2en86",
+    "slug": "warpster",
+    "url": "https://ethglobal.com/showcase/warpster-2en86",
+    "eventSlug": "frameworks",
+    "title": "Warpster",
+    "tagline": "Discover Warpster, our innovative Chrome extension designed for Farcaster enthusiasts! Leveraging cutting-edge APIs from Pinata, Airstack, and Karma3Labs, Warpster enriches your Farcaster experience.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Warpster",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "tyf58",
+    "slug": "kaboom",
+    "url": "https://ethglobal.com/showcase/kaboom-tyf58",
+    "eventSlug": "frameworks",
+    "title": "KABOOM!!!",
+    "tagline": "KABOOM!! Defuse the bomb and win ETH! Do you have the nerves to cut three wires without setting off the bomb?",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "KABOOM!!!",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "oz4tw",
+    "slug": "castsense",
+    "url": "https://ethglobal.com/showcase/castsense-oz4tw",
+    "eventSlug": "frameworks",
+    "title": "CastSense",
+    "tagline": "Get a pulse on your farcaster activity and followers with relevant analytics",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "4v3qj",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "CastSense",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "Karma3Labs",
+          "prizeName": "2nd place",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Karma3Labs - 2nd place"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "Frameworks Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 Frameworks Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "95mrc",
+    "slug": "nft-displayer",
+    "url": "https://ethglobal.com/showcase/nft-displayer-95mrc",
+    "eventSlug": "frameworks",
+    "title": "NFT-Displayer",
+    "tagline": "NFT displayer for Buttpluggies collection to be used on Warpcast.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFT-Displayer",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "v83hy",
+    "slug": "frog-prince",
+    "url": "https://ethglobal.com/showcase/frog-prince-v83hy",
+    "eventSlug": "frameworks",
+    "title": "Frog Prince",
+    "tagline": "Find your significant other through baby photos and change them throughout conversation",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "Frog Prince",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "nqbq2",
+    "slug": "degen-donors",
+    "url": "https://ethglobal.com/showcase/degen-donors-nqbq2",
+    "eventSlug": "frameworks",
+    "title": "$DEGEN Donors",
+    "tagline": "Set up a complete fundraiser on Farcaster in 5 seconds. No-code frame creation. One-click donations with any wallet. A bespoke wallet for every fundraiser on Dynamic. And P2P image hosting.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv",
+      "xrzks"
+    ],
+    "detail": {
+      "title": "$DEGEN Donors",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        },
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "$100 and 3 months advanced plan",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - $100 and 3 months advanced plan"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "4jfr0",
+    "slug": "story-verse",
+    "url": "https://ethglobal.com/showcase/story-verse-4jfr0",
+    "eventSlug": "frameworks",
+    "title": "Story Verse",
+    "tagline": "Genesis Verse is a collaborative storytelling platform where users shape narratives by making choices, branching out from a foundational 'Genesis Verse' into a multiverse of stories. Explore and create endless possibilities in this interactive narrative ecosystem.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Story Verse",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "jc4ys",
+    "slug": "prayer-to-the-ai-god",
+    "url": "https://ethglobal.com/showcase/prayer-to-the-ai-god-jc4ys",
+    "eventSlug": "frameworks",
+    "title": "Prayer To The AI God",
+    "tagline": "Send a prayer to the AI God and hope that it mints you a blessing",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Prayer To The AI God",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "nadoe",
+    "slug": "marralu-nft",
+    "url": "https://ethglobal.com/showcase/marralu-nft-nadoe",
+    "eventSlug": "frameworks",
+    "title": "Marralú NFT",
+    "tagline": "A dynamic NFT creation and transfer platform leveraging Frames.js and Ethereum, enabling users to generate custom NFTs with step-by-step input collection and seamless transfer capabilities within a React-based interface.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv",
+      "xrzks"
+    ],
+    "detail": {
+      "title": "Marralú NFT",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        },
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "$100 and 3 months advanced plan",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - $100 and 3 months advanced plan"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "xgme7",
+    "slug": "dark-forest-frames",
+    "url": "https://ethglobal.com/showcase/dark-forest-frames-xgme7",
+    "eventSlug": "frameworks",
+    "title": "Dark Forest Frames",
+    "tagline": "A Dark Forest inspired Zk MMO game built with a Farcaster frame client.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "Dark Forest Frames",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "iy7vm",
+    "slug": "farcaster-ads",
+    "url": "https://ethglobal.com/showcase/farcaster-ads-iy7vm",
+    "eventSlug": "frameworks",
+    "title": "Farcaster Ads",
+    "tagline": "Introducing Farcaster Ads: Transforming digital advertising with interactive, engaging experiences while respecting user privacy. Boosting conversions and reshaping marketing's future",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "Farcaster Ads",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "uvkwt",
+    "slug": "objects-frame",
+    "url": "https://ethglobal.com/showcase/objects-frame-uvkwt",
+    "eventSlug": "frameworks",
+    "title": "OBJECTS Frame",
+    "tagline": "Spatial design onchain. Mint, Remix, Make the physical world in a frame.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "OBJECTS Frame",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "kj5q1",
+    "slug": "glyphcast",
+    "url": "https://ethglobal.com/showcase/glyphcast-kj5q1",
+    "eventSlug": "frameworks",
+    "title": "Glyphcast",
+    "tagline": "Glyphcast: Elevating Farcaster with video! 🎥 Using Pinata's Farcaster Hub API, we fetch user casts, integrating Livepeer for video processing, and Privy for smooth web3 onboarding. Dive into a richer, decentralized video experience. #Web3 #FarcasterVideo #Glyphcast\"",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "ijybm"
+    ],
+    "detail": {
+      "title": "Glyphcast",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "Privy",
+          "prizeName": "Honorable Mentions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Privy - Honorable Mentions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "ox9ee",
+    "slug": "gov-frame",
+    "url": "https://ethglobal.com/showcase/gov-frame-ox9ee",
+    "eventSlug": "frameworks",
+    "title": "gov frame",
+    "tagline": "DAO governance suffers from a lack of delegate participation and beyond that a lack of delegator participation. We wanted to create a frame where delegates can get feedback from their constituents aka delegators.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "gov frame",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "vq2s2",
+    "slug": "truthsayer",
+    "url": "https://ethglobal.com/showcase/truthsayer-vq2s2",
+    "eventSlug": "frameworks",
+    "title": "Truthsayer",
+    "tagline": "Distributed oracle on Farcaster using frames where people mint NFTs in-frame to help decide outcomes.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Truthsayer",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "403vy",
+    "slug": "framecharts",
+    "url": "https://ethglobal.com/showcase/framecharts-403vy",
+    "eventSlug": "frameworks",
+    "title": "FrameCharts",
+    "tagline": "Trending Tokens Frame: View Trending Tokens and Token Charts/Info inside Farcaster",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FrameCharts",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "b5tfn",
+    "slug": "adbooster",
+    "url": "https://ethglobal.com/showcase/adbooster-b5tfn",
+    "eventSlug": "frameworks",
+    "title": "AdBooster",
+    "tagline": "A decentralized digital space that allows users to monetize their influence",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AdBooster",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "kq9ar",
+    "slug": "gitcoin-frame",
+    "url": "https://ethglobal.com/showcase/gitcoin-frame-kq9ar",
+    "eventSlug": "frameworks",
+    "title": "gitcoin frame",
+    "tagline": "creating a gitcoin grants explorer that also support open frames spec",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "gitcoin frame",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "wnp0g",
+    "slug": "framermaster",
+    "url": "https://ethglobal.com/showcase/framermaster-wnp0g",
+    "eventSlug": "frameworks",
+    "title": "FramerMaster",
+    "tagline": "We use privy first to onboard users to make their own courses/ videos where they can sell their courses by creating a frame just sharing their frames to the farcaster app, where users can pay the creators content worth to get the content.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "ijybm"
+    ],
+    "detail": {
+      "title": "FramerMaster",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "Privy",
+          "prizeName": "Honorable Mentions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Privy - Honorable Mentions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "fvkm0",
+    "slug": "clickcaster",
+    "url": "https://ethglobal.com/showcase/clickcaster-fvkm0",
+    "eventSlug": "frameworks",
+    "title": "ClickCaster",
+    "tagline": "Traffic exchange platform between Frames on the Farcaster protocol",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "ClickCaster",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "qbx16",
+    "slug": "collecti-craft",
+    "url": "https://ethglobal.com/showcase/collecti-craft-qbx16",
+    "eventSlug": "frameworks",
+    "title": "Collecti-Craft",
+    "tagline": "Like & recast, enter your email, & mint a gasless NFT directly from a Warpcast Frame! A custodial wallet is generated instantly. There is an option to mint a special NFT using your credit card. Users can update the NFT dynamically. Experience seamless Web 2 UX.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv",
+      "xrzks"
+    ],
+    "detail": {
+      "title": "Collecti-Craft",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        },
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "$100 and 3 months advanced plan",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - $100 and 3 months advanced plan"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "v38oc",
+    "slug": "alwayson",
+    "url": "https://ethglobal.com/showcase/alwayson-v38oc",
+    "eventSlug": "frameworks",
+    "title": "AlwaysOn",
+    "tagline": "Livestream application build on Livepeer, deliverable in frames",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AlwaysOn",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "4varo",
+    "slug": "cointopper",
+    "url": "https://ethglobal.com/showcase/cointopper-4varo",
+    "eventSlug": "frameworks",
+    "title": "CoinTopper",
+    "tagline": "CoinTopper is a SocialFi platform on Farcaster for crypto enthusiasts to engage in Q&A, bet on trends with its prediction frame, and connect via XMTP and Livepeer messaging or video, aiming to be the go-to crypto hub.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "CoinTopper",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "qgqj5",
+    "slug": "tictac",
+    "url": "https://ethglobal.com/showcase/tictac-qgqj5",
+    "eventSlug": "frameworks",
+    "title": "TICTAC",
+    "tagline": "With its seamless integration of cutting-edge technology and sleek design, the Farcaster frame redefines the boundaries of possibility, empowering users to embark on journeys limited only by the confines of their imagination.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "TICTAC",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "ersp2",
+    "slug": "farcafame",
+    "url": "https://ethglobal.com/showcase/farcafame-ersp2",
+    "eventSlug": "frameworks",
+    "title": "FarcaFame",
+    "tagline": "FarcaFrame -- Crypto-Backed Social Media Influencer Platform",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FarcaFame",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "154b0",
+    "slug": "drifting-bottle",
+    "url": "https://ethglobal.com/showcase/drifting-bottle-154b0",
+    "eventSlug": "frameworks",
+    "title": "Drifting Bottle",
+    "tagline": "Drifting Bottle 🌊 🍾 📜 is a Frames social game that boosts engagement by encouraging creativity and curiosity. Users can send or find anonymous bottles that contain a sealed message, reveal its secret and connect with its author.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "nbyyv",
+      "zerib",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Drifting Bottle",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        },
+        {
+          "sponsor": "frames.js",
+          "prizeName": "Best Frame using Frames.js",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "frames.js - Best Frame using Frames.js 2nd place"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "Frameworks Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 Frameworks Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "6qk5s",
+    "slug": "ponds-neural-nets",
+    "url": "https://ethglobal.com/showcase/ponds-neural-nets-6qk5s",
+    "eventSlug": "frameworks",
+    "title": "Pond's Neural Nets",
+    "tagline": "Pond is developing a large AI model that utilizes on-chain data. This model serves as your alpha co-pilot and will be showcased within the Farcaster Frame interface.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Pond's Neural Nets",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "1s8kw",
+    "slug": "skiffle",
+    "url": "https://ethglobal.com/showcase/skiffle-1s8kw",
+    "eventSlug": "frameworks",
+    "title": "SKIFFLE",
+    "tagline": "SKIFFLE – SvelteKit Image-based Farcaster Frames Layout Engine",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "SKIFFLE",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "ti3hp",
+    "slug": "base-frame",
+    "url": "https://ethglobal.com/showcase/base-frame-ti3hp",
+    "eventSlug": "frameworks",
+    "title": "Base Frame",
+    "tagline": "A tool to create, buy and sell your products onchain using frames.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Base Frame",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "yybv1",
+    "slug": "castconnect",
+    "url": "https://ethglobal.com/showcase/castconnect-yybv1",
+    "eventSlug": "frameworks",
+    "title": "CastConnect",
+    "tagline": "CastConnect: Your personalized social hub for posting threads, sharing frames, and connecting deeply with close friends. Like, repost, and engage with tailored content in a tightly-knit community.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CastConnect",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "uq5vo",
+    "slug": "hand-cricket",
+    "url": "https://ethglobal.com/showcase/hand-cricket-uq5vo",
+    "eventSlug": "frameworks",
+    "title": "Hand-cricket",
+    "tagline": "A simple hand cricket game on frames, where users can score 1,2,4,6 runs by frame buttons and there will be computer who plays as opponents, and this game is fun to play.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "Hand-cricket",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "98163",
+    "slug": "f-a-r-m-s",
+    "url": "https://ethglobal.com/showcase/f-a-r-m-s-98163",
+    "eventSlug": "frameworks",
+    "title": "F-A-R-M-S",
+    "tagline": "Frames Autonomous Recommendation Management Service (FARMS). Leverage AI to create and deploy frames, and also Personalize your farcaster(warpcast) feeds",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv",
+      "xrzks"
+    ],
+    "detail": {
+      "title": "F-A-R-M-S",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        },
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "$100 and 3 months advanced plan",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - $100 and 3 months advanced plan"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "4fnap",
+    "slug": "framescan",
+    "url": "https://ethglobal.com/showcase/framescan-4fnap",
+    "eventSlug": "frameworks",
+    "title": "Framescan",
+    "tagline": "Explore the universe of Farcaster frames with Framescan: a sleek explorer that brings the world of decentralized social networking to your fingertips!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "4v3qj"
+    ],
+    "detail": {
+      "title": "Framescan",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "Karma3Labs",
+          "prizeName": "Best use of OpenRank APIs",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Karma3Labs - Best use of OpenRank APIs"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "faxhy",
+    "slug": "framequest",
+    "url": "https://ethglobal.com/showcase/framequest-faxhy",
+    "eventSlug": "frameworks",
+    "title": "FrameQuest",
+    "tagline": "FrameQuest is an interactive Frames based text adventure game where you can choose any genre of adventure to go on and do anything you want!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv",
+      "xrzks",
+      "ijybm"
+    ],
+    "detail": {
+      "title": "FrameQuest",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        },
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "$100 and 3 months advanced plan",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - $100 and 3 months advanced plan"
+        },
+        {
+          "sponsor": "Privy",
+          "prizeName": "Honorable Mentions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Privy - Honorable Mentions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "izphw",
+    "slug": "stampcraft",
+    "url": "https://ethglobal.com/showcase/stampcraft-izphw",
+    "eventSlug": "frameworks",
+    "title": "StampCraft",
+    "tagline": "Transforming online chats with StampCraft: Create & share LINE-style stamps globally via Warpcast. Powered by OpenAI, our app makes digital expressions fun and accessible. Join us to make every message unique! #StampCraft #DigitalStamps #OpenAI #Warpcast",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "StampCraft",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "oxvr3",
+    "slug": "borrowerranker",
+    "url": "https://ethglobal.com/showcase/borrowerranker-oxvr3",
+    "eventSlug": "frameworks",
+    "title": "BorrowerRanker",
+    "tagline": "Linking DeFi loan repayments to social credit through blockchain analytics",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "4v3qj"
+    ],
+    "detail": {
+      "title": "BorrowerRanker",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "Karma3Labs",
+          "prizeName": "Top 3 Clients or Apps built using OpenRank APIs",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Karma3Labs - Top 3 Clients or Apps built using OpenRank APIs"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "u04zf",
+    "slug": "woodwork",
+    "url": "https://ethglobal.com/showcase/woodwork-u04zf",
+    "eventSlug": "frameworks",
+    "title": "Woodwork",
+    "tagline": "A football trivia & fantasy frame on Farcaster",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "Woodwork",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "7jgrb",
+    "slug": "funding-the-future",
+    "url": "https://ethglobal.com/showcase/funding-the-future-7jgrb",
+    "eventSlug": "frameworks",
+    "title": "Funding the Future",
+    "tagline": "Discover and fund the next big thing. From open source projects to indie apps, support the work of builders and creators around the world.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "ijybm"
+    ],
+    "detail": {
+      "title": "Funding the Future",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "Privy",
+          "prizeName": "Honorable Mentions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Privy - Honorable Mentions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "c7706",
+    "slug": "buy-nothing-frame",
+    "url": "https://ethglobal.com/showcase/buy-nothing-frame-c7706",
+    "eventSlug": "frameworks",
+    "title": "Buy Nothing Frame",
+    "tagline": "A platform designed to facilitate community connections through gifting and sharing on Warpcast.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Buy Nothing Frame",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "y0qdx",
+    "slug": "farframe",
+    "url": "https://ethglobal.com/showcase/farframe-y0qdx",
+    "eventSlug": "frameworks",
+    "title": "Farframe",
+    "tagline": "An open-source marketing toolkit to generate engagement on Farcaster for web3 projects using frames.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Farframe",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "bfq4a",
+    "slug": "framejam",
+    "url": "https://ethglobal.com/showcase/framejam-bfq4a",
+    "eventSlug": "frameworks",
+    "title": "FrameJam",
+    "tagline": "FrameJam is a frame app that uses ranked indexes of Farcast users to find trending individuals connected to you and globally.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "mdb6w"
+    ],
+    "detail": {
+      "title": "FrameJam",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "Livepeer",
+          "prizeName": "Video ❤️ Frames",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Livepeer - Video ❤️ Frames 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "bby6x",
+    "slug": "meme-racing",
+    "url": "https://ethglobal.com/showcase/meme-racing-bby6x",
+    "eventSlug": "frameworks",
+    "title": "Meme Racing",
+    "tagline": "Meme Racing: An Entertaining Frame for Coin Racing and Betting. Experience the thrill of coin racing and betting in a whole new entertaining frame of Meme Racing.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Meme Racing",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "v0g4z",
+    "slug": "looker",
+    "url": "https://ethglobal.com/showcase/looker-v0g4z",
+    "eventSlug": "frameworks",
+    "title": "Looker",
+    "tagline": "A website to check wallets balance of asked token. As a source of data it uses an etherscan",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "Looker",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "8i03m",
+    "slug": "content-monetizer",
+    "url": "https://ethglobal.com/showcase/content-monetizer-8i03m",
+    "eventSlug": "frameworks",
+    "title": "CONTENT MONETIZER",
+    "tagline": "Content Monetization Platform: I have developed a  decentralized platform for creators to monetize their content directly through microtransactions, subscriptions, or non-fungible tokens (NFTs), while retaining greater control and ownership of their intellectual property.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CONTENT MONETIZER",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "344w6",
+    "slug": "share-frames",
+    "url": "https://ethglobal.com/showcase/share-frames-344w6",
+    "eventSlug": "frameworks",
+    "title": "Share Frames",
+    "tagline": "Share Frames is a marketing tool for projects and content creators that want to scale in a Web3 world. Share Frames allow creators to collaborate with Web3 social media users in a win-win incentive program.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Share Frames",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "7g042",
+    "slug": "calcast",
+    "url": "https://ethglobal.com/showcase/calcast-7g042",
+    "eventSlug": "frameworks",
+    "title": "CalCast",
+    "tagline": "Create and Book calls with reputation gating in Farcaster using Frames",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "pfyco",
+      "h5ps8",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "CalCast",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "The Graph",
+          "prizeName": "Best use of The Graph Network Runner Up",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "The Graph - Best use of The Graph Network Runner Up"
+        },
+        {
+          "sponsor": "Base",
+          "prizeName": "Most Creative Frame",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Base - Most Creative Frame"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "Frameworks Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 Frameworks Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "jong0",
+    "slug": "rolled-dice",
+    "url": "https://ethglobal.com/showcase/rolled-dice-jong0",
+    "eventSlug": "frameworks",
+    "title": "Rolled-Dice",
+    "tagline": "If you are tired of doom scrolling then this frame game will help you win some buck.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Rolled-Dice",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "zftuu",
+    "slug": "ecowarp",
+    "url": "https://ethglobal.com/showcase/ecowarp-zftuu",
+    "eventSlug": "frameworks",
+    "title": "EcoWarp",
+    "tagline": "We crafted a unique marketplace for farcaster frames, where sellers list products & create ERC1155 NFTs, and buyers receive personalized recommendations using ML. We leverage Pinata for IPFS & casts, indexing with The Graph. Revenue comes from listing fees & sales commissions.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "pfyco"
+    ],
+    "detail": {
+      "title": "EcoWarp",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "The Graph",
+          "prizeName": "Best use of The Graph Network Pool",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "The Graph - Best use of The Graph Network Pool"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "ash2a",
+    "slug": "framelicenser",
+    "url": "https://ethglobal.com/showcase/framelicenser-ash2a",
+    "eventSlug": "frameworks",
+    "title": "FrameLicenser",
+    "tagline": "FrameLicenser allows frame developers to claim ownership of their frames onchain, as well as monetizing the frames when other accounts seek to cast them themsevles",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FrameLicenser",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "a1bh2",
+    "slug": "gigaframe",
+    "url": "https://ethglobal.com/showcase/gigaframe-a1bh2",
+    "eventSlug": "frameworks",
+    "title": "GigaFrame",
+    "tagline": "A frame to sell things with 0 charge and sold items will be stored on ipfs",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GigaFrame",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "ed4ds",
+    "slug": "framecoin",
+    "url": "https://ethglobal.com/showcase/framecoin-ed4ds",
+    "eventSlug": "frameworks",
+    "title": "Framecoin",
+    "tagline": "Create and launch tokens within Farcaster Frames in less than a minute with no coding required.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Framecoin",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "9vttn",
+    "slug": "quizer",
+    "url": "https://ethglobal.com/showcase/quizer-9vttn",
+    "eventSlug": "frameworks",
+    "title": "Quizer",
+    "tagline": "Quizer is a platform that empowers users to effortlessly create quizzes for the farcaster ecosystem and engage their audience. With a seamless interface and robust encryption technology, Quizer ensures privacy and security while delivering interactive quiz experiences.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "Quizer",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "vays1",
+    "slug": "puzzlemon",
+    "url": "https://ethglobal.com/showcase/puzzlemon-vays1",
+    "eventSlug": "frameworks",
+    "title": "puzzlemon",
+    "tagline": "A fun, frame-based pokémon trivia knowledge game where players challenge each other in 3x3 grids.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv",
+      "ijybm"
+    ],
+    "detail": {
+      "title": "puzzlemon",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        },
+        {
+          "sponsor": "Privy",
+          "prizeName": "Honorable Mentions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Privy - Honorable Mentions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "juydw",
+    "slug": "frameheroes",
+    "url": "https://ethglobal.com/showcase/frameheroes-juydw",
+    "eventSlug": "frameworks",
+    "title": "FrameHeroes",
+    "tagline": "FrameHeroes is the mini game built around Base. We intend this game to be enjoyable while connecting the meaningful, influencial and dedicated users via gamification. Users will have numerous opportunities to grow their heroes that synchronizes with actual social activities.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "FrameHeroes",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "7qqat",
+    "slug": "movement",
+    "url": "https://ethglobal.com/showcase/movement-7qqat",
+    "eventSlug": "frameworks",
+    "title": "Movement",
+    "tagline": "Farcaster Frame for creating, signing, and donating to petitions",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "xrzks"
+    ],
+    "detail": {
+      "title": "Movement",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "$100 and 3 months advanced plan",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - $100 and 3 months advanced plan"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "u3893",
+    "slug": "0xsurvivor",
+    "url": "https://ethglobal.com/showcase/0xsurvivor-u3893",
+    "eventSlug": "frameworks",
+    "title": "0xSurvivor",
+    "tagline": "an onchain round-based, elimination by voting, survivor game playable in a frame",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "0xSurvivor",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "wedu3",
+    "slug": "frogue",
+    "url": "https://ethglobal.com/showcase/frogue-wedu3",
+    "eventSlug": "frameworks",
+    "title": "Frogue",
+    "tagline": "Frogue is a fully onchain game RPG that can be played on the Farcaster frames",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv",
+      "ijybm"
+    ],
+    "detail": {
+      "title": "Frogue",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        },
+        {
+          "sponsor": "Privy",
+          "prizeName": "Headless frame apps",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Privy - Headless frame apps"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "0j69e",
+    "slug": "toka",
+    "url": "https://ethglobal.com/showcase/toka-0j69e",
+    "eventSlug": "frameworks",
+    "title": "Toka",
+    "tagline": "Onframe minting of Zora NFTs without leaving the Farcaster frame. Creators can opt-in to offer \"mint with $DEGEN\" for their NFTs.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Toka",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "0pr10",
+    "slug": "skyframes",
+    "url": "https://ethglobal.com/showcase/skyframes-0pr10",
+    "eventSlug": "frameworks",
+    "title": "SkyFrames",
+    "tagline": "SkyFrames picks up drone signals around the world and allows you to view and monitor your surroundings for flying drones in real-time. An incentivization system for active SkyFramers is coming!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "ijybm"
+    ],
+    "detail": {
+      "title": "SkyFrames",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "Privy",
+          "prizeName": "Honorable Mentions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Privy - Honorable Mentions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "jt4jf",
+    "slug": "fraame",
+    "url": "https://ethglobal.com/showcase/fraame-jt4jf",
+    "eventSlug": "frameworks",
+    "title": "frAAme",
+    "tagline": "frAAme is an innovative account abstraction wallet developed using Farcaster's latest framers. It offers a seamless way to manage your cryptocurrency assets, supporting a wide range of transactions and swap operations.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "h5ps8"
+    ],
+    "detail": {
+      "title": "frAAme",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "Base",
+          "prizeName": "Best AA Frame dev tool",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Base - Best AA Frame dev tool"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "xxwei",
+    "slug": "hyperion",
+    "url": "https://ethglobal.com/showcase/hyperion-xxwei",
+    "eventSlug": "frameworks",
+    "title": "Hyperion",
+    "tagline": "The Hyperion Team is fully committed to public goods. As we prepare for the Gitcoin Citizens round and GG20 we see tremendous potential to leverage Farcaster. Our project is building a Frames template that allows projects to ‘shill’ and get vonations (vote+donation).",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Hyperion",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "vozf6",
+    "slug": "framify",
+    "url": "https://ethglobal.com/showcase/framify-vozf6",
+    "eventSlug": "frameworks",
+    "title": "Framify",
+    "tagline": "Make commerce great for everyone. Everywhere. Especially onchain! Shopify + Farcaster = Framify",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv",
+      "5neyp",
+      "xrzks",
+      "xrzks"
+    ],
+    "detail": {
+      "title": "Framify",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        },
+        {
+          "sponsor": "Pinata",
+          "prizeName": "Best Use of Pinata Farcaster API in a Frame",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Pinata - Best Use of Pinata Farcaster API in a Frame"
+        },
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "$100 and 3 months advanced plan",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - $100 and 3 months advanced plan"
+        },
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Future of commerce",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Future of commerce"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "4tnun",
+    "slug": "smartads",
+    "url": "https://ethglobal.com/showcase/smartads-4tnun",
+    "eventSlug": "frameworks",
+    "title": "SmartAds",
+    "tagline": "The project utilizes ad revenue to waive transaction fees. The end user processing the transaction can choose to enable ads, and if ads are enabled, relevant ads will be shown to the end user during the transaction confirmation on chain, which they can claim every month.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv",
+      "xrzks"
+    ],
+    "detail": {
+      "title": "SmartAds",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        },
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "$100 and 3 months advanced plan",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - $100 and 3 months advanced plan"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "wc1i8",
+    "slug": "magic-frames",
+    "url": "https://ethglobal.com/showcase/magic-frames-wc1i8",
+    "eventSlug": "frameworks",
+    "title": "Magic Frames",
+    "tagline": "A Frame wizard for building your own Frames.  Allowing you to build frames to engage your community with on-chain transactions without ever coding or even leaving Warpcast.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Magic Frames",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "Frameworks Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 Frameworks Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "cdem3",
+    "slug": "ocvc",
+    "url": "https://ethglobal.com/showcase/ocvc-cdem3",
+    "eventSlug": "frameworks",
+    "title": "OCVC*",
+    "tagline": "onchain vibe check*  + diy vibe generator + vibes in a frame +  verifiable supplementary cv material; cv + ocvc = 👍",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "OCVC\\*",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "mhzg6",
+    "slug": "soundcaster",
+    "url": "https://ethglobal.com/showcase/soundcaster-mhzg6",
+    "eventSlug": "frameworks",
+    "title": "Soundcaster",
+    "tagline": "Soundcaster is an audio focused farcaster client that streams onchain music. Login with Spotify to participate in Listen to Earn.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "ijybm"
+    ],
+    "detail": {
+      "title": "Soundcaster",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "Privy",
+          "prizeName": "Honorable Mentions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Privy - Honorable Mentions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "mz0v7",
+    "slug": "chuckle-charms",
+    "url": "https://ethglobal.com/showcase/chuckle-charms-mz0v7",
+    "eventSlug": "frameworks",
+    "title": "chuckle charms",
+    "tagline": "Dive into \"Cosmic Chuckles Arcade,\" where classic arcade excitement meets blockchain innovation. Navigate a universe filled with cosmic humor, tackle growing challenges, and earn Ethereum rewards. A blend of nostalgia and modern tech awaits in this metaphysical adventure.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv",
+      "xrzks"
+    ],
+    "detail": {
+      "title": "chuckle charms",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        },
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "$100 and 3 months advanced plan",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - $100 and 3 months advanced plan"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "j27mi",
+    "slug": "framed-chess",
+    "url": "https://ethglobal.com/showcase/framed-chess-j27mi",
+    "eventSlug": "frameworks",
+    "title": "Framed Chess",
+    "tagline": "Single player tiktaktoe wagers using base, onchainkit, transaction frames, custom contract",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Framed Chess",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "00qjx",
+    "slug": "fardrops",
+    "url": "https://ethglobal.com/showcase/fardrops-00qjx",
+    "eventSlug": "frameworks",
+    "title": "Fardrops",
+    "tagline": "Fardrops gives creators easy to use tools that enable them to curate rewards and airdrop them to their biggest fans",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Fardrops",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "0n7hz",
+    "slug": "wos-phrame",
+    "url": "https://ethglobal.com/showcase/wos-phrame-0n7hz",
+    "eventSlug": "frameworks",
+    "title": "WoS Phrame",
+    "tagline": "Cover Exchange onramp combining users' SHIBA INU volatility rate estimates into cover premiums.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "WoS Phrame",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "tjsjb",
+    "slug": "spinamp-play",
+    "url": "https://ethglobal.com/showcase/spinamp-play-tjsjb",
+    "eventSlug": "frameworks",
+    "title": "Spinamp Play",
+    "tagline": "We built a frame that lets you discover, play and collect music while scrolling, without ever leaving Warpcast! Works for almost every music NFT across Base, Optimism and Zora. (Play feature is iOS only for now)",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "Spinamp Play",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "81mbb",
+    "slug": "votecaster-mega",
+    "url": "https://ethglobal.com/showcase/votecaster-mega-81mbb",
+    "eventSlug": "frameworks",
+    "title": "votecaster mega",
+    "tagline": "bringing native web3 voting on web3 social. what could go wrong?",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv",
+      "xrzks"
+    ],
+    "detail": {
+      "title": "votecaster mega",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        },
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "$100 and 3 months advanced plan",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - $100 and 3 months advanced plan"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "xyt2a",
+    "slug": "fremes-wtf",
+    "url": "https://ethglobal.com/showcase/fremes-wtf-xyt2a",
+    "eventSlug": "frameworks",
+    "title": "Fremes.wtf",
+    "tagline": "Freemes.wtf is the Farcaster Lore Launchpad; Buying into a Freme is like buying a friend.tech key",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Fremes.wtf",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "5ucuw",
+    "slug": "meliora",
+    "url": "https://ethglobal.com/showcase/meliora-5ucuw",
+    "eventSlug": "frameworks",
+    "title": "Meliora",
+    "tagline": "Meliora: A cosmic saga of guardians from planet Terren, battling the deceit of the Fudiverso to forge a new universe of harmony and progress.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Meliora",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "8d42m",
+    "slug": "superchain-onft",
+    "url": "https://ethglobal.com/showcase/superchain-onft-8d42m",
+    "eventSlug": "frameworks",
+    "title": "Superchain ONFT",
+    "tagline": "Superchain ONFT Frame is a ONFT mint on Base and Zora chains on Farcaster. Powered by LayerZero and frames.js this frame enables an omnichain minting experience natively on Farcaster.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Superchain ONFT",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "m5i84",
+    "slug": "framebase",
+    "url": "https://ethglobal.com/showcase/framebase-m5i84",
+    "eventSlug": "frameworks",
+    "title": "FrameBase",
+    "tagline": "FrameBase is a revolutionary NFT marketplace on the Base Blockchain, offering minting, renting, selling, and showcasing of digital art and assets. It leverages IPFS, Chainlink, and Privy for smooth transactions, redefining NFT trade and interactions.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "FrameBase",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "e5oyi",
+    "slug": "yield-bearing-wallet",
+    "url": "https://ethglobal.com/showcase/yield-bearing-wallet-e5oyi",
+    "eventSlug": "frameworks",
+    "title": "Yield-bearing Wallet",
+    "tagline": "Interest-bearing wallet infrastructure. Enables Native Yield wherever smart accounts exist, including EVM, Cosmos, and Solana.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "xrzks"
+    ],
+    "detail": {
+      "title": "Yield-bearing Wallet",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "$100 and 3 months advanced plan",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - $100 and 3 months advanced plan"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "c4ojs",
+    "slug": "fge-frame-engine",
+    "url": "https://ethglobal.com/showcase/fge-frame-engine-c4ojs",
+    "eventSlug": "frameworks",
+    "title": "FGE - Frame Engine",
+    "tagline": "Create engaging Farcaster Frames with FGE developed by TOCD. It is a no-code tool leveraging Google Sheets for easy customization and sharing. Perfect for anyone looking to share creative content on Warpcast.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FGE - Frame Engine",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "b9qg5",
+    "slug": "standard-drop",
+    "url": "https://ethglobal.com/showcase/standard-drop-b9qg5",
+    "eventSlug": "frameworks",
+    "title": "Standard Drop",
+    "tagline": "A marketing tool for dropping limited Membership NFTs on Warpcast",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Standard Drop",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "u54ca",
+    "slug": "framex",
+    "url": "https://ethglobal.com/showcase/framex-u54ca",
+    "eventSlug": "frameworks",
+    "title": "FrameX",
+    "tagline": "Raise, manage, and fund absolutely anything from a Frame - onchain SPVs built for Syndicates, Venture DAOs and asset managers.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "FrameX",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "Frameworks Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 Frameworks Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "dqash",
+    "slug": "regenfrogs",
+    "url": "https://ethglobal.com/showcase/regenfrogs-dqash",
+    "eventSlug": "frameworks",
+    "title": "RegenFrogs",
+    "tagline": "Nurture a digital amphibian with your friends and contribute to rainforest conservation.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "RegenFrogs",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "apdgz",
+    "slug": "git-showcase",
+    "url": "https://ethglobal.com/showcase/git-showcase-apdgz",
+    "eventSlug": "frameworks",
+    "title": "Git Showcase",
+    "tagline": "A no code solution to quickly turn any public GitHub repository into an interactive frame, allowing creators to showcase the key features of their project with ease.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Git Showcase",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "k82ap",
+    "slug": "ahand",
+    "url": "https://ethglobal.com/showcase/ahand-k82ap",
+    "eventSlug": "frameworks",
+    "title": "aHand",
+    "tagline": "A fully onchain gassles lightweight tool for person to find a solution to their problem via any social net by utilizing theory of n-degrees of separation and gamified incentive: raise a hand, shake it, give it and get rewarded",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "aHand",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "gaoxk",
+    "slug": "earncast",
+    "url": "https://ethglobal.com/showcase/earncast-gaoxk",
+    "eventSlug": "frameworks",
+    "title": "EarnCast",
+    "tagline": "On-Frame Direct to consumer targeted marketing powered by Superfluid, Airstack and Pinata",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "5neyp"
+    ],
+    "detail": {
+      "title": "EarnCast",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "Pinata",
+          "prizeName": "Best Use of Pinata's Frame Analytics in a Frame",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Pinata - Best Use of Pinata's Frame Analytics in a Frame"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "wr3p3",
+    "slug": "mint-club-frames",
+    "url": "https://ethglobal.com/showcase/mint-club-frames-wr3p3",
+    "eventSlug": "frameworks",
+    "title": "Mint Club Frames",
+    "tagline": "Create ERC20/1155 Tokens with Automated Liquidity in Frame Transactions",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Mint Club Frames",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "8p8y3",
+    "slug": "alea-the-dice-games",
+    "url": "https://ethglobal.com/showcase/alea-the-dice-games-8p8y3",
+    "eventSlug": "frameworks",
+    "title": "Alea: The Dice Games",
+    "tagline": "Alea is a headless social betting app built on Warpcast where players can wager ‘dice’ on sporting events and compete for prizes against other users. The game is free-to-play but dice are finite and once you run out, the game is over.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "xrzks"
+    ],
+    "detail": {
+      "title": "Alea: The Dice Games",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "$100 and 3 months advanced plan",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - $100 and 3 months advanced plan"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "0gxad",
+    "slug": "framegpt",
+    "url": "https://ethglobal.com/showcase/framegpt-0gxad",
+    "eventSlug": "frameworks",
+    "title": "FrameGPT",
+    "tagline": "⚡ Build frames in seconds. FrameGPT is a no-code frame builder that lets you build frames through prompts -- make highly-customizable photo galleries, mints, games, checkouts, & more!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FrameGPT",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  },
+  {
+    "id": "qnb7x",
+    "slug": "mint-a-frame",
+    "url": "https://ethglobal.com/showcase/mint-a-frame-qnb7x",
+    "eventSlug": "frameworks",
+    "title": "Mint-A-Frame",
+    "tagline": "Wowow, mint banger casts & reward authors on-chain using our transaction frame!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "Mint-A-Frame",
+      "eventName": "Frameworks",
+      "eventSlug": "frameworks",
+      "prizes": [
+        {
+          "sponsor": "XMTP",
+          "prizeName": "Open Frames Bounty",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "XMTP - Open Frames Bounty"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.041Z"
+  }
+]
