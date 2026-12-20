@@ -66,7 +66,12 @@ it.skipIf(!url)(
         prizes: [{ prizeName: "A" }, { prizeName: "B" }],
       });
       const sponsor = await get("sponsors/api-lab/summary");
-      expect(await sponsor.json()).toMatchObject({ prizes: 2, projects: 1, events: 1 });
+      expect(await sponsor.json()).toMatchObject({
+        prizes: 2,
+        projects: 1,
+        events: 1,
+        breakdown: [{ awardNames: ["A", "B"] }],
+      });
       for (const path of ["projects/xxxxx", "sponsors/missing-id/summary"]) {
         expect((await get(path)).status).toBe(404);
       }
@@ -159,6 +164,20 @@ it.skipIf(!url)(
       } finally {
         await seed.end();
       }
+      const analysis = await (await get("dashboard/summary?includeInsights=true")).json();
+      expect(analysis.insights).toMatchObject({
+        difficulty: [
+          { label: "2", sample: 5, positive: 1 },
+          { label: "5", sample: 5, positive: 5 },
+        ],
+        originality: [
+          { label: "Alpha", sample: 5, positive: 4 },
+          { label: "Beta", sample: 5, positive: 3 },
+        ],
+      });
+      expect(JSON.stringify(analysis)).not.toContain("private-note");
+      expect(await (await get("dashboard/summary")).json()).not.toHaveProperty("insights");
+      expect((await get("dashboard/summary?includeInsights=bad")).status).toBe(400);
       const difficulty = await (await chat("難易度が高いほど受賞する？")).json();
       expect(difficulty.rows.map((r: { value: string }) => r.value)).toEqual(["20.0%", "100.0%"]);
       const novelty = await (await chat("どのスポンサーが独自性を重視している？")).json();

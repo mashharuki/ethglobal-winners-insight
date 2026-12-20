@@ -285,6 +285,26 @@
           }
         }
       ]
+    },
+    {
+      "name": "AI評価と受賞結果",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/v1/dashboard/summary?includeInsights=true"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+              "const body = pm.response.json();",
+              "pm.test(\"少数の評価を非表示\",()=>{ const i=body.insights; pm.expect(i.eligible).to.be.at.least(i.technicalityScored); for(const g of [...i.difficulty,...i.originality]) pm.expect(g.sample).to.be.at.least(5); });"
+            ]
+          }
+        }
+      ]
     }
   ]
 }
