@@ -1,0 +1,18 @@
+{
+  "eventSlug": "london2024",
+  "startedAt": "2026-12-20T04:47:03.045Z",
+  "finishedAt": "2026-12-20T04:47:03.099Z",
+  "listPages": 8,
+  "cards": 239,
+  "winnerCards": 141,
+  "finalistCards": 10,
+  "detailsRequested": 0,
+  "detailsFetched": 239,
+  "detailsFailed": 0,
+  "prizeLines": 299,
+  "prizeLinesParsed": 299,
+  "prizeParseRate": 1,
+  "creditsConsumed": 0,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}
