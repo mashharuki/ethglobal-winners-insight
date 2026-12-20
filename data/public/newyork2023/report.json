@@ -1,0 +1,18 @@
+{
+  "eventSlug": "newyork2023",
+  "startedAt": "2026-12-20T04:47:03.616Z",
+  "finishedAt": "2026-12-20T04:47:03.701Z",
+  "listPages": 10,
+  "cards": 303,
+  "winnerCards": 180,
+  "finalistCards": 12,
+  "detailsRequested": 0,
+  "detailsFetched": 303,
+  "detailsFailed": 0,
+  "prizeLines": 513,
+  "prizeLinesParsed": 8,
+  "prizeParseRate": 0.015594541910331383,
+  "creditsConsumed": 0,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}
