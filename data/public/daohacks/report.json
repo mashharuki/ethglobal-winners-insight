@@ -1,0 +1,18 @@
+{
+  "eventSlug": "daohacks",
+  "startedAt": "2026-12-20T04:47:05.096Z",
+  "finishedAt": "2026-12-20T04:47:05.125Z",
+  "listPages": 5,
+  "cards": 130,
+  "winnerCards": 55,
+  "finalistCards": 10,
+  "detailsRequested": 0,
+  "detailsFetched": 130,
+  "detailsFailed": 0,
+  "prizeLines": 98,
+  "prizeLinesParsed": 0,
+  "prizeParseRate": 0,
+  "creditsConsumed": 0,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}
