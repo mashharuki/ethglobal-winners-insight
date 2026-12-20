@@ -3,9 +3,14 @@ node_modules/
 .env.*
 !.env.example
 
-# 取得した生データと、説明文の全文を含む中間データは公開しない
+# 生データとローカルの解析結果を除き、公開用の大会別 JSON だけを追跡する
 raw/
-data/
+/data/*
+!/data/public/
+/data/public/**
+!/data/public/*/
+!/data/public/*/projects.json
+!/data/public/*/report.json
 
 coverage/
 *.log
