@@ -1,0 +1,18 @@
+{
+  "eventSlug": "scaling2023",
+  "startedAt": "2026-12-20T04:47:04.246Z",
+  "finishedAt": "2026-12-20T04:47:04.343Z",
+  "listPages": 10,
+  "cards": 307,
+  "winnerCards": 165,
+  "finalistCards": 11,
+  "detailsRequested": 0,
+  "detailsFetched": 307,
+  "detailsFailed": 0,
+  "prizeLines": 275,
+  "prizeLinesParsed": 0,
+  "prizeParseRate": 0,
+  "creditsConsumed": 0,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}
