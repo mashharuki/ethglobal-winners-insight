@@ -112,7 +112,30 @@ pnpm ingest load --all-events
 
 既定の対象は `lisbon2026` です。2026 年 12 月時点で、それより新しい大会（`tokyo2026`、`ethonline2026`、`mumbai` など）は一覧に賞ロゴがまだ付いておらず、受賞作を見分けられませんでした。受賞発表が反映されたら `--event` で指定してください。詳しくは [docs/m0-findings.md](docs/m0-findings.md) にまとめています。
 
-## API の型生成とテスト
+## 大会サマリー API
+
+[Lambda](apps/api/src/handler.ts) は `GET /v1/events/{eventSlug}/summary` で、提出数・受賞作品数・ファイナリスト数・スポンサー賞を複数獲得した作品数・スポンサー別内訳を返します。[集計 SQL](packages/db/query/event-summary.sql) は説明文や実装方法を取得しません。作品がない登録済み大会は 200、未登録は 404、不正な識別子は 400、DB 障害は 500 です。
+
+開発用 DB にデータを投入済みなら、次のコマンドでローカル HTTP サーバーを起動できます。未投入の場合は先に `pnpm db:up` と上記の一括投入を実行してください。公開用 JSON からの投入には `--out data/public` を追加します。
+
+```bash
+DATABASE_URL=postgres://postgres@127.0.0.1:55433/ethglobal_winners pnpm api:dev
+```
+
+別のターミナルで確認します。
+
+```bash
+curl http://127.0.0.1:3000/v1/events/lisbon2026/summary
+API_BASE_URL=http://127.0.0.1:3000 API_EVENT_SLUG=lisbon2026 pnpm api:test
+```
+
+### AWS での実行
+
+`pnpm api:build` は Lambda と SQL を `apps/api/dist/` にまとめます。`pnpm cdk:synth` でも自動ビルドします。CDK は認証不要の HTTP API（GET のみ、全オリジンからの読み取り可）を作成し、URL を `ApiBaseUrl` に出力する構成です。
+
+デプロイ時は Secrets Manager に読み取り専用の PostgreSQL 接続 URL を文字列で格納し、完全な ARN をスタックパラメーター `DatabaseSecretArn` に指定します。Lambda は `DATABASE_SECRET_ARN` を優先します。DB とネットワークはこのスタックの管理外です。プライベート RDS を使う場合はデプロイ前に Lambda の VPC、サブネット、セキュリティグループ、Secrets Manager への通信経路を設定してください。
+
+### API の型生成とテスト
 
 [OpenAPI 仕様](packages/openapi/openapi.json) を変更したら、リポジトリ直下で次のコマンドを実行します。型の生成には Java 17 を使います。初回は Maven Central からジェネレーターを取得します。
 
@@ -123,7 +146,7 @@ pnpm cdk:synth
 ```
 
 - `@ewi/openapi` は OpenAPI Generator で TypeScript のモデルだけを生成します。`generated/` と `index.ts` を仕様と一緒にコミットします。CI は再生成して差分を検出します。
-- `GET /v1/events/{eventSlug}/summary` は大会集計をもとにした仮の API です。実際の HTTP バックエンドは未実装です。フロントの `getEventSummary` と既存の集計処理で同じ型を参照します。
+- `GET /v1/events/{eventSlug}/summary` では Lambda、フロントの `getEventSummary` 、既存の集計処理で同じ型を参照します。
 - `pnpm api:test` は OpenAPI の応答例を返す一時サーバーを起動して [Postman コレクション](packages/openapi/postman/dashboard.postman_collection.json) を Newman で実行します。外部 API の検証時は `API_BASE_URL=http://localhost:3000 API_EVENT_SLUG=lisbon2026 pnpm api:test` のように指定します。Postman では同じ JSON をインポートし、変数 `baseUrl` と `eventSlug` を指定します。
 - `pnpm cdk:synth` は CloudFormation テンプレートをローカルで合成します。AWS へのデプロイは行いません。
 
@@ -138,7 +161,7 @@ pnpm test
 pnpm check   # 上の 5 つと pnpm format をまとめて実行
 ```
 
-Postgres への投入テストは、使い捨ての DB を `DATABASE_URL_TEST` で渡したときだけ動きます（中のテーブルを作り直します）。`pnpm test` だけなら、このテストは飛ばされます。
+Postgres への投入テストと配布用 Lambda の Newman 結合テストは、使い捨ての DB を `DATABASE_URL_TEST` で渡したときだけ動きます（中のテーブルを作り直します）。`pnpm test` だけなら、このテストは飛ばされます。
 
 ローカルの Postgres は Docker で立てます（`compose.yaml`）。手元の 5432 とぶつからないよう、別のポートで公開します。
 
@@ -163,6 +186,7 @@ DATABASE_URL_TEST=postgres://localhost:5432/<使い捨てのDB名> pnpm test
 
 ```
 apps/
+  api/        大会サマリー Lambda とローカル HTTP サーバー
   frontend/   React + Vite
   cdk/        AWS CDK アプリ
 packages/
@@ -170,7 +194,7 @@ packages/
   shared/     型と Zod スキーマ
   db/
     migrations/  Postgres のスキーマ変更（ファイル名順に実行）
-    query/       投入用の SQL（テスト専用は query/test/）
+    query/       投入・集計用の SQL（テスト専用は query/test/）
     src/         SQL の読み込みと投入処理
   ingest/
     src/cli.ts     コマンドの入口

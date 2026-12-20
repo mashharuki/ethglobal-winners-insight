@@ -36,6 +36,7 @@ pnpm db:down   # docker compose down（開発用データは残る。消すと�
 ## 構成と依存の向き
 
 ```
+apps/api          大会サマリー Lambda（pnpm api:dev、pnpm api:build）
 apps/frontend     React + Vite
 apps/cdk          AWS CDK（pnpm cdk:synth）
 packages/openapi  API 仕様と生成型（pnpm api:generate）、Postman + Newman（pnpm api:test）
