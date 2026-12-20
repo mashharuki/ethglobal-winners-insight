@@ -9,7 +9,7 @@
     },
     "apps/cdk": {
       "entry": ["bin/*.ts"],
-      "project": ["bin/**/*.ts", "lib/**/*.ts"]
+      "project": ["bin/**/*.ts", "config/**/*.ts", "lib/**/*.ts"]
     },
     "apps/frontend": {
       "entry": ["src/api/*.ts"]

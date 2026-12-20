@@ -2,10 +2,12 @@
 import { resolve } from "node:path";
 import { Code } from "aws-cdk-lib/aws-lambda";
 import * as cdk from "aws-cdk-lib/core";
+import { stackConfig } from "../config/stack";
 import { CdkStack } from "../lib/cdk-stack";
 
 const app = new cdk.App();
-new CdkStack(app, "CdkStack", {
+new CdkStack(app, stackConfig.stack.id, {
+  stackName: stackConfig.stack.name,
   // cdk.json のビルドで生成した Lambda 本体と集計 SQL をまとめて配布する。
   apiCode: Code.fromAsset(resolve(__dirname, "../../api/dist")),
 });
