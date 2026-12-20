@@ -142,7 +142,13 @@ pnpm analyze --event lisbon2026 --project wbx5i --cache-only --judge --save-db
 - モデルの入力・出力トークン数を集計します。必要に応じて [Bedrock の料金](https://aws.amazon.com/bedrock/pricing/) に合わせ、`BEDROCK_INPUT_USD_PER_MILLION` と `BEDROCK_OUTPUT_USD_PER_MILLION` に 100 万トークンあたりの USD 単価を設定すると、今回成功した新規推論の概算額を表示します。
 - `--save-db` は `DATABASE_URL` のマイグレーションを実行し、取り込み済みの作品ごとにタグと分析結果を保存します。`project_tags` は既存 API に反映され、`project_insights` の要約とレビューは公開されません。AWS の隔離サブネットへの接続や定期実行は含みません。
 
-## 分析チャット
+## ダッシュボードと分析チャット
+
+最初にダッシュボードが開きます。年別グラフの点にカーソルを合わせるか、キーボードでフォーカスすると、その年の件数を確認できます。受賞作にはファイナリストを含みます。受賞記録がない場合は率を未確定として扱い、折れ線をつなぎません。結果が一部未反映の年もあるため、数値は取得時点の記録です。
+
+メニューから大会一覧（`#hackathons`）、スポンサー一覧（`#partners`）、年別内訳（`#annual`）、チャット（`#chat`）に移動できます。ページの再読み込みまでは、画面を切り替えても会話と下書きが残ります。
+
+`VITE_API_BASE_URL` が未設定でローカル API を取得できない場合、ダッシュボードのみ [保存済みの集計](apps/frontend/public/dashboard.json) で閲覧できます。公開データを更新したら、公開用の DB に接続したローカル API を起動し、`pnpm --filter frontend snapshot` で保存版を更新できます。チャットには API が必要です。
 
 開発用 PostgreSQL に `pnpm ingest load --all-events --out data/public` で公開データを投入すると、新しい集計ビューも作成されます。ローカルの別々のターミナルで以下の 2 プロセスを起動し、Vite が表示するアドレスを開きます。
 
