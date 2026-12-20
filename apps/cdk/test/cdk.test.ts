@@ -1,16 +1,20 @@
-// import * as cdk from 'aws-cdk-lib/core';
-// import { Template } from 'aws-cdk-lib/assertions';
-// import * as Cdk from '../lib/cdk-stack';
+import { Template } from "aws-cdk-lib/assertions";
+import { Code } from "aws-cdk-lib/aws-lambda";
+import { App } from "aws-cdk-lib/core";
+import { CdkStack } from "../lib/cdk-stack";
 
-// example test. To run these tests, uncomment this file along with the
-// example resource in lib/cdk-stack.ts
-test("SQS Queue Created", () => {
-  //   const app = new cdk.App();
-  //     // WHEN
-  //   const stack = new Cdk.CdkStack(app, 'MyTestStack');
-  //     // THEN
-  //   const template = Template.fromStack(stack);
-  //   template.hasResourceProperties('AWS::SQS::Queue', {
-  //     VisibilityTimeout: 300
-  //   });
+test("公開するルートは大会集計の GET だけ。接続先はシークレットの ARN で指定する", () => {
+  const stack = new CdkStack(new App(), "TestStack", {
+    apiCode: Code.fromInline("exports.handler=async()=>({})"),
+  });
+  const template = Template.fromStack(stack);
+  template.resourceCountIs("AWS::ApiGatewayV2::Route", 1);
+  template.hasResourceProperties("AWS::ApiGatewayV2::Route", {
+    RouteKey: "GET /v1/events/{eventSlug}/summary",
+  });
+  template.hasResourceProperties("AWS::ApiGatewayV2::Integration", { PayloadFormatVersion: "2.0" });
+  template.hasResourceProperties("AWS::Lambda::Function", {
+    Handler: "src/index.handler",
+    Environment: { Variables: { DATABASE_SECRET_ARN: { Ref: "DatabaseSecretArn" } } },
+  });
 });

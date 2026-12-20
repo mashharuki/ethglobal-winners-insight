@@ -1,5 +1,5 @@
 {
-  "app": "node --import tsx bin/cdk.ts",
+  "app": "pnpm --filter @ewi/api build && node --import tsx bin/cdk.ts",
   "watch": {
     "include": ["**"],
     "exclude": [
