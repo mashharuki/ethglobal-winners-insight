@@ -32,6 +32,9 @@ importers:
       '@ewi/db':
         specifier: workspace:*
         version: link:../../packages/db
+      '@ewi/shared':
+        specifier: workspace:*
+        version: link:../../packages/shared
       pg:
         specifier: ^8.13.0
         version: 8.23.1
