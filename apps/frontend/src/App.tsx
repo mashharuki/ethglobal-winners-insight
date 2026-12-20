@@ -1,6 +1,7 @@
 import type { ChatAnswer, ChatQuestion, DashboardSummary } from "@ewi/openapi";
 import { useEffect, useRef, useState } from "react";
 import { AnswerText } from "./Markdown";
+import { readAnswer } from "./stream";
 import "./css/App.css";
 
 const base = (import.meta.env.VITE_API_BASE_URL ?? "").replace(/\/+$/, "");
@@ -75,6 +76,7 @@ type Turn = { id: number; question: string; result?: ChatAnswer; error?: boolean
 function App() {
   const [summary, setSummary] = useState<DashboardSummary>();
   const [turns, setTurns] = useState<Turn[]>([]);
+  const [partial, setPartial] = useState("");
   const [draft, setDraft] = useState("");
   const pending = turns.some((t) => !t.result && !t.error);
   const input = useRef<HTMLTextAreaElement>(null);
@@ -88,8 +90,8 @@ function App() {
     return () => controller.abort();
   }, []);
   useEffect(() => {
-    if (turns.length) last.current?.scrollIntoView({ block: "nearest" });
-  }, [turns]);
+    if (turns.length) last.current?.scrollIntoView({ block: partial ? "end" : "nearest" });
+  }, [turns, partial]);
   async function ask(value: string) {
     const question = value.trim();
     if (pending || !question) return;
@@ -115,15 +117,18 @@ function App() {
     try {
       const res = await fetch(`${base}/v1/chat`, {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/x-ndjson, application/json",
+        },
         body: JSON.stringify(body),
         signal: AbortSignal.timeout(55000),
       });
-      if (!res.ok) throw new Error();
-      reply = { ...turn, result: await res.json() };
+      reply = { ...turn, result: await readAnswer(res, setPartial) };
     } catch {
       reply = { ...turn, error: true };
     }
+    setPartial("");
     setTurns((prev) => prev.map((t) => (t === turn ? reply : t)));
   }
   const compose = (
@@ -273,6 +278,8 @@ function App() {
                             再試行
                           </button>
                         </>
+                      ) : partial ? (
+                        <AnswerText text={partial} />
                       ) : summary?.agentEnabled ? (
                         "作品や受賞記録を調べています…"
                       ) : (
