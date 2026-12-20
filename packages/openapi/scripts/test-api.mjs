@@ -24,7 +24,7 @@ if (!baseUrl) {
             ? sample("/v1/projects").items[0].id
             : sample("/v1/sponsors")[0].id,
         ),
-      spec.paths[path].get.responses,
+      (spec.paths[path].get ?? spec.paths[path].post).responses,
     ]),
   );
   server = createServer((req, res) => {

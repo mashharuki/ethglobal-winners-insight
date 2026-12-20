@@ -22,6 +22,12 @@
 export interface DashboardSummary {
     /**
      *
+     * @type {boolean}
+     * @memberof DashboardSummary
+     */
+    'agentEnabled'?: boolean;
+    /**
+     *
      * @type {number}
      * @memberof DashboardSummary
      */

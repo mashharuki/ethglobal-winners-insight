@@ -1,6 +1,9 @@
 // OpenAPI Generator で自動生成。直接編集しないでください。
 export type * from "./generated/annual-trend.js";
 export type * from "./generated/api-error.js";
+export type * from "./generated/chat-answer.js";
+export type * from "./generated/chat-question.js";
+export type * from "./generated/chat-row.js";
 export type * from "./generated/dashboard-summary.js";
 export type * from "./generated/event-row.js";
 export type * from "./generated/event-summary.js";

@@ -256,6 +256,35 @@
           }
         }
       ]
+    },
+    {
+      "name": "チャットで受賞率を確認",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/v1/chat",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"question\":\"全体の受賞率は？\"}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\",()=>pm.response.to.have.status(200));",
+              "pm.test(\"回答に集計の根拠がある\",()=>{const r=pm.response.json();pm.expect(r.answer).to.include(\"受賞\");pm.expect(r.rows).to.be.an(\"array\").that.is.not.empty;});"
+            ]
+          }
+        }
+      ]
     }
   ]
 }

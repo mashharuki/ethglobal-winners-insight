@@ -610,6 +610,76 @@
           }
         }
       }
+    },
+    "/v1/chat": {
+      "post": {
+        "operationId": "askDashboard",
+        "summary": "質問に集計値と根拠を返す",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ChatQuestion"
+              },
+              "example": {
+                "question": "全体の受賞率は？"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "集計結果または回答できない理由",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ChatAnswer"
+                },
+                "example": {
+                  "answer": "全体の受賞率は40%です。",
+                  "note": "取得時点の記録です。",
+                  "rows": [
+                    {
+                      "label": "受賞",
+                      "value": "40%",
+                      "detail": "4 / 10 作品"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "質問が不正",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                },
+                "example": {
+                  "code": "INVALID_PARAMETER",
+                  "message": "パラメーターが不正です"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "内部エラー",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                },
+                "example": {
+                  "code": "INTERNAL_ERROR",
+                  "message": "データを取得できませんでした"
+                }
+              }
+            }
+          }
+        }
+      }
     }
   },
   "components": {
@@ -685,6 +755,7 @@
         "type": "object",
         "required": ["events", "submissions", "winners", "finalists", "sponsors", "prizes"],
         "properties": {
+          "agentEnabled": { "type": "boolean" },
           "events": {
             "type": "integer",
             "minimum": 0
@@ -987,6 +1058,56 @@
             }
           }
         }
+      },
+      "ChatQuestion": {
+        "type": "object",
+        "properties": {
+          "history": {
+            "type": "array",
+            "maxItems": 2,
+            "items": { "type": "string", "maxLength": 400 }
+          },
+          "question": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 300
+          }
+        },
+        "required": ["question"]
+      },
+      "ChatRow": {
+        "type": "object",
+        "properties": {
+          "url": { "type": "string", "format": "uri" },
+          "label": {
+            "type": "string"
+          },
+          "value": {
+            "type": "string"
+          },
+          "detail": {
+            "type": "string"
+          }
+        },
+        "required": ["label", "value", "detail"]
+      },
+      "ChatAnswer": {
+        "type": "object",
+        "properties": {
+          "answer": {
+            "type": "string"
+          },
+          "note": {
+            "type": "string"
+          },
+          "rows": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ChatRow"
+            }
+          }
+        },
+        "required": ["answer", "note", "rows"]
       }
     }
   }
