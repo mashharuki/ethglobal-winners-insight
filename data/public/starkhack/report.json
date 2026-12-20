@@ -1,0 +1,18 @@
+{
+  "eventSlug": "starkhack",
+  "startedAt": "2026-12-20T04:47:02.835Z",
+  "finishedAt": "2026-12-20T04:47:02.889Z",
+  "listPages": 5,
+  "cards": 152,
+  "winnerCards": 56,
+  "finalistCards": 7,
+  "detailsRequested": 0,
+  "detailsFetched": 152,
+  "detailsFailed": 0,
+  "prizeLines": 103,
+  "prizeLinesParsed": 103,
+  "prizeParseRate": 1,
+  "creditsConsumed": 0,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}

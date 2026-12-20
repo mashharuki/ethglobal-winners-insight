@@ -1,0 +1,4125 @@
+[
+  {
+    "id": "jn3y2",
+    "slug": "alastair",
+    "url": "https://ethglobal.com/showcase/alastair-jn3y2",
+    "eventSlug": "starkhack",
+    "title": "alastair",
+    "tagline": "alastair is a proof of concept for an NPC using LLM function calling to interact with a starknet smart contract",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "alastair",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "py013",
+    "slug": "nity",
+    "url": "https://ethglobal.com/showcase/nity-py013",
+    "eventSlug": "starkhack",
+    "title": "Nity",
+    "tagline": "Nity is a token creation tool on Starknet where users can create ERC20 tokens",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Nity",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "nqq54",
+    "slug": "starkai",
+    "url": "https://ethglobal.com/showcase/starkai-nqq54",
+    "eventSlug": "starkhack",
+    "title": "StarkAI",
+    "tagline": "StarkAI is a product that enables users express their imaginations as NFTs.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "StarkAI",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Pool for projects which use Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Pool for projects which use Dynamic"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "2vtzi",
+    "slug": "voyag-ai",
+    "url": "https://ethglobal.com/showcase/voyag-ai-2vtzi",
+    "eventSlug": "starkhack",
+    "title": "Voyag-AI",
+    "tagline": "Using Voyager API with AI to make blockchain transactions a comfortable experience for Non-Crypto public.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Voyag-AI",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Pool for projects which use Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Pool for projects which use Dynamic"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "c4ue9",
+    "slug": "chainnotify",
+    "url": "https://ethglobal.com/showcase/chainnotify-c4ue9",
+    "eventSlug": "starkhack",
+    "title": "ChainNotify",
+    "tagline": "Empowering developers on Starknet to stay informed. Receive instant notifications whenever your smart contract is interacted with, ensuring you're always in the loop. Essential for managing and monitoring decentralized applications.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ChainNotify",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Voyager",
+          "prizeName": "Voyager API",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Voyager - Voyager API"
+        },
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Pool for projects which use Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Pool for projects which use Dynamic"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "3x2vf",
+    "slug": "titan",
+    "url": "https://ethglobal.com/showcase/titan-3x2vf",
+    "eventSlug": "starkhack",
+    "title": "Titan",
+    "tagline": "Manage all your DeFi positions on StarkNet seamlessly with Titan! A unified platform offering unparalleled control, security, and efficiency for all your DeFi needs.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Titan",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Pool for projects which use Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Pool for projects which use Dynamic"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "6vdh1",
+    "slug": "starkfinish",
+    "url": "https://ethglobal.com/showcase/starkfinish-6vdh1",
+    "eventSlug": "starkhack",
+    "title": "starkFinish",
+    "tagline": "Stark Finish is a Web3 platform using StarkNet Layer 2. Stake tokens for learning challenges, complete courses, verify certificates, and reclaim tokens. With dynamic wallet integration, it's user-friendly for Web2 and Web3 users. Learn. Stake. Grow. #EdTech #Web3",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "starkFinish",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Pool for projects which use Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Pool for projects which use Dynamic"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "bi2qt",
+    "slug": "stark-shuriken",
+    "url": "https://ethglobal.com/showcase/stark-shuriken-bi2qt",
+    "eventSlug": "starkhack",
+    "title": "Stark Shuriken",
+    "tagline": "Stark-Shuriken: A tool for Starknet developers. Simulate transactions, get easy-to-understand explanations, and debug effortlessly. Improve security and streamline your development process in the Starknet ecosystem.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Stark Shuriken",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Voyager",
+          "prizeName": "Voyager API",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Voyager - Voyager API"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "agm77",
+    "slug": "noosphere",
+    "url": "https://ethglobal.com/showcase/noosphere-agm77",
+    "eventSlug": "starkhack",
+    "title": "Noosphere",
+    "tagline": "Play 3D version of 2048 and compete with others using verifiable ML models",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Noosphere",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "i0wgu",
+    "slug": "monkey-jungle",
+    "url": "https://ethglobal.com/showcase/monkey-jungle-i0wgu",
+    "eventSlug": "starkhack",
+    "title": "Monkey Jungle",
+    "tagline": "Dive into a tactical turn-based game powered by Unity and Dojo engine. Plan your moves, manage resources, and engage in strategic battles, all with the unique advantage of blockchain integration. Experience the future of gaming!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Monkey Jungle",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "nknxb",
+    "slug": "none",
+    "url": "https://ethglobal.com/showcase/none-nknxb",
+    "eventSlug": "starkhack",
+    "title": "none",
+    "tagline": "Capture an image in a React Native app, sign it with MetaMask, encrypt its hash using Lit Protocol, and store both the encrypted data and the image on Pinata. Users can later verify the image owner by decrypting the hash, ensuring secure and verifiable image ownership.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "none",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "xqhxp",
+    "slug": "safe-send",
+    "url": "https://ethglobal.com/showcase/safe-send-xqhxp",
+    "eventSlug": "starkhack",
+    "title": "Safe Send",
+    "tagline": "Transaction checker to see the status of any transaction to ensure that the transaction doesn't revert",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Safe Send",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Pool for projects which use Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Pool for projects which use Dynamic"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "9px7i",
+    "slug": "hydrofans",
+    "url": "https://ethglobal.com/showcase/hydrofans-9px7i",
+    "eventSlug": "starkhack",
+    "title": "HydroFans",
+    "tagline": "Conquer dehydration and decentralize your water intake data powered by Starknet!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "HydroFans",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "5qtdk",
+    "slug": "starkdeck",
+    "url": "https://ethglobal.com/showcase/starkdeck-5qtdk",
+    "eventSlug": "starkhack",
+    "title": "Starkdeck",
+    "tagline": "StarkDeck represents a groundbreaking approach in the online poker industry, merging the thrill of poker with the robust security and anonymity offered by cryptocurrencies",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Starkdeck",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Pool for projects which use Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Pool for projects which use Dynamic"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "w53yo",
+    "slug": "entropy",
+    "url": "https://ethglobal.com/showcase/entropy-w53yo",
+    "eventSlug": "starkhack",
+    "title": "Entropy",
+    "tagline": "AI-powered trade setups with verifiable and provable inference on Starknet",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Entropy",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "35zxc",
+    "slug": "joyboy-whatever",
+    "url": "https://ethglobal.com/showcase/joyboy-whatever-35zxc",
+    "eventSlug": "starkhack",
+    "title": "Joyboy whatever",
+    "tagline": "Joyboy features: Keys for Starknet users. Gamification and DeFi based on Social Network. Madara appchain Pallet for Nostr",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Joyboy whatever",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "xnhgd",
+    "slug": "modyouaccount",
+    "url": "https://ethglobal.com/showcase/modyouaccount-xnhgd",
+    "eventSlug": "starkhack",
+    "title": "ModYouAccount",
+    "tagline": "ModYourWallet is all about users being able to decide on how their account should behave and used through Starknet's Native Account Abstraction. This allows users to have Debank (Savings Account), Guarded account, Multisig Accounts, Farm Accounts, Time based accounts and more",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ModYouAccount",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Starkware",
+          "prizeName": "Best use of Starknet",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "Starkware - Best use of Starknet 3rd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "ao1h9",
+    "slug": "starklink",
+    "url": "https://ethglobal.com/showcase/starklink-ao1h9",
+    "eventSlug": "starkhack",
+    "title": "starklink",
+    "tagline": "Starklink allows users generate payment links for invoices/paybacks",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "starklink",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "smfxf",
+    "slug": "stardust",
+    "url": "https://ethglobal.com/showcase/stardust-smfxf",
+    "eventSlug": "starkhack",
+    "title": "StarDust",
+    "tagline": "Welcome to Stardust! We are excited to introduce you to our innovative platform designed to empower decentralized autonomous organizations (DAOs) with seamless liquidity lending and efficient management tools.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "StarDust",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Voyager",
+          "prizeName": "Voyager API",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Voyager - Voyager API"
+        },
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Pool for projects which use Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Pool for projects which use Dynamic"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "8w8q6",
+    "slug": "zap-stark",
+    "url": "https://ethglobal.com/showcase/zap-stark-8w8q6",
+    "eventSlug": "starkhack",
+    "title": "Zap-Stark",
+    "tagline": "Zap-Stark: A Telegram mini-app for seamless token swaps on Starknet. Instant self-custodial wallets, best prices via Avnu, and gas-free trades for early users. Experience Starknet's smooth UX and low fees without leaving Telegram!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Zap-Stark",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Starkware",
+          "prizeName": "Best use of Starknet",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "Starkware - Best use of Starknet 3rd place"
+        },
+        {
+          "sponsor": "Voyager",
+          "prizeName": "Voyager API",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Voyager - Voyager API"
+        },
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Best implementation of Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Best implementation of Dynamic"
+        },
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Pool for projects which use Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Pool for projects which use Dynamic"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "hsts5",
+    "slug": "yoooo",
+    "url": "https://ethglobal.com/showcase/yoooo-hsts5",
+    "eventSlug": "starkhack",
+    "title": "yoooo",
+    "tagline": "nothing to make, just enjoy the hack  happy hacking happy hacking happy hacking happy hacking",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "yoooo",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "e3t4f",
+    "slug": "slashai",
+    "url": "https://ethglobal.com/showcase/slashai-e3t4f",
+    "eventSlug": "starkhack",
+    "title": "SlashAI",
+    "tagline": "AI agent which uses Zkml to predict the performance of validators and operators and reduce slashing risks.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SlashAI",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "qzj75",
+    "slug": "radix-loans",
+    "url": "https://ethglobal.com/showcase/radix-loans-qzj75",
+    "eventSlug": "starkhack",
+    "title": "Radix Loans",
+    "tagline": "Radix-Loans-0.1.0 aims to revolutionize finance with a secure, transparent, and efficient decentralized lending platform. We empower individuals and businesses with innovative blockchain-based solutions, creating an inclusive ecosystem for seamless loan access and collateral.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Radix Loans",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "izwhz",
+    "slug": "jem-4000",
+    "url": "https://ethglobal.com/showcase/jem-4000-izwhz",
+    "eventSlug": "starkhack",
+    "title": "JEM-4000",
+    "tagline": "Visualize StarkNet transactions and top tokens in real-time using a 3D globe interface with data from Voyager API.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "JEM-4000",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Voyager",
+          "prizeName": "Voyager API",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Voyager - Voyager API"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "xghz2",
+    "slug": "notify",
+    "url": "https://ethglobal.com/showcase/notify-xghz2",
+    "eventSlug": "starkhack",
+    "title": "Notify",
+    "tagline": "An infra that allows an dapp to send notifications to the user wallet addresses",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Notify",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "51avu",
+    "slug": "chipi-pay",
+    "url": "https://ethglobal.com/showcase/chipi-pay-51avu",
+    "eventSlug": "starkhack",
+    "title": "Chipi-Pay",
+    "tagline": "The payments infrastructure for LATAM 3x cheaper than Visa and Mastercard",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "xrzks"
+    ],
+    "detail": {
+      "title": "Chipi-Pay",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Pool for projects which use Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Pool for projects which use Dynamic"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "upaqp",
+    "slug": "crash",
+    "url": "https://ethglobal.com/showcase/crash-upaqp",
+    "eventSlug": "starkhack",
+    "title": "Crash",
+    "tagline": "Starknet / Cairo learning platform for kids inspired by (MIT Scratch)",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "xrzks"
+    ],
+    "detail": {
+      "title": "Crash",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Pool for projects which use Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Pool for projects which use Dynamic"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "cp28t",
+    "slug": "starkdashboard",
+    "url": "https://ethglobal.com/showcase/starkdashboard-cp28t",
+    "eventSlug": "starkhack",
+    "title": "starkdashboard",
+    "tagline": "StarkSafe is a secure, multi-user wallet on Starknet that offers customizable access control and spending limits  and  digital asset management.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "starkdashboard",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "bsgrp",
+    "slug": "mastermind",
+    "url": "https://ethglobal.com/showcase/mastermind-bsgrp",
+    "eventSlug": "starkhack",
+    "title": "Mastermind",
+    "tagline": "Mastermind is a classic code-breaking game for two players. It is a game of logic, deduction, and strategy where one player creates a secret code, and the other player tries to guess the code within a limited number of attempts.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Mastermind",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "wt8e5",
+    "slug": "starkchat",
+    "url": "https://ethglobal.com/showcase/starkchat-wt8e5",
+    "eventSlug": "starkhack",
+    "title": "StarkChat",
+    "tagline": "StarkChat is an AI-powered platform that provides precise, context-aware answers. Users register securely via dynamic wallets, and the platform leverages the Voyager API for context extraction.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qctg9",
+      "xrzks"
+    ],
+    "detail": {
+      "title": "StarkChat",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Voyager",
+          "prizeName": "Voyager API",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Voyager - Voyager API"
+        },
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Pool for projects which use Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Pool for projects which use Dynamic"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "dsrt7",
+    "slug": "bounty-marketplace",
+    "url": "https://ethglobal.com/showcase/bounty-marketplace-dsrt7",
+    "eventSlug": "starkhack",
+    "title": "bounty marketplace",
+    "tagline": "Building a bounty marketplace platform The platform will connect companies and individuals for completing tasks in exchange for rewards.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "bounty marketplace",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "p5dsw",
+    "slug": "quantwealth",
+    "url": "https://ethglobal.com/showcase/quantwealth-p5dsw",
+    "eventSlug": "starkhack",
+    "title": "QuantWealth",
+    "tagline": "An AI-Driven Wealth Manager for web3, designed to simplify investing, maximize returns and minimize risk.   With QuantWealth, both individual consumers and financial institutions can invest in Web3 effortlessly, even with zero crypto knowledge.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "QuantWealth",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "xrir5",
+    "slug": "swap-org",
+    "url": "https://ethglobal.com/showcase/swap-org-xrir5",
+    "eventSlug": "starkhack",
+    "title": "Swap.org",
+    "tagline": "Add starknet support to swap.org AMM swap and bridge on popular chains and EVM",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Swap.org",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "aou5d",
+    "slug": "starkenvision",
+    "url": "https://ethglobal.com/showcase/starkenvision-aou5d",
+    "eventSlug": "starkhack",
+    "title": "StarkEnvision",
+    "tagline": "Unlock StarkNet's potential with real-time data dashboards, AI-driven predictive tradings, and secure DMAIL updates. Dive deep with interactive analytics, custom reports, and collaboration tools. Revolutionize your decisions on StarkNet with Voyager APIs.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qctg9"
+    ],
+    "detail": {
+      "title": "StarkEnvision",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Voyager",
+          "prizeName": "Voyager API",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Voyager - Voyager API"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "mmgd2",
+    "slug": "toweritup",
+    "url": "https://ethglobal.com/showcase/toweritup-mmgd2",
+    "eventSlug": "starkhack",
+    "title": "TowerItUp",
+    "tagline": "A tower game where you stack each block of the tower the higher and the more accurately you drop the block the higher you build, the more score you get !!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "TowerItUp",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "nw8a6",
+    "slug": "exper",
+    "url": "https://ethglobal.com/showcase/exper-nw8a6",
+    "eventSlug": "starkhack",
+    "title": "Exper",
+    "tagline": "\"Unlocking Knowledge, One Token at a Time: Revolutionizing Research Access with Web3 and AI\"",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Exper",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "dg9es",
+    "slug": "strk-schedule",
+    "url": "https://ethglobal.com/showcase/strk-schedule-dg9es",
+    "eventSlug": "starkhack",
+    "title": "STRK Schedule",
+    "tagline": "Track, trace and record medication schedule, blood sugar log, daily meals and exercise for diabetic patients using Starknet, Voyager, Dynamic SDKs and Starknet ecosystem tools.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "xrzks"
+    ],
+    "detail": {
+      "title": "STRK Schedule",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Pool for projects which use Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Pool for projects which use Dynamic"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "za4z4",
+    "slug": "starticle",
+    "url": "https://ethglobal.com/showcase/starticle-za4z4",
+    "eventSlug": "starkhack",
+    "title": "Starticle",
+    "tagline": "Unlock a new dimension of decentralized publication with Starticle, the avant-garde social media platform designed for the future.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Starticle",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "um04d",
+    "slug": "felony",
+    "url": "https://ethglobal.com/showcase/felony-um04d",
+    "eventSlug": "starkhack",
+    "title": "FELONY",
+    "tagline": "A Super Exciting On-Chain Quiz App with real time questions are genrated by a model domain_expansion model using Ollama that keep track player high score.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FELONY",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "0npc4",
+    "slug": "crossfund",
+    "url": "https://ethglobal.com/showcase/crossfund-0npc4",
+    "eventSlug": "starkhack",
+    "title": "CrossFund",
+    "tagline": "Ethereum - StarkNet Cross Chain Crowdfunding Platform leveraging novel L1-L2 messaging protocol",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "xrzks",
+      "xrzks"
+    ],
+    "detail": {
+      "title": "CrossFund",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Best cross chain project utilizing Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Best cross chain project utilizing Dynamic"
+        },
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Pool for projects which use Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Pool for projects which use Dynamic"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "p38xo",
+    "slug": "star-user",
+    "url": "https://ethglobal.com/showcase/star-user-p38xo",
+    "eventSlug": "starkhack",
+    "title": "Star User",
+    "tagline": "Under-collateralized lending protocol using verifiable credentials to give a credit score for opening dynamic credit line and give more voting power for small and loyal users on Starknet.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Star User",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "zxedr",
+    "slug": "privacyscalingsn",
+    "url": "https://ethglobal.com/showcase/privacyscalingsn-zxedr",
+    "eventSlug": "starkhack",
+    "title": "PrivacyScalingSN",
+    "tagline": "Privacy Scaling comes to Starknet! Port existing privacy scaling projects from Ethereum to Starkent for cost efficiency by verifying Groth16 proofs on Starknet",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PrivacyScalingSN",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "voepm",
+    "slug": "cointrail",
+    "url": "https://ethglobal.com/showcase/cointrail-voepm",
+    "eventSlug": "starkhack",
+    "title": "CoinTrail",
+    "tagline": "Ensures an organization's financial health. Oversees cash flow, invests for returns, minimizes risks & optimizes payments. Keeps finances flowing smoothly..",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CoinTrail",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "u9pw8",
+    "slug": "no-name-game",
+    "url": "https://ethglobal.com/showcase/no-name-game-u9pw8",
+    "eventSlug": "starkhack",
+    "title": "No Name Game",
+    "tagline": "This is a POC game built with cairo and hopefully integrated with Dojo",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "No Name Game",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "bqy7a",
+    "slug": "witness-analytics",
+    "url": "https://ethglobal.com/showcase/witness-analytics-bqy7a",
+    "eventSlug": "starkhack",
+    "title": "Witness Analytics",
+    "tagline": "A Token Flow dashboard with interesting stats from starknet that helps with DYOR",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f0wnx"
+    ],
+    "detail": {
+      "title": "Witness Analytics",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Token Flow",
+          "prizeName": "Exploring Starknet datasets Data Wizard",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Token Flow - Exploring Starknet datasets Data Wizard"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "it29q",
+    "slug": "proof-of-speed",
+    "url": "https://ethglobal.com/showcase/proof-of-speed-it29q",
+    "eventSlug": "starkhack",
+    "title": "Proof of Speed",
+    "tagline": "Proof of Speed will use zero knowledge proofs to show that a player has completed a game in a certain time",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Proof of Speed",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "xk4h1",
+    "slug": "blockfolio",
+    "url": "https://ethglobal.com/showcase/blockfolio-xk4h1",
+    "eventSlug": "starkhack",
+    "title": "Blockfolio",
+    "tagline": "Your personalized crypto portfolio dashboard! track token balances, transaction history, and portfolio performance with ease.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qctg9",
+      "xrzks"
+    ],
+    "detail": {
+      "title": "Blockfolio",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Voyager",
+          "prizeName": "Voyager API",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Voyager - Voyager API"
+        },
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Pool for projects which use Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Pool for projects which use Dynamic"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "d5cws",
+    "slug": "stark-pilot",
+    "url": "https://ethglobal.com/showcase/stark-pilot-d5cws",
+    "eventSlug": "starkhack",
+    "title": "Stark-pilot",
+    "tagline": "Devdock: Elevate your VS Code with AI-powered chat and code completion. Earn STARK tokens for successful deployments. Authenticate via Web3 and GitHub, track progress, and fine-tune models with your data. A Developer Knowledge Graph for top-tier protocol adoption and rewards.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Stark-pilot",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "wiwf9",
+    "slug": "shogunbattle",
+    "url": "https://ethglobal.com/showcase/shogunbattle-wiwf9",
+    "eventSlug": "starkhack",
+    "title": "ShogunBattle",
+    "tagline": "submit declined submit declined submit declined submit declined",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ShogunBattle",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "5f9ya",
+    "slug": "starkfaas-framework",
+    "url": "https://ethglobal.com/showcase/starkfaas-framework-5f9ya",
+    "eventSlug": "starkhack",
+    "title": "StarkFAAS-Framework",
+    "tagline": "StarkFAAS-Framework enables decentralized computing on StarkNet using WebAssembly, IPFS, and serverless architecture. Build secure, scalable dApps effortlessly.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "StarkFAAS-Framework",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "3dtj5",
+    "slug": "her-voyage",
+    "url": "https://ethglobal.com/showcase/her-voyage-3dtj5",
+    "eventSlug": "starkhack",
+    "title": "Her Voyage",
+    "tagline": "Her Voyage is an empowering app designed for solo female travelers, providing reliable safety resources, community support, and verified accommodations. Protecting user privacy, it enables women to explore the world confidently and securely, transforming their travel experiences.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Her Voyage",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "e0tt6",
+    "slug": "needle",
+    "url": "https://ethglobal.com/showcase/needle-e0tt6",
+    "eventSlug": "starkhack",
+    "title": "Needle",
+    "tagline": "A decentralized Twitter-like social app network on Arweave",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Needle",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "afffu",
+    "slug": "starkdt",
+    "url": "https://ethglobal.com/showcase/starkdt-afffu",
+    "eventSlug": "starkhack",
+    "title": "starkdt",
+    "tagline": "display detailed StarkNet account information and bubble maps of the coins held.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qctg9",
+      "xrzks"
+    ],
+    "detail": {
+      "title": "starkdt",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Voyager",
+          "prizeName": "Voyager API",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Voyager - Voyager API"
+        },
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Pool for projects which use Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Pool for projects which use Dynamic"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "468fq",
+    "slug": "starkai-art",
+    "url": "https://ethglobal.com/showcase/starkai-art-468fq",
+    "eventSlug": "starkhack",
+    "title": "StarkAI Art",
+    "tagline": "Interactive AI-Powered NFT Art Creation Game on StarkNet with Word Play",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qctg9",
+      "xrzks"
+    ],
+    "detail": {
+      "title": "StarkAI Art",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Voyager",
+          "prizeName": "Voyager API",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Voyager - Voyager API"
+        },
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Pool for projects which use Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Pool for projects which use Dynamic"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "2sice",
+    "slug": "sportnet",
+    "url": "https://ethglobal.com/showcase/sportnet-2sice",
+    "eventSlug": "starkhack",
+    "title": "SportNet",
+    "tagline": "Crowdfunding Platform for Athletes with sports betting platform",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SportNet",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "9vjg3",
+    "slug": "starknet-onchainid",
+    "url": "https://ethglobal.com/showcase/starknet-onchainid-9vjg3",
+    "eventSlug": "starkhack",
+    "title": "StarkNet OnChainID",
+    "tagline": "Starknet OnChainID is a decentralized identity (DID) solution built on the Starknet Layer 2 network, leveraging ZK-Rollup technology for scalable and secure blockchain interactions. This solution provides users with a decentralized and self-sovereign identity",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "xrzks"
+    ],
+    "detail": {
+      "title": "StarkNet OnChainID",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Pool for projects which use Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Pool for projects which use Dynamic"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "k5ema",
+    "slug": "starkbot",
+    "url": "https://ethglobal.com/showcase/starkbot-k5ema",
+    "eventSlug": "starkhack",
+    "title": "StarkBot",
+    "tagline": "An AI bot to participate in DeFi on StarkNet with txn simulation, DEX integrations, token gating, and more",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "4388j",
+      "qctg9",
+      "xrzks",
+      "bk5qx"
+    ],
+    "detail": {
+      "title": "StarkBot",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Starkware",
+          "prizeName": "Best use of Starknet Promising Projects",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Starkware - Best use of Starknet Promising Projects"
+        },
+        {
+          "sponsor": "Voyager",
+          "prizeName": "Voyager API",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Voyager - Voyager API"
+        },
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Pool for projects which use Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Pool for projects which use Dynamic"
+        },
+        {
+          "sponsor": "Nethermind",
+          "prizeName": "Best Runner Up Integration of AI in transaction simulation",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Nethermind - Best Runner Up Integration of AI in transaction simulation"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "4vz1r",
+    "slug": "metakey-wallet",
+    "url": "https://ethglobal.com/showcase/metakey-wallet-4vz1r",
+    "eventSlug": "starkhack",
+    "title": "MetaKey Wallet",
+    "tagline": "Metakey wallet: a Web3 smart wallet using a dynamic.xyz widget for easy onboarding. It ensures seamless automated transactions and secure social backups, all powered by account abstraction.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "xrzks"
+    ],
+    "detail": {
+      "title": "MetaKey Wallet",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Pool for projects which use Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Pool for projects which use Dynamic"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "mknae",
+    "slug": "subscribenet",
+    "url": "https://ethglobal.com/showcase/subscribenet-mknae",
+    "eventSlug": "starkhack",
+    "title": "SubScribeNet",
+    "tagline": "It is a platform that allows users to manage and share subscriptions for digital services (e.g., streaming, software).",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SubScribeNet",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "tdeko",
+    "slug": "seeker",
+    "url": "https://ethglobal.com/showcase/seeker-tdeko",
+    "eventSlug": "starkhack",
+    "title": "Seeker",
+    "tagline": "Seeker is an on-chain job board on the Starknet ecosystem. Effortlessly create, apply for, and search jobs in one unified platform. Secure, decentralized, and user-friendly, Seeker revolutionizes job hunting and recruitment in the blockchain space.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Seeker",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "hv023",
+    "slug": "keychangetracker",
+    "url": "https://ethglobal.com/showcase/keychangetracker-hv023",
+    "eventSlug": "starkhack",
+    "title": "KeyChangeTracker",
+    "tagline": "Number of Argent and Braavos accounts that changed their keys, breakdown by week.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f0wnx"
+    ],
+    "detail": {
+      "title": "KeyChangeTracker",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Token Flow",
+          "prizeName": "Exploring Starknet datasets Data Wizard's Apprentice",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Token Flow - Exploring Starknet datasets Data Wizard's Apprentice"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "1n7g5",
+    "slug": "epiguard",
+    "url": "https://ethglobal.com/showcase/epiguard-1n7g5",
+    "eventSlug": "starkhack",
+    "title": "EpiGuard",
+    "tagline": "A mobile app that uses zero-knowledge StarkNet smart contracts to ensure privacy while alerting users about potential exposure to various epidemics.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "EpiGuard",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "oci3x",
+    "slug": "synapse",
+    "url": "https://ethglobal.com/showcase/synapse-oci3x",
+    "eventSlug": "starkhack",
+    "title": "Synapse",
+    "tagline": "Experience the future of gas-free transactions with Synapse! No funds? No problem! Synapse lets you watch a quick ad to cover gas fees for your Starknet transactions.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "xrzks"
+    ],
+    "detail": {
+      "title": "Synapse",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Pool for projects which use Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Pool for projects which use Dynamic"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "2ggm2",
+    "slug": "degenzkhess",
+    "url": "https://ethglobal.com/showcase/degenzkhess-2ggm2",
+    "eventSlug": "starkhack",
+    "title": "DegenZKhess",
+    "tagline": "A provable chess game where you can assign unique tokens and NFTs to pieces, adding complexity to strategies for a more engaging and entertaining gameplay.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DegenZKhess",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "a2f8s",
+    "slug": "crosschainlimit",
+    "url": "https://ethglobal.com/showcase/crosschainlimit-a2f8s",
+    "eventSlug": "starkhack",
+    "title": "CrossChainLimit",
+    "tagline": "Limit orders atomically swapped between Starknet and another chain such as L1 or Bitcoin",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CrossChainLimit",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "5kpoy",
+    "slug": "starkpaw",
+    "url": "https://ethglobal.com/showcase/starkpaw-5kpoy",
+    "eventSlug": "starkhack",
+    "title": "StarkPaw",
+    "tagline": "A decentralized pet NFT gaming platform encompassing dynamic NFTs for updating pet actions.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "xrzks"
+    ],
+    "detail": {
+      "title": "StarkPaw",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Pool for projects which use Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Pool for projects which use Dynamic"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "svod3",
+    "slug": "starkview",
+    "url": "https://ethglobal.com/showcase/starkview-svod3",
+    "eventSlug": "starkhack",
+    "title": "StarkView",
+    "tagline": "Analytics and Recommendation Systems for movement from L1 to Starknet",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "StarkView",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "0a7q3",
+    "slug": "tokanraider",
+    "url": "https://ethglobal.com/showcase/tokanraider-0a7q3",
+    "eventSlug": "starkhack",
+    "title": "TokanRaider",
+    "tagline": "TokanRaider is a 2D role playing game where players navigate the world to discover and collect unique NFTs. Built with Unity and dojo, it features pixel-art graphics, starknet integration for easy and secure NFT minting and transfer.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "TokanRaider",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "kvvjb",
+    "slug": "p2p-safety",
+    "url": "https://ethglobal.com/showcase/p2p-safety-kvvjb",
+    "eventSlug": "starkhack",
+    "title": "P2P Safety",
+    "tagline": "🤝P2P Safety is a feature enhancing security and trust in peer-to-peer (P2P) marketplaces. Using blockchain and smart contracts, it provides a decentralized escrow service, ensuring safe transactions for buyers and sellers of second-hand goods",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "xrzks"
+    ],
+    "detail": {
+      "title": "P2P Safety",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Pool for projects which use Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Pool for projects which use Dynamic"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "eokcs",
+    "slug": "etherstark-connect",
+    "url": "https://ethglobal.com/showcase/etherstark-connect-eokcs",
+    "eventSlug": "starkhack",
+    "title": "EtherStark Connect",
+    "tagline": "Explore the ultimate gateway to Ethereum and Starknet with our app. Seamlessly log in with multiple wallets, bridge assets between networks, and manage multiple wallets effortlessly.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qctg9",
+      "xrzks"
+    ],
+    "detail": {
+      "title": "EtherStark Connect",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Voyager",
+          "prizeName": "Voyager API",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Voyager - Voyager API"
+        },
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Pool for projects which use Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Pool for projects which use Dynamic"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "sov81",
+    "slug": "tippify",
+    "url": "https://ethglobal.com/showcase/tippify-sov81",
+    "eventSlug": "starkhack",
+    "title": "Tippify",
+    "tagline": "Introducing **Tippify** ✨ – a decentralized micro-payment platform built on StarkNet. Empower content creators with seamless, low-fee tipping. Users can easily tip their favorite creators, view profiles, and track transaction history. Elevate support and engagement with Tippify!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Tippify",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "vm2hh",
+    "slug": "stark-vault",
+    "url": "https://ethglobal.com/showcase/stark-vault-vm2hh",
+    "eventSlug": "starkhack",
+    "title": "Stark Vault",
+    "tagline": "Stark Vault is a  comprehensive payment, savings and card solution. Improving user experience through StarknetJS' sdk and its native Account Abstraction.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qctg9"
+    ],
+    "detail": {
+      "title": "Stark Vault",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Voyager",
+          "prizeName": "Voyager API",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Voyager - Voyager API"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "pekhm",
+    "slug": "solas",
+    "url": "https://ethglobal.com/showcase/solas-pekhm",
+    "eventSlug": "starkhack",
+    "title": "Solas",
+    "tagline": "An attestation / citation system built on starknet using Cairo and starknet tooling.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Solas",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "StarkHack Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 StarkHack Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "ikpdp",
+    "slug": "zap",
+    "url": "https://ethglobal.com/showcase/zap-ikpdp",
+    "eventSlug": "starkhack",
+    "title": "Zap",
+    "tagline": "Zap aims to bring a TradFi/Revolut-like experience to Web3/Starknet using email wallets.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Zap",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "StarkHack Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 StarkHack Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "sgurb",
+    "slug": "starksketch",
+    "url": "https://ethglobal.com/showcase/starksketch-sgurb",
+    "eventSlug": "starkhack",
+    "title": "StarkSketch",
+    "tagline": "StarkSketch is a collaborative drawing game on Starknet.  Build with your friends, mint your art as an NFT & test your guessing skills.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "xrzks"
+    ],
+    "detail": {
+      "title": "StarkSketch",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Pool for projects which use Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Pool for projects which use Dynamic"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "s76zn",
+    "slug": "flashloan-starknet",
+    "url": "https://ethglobal.com/showcase/flashloan-starknet-s76zn",
+    "eventSlug": "starkhack",
+    "title": "FlashLoan Starknet",
+    "tagline": "Cairo 2 Flashloans interface for a decentralized healthy growth of the DeFi ecosystem on the Starknet community, targeted towards DeFi devs active in the decentralized community of ethereum L1, the contract will be mapped over the balancer flashloans Vaults.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FlashLoan Starknet",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "w3y4m",
+    "slug": "veil-of-echoes",
+    "url": "https://ethglobal.com/showcase/veil-of-echoes-w3y4m",
+    "eventSlug": "starkhack",
+    "title": "Veil of Echoes",
+    "tagline": "Return to your eerie hometown in Veil of Echoes, Using a mysterious radio, unravel spectral distortions and hidden truths from an abandoned facility. Navigate reality and the supernatural where every choice echoes through time. Can you unveil the past to save your future?",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Veil of Echoes",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "pnh8e",
+    "slug": "permit3",
+    "url": "https://ethglobal.com/showcase/permit3-pnh8e",
+    "eventSlug": "starkhack",
+    "title": "Permit3",
+    "tagline": "PERMIT3 is a general-purpose smart contract permission management system built on Starknet.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Permit3",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "6o7bg",
+    "slug": "tensorfy",
+    "url": "https://ethglobal.com/showcase/tensorfy-6o7bg",
+    "eventSlug": "starkhack",
+    "title": "Tensorfy",
+    "tagline": "Tensorfy is an application built to clarify the complexity of blockchain transactions on the StarkNet platform by leveragin LLm's to explain simulated execution with natural language",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9jtc3"
+    ],
+    "detail": {
+      "title": "Tensorfy",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Argent",
+          "prizeName": "Innovative idea built on top of Argent",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Argent - Innovative idea built on top of Argent"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "pxqx2",
+    "slug": "idcv-gigs",
+    "url": "https://ethglobal.com/showcase/idcv-gigs-pxqx2",
+    "eventSlug": "starkhack",
+    "title": "IDCV Gigs",
+    "tagline": "id.cv Gigs is an innovative decentralized freelancer job portal developed by the same team that created the id.cv decentralized resume platform during HackFS",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "IDCV Gigs",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "1kkbd",
+    "slug": "sparky",
+    "url": "https://ethglobal.com/showcase/sparky-1kkbd",
+    "eventSlug": "starkhack",
+    "title": "Sparky",
+    "tagline": "A coincidence-of-wants swap implementation for Starknet. It should reduce fees by matching orders",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Sparky",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "5pudw",
+    "slug": "lst-optimizer",
+    "url": "https://ethglobal.com/showcase/lst-optimizer-5pudw",
+    "eventSlug": "starkhack",
+    "title": "LST Optimizer",
+    "tagline": "A robo-advisor managed portfolio of different LSTs designed to outperform any one LST",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "LST Optimizer",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "2qei8",
+    "slug": "starkshoot",
+    "url": "https://ethglobal.com/showcase/starkshoot-2qei8",
+    "eventSlug": "starkhack",
+    "title": "Starkshoot",
+    "tagline": "A groundbreaking multiplayer real-world onchain gaming experience that pushes the boundaries of excitement and innovation. Powered by the Starknet chain, StarkShoot is not just a game.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Starkshoot",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "zkoy1",
+    "slug": "shaboy",
+    "url": "https://ethglobal.com/showcase/shaboy-zkoy1",
+    "eventSlug": "starkhack",
+    "title": "Shaboy",
+    "tagline": "A gaming platform where users own games as NFTs, bought and sold on our marketplace. We enable Web2 devs to launch Web3 games without blockchain complexities, addressing high platform fees faced by 15M  game devs. Our mission is to onboard 15Million web2 game devs to starknet",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "4388j"
+    ],
+    "detail": {
+      "title": "Shaboy",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Starkware",
+          "prizeName": "Best use of Starknet Promising Projects",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Starkware - Best use of Starknet Promising Projects"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "t0wgf",
+    "slug": "ai-on-chain",
+    "url": "https://ethglobal.com/showcase/ai-on-chain-t0wgf",
+    "eventSlug": "starkhack",
+    "title": "AI On chain",
+    "tagline": "Autonomous worlds built with Dojo with players & characters powered by on-chain AI",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AI On chain",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "9uv84",
+    "slug": "starksight",
+    "url": "https://ethglobal.com/showcase/starksight-9uv84",
+    "eventSlug": "starkhack",
+    "title": "StarkSight",
+    "tagline": "\"StarkSight\" is a cutting-edge blockchain analytics platform dedicated to providing in-depth insights and visualization for the Starknet ecosystem",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qctg9",
+      "xrzks"
+    ],
+    "detail": {
+      "title": "StarkSight",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Voyager",
+          "prizeName": "Voyager API",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Voyager - Voyager API"
+        },
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Pool for projects which use Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Pool for projects which use Dynamic"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "koed7",
+    "slug": "peerlend",
+    "url": "https://ethglobal.com/showcase/peerlend-koed7",
+    "eventSlug": "starkhack",
+    "title": "PeerLend",
+    "tagline": "A P2P lending and borrowing platform that allows users to borrow using flexible rates and personalized offers.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PeerLend",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "p0cuf",
+    "slug": "mintmymoment",
+    "url": "https://ethglobal.com/showcase/mintmymoment-p0cuf",
+    "eventSlug": "starkhack",
+    "title": "MintMyMoment",
+    "tagline": "Transforms memorable digital experiences into dynamic NFTs, which evolve and engage over time based on real-world interactions.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MintMyMoment",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "wy9fm",
+    "slug": "starkhack",
+    "url": "https://ethglobal.com/showcase/starkhack-wy9fm",
+    "eventSlug": "starkhack",
+    "title": "StarkHack",
+    "tagline": "Still figuring out starknet. I thought it would be EVM compatible but maybe not.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "StarkHack",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "u95yo",
+    "slug": "rootpe",
+    "url": "https://ethglobal.com/showcase/rootpe-u95yo",
+    "eventSlug": "starkhack",
+    "title": "rootpe",
+    "tagline": "Introducing Rootpe: A seamless, secure, and scalable payment and trade app on StarkNet. Rootpe leverages state channels, signature protocols, IPFS, Merkle trees, and NFTs for fast, low-cost, and reliable transactions. Revolutionize payments with Rootpe!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "rootpe",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "i72zb",
+    "slug": "private-nft-club",
+    "url": "https://ethglobal.com/showcase/private-nft-club-i72zb",
+    "eventSlug": "starkhack",
+    "title": "Private NFT Club",
+    "tagline": "An exclusive Private NFT Club where members can access unique digital experiences through NFT authentication.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Private NFT Club",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "r82tv",
+    "slug": "stay-alive",
+    "url": "https://ethglobal.com/showcase/stay-alive-r82tv",
+    "eventSlug": "starkhack",
+    "title": "Stay Alive",
+    "tagline": "The wonderful blockchain game~ Looking forward to the day it goes live.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Stay Alive",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "e5otu",
+    "slug": "starkaid",
+    "url": "https://ethglobal.com/showcase/starkaid-e5otu",
+    "eventSlug": "starkhack",
+    "title": "StarkAid",
+    "tagline": "Our project \"StarkAid\" is a decentralised crowdfunding application on StarkNet tailored specifically for disaster relief and scientific research. It introduces a novel approach involving validators who oversee the verification process before projects can receive funding.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "xrzks"
+    ],
+    "detail": {
+      "title": "StarkAid",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Pool for projects which use Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Pool for projects which use Dynamic"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "8pvb2",
+    "slug": "starkexplorer",
+    "url": "https://ethglobal.com/showcase/starkexplorer-8pvb2",
+    "eventSlug": "starkhack",
+    "title": "StarkExplorer",
+    "tagline": "A tool to view and analyse transactions, blockchain metrics and other data, using the Infura API. Inspired to some extent by StarkScan and Etherscan.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "StarkExplorer",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "o3xhg",
+    "slug": "bik",
+    "url": "https://ethglobal.com/showcase/bik-o3xhg",
+    "eventSlug": "starkhack",
+    "title": "Bik",
+    "tagline": "Bik: AI-oriented On-chain Strategy Game. Built on Starknet, using Dojo Engine.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Bik",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "y24hx",
+    "slug": "cleartxn",
+    "url": "https://ethglobal.com/showcase/cleartxn-y24hx",
+    "eventSlug": "starkhack",
+    "title": "ClearTxn",
+    "tagline": "Explain starknet transactions utilising transaction simulation and LLM",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qctg9",
+      "bk5qx"
+    ],
+    "detail": {
+      "title": "ClearTxn",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Voyager",
+          "prizeName": "Voyager API",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Voyager - Voyager API"
+        },
+        {
+          "sponsor": "Nethermind",
+          "prizeName": "Best integration of AI in transaction simulation",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Nethermind - Best integration of AI in transaction simulation"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "f20tg",
+    "slug": "p-dash",
+    "url": "https://ethglobal.com/showcase/p-dash-f20tg",
+    "eventSlug": "starkhack",
+    "title": "p/dash",
+    "tagline": "p/dash is a forced-scroll action game built on PixeLAW, inspired by Geometry Dash",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "p/dash",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "6jrbm",
+    "slug": "sora",
+    "url": "https://ethglobal.com/showcase/sora-6jrbm",
+    "eventSlug": "starkhack",
+    "title": "Sora",
+    "tagline": "Our project aims to provide a decentralized solution for conflict-free spatial allocation in distributed multi-agent systems using zero-knowledge proofs and blockchain.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Sora",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "royvs",
+    "slug": "enigma",
+    "url": "https://ethglobal.com/showcase/enigma-royvs",
+    "eventSlug": "starkhack",
+    "title": "Enigma",
+    "tagline": "Enigma is an onchain mystery game blending captivating stories with AI-generated art. Decipher clues, guess the hidden objects, and race against time to secure your place on the leaderboard and claim NFTs powered by Starknet, Llama3 and Dojo!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Enigma",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "cyrhi",
+    "slug": "starkhack-xyz",
+    "url": "https://ethglobal.com/showcase/starkhack-xyz-cyrhi",
+    "eventSlug": "starkhack",
+    "title": "starkhack.xyz",
+    "tagline": "Starkhack is a bug bounty and security services platform dedicated to protecting crypto projects, with a special focus on securing Cairo smart contract code from Web3 vulnerabilities.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "xrzks"
+    ],
+    "detail": {
+      "title": "starkhack.xyz",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Pool for projects which use Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Pool for projects which use Dynamic"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "0eoud",
+    "slug": "rampexchange",
+    "url": "https://ethglobal.com/showcase/rampexchange-0eoud",
+    "eventSlug": "starkhack",
+    "title": "RampExchange",
+    "tagline": "This is an on oframp exchange on starknet that leverages East Africa's Mpesa mobile money",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "RampExchange",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "u4n7q",
+    "slug": "starklens",
+    "url": "https://ethglobal.com/showcase/starklens-u4n7q",
+    "eventSlug": "starkhack",
+    "title": "Starklens",
+    "tagline": "StarkLens: Intelligent Swap widget on Starknet 🌐, leveraging intent-based matching, and offline-capabilities for extensive swap coverage",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "xrzks"
+    ],
+    "detail": {
+      "title": "Starklens",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Pool for projects which use Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Pool for projects which use Dynamic"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "xmide",
+    "slug": "starkscanner",
+    "url": "https://ethglobal.com/showcase/starkscanner-xmide",
+    "eventSlug": "starkhack",
+    "title": "Starkscanner",
+    "tagline": "Transaction visulizer for wallet addresses, transactions and contracts",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qctg9",
+      "f0wnx"
+    ],
+    "detail": {
+      "title": "Starkscanner",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Voyager",
+          "prizeName": "Voyager API",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Voyager - Voyager API"
+        },
+        {
+          "sponsor": "Token Flow",
+          "prizeName": "Exploring Starknet datasets Data Wizard",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Token Flow - Exploring Starknet datasets Data Wizard"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "r55oq",
+    "slug": "sunya",
+    "url": "https://ethglobal.com/showcase/sunya-r55oq",
+    "eventSlug": "starkhack",
+    "title": "Sunya",
+    "tagline": "Meta transaction enabled Smart Contract security analysis, deployment, and verification for Starknet & Bridge Essentials with Ethereum. Dashboard powered by powerful datasets from tokenflow, herodotus, and nethermind.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qctg9",
+      "xrzks",
+      "4hzt5"
+    ],
+    "detail": {
+      "title": "Sunya",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Voyager",
+          "prizeName": "Voyager API",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Voyager - Voyager API"
+        },
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Pool for projects which use Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Pool for projects which use Dynamic"
+        },
+        {
+          "sponsor": "Herodotus",
+          "prizeName": "Best Use of Storage Proof API",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Herodotus - Best Use of Storage Proof API"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "jpzyo",
+    "slug": "starkgo",
+    "url": "https://ethglobal.com/showcase/starkgo-jpzyo",
+    "eventSlug": "starkhack",
+    "title": "Starkgo",
+    "tagline": "A Go Game World build with the Dojo Engine - Currently supports 2-player 9x9 games",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Starkgo",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "hdxg1",
+    "slug": "elev8",
+    "url": "https://ethglobal.com/showcase/elev8-hdxg1",
+    "eventSlug": "starkhack",
+    "title": "Elev8",
+    "tagline": "A platform to launch 🚀 coins on Starknet chain hassle free.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Elev8",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "eub4h",
+    "slug": "tradex",
+    "url": "https://ethglobal.com/showcase/tradex-eub4h",
+    "eventSlug": "starkhack",
+    "title": "TradeX",
+    "tagline": "TradeX is an on chain ETH trading strategy AI agent deployed on starknet mainnet",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "TradeX",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "vsaev",
+    "slug": "starbtc",
+    "url": "https://ethglobal.com/showcase/starbtc-vsaev",
+    "eventSlug": "starkhack",
+    "title": "StarBTC",
+    "tagline": "StarBTC is the first and only native Bitcoin lending protocol built on Cairo. Your BTC acts as collateral, remaining non-custodian and non-liquidatable. StarBTC enables other chains to tap into the most trustworthy asset—Bitcoin on the Bitcoin mainnet.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "StarBTC",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "o26dw",
+    "slug": "chain-monsters",
+    "url": "https://ethglobal.com/showcase/chain-monsters-o26dw",
+    "eventSlug": "starkhack",
+    "title": "Chain Monsters",
+    "tagline": "Chain Monsters is a turn-based RPG action game on the blockchain where players control monsters, engage in PvP battles, strategically move on a 5x8 grid, attacking enemies to increase mana and decrease opponents health. Last monster standing wins!",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "frkz3",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Chain Monsters",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Cartridge",
+          "prizeName": "Starkware General Dojo Prize!",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Cartridge - Starkware General Dojo Prize!"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "StarkHack Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 StarkHack Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "j5n33",
+    "slug": "stark-farmland",
+    "url": "https://ethglobal.com/showcase/stark-farmland-j5n33",
+    "eventSlug": "starkhack",
+    "title": "Stark-Farmland",
+    "tagline": "Stark-Farmland is a multiplayer online game where players cultivate their virtual farms, interact, and trade with others. Expand your empire, disrupt or aid fellow farmers, and blur the lines between virtual and real with actual fruit rewards from successful harvests!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "xrzks"
+    ],
+    "detail": {
+      "title": "Stark-Farmland",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Pool for projects which use Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Pool for projects which use Dynamic"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "iev3m",
+    "slug": "sure-attend",
+    "url": "https://ethglobal.com/showcase/sure-attend-iev3m",
+    "eventSlug": "starkhack",
+    "title": "Sure Attend",
+    "tagline": "A web app for event registration with simplifies event organization",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Sure Attend",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "vcztg",
+    "slug": "starkid",
+    "url": "https://ethglobal.com/showcase/starkid-vcztg",
+    "eventSlug": "starkhack",
+    "title": "starkid",
+    "tagline": "a DID managing tool to communicate your public and private data with sovereignty",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "starkid",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "bwc8h",
+    "slug": "starkrandomizer",
+    "url": "https://ethglobal.com/showcase/starkrandomizer-bwc8h",
+    "eventSlug": "starkhack",
+    "title": "StarkRandomizer",
+    "tagline": "A reusable smart contract module for randomizing flexible NFT draws, applicable to blockchain games, lotteries, event ticketing, and more!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "StarkRandomizer",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "80ahv",
+    "slug": "stakeflow",
+    "url": "https://ethglobal.com/showcase/stakeflow-80ahv",
+    "eventSlug": "starkhack",
+    "title": "StakeFlow",
+    "tagline": "A staking dApp built and deployed to starknet comprising of the staking contract and erc20 token.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qctg9",
+      "xrzks"
+    ],
+    "detail": {
+      "title": "StakeFlow",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Voyager",
+          "prizeName": "Voyager API",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Voyager - Voyager API"
+        },
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Pool for projects which use Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Pool for projects which use Dynamic"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "3aq1u",
+    "slug": "starkify",
+    "url": "https://ethglobal.com/showcase/starkify-3aq1u",
+    "eventSlug": "starkhack",
+    "title": "Starkify",
+    "tagline": "Starkify brings the familiar e-commerce user experience to DeFi, leveraging Starknet's multicall functionality for efficient and seamless transactions",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qctg9",
+      "xrzks"
+    ],
+    "detail": {
+      "title": "Starkify",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Voyager",
+          "prizeName": "Voyager API",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Voyager - Voyager API"
+        },
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Pool for projects which use Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Pool for projects which use Dynamic"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "kf97c",
+    "slug": "bytebeasts",
+    "url": "https://ethglobal.com/showcase/bytebeasts-kf97c",
+    "eventSlug": "starkhack",
+    "title": "ByteBeasts",
+    "tagline": "ByteBeasts combines NFT collection with the fun of an on-chain RPG game. Each ByteBeast is a unique NFT, and there are five types: Crystal, Draconic, Shadow, Light, and Titanium, each with different strategic advantages.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ByteBeasts",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "9q29k",
+    "slug": "onigiri",
+    "url": "https://ethglobal.com/showcase/onigiri-9q29k",
+    "eventSlug": "starkhack",
+    "title": "Onigiri!",
+    "tagline": "Onigiri! is a turn-based, fully onchain game written in Cairo using the Dojo game engine, Bevy, and Tokio. Oh, and it's also blazingly fast, because of course it's all written in Rust.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "frkz3"
+    ],
+    "detail": {
+      "title": "Onigiri!",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Cartridge",
+          "prizeName": "Deploy with Slot!",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Cartridge - Deploy with Slot!"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "n7cko",
+    "slug": "kageki-duels",
+    "url": "https://ethglobal.com/showcase/kageki-duels-n7cko",
+    "eventSlug": "starkhack",
+    "title": "Kageki Duels",
+    "tagline": "PvP On-Chain game to train and battle with other people party",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Kageki Duels",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "jscd6",
+    "slug": "oracle-consensus",
+    "url": "https://ethglobal.com/showcase/oracle-consensus-jscd6",
+    "eventSlug": "starkhack",
+    "title": "Oracle-Consensus",
+    "tagline": "Establish on-chain consensus over predictions from multiple oracles that can evolve over time.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "4388j",
+      "bk5qx"
+    ],
+    "detail": {
+      "title": "Oracle-Consensus",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Starkware",
+          "prizeName": "Best use of Starknet Promising Projects",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Starkware - Best use of Starknet Promising Projects"
+        },
+        {
+          "sponsor": "Nethermind",
+          "prizeName": "Best Runner Up Integration of AI in transaction simulation",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Nethermind - Best Runner Up Integration of AI in transaction simulation"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "n3aro",
+    "slug": "zkpages",
+    "url": "https://ethglobal.com/showcase/zkpages-n3aro",
+    "eventSlug": "starkhack",
+    "title": "zkPages",
+    "tagline": "Zero-knowledge digital content single page store fronts. Enable anyone to create a secure digital content store front page on Starknet. Privacy-focused checkouts.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "qctg9",
+      "xrzks",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "zkPages",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Voyager",
+          "prizeName": "Voyager API",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Voyager - Voyager API"
+        },
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Pool for projects which use Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Pool for projects which use Dynamic"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "StarkHack Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 StarkHack Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "hve5f",
+    "slug": "adjust-adventure",
+    "url": "https://ethglobal.com/showcase/adjust-adventure-hve5f",
+    "eventSlug": "starkhack",
+    "title": "Adjust Adventure",
+    "tagline": "Players work together to adjust the soldier's equipment, fuel his adventures, and share the loots.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Adjust Adventure",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "rnnt1",
+    "slug": "blockchain-pulse",
+    "url": "https://ethglobal.com/showcase/blockchain-pulse-rnnt1",
+    "eventSlug": "starkhack",
+    "title": "Blockchain Pulse",
+    "tagline": "Blockchain Pulse: An interactive digital art installation that visualizes real-time Starknet transactions. Each transaction is dynamically represented through unique colors, shapes, and movements, creating an ever-evolving visual experience. #Blockchain #Art #Starknet",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qctg9"
+    ],
+    "detail": {
+      "title": "Blockchain Pulse",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Voyager",
+          "prizeName": "Voyager API",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Voyager - Voyager API"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "woe6w",
+    "slug": "crypto4cause",
+    "url": "https://ethglobal.com/showcase/crypto4cause-woe6w",
+    "eventSlug": "starkhack",
+    "title": "Crypto4cause",
+    "tagline": "Cut out the middleman, maximize your impact: Donate crypto directly to charities with Crypto4Cause.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Crypto4cause",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "ibu40",
+    "slug": "qibble",
+    "url": "https://ethglobal.com/showcase/qibble-ibu40",
+    "eventSlug": "starkhack",
+    "title": "Qibble",
+    "tagline": "A Prediction market on starknet with binary options and using Dynamic",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "xrzks"
+    ],
+    "detail": {
+      "title": "Qibble",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Pool for projects which use Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Pool for projects which use Dynamic"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "agmoy",
+    "slug": "starckfolio",
+    "url": "https://ethglobal.com/showcase/starckfolio-agmoy",
+    "eventSlug": "starkhack",
+    "title": "Starckfolio",
+    "tagline": "A personalized and comprehensive dashboard for your Starknet Portfolio",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Starckfolio",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "8dt2j",
+    "slug": "block-visualizer",
+    "url": "https://ethglobal.com/showcase/block-visualizer-8dt2j",
+    "eventSlug": "starkhack",
+    "title": "Block Visualizer",
+    "tagline": "A block visualizer that creates an artistic expression of the block data. In future it will have a mint feature that will create an NFT of any desired block.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qctg9"
+    ],
+    "detail": {
+      "title": "Block Visualizer",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Voyager",
+          "prizeName": "Voyager API",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Voyager - Voyager API"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "e9rcy",
+    "slug": "uni-bridge",
+    "url": "https://ethglobal.com/showcase/uni-bridge-e9rcy",
+    "eventSlug": "starkhack",
+    "title": "UNI-Bridge",
+    "tagline": "UNI Bridge for All BlockChains, with stake/bridge/trade modules",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "UNI-Bridge",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "fc4g3",
+    "slug": "12h-finance",
+    "url": "https://ethglobal.com/showcase/12h-finance-fc4g3",
+    "eventSlug": "starkhack",
+    "title": "12h.finance",
+    "tagline": "Introducing 12h.finance! We’re building a protocol that tokenizes traditional financial instruments, allowing them to be used as collateral for crypto loans. Bridging traditional finance and DeFi for new capital and investor opportunities!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "xrzks"
+    ],
+    "detail": {
+      "title": "12h.finance",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Pool for projects which use Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Pool for projects which use Dynamic"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "0gqvb",
+    "slug": "hyperstark",
+    "url": "https://ethglobal.com/showcase/hyperstark-0gqvb",
+    "eventSlug": "starkhack",
+    "title": "HyperStark",
+    "tagline": "Automated Rewards and Reinvesting, Harvesting in the HyperStark Vault Service on Starknet.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "HyperStark",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "u2boh",
+    "slug": "starkstorm",
+    "url": "https://ethglobal.com/showcase/starkstorm-u2boh",
+    "eventSlug": "starkhack",
+    "title": "StarkStorm",
+    "tagline": "StarkStorm: Decentralized P2P lending bridging traditional finance and crypto, offering customizable loans and robust infrastructure on Starknet",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "StarkStorm",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "kr9v6",
+    "slug": "starknify",
+    "url": "https://ethglobal.com/showcase/starknify-kr9v6",
+    "eventSlug": "starkhack",
+    "title": "Starknify",
+    "tagline": "Starknify is an analytic tool that I am building to make users view data and information on the starknet ecosystem, from addresses, to live activities and many more.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "xrzks"
+    ],
+    "detail": {
+      "title": "Starknify",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Pool for projects which use Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Pool for projects which use Dynamic"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "qxqvr",
+    "slug": "metronome-finance",
+    "url": "https://ethglobal.com/showcase/metronome-finance-qxqvr",
+    "eventSlug": "starkhack",
+    "title": "Metronome Finance",
+    "tagline": "Metronome brings yield trading to the Starknet ecosystem, like Pendle for EVM-compatible chains!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Metronome Finance",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "vyttm",
+    "slug": "starkswirl",
+    "url": "https://ethglobal.com/showcase/starkswirl-vyttm",
+    "eventSlug": "starkhack",
+    "title": "StarkSwirl",
+    "tagline": "StarkSwirl is a privacy preserving token mixer that allow users to use the public blockchain Starknet and keep their privacy.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "4388j",
+      "4hzt5",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "StarkSwirl",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Starkware",
+          "prizeName": "Best use of Starknet Grand Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Starkware - Best use of Starknet Grand Prize"
+        },
+        {
+          "sponsor": "Herodotus",
+          "prizeName": "Best Storage Proof Tooling",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Herodotus - Best Storage Proof Tooling"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "StarkHack Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 StarkHack Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "vvib6",
+    "slug": "bb-onboard-pro",
+    "url": "https://ethglobal.com/showcase/bb-onboard-pro-vvib6",
+    "eventSlug": "starkhack",
+    "title": "bB Onboard Pro",
+    "tagline": "A revolutionary onboarding tool for multi-player games, using zk proofs & strategic game testing to optimise team composition for game play success.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "4388j"
+    ],
+    "detail": {
+      "title": "bB Onboard Pro",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Starkware",
+          "prizeName": "Best use of Starknet Promising Projects",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Starkware - Best use of Starknet Promising Projects"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "294i5",
+    "slug": "genesisgalleria",
+    "url": "https://ethglobal.com/showcase/genesisgalleria-294i5",
+    "eventSlug": "starkhack",
+    "title": "Genesisgalleria",
+    "tagline": "Unleash your creativity with our groundbreaking NFT project leveraging Starknet . Provide a prompt, and our AI crafts a unique image just for you. Mint your personalized artwork for a small fee and secure it on the blockchain. Revolutionize NFT creation with us at the hackathon!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "xrzks"
+    ],
+    "detail": {
+      "title": "Genesisgalleria",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Pool for projects which use Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Pool for projects which use Dynamic"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "fprs9",
+    "slug": "mimosa",
+    "url": "https://ethglobal.com/showcase/mimosa-fprs9",
+    "eventSlug": "starkhack",
+    "title": "Mimosa",
+    "tagline": "An asset mixer on Starknet - using ZK proofs to break the link between a deposit and withdraw",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "4388j"
+    ],
+    "detail": {
+      "title": "Mimosa",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Starkware",
+          "prizeName": "Best use of Starknet Promising Projects",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Starkware - Best use of Starknet Promising Projects"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "13avp",
+    "slug": "betterjob",
+    "url": "https://ethglobal.com/showcase/betterjob-13avp",
+    "eventSlug": "starkhack",
+    "title": "BetterJob",
+    "tagline": "BetterJob for Crypto Professionals is an on-chain job board on the Starknet ecosystem that provides Transparency and betetr candidate matching for users with blockchain familiarity and usage..",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "BetterJob",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "bxgix",
+    "slug": "myjewel",
+    "url": "https://ethglobal.com/showcase/myjewel-bxgix",
+    "eventSlug": "starkhack",
+    "title": "MyJewel",
+    "tagline": "This product aims to offer users to participate in high value market investments by lowering the barrier to entry.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MyJewel",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "jeh44",
+    "slug": "zkastle",
+    "url": "https://ethglobal.com/showcase/zkastle-jeh44",
+    "eventSlug": "starkhack",
+    "title": "zKastle",
+    "tagline": "zKastle is a solo strategy card game. Manage resources, and upgrade your village to make the maximum points possible. Make tactical decisions to help your village grow and flourish.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "4388j",
+      "frkz3",
+      "frkz3",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "zKastle",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Starkware",
+          "prizeName": "Best use of Starknet",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "Starkware - Best use of Starknet 3rd place"
+        },
+        {
+          "sponsor": "Cartridge",
+          "prizeName": "Starkware General Dojo Prize!",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Cartridge - Starkware General Dojo Prize!"
+        },
+        {
+          "sponsor": "Cartridge",
+          "prizeName": "Onboard with Controller",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Cartridge - Onboard with Controller"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "StarkHack Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 StarkHack Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "t3avh",
+    "slug": "starkmark",
+    "url": "https://ethglobal.com/showcase/starkmark-t3avh",
+    "eventSlug": "starkhack",
+    "title": "starkmark",
+    "tagline": "Starkmark is a decentralized storage and sharing application layer based on Starknet. On Starkmark, you can easily create bookmarks to mark URIs and share them. Besides serving as a favorites list, you can also use Starkmark as your navigation site.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "xrzks"
+    ],
+    "detail": {
+      "title": "starkmark",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Pool for projects which use Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Pool for projects which use Dynamic"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "a3kr9",
+    "slug": "stark-sight",
+    "url": "https://ethglobal.com/showcase/stark-sight-a3kr9",
+    "eventSlug": "starkhack",
+    "title": "Stark Sight",
+    "tagline": "StarkSight is the place to be for betting experiences on Starknet.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Stark Sight",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "r3bpx",
+    "slug": "raize-club",
+    "url": "https://ethglobal.com/showcase/raize-club-r3bpx",
+    "eventSlug": "starkhack",
+    "title": "Raize Club",
+    "tagline": "Raize Club is building an on-chain prediction market on Starknet. Raize allows users to earn from their opinions on politics, sports, pop culture, crypto, and more.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "4388j",
+      "9jtc3"
+    ],
+    "detail": {
+      "title": "Raize Club",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Starkware",
+          "prizeName": "Best use of Starknet",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Starkware - Best use of Starknet 2nd place"
+        },
+        {
+          "sponsor": "Argent",
+          "prizeName": "The future of web3 is mobile",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Argent - The future of web3 is mobile"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "hmn9n",
+    "slug": "madarwa",
+    "url": "https://ethglobal.com/showcase/madarwa-hmn9n",
+    "eventSlug": "starkhack",
+    "title": "MadaRWA",
+    "tagline": "Layer 3 Chain tailored for tokenizing real-world assets (RWAs), featuring wallet tiers based on KYC and KYB compliance. The chain includes a token standard for regulatory adherence.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MadaRWA",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "ucibt",
+    "slug": "4draw",
+    "url": "https://ethglobal.com/showcase/4draw-ucibt",
+    "eventSlug": "starkhack",
+    "title": "4Draw",
+    "tagline": "4Draw is a decentralized lottery game featuring a smart contract for transparent operations, a user-friendly UI for ticket purchases and prize claims, and integration with Pragma’s VRF contract to ensure fairness.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "4Draw",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "smj4z",
+    "slug": "attest-me",
+    "url": "https://ethglobal.com/showcase/attest-me-smj4z",
+    "eventSlug": "starkhack",
+    "title": "Attest Me",
+    "tagline": "Attest Me - Building a world where trust is transparent and verification is effortless.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "4388j",
+      "xrzks"
+    ],
+    "detail": {
+      "title": "Attest Me",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Starkware",
+          "prizeName": "Best use of Starknet",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Starkware - Best use of Starknet 2nd place"
+        },
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Pool for projects which use Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Pool for projects which use Dynamic"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "3sq17",
+    "slug": "512-karat",
+    "url": "https://ethglobal.com/showcase/512-karat-3sq17",
+    "eventSlug": "starkhack",
+    "title": "512 Karat",
+    "tagline": "A fully on-chain generative art ERC-721 made with Dojo and Origami",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "frkz3",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "512 Karat",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Cartridge",
+          "prizeName": "Onboard with Controller",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Cartridge - Onboard with Controller"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "StarkHack Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 StarkHack Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "q591i",
+    "slug": "p-hare",
+    "url": "https://ethglobal.com/showcase/p-hare-q591i",
+    "eventSlug": "starkhack",
+    "title": "pƧhare",
+    "tagline": "Invest in promising project on the blockchain, and share profit with your pair investors, raise funds for your project and pay in small chunks with reasonable profits",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "xrzks"
+    ],
+    "detail": {
+      "title": "pƧhare",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Pool for projects which use Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Pool for projects which use Dynamic"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "ms33a",
+    "slug": "labelchain",
+    "url": "https://ethglobal.com/showcase/labelchain-ms33a",
+    "eventSlug": "starkhack",
+    "title": "LabelChain",
+    "tagline": "Data labelling app which help you to label your data with the help of real time users and provide them a payout using decentralized payments.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "LabelChain",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "v9709",
+    "slug": "zktps",
+    "url": "https://ethglobal.com/showcase/zktps-v9709",
+    "eventSlug": "starkhack",
+    "title": "ZKTPS",
+    "tagline": "Creating a zero-knowledge (ZK) based ticketing system to prevent counterfeiting and black marketing while keeping costs low is an innovative approach.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "4388j",
+      "qctg9",
+      "xrzks"
+    ],
+    "detail": {
+      "title": "ZKTPS",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Starkware",
+          "prizeName": "Best use of Starknet Promising Projects",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Starkware - Best use of Starknet Promising Projects"
+        },
+        {
+          "sponsor": "Voyager",
+          "prizeName": "Voyager API",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Voyager - Voyager API"
+        },
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Pool for projects which use Dynamic",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Pool for projects which use Dynamic"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "om3c4",
+    "slug": "starktrip",
+    "url": "https://ethglobal.com/showcase/starktrip-om3c4",
+    "eventSlug": "starkhack",
+    "title": "StarkTrip",
+    "tagline": "StarkTrip is a cognitive game designed to help you improve your problem solving skills. The objective is to find the shortest path that allows you to pick up and deliver a set of characters to their corresponding planet without running out of gas.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "frkz3"
+    ],
+    "detail": {
+      "title": "StarkTrip",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Cartridge",
+          "prizeName": "Deploy with Slot!",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Cartridge - Deploy with Slot!"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "hvt1d",
+    "slug": "ninja-academy",
+    "url": "https://ethglobal.com/showcase/ninja-academy-hvt1d",
+    "eventSlug": "starkhack",
+    "title": "Ninja Academy",
+    "tagline": "Ninja Academy is an interactive educational platform for developers, offering courses on StarkNet and blockchain basics. It features gamification, community engagement, and reputation-based NFTs, empowering developers to innovate and grow within the StarkNet ecosystem",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Ninja Academy",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  },
+  {
+    "id": "heekp",
+    "slug": "abyssx",
+    "url": "https://ethglobal.com/showcase/abyssx-heekp",
+    "eventSlug": "starkhack",
+    "title": "AbyssX",
+    "tagline": "A fully on-chain game that can continuously attract players to play, and aims to solve some of the problems existing in play to earn by proposing a new token model",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "frkz3"
+    ],
+    "detail": {
+      "title": "AbyssX",
+      "eventName": "StarkHack",
+      "eventSlug": "starkhack",
+      "prizes": [
+        {
+          "sponsor": "Cartridge",
+          "prizeName": "Starkware General Dojo Prize!",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Cartridge - Starkware General Dojo Prize!"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.889Z"
+  }
+]
