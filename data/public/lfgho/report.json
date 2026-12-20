@@ -1,0 +1,18 @@
+{
+  "eventSlug": "lfgho",
+  "startedAt": "2026-12-20T04:47:03.129Z",
+  "finishedAt": "2026-12-20T04:47:03.187Z",
+  "listPages": 8,
+  "cards": 254,
+  "winnerCards": 71,
+  "finalistCards": 10,
+  "detailsRequested": 0,
+  "detailsFetched": 254,
+  "detailsFailed": 0,
+  "prizeLines": 93,
+  "prizeLinesParsed": 93,
+  "prizeParseRate": 1,
+  "creditsConsumed": 0,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}

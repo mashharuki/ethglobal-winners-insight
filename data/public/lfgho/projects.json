@@ -1,0 +1,6222 @@
+[
+  {
+    "id": "a108u",
+    "slug": "revoke-gho",
+    "url": "https://ethglobal.com/showcase/revoke-gho-a108u",
+    "eventSlug": "lfgho",
+    "title": "Revoke GHO",
+    "tagline": "Revoke GHO token approvals to fake contracts in just 1 click",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Revoke GHO",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "e2wj4",
+    "slug": "spooky",
+    "url": "https://ethglobal.com/showcase/spooky-e2wj4",
+    "eventSlug": "lfgho",
+    "title": "Spooky",
+    "tagline": "Making using GHO easier by building a simple cross platform app",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Spooky",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "6jabd",
+    "slug": "super-wallet",
+    "url": "https://ethglobal.com/showcase/super-wallet-6jabd",
+    "eventSlug": "lfgho",
+    "title": "Super Wallet",
+    "tagline": "Simple mobile number based wallet using ghost and account abstration",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Super Wallet",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "nsj2d",
+    "slug": "ghoexpense-companion",
+    "url": "https://ethglobal.com/showcase/ghoexpense-companion-nsj2d",
+    "eventSlug": "lfgho",
+    "title": "GHOExpense Companion",
+    "tagline": "Empower Finances, Simplify Delegation - Your Ultimate Family Expense Companion!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GHOExpense Companion",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "2zfk0",
+    "slug": "hodl-payment",
+    "url": "https://ethglobal.com/showcase/hodl-payment-2zfk0",
+    "eventSlug": "lfgho",
+    "title": "Hodl payment",
+    "tagline": "with Hodle Payment you can stake your Etheruem in Aave protocol and send(spend) GHO token to any address that you want this way you will spend the price of ETH and later when ETH goes higher you can unlock your ETH",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Hodl payment",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "q6ixt",
+    "slug": "shippr",
+    "url": "https://ethglobal.com/showcase/shippr-q6ixt",
+    "eventSlug": "lfgho",
+    "title": "Shippr",
+    "tagline": "An escrow contract that releases funds only if the package is successfully delivered",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Shippr",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "wpvif",
+    "slug": "gho-sdk",
+    "url": "https://ethglobal.com/showcase/gho-sdk-wpvif",
+    "eventSlug": "lfgho",
+    "title": "GHO-SDK",
+    "tagline": "Swiss Knife for GHO devs, that enable faster development and lets one experiment with GHO!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GHO-SDK",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "qyr0v",
+    "slug": "bankwim",
+    "url": "https://ethglobal.com/showcase/bankwim-qyr0v",
+    "eventSlug": "lfgho",
+    "title": "BankWim",
+    "tagline": "Stake your NFTs as collateral, a complete NFT utility platform",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "BankWim",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "07xxu",
+    "slug": "state-of-gho",
+    "url": "https://ethglobal.com/showcase/state-of-gho-07xxu",
+    "eventSlug": "lfgho",
+    "title": "State of GHO",
+    "tagline": "A experimental project using the Aave GHO subgraph and building a discord bot to query it",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "State of GHO",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "5iowq",
+    "slug": "gho-nexus-protocol",
+    "url": "https://ethglobal.com/showcase/gho-nexus-protocol-5iowq",
+    "eventSlug": "lfgho",
+    "title": "GHO-Nexus-Protocol",
+    "tagline": "Interchain Credit System Leveraging GHO and Chainlink CCIP: This is the First GHO Lending and Borrowing Protocol and a Cross-Chain Bridge.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GHO-Nexus-Protocol",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "wgvzz",
+    "slug": "crypto-wager",
+    "url": "https://ethglobal.com/showcase/crypto-wager-wgvzz",
+    "eventSlug": "lfgho",
+    "title": "Crypto Wager",
+    "tagline": "Fun and short crypto game, if you love dice you gotta play it",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Crypto Wager",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "rjaec",
+    "slug": "pendulum",
+    "url": "https://ethglobal.com/showcase/pendulum-rjaec",
+    "eventSlug": "lfgho",
+    "title": "Pendulum",
+    "tagline": "A Decentralized Consultancy with earnings for expert and end users",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Pendulum",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "eiy5w",
+    "slug": "monte-carlo-gho",
+    "url": "https://ethglobal.com/showcase/monte-carlo-gho-eiy5w",
+    "eventSlug": "lfgho",
+    "title": "Monte Carlo GHO",
+    "tagline": "Using PIDs to adjust borrow rates to maintain peg of GHO. User simulation done using Monte Carlo method",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Monte Carlo GHO",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "31k9x",
+    "slug": "zk-offchain-sentinel",
+    "url": "https://ethglobal.com/showcase/zk-offchain-sentinel-31k9x",
+    "eventSlug": "lfgho",
+    "title": "ZK-Offchain Sentinel",
+    "tagline": "Securely collateralizing off-chain assets using TLSN to obtain GHO on-chain",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ZK-Offchain Sentinel",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "530hy",
+    "slug": "ghobridge",
+    "url": "https://ethglobal.com/showcase/ghobridge-530hy",
+    "eventSlug": "lfgho",
+    "title": "GhoBridge",
+    "tagline": "GhoBridge is a decentralized, secure, and efficient cross-chain bridging solution powered by Chainlink's Cross-Chain Interoperability Protocol (CCIP), and Gho Token's Facilitator Logic designed for the Gho Token.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GhoBridge",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "3sf1a",
+    "slug": "yieldghovault",
+    "url": "https://ethglobal.com/showcase/yieldghovault-3sf1a",
+    "eventSlug": "lfgho",
+    "title": "\"./yieldGhoVault\"",
+    "tagline": "Yield strategies vault of gho overcolateralized stablecoin to produce up to three different yield revenues from the same supplied investment..",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "\"./yieldGhoVault\"",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "qiwb4",
+    "slug": "gho-wallet",
+    "url": "https://ethglobal.com/showcase/gho-wallet-qiwb4",
+    "eventSlug": "lfgho",
+    "title": "GHO Wallet",
+    "tagline": "Gho Wallet is Account Abstraction wallet made using the ERC-4626.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GHO Wallet",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "sasa1",
+    "slug": "ghovista",
+    "url": "https://ethglobal.com/showcase/ghovista-sasa1",
+    "eventSlug": "lfgho",
+    "title": "GhoVista",
+    "tagline": "Protocol and Telegram Bot For all your GHO operations. Create limitorders, Borrow/Lend GHO, Pay With GHO in single click by sending a message in telegram",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GhoVista",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "gcg36",
+    "slug": "letsghotothemoon",
+    "url": "https://ethglobal.com/showcase/letsghotothemoon-gcg36",
+    "eventSlug": "lfgho",
+    "title": "letsghotothemoon",
+    "tagline": "canceled, it was a private zk rollup with fees payed in gho with native yield (on gho)",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "letsghotothemoon",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "uvfej",
+    "slug": "securesure-protocol",
+    "url": "https://ethglobal.com/showcase/securesure-protocol-uvfej",
+    "eventSlug": "lfgho",
+    "title": "SecureSure Protocol",
+    "tagline": "SecureSure Protocol: Revolutionizing DeFi insurance with decentralized, trustless coverage. Connects risk-taking Backers with users seeking protection. Dynamic pricing, fair terms, and swift claims. Trustlessness redefined! #DeFi #Insurance #Crypto",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SecureSure Protocol",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "2z2f5",
+    "slug": "degram2-0",
+    "url": "https://ethglobal.com/showcase/degram2-0-2z2f5",
+    "eventSlug": "lfgho",
+    "title": "Degram2.0",
+    "tagline": "Degram2 is a decentralized social media platform. By utilizing Web 3 Storage solutions provided by IPFS (InterPlanetary File System), degram aims to provide users with a privacy-focused and adfree",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Degram2.0",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "a7chx",
+    "slug": "lendnft",
+    "url": "https://ethglobal.com/showcase/lendnft-a7chx",
+    "eventSlug": "lfgho",
+    "title": "LendNFT",
+    "tagline": "Unlock the potential of your property with permissionless peer-to-peer vault share loans on our platform! NFTs serve as collateral for borrowing GHO vault shares, combining ownership and value. Incentives await through GHO tokens and vault shares. 🚀 #CryptoInnovation #NFTs",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "LendNFT",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "0cquh",
+    "slug": "acta-rebalancer",
+    "url": "https://ethglobal.com/showcase/acta-rebalancer-0cquh",
+    "eventSlug": "lfgho",
+    "title": "Acta-Rebalancer",
+    "tagline": "A Backend infrastructure for Programmable Rebalancing for Vaults using Account Abstraction",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Acta-Rebalancer",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "jrd6u",
+    "slug": "ghoyeildhub",
+    "url": "https://ethglobal.com/showcase/ghoyeildhub-jrd6u",
+    "eventSlug": "lfgho",
+    "title": "GHOYeildHub",
+    "tagline": "GHOYeildHUB: Unlock uncollateralized loans with GHO stablecoin via credit delegation. Stake assets, delegate borrowing limits, and earn double interest for lenders from AAVE and GHOYeildHUB. Boost liquidity with platform fees and LP strategies.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GHOYeildHub",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "i4t9o",
+    "slug": "gho-tip",
+    "url": "https://ethglobal.com/showcase/gho-tip-i4t9o",
+    "eventSlug": "lfgho",
+    "title": "Gho-Tip",
+    "tagline": "GHO-TIP is application to tip anyone with GHO-tokens with just a link, without knowing their address in a completely decentralized way. It uses Account Abstraction with features of GHO token and chainlink CCIP to achieve this.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya",
+      "f8ku2"
+    ],
+    "detail": {
+      "title": "Gho-Tip",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        },
+        {
+          "sponsor": "Chainlink",
+          "prizeName": "Best Projects Built with CCIP and GHO",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Chainlink - Best Projects Built with CCIP and GHO"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "4k4h5",
+    "slug": "connectkit-faucet",
+    "url": "https://ethglobal.com/showcase/connectkit-faucet-4k4h5",
+    "eventSlug": "lfgho",
+    "title": "ConnectKit Faucet",
+    "tagline": "A ConnectKit powered basic crypto faucet that connects and distributes",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "ConnectKit Faucet",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "cbi0o",
+    "slug": "ghost-app",
+    "url": "https://ethglobal.com/showcase/ghost-app-cbi0o",
+    "eventSlug": "lfgho",
+    "title": "Ghost App",
+    "tagline": "Ghost is a complete mobile app for GHO token, It offers a comprehensive GHO mobile experience for users.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Ghost App",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "faz05",
+    "slug": "corporatebondsgho",
+    "url": "https://ethglobal.com/showcase/corporatebondsgho-faz05",
+    "eventSlug": "lfgho",
+    "title": "CorporateBondsGHO",
+    "tagline": "Revolutionize corporate bonds with CorporateBondProtocol, powered by GHO tokens. A decentralized solution on Ethereum, ensuring transparency, efficiency, and accessibility in bond issuance, trading, and redemption.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CorporateBondsGHO",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "dn4p2",
+    "slug": "se2-connectkit",
+    "url": "https://ethglobal.com/showcase/se2-connectkit-dn4p2",
+    "eventSlug": "lfgho",
+    "title": "se2-connectkit",
+    "tagline": "Web interface to the GHO token contract I deployed to Sepolia with Vercel and Connectkit",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "se2-connectkit",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "dv4fq",
+    "slug": "goldsmith-finance",
+    "url": "https://ethglobal.com/showcase/goldsmith-finance-dv4fq",
+    "eventSlug": "lfgho",
+    "title": "GoldSmith Finance",
+    "tagline": "Buy, Lend & Borrow tokenized Precious Metals with ease with a buttery smooth UX!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GoldSmith Finance",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "xdjc2",
+    "slug": "ghostation",
+    "url": "https://ethglobal.com/showcase/ghostation-xdjc2",
+    "eventSlug": "lfgho",
+    "title": "GHOStation",
+    "tagline": "The all-in-one insurance, yield generation and analytics platform for GHO ecosystem protocols.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "GHOStation",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "yuhe8",
+    "slug": "bankless-wallet",
+    "url": "https://ethglobal.com/showcase/bankless-wallet-yuhe8",
+    "eventSlug": "lfgho",
+    "title": "Bankless Wallet",
+    "tagline": "Bankless Wallet is a smart contract wallet that leverages zero-knowledge proofs for authentication where users can pay transaction fees in GHO",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f8ku2"
+    ],
+    "detail": {
+      "title": "Bankless Wallet",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Chainlink",
+          "prizeName": "Best Projects Built with CCIP and GHO",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Chainlink - Best Projects Built with CCIP and GHO"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "knqx2",
+    "slug": "blockchain-market",
+    "url": "https://ethglobal.com/showcase/blockchain-market-knqx2",
+    "eventSlug": "lfgho",
+    "title": "Blockchain Market",
+    "tagline": "This is a project to prevent fraud operations in online markets. Thanks to power of the blockchain, user can see who is the owner, past owners.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "Blockchain Market",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "det91",
+    "slug": "aave-snap",
+    "url": "https://ethglobal.com/showcase/aave-snap-det91",
+    "eventSlug": "lfgho",
+    "title": "AAVE-Snap",
+    "tagline": "The metamask snap notifies the user of all information related to AAVE (APY, Supply change,...)",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "AAVE-Snap",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "ttsef",
+    "slug": "paperstack",
+    "url": "https://ethglobal.com/showcase/paperstack-ttsef",
+    "eventSlug": "lfgho",
+    "title": "PaperStack",
+    "tagline": "PaperStack provides an efficient solution for organizations dealing with vast amounts of on-paper open data.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PaperStack",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "55cfh",
+    "slug": "aaveartvault",
+    "url": "https://ethglobal.com/showcase/aaveartvault-55cfh",
+    "eventSlug": "lfgho",
+    "title": "AaveArtVault",
+    "tagline": "Revolutionizing art finance, our platform pioneers NFT collateralization with GHO tokens on Aave, empowering creators through decentralized lending. We offer artists a gateway to financial support, fostering innovation and creativity in a decentralized economy.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "AaveArtVault",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "k0gg9",
+    "slug": "posminter",
+    "url": "https://ethglobal.com/showcase/posminter-k0gg9",
+    "eventSlug": "lfgho",
+    "title": "PoSMinter",
+    "tagline": "Proof of Stake minter facilitates borrowing GHO token on L2 based on the ETH supplied to Aave protocol on Ethereum network with help of Chianlink CCIP.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PoSMinter",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "bymzu",
+    "slug": "vegen-protocol",
+    "url": "https://ethglobal.com/showcase/vegen-protocol-bymzu",
+    "eventSlug": "lfgho",
+    "title": "vegen Protocol",
+    "tagline": "Storage dapp for users so that they can seamlessly connect any wallet and use it like a grdive",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "vegen Protocol",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "nx21o",
+    "slug": "bitcloud",
+    "url": "https://ethglobal.com/showcase/bitcloud-nx21o",
+    "eventSlug": "lfgho",
+    "title": "BitCloud",
+    "tagline": "Bitcloud - Streamlining cross-chain token transfers with  innovation and security",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "BitCloud",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "nggb3",
+    "slug": "ghoshare",
+    "url": "https://ethglobal.com/showcase/ghoshare-nggb3",
+    "eventSlug": "lfgho",
+    "title": "GhoShare",
+    "tagline": "An iOS app created to address shortcomings in expense splitting apps by enabling decentralised direct in-app settlements of payments using credit delegation, token swapping and cross-network transactions. Secured by biometric authentication and EIP 4337 smart accounts.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "0w2pp",
+      "f8ku2",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "GhoShare",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Aave",
+          "prizeName": "Payments",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Aave - Payments 1st place"
+        },
+        {
+          "sponsor": "Chainlink",
+          "prizeName": "Best Projects Built with CCIP and GHO",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Chainlink - Best Projects Built with CCIP and GHO"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "LFGHO Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 LFGHO Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "6cwfz",
+    "slug": "ghoverifyrewards",
+    "url": "https://ethglobal.com/showcase/ghoverifyrewards-6cwfz",
+    "eventSlug": "lfgho",
+    "title": "GHOVerifyRewards",
+    "tagline": "GHOVerifyRewards: Empowering KYC companies and platforms with a structured incentive product. Attract and onboard an active customer base effortlessly.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GHOVerifyRewards",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "a86w9",
+    "slug": "ghoalert",
+    "url": "https://ethglobal.com/showcase/ghoalert-a86w9",
+    "eventSlug": "lfgho",
+    "title": "GHOAlert",
+    "tagline": "Stream Overlays for GHO Related Alerts that works on any streaming software",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "0w2pp",
+      "831ya"
+    ],
+    "detail": {
+      "title": "GHOAlert",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Aave",
+          "prizeName": "Integration Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Aave - Integration Prize"
+        },
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "63dqw",
+    "slug": "proton",
+    "url": "https://ethglobal.com/showcase/proton-63dqw",
+    "eventSlug": "lfgho",
+    "title": "Proton",
+    "tagline": "ProtonPack enables users to pool staked AAVE, amplifying yield and offering discounted GHO rates.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Proton",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "rumdd",
+    "slug": "fishstick",
+    "url": "https://ethglobal.com/showcase/fishstick-rumdd",
+    "eventSlug": "lfgho",
+    "title": "fishStick",
+    "tagline": "Customized EVM with the help of precompiles to save gas in transactions. Can be deployed to any chain for transactions.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "fishStick",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "cqvyo",
+    "slug": "ghopay-sdk",
+    "url": "https://ethglobal.com/showcase/ghopay-sdk-cqvyo",
+    "eventSlug": "lfgho",
+    "title": "GhoPay SDK",
+    "tagline": "An SDK for quickly interacting with the GHO ERC20 Token Contract",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "GhoPay SDK",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "ik02j",
+    "slug": "gho-dashboard",
+    "url": "https://ethglobal.com/showcase/gho-dashboard-ik02j",
+    "eventSlug": "lfgho",
+    "title": "gho dashboard",
+    "tagline": "A dashboard showing certain metrics like gho minting amount over time.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "gho dashboard",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "oqq15",
+    "slug": "aavefamily",
+    "url": "https://ethglobal.com/showcase/aavefamily-oqq15",
+    "eventSlug": "lfgho",
+    "title": "AaveFamily",
+    "tagline": "Do you want to connect your wallet, and see market data ? Well we've got the platform for you !!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AaveFamily",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "3qas9",
+    "slug": "suisurfer",
+    "url": "https://ethglobal.com/showcase/suisurfer-3qas9",
+    "eventSlug": "lfgho",
+    "title": "SuiSurfer",
+    "tagline": "Engage with media, earn coins, snag exclusive merch! Seamlessly make payments within the platform. Elevate your experience with rewards and stylish gear. Dive into a world where interaction meets convenience",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SuiSurfer",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "qda6x",
+    "slug": "ekinox",
+    "url": "https://ethglobal.com/showcase/ekinox-qda6x",
+    "eventSlug": "lfgho",
+    "title": "EKINOX",
+    "tagline": "A tokenized AMLCFT Ramp to get GHO or Colaterized national Stablecoin to get services automated.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "EKINOX",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "6kap2",
+    "slug": "muchiko-facilitator",
+    "url": "https://ethglobal.com/showcase/muchiko-facilitator-6kap2",
+    "eventSlug": "lfgho",
+    "title": "Muchiko Facilitator",
+    "tagline": "Multi-chain collateral facilitator for the GHO stablecoin that allows for locking collateral.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Muchiko Facilitator",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "vsvdk",
+    "slug": "cryptocoffeecart",
+    "url": "https://ethglobal.com/showcase/cryptocoffeecart-vsvdk",
+    "eventSlug": "lfgho",
+    "title": "CryptoCoffeeCart",
+    "tagline": "CryptoCoffeeCart revolutionizes online support for creators by merging virtual coffee purchases with cryptocurrency",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CryptoCoffeeCart",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "0py4w",
+    "slug": "tap",
+    "url": "https://ethglobal.com/showcase/tap-0py4w",
+    "eventSlug": "lfgho",
+    "title": "Tap",
+    "tagline": "Send and receive payments fast and easy with GHO, gas-free and with a great focus in User Experience",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "0w2pp",
+      "831ya"
+    ],
+    "detail": {
+      "title": "Tap",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Aave",
+          "prizeName": "Payments",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Aave - Payments 2nd place"
+        },
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "42jbh",
+    "slug": "legho",
+    "url": "https://ethglobal.com/showcase/legho-42jbh",
+    "eventSlug": "lfgho",
+    "title": "LEGHO",
+    "tagline": "Send & Receive GHO between frens with Legho, a payment mobile dapp for your social events.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "LEGHO",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "tynd1",
+    "slug": "ghrosschain",
+    "url": "https://ethglobal.com/showcase/ghrosschain-tynd1",
+    "eventSlug": "lfgho",
+    "title": "GhrossChain",
+    "tagline": "Send Assets to any user with their desired chain, desired address and asset preferences",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "GhrossChain",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "mp82x",
+    "slug": "gho-rewards",
+    "url": "https://ethglobal.com/showcase/gho-rewards-mp82x",
+    "eventSlug": "lfgho",
+    "title": "GHO Rewards",
+    "tagline": "Discover decentralized rewards with GHO Rewards using Chainlink CCIP. Mint NFTs across chains, gaining privileges as GHO expands. Join for a glimpse into the future of rewards",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GHO Rewards",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "sm0on",
+    "slug": "liquid",
+    "url": "https://ethglobal.com/showcase/liquid-sm0on",
+    "eventSlug": "lfgho",
+    "title": "Liquid",
+    "tagline": "Create a social on-chain profile and earn GHO rewards from your audience",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "Liquid",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "q62vv",
+    "slug": "ghovardhan",
+    "url": "https://ethglobal.com/showcase/ghovardhan-q62vv",
+    "eventSlug": "lfgho",
+    "title": "GHOvardhan",
+    "tagline": "Multiple ERC4626 vaults, powered by our in-house highly accurate ML models. A powerful SDK for your aave-GHO needs, and an interactive UI with credit delegation marketplace",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GHOvardhan",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "roqpz",
+    "slug": "our-merrygoround",
+    "url": "https://ethglobal.com/showcase/our-merrygoround-roqpz",
+    "eventSlug": "lfgho",
+    "title": "Our MerryGoRound",
+    "tagline": "Funding merry go round, each participant puts in GHO funds every month and each person will randomly get out the full payment",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Our MerryGoRound",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "arfwp",
+    "slug": "cryptoshares",
+    "url": "https://ethglobal.com/showcase/cryptoshares-arfwp",
+    "eventSlug": "lfgho",
+    "title": "CryptoShares",
+    "tagline": "A web3 based platform which allows founders to list their startups and other investors to buy shares and fund the startup",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CryptoShares",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "c8y6k",
+    "slug": "ghovident",
+    "url": "https://ethglobal.com/showcase/ghovident-c8y6k",
+    "eventSlug": "lfgho",
+    "title": "Ghovident",
+    "tagline": "Govident is an application that serves as a centre for collecting provident funds on blockchain. To allow employers to choose to invest and serve as long term savings to support an employee's retirement and elevate the level of blockchain to help shape society.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "Ghovident",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "bf20t",
+    "slug": "wakeme-crypto",
+    "url": "https://ethglobal.com/showcase/wakeme-crypto-bf20t",
+    "eventSlug": "lfgho",
+    "title": "Wakeme Crypto",
+    "tagline": "WakeMeCrypto: Ethereum DApp for rewarding wake-ups. Stake ETH, set alarms; wake up on time, reclaim stake. Failure results in stake loss. Smart contracts manage alarms, stakes, creating an incentivized wake-up system",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "Wakeme Crypto",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "oquf8",
+    "slug": "reinvest",
+    "url": "https://ethglobal.com/showcase/reinvest-oquf8",
+    "eventSlug": "lfgho",
+    "title": "ReInvest",
+    "tagline": "ReInvest is a DeFi platform that lets people delegate borrowing power to professional investors and other users, thereby allowing them to earn passively from supplying funds to the protocol and earning from vaults in which they delegate their borrowing power to",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ReInvest",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "eo9ud",
+    "slug": "autodca",
+    "url": "https://ethglobal.com/showcase/autodca-eo9ud",
+    "eventSlug": "lfgho",
+    "title": "AutoDCA",
+    "tagline": "AutoDCA, the Decentralized Investment Planner (DIP), empowers users for seamless, trustless crypto investments on Ethereum. Smart contracts automate personalized plans, managing token selection, frequency, and total commitment. Experience secure, user-friendly investing with DIP!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AutoDCA",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "vejcm",
+    "slug": "ghocc",
+    "url": "https://ethglobal.com/showcase/ghocc-vejcm",
+    "eventSlug": "lfgho",
+    "title": "GHOCC",
+    "tagline": "GHOCC is a peg stability and cross-chain GHO Facilitator that swaps USDC to GHO and send it cross chain",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GHOCC",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "cc8o9",
+    "slug": "entropay",
+    "url": "https://ethglobal.com/showcase/entropay-cc8o9",
+    "eventSlug": "lfgho",
+    "title": "Entropay",
+    "tagline": "Introducing Entropay: The ultimate payment super-app! Earn rewards for every transaction, enjoy 'Buy Now Pay Later' options, customizable payment widgets for businesses, QR code payments, and daily incentives. Transform your spending into earning with Entropay!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Entropay",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "jnzdv",
+    "slug": "ghohealthcheck",
+    "url": "https://ethglobal.com/showcase/ghohealthcheck-jnzdv",
+    "eventSlug": "lfgho",
+    "title": "GHOHealthCheck",
+    "tagline": "Introducing the GHO Stablecoin Monitoring Tool: A cutting-edge platform for real-time tracking and analysis of stablecoin metrics. Stay ahead with our innovative tool! #GHOStablecoin #CryptoAnalytics",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GHOHealthCheck",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "s99rc",
+    "slug": "boo-the-faciliator",
+    "url": "https://ethglobal.com/showcase/boo-the-faciliator-s99rc",
+    "eventSlug": "lfgho",
+    "title": "BOO! the Faciliator",
+    "tagline": "BOO! is an innovative Native Bitcoin GHO Faciliator, trustless mechanism where BTC transactions verifying via its BTC LightClient(spv) and minting GHO on Ethereum, with user ETH addresses tagged in OP_RETURN parsed by specialized contract.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "0w2pp",
+      "831ya"
+    ],
+    "detail": {
+      "title": "BOO! the Faciliator",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Aave",
+          "prizeName": "Facilitators",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Aave - Facilitators 2nd place"
+        },
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "qbj5q",
+    "slug": "get-some-cred",
+    "url": "https://ethglobal.com/showcase/get-some-cred-qbj5q",
+    "eventSlug": "lfgho",
+    "title": "Get Some Cred",
+    "tagline": "Peer to peer lending protocol that allows for users to form uncollateralized loans with another. Secured using military grade document identification and face scanning to prevent multiple accounts. All payments and loans powered by GHO!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Get Some Cred",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "8fjyy",
+    "slug": "parkgho-family",
+    "url": "https://ethglobal.com/showcase/parkgho-family-8fjyy",
+    "eventSlug": "lfgho",
+    "title": "ParkGHO Family",
+    "tagline": "Revolutionizing Sustainable Mobility & Road Safety using GHO Faciltators, Vault and Payments, Family Wallet & Chainlink CCIP",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ParkGHO Family",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "mquwu",
+    "slug": "gho-pay",
+    "url": "https://ethglobal.com/showcase/gho-pay-mquwu",
+    "eventSlug": "lfgho",
+    "title": "GHO__PAY",
+    "tagline": "Pay in $GHO, Receive any way you want without any gas. FAST AND EFFORTLESS",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "GHO\\_\\_PAY",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "9vg4z",
+    "slug": "getset-gho",
+    "url": "https://ethglobal.com/showcase/getset-gho-9vg4z",
+    "eventSlug": "lfgho",
+    "title": "GetSet GHO",
+    "tagline": "GetSetGho - Use GHO to access any Dapp across multiple blockchains.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GetSet GHO",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "2skus",
+    "slug": "cirql-protocol",
+    "url": "https://ethglobal.com/showcase/cirql-protocol-2skus",
+    "eventSlug": "lfgho",
+    "title": "Cirql Protocol",
+    "tagline": "Cirql Protocol: A decentralized finance solution using ERC-4626 vaults, enabling users to fund and acquire shares while facilitating credit delegation for efficient borrowing. Integrated with GHO stablecoin for optimal lending strategies.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Cirql Protocol",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "ayz3k",
+    "slug": "lots-gho-shopping",
+    "url": "https://ethglobal.com/showcase/lots-gho-shopping-ayz3k",
+    "eventSlug": "lfgho",
+    "title": "Lot's gho shopping",
+    "tagline": "Lot's GHO shopping is a platform that users can shop multi-chain NFTs using GHO on mainnet, additionally the user will get a lottery ticket for each NFT they purchased, where the lottery prizes will be provided by the profit of us utilizing flashmint to do arbitrage.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "Lot's gho shopping",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "p68sx",
+    "slug": "token-project",
+    "url": "https://ethglobal.com/showcase/token-project-p68sx",
+    "eventSlug": "lfgho",
+    "title": "token-project",
+    "tagline": "Welcome to Token Buddy! Your go-to solution for deploying tokens on the Sepolia testnet.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "token-project",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "fsyg9",
+    "slug": "gho-upi",
+    "url": "https://ethglobal.com/showcase/gho-upi-fsyg9",
+    "eventSlug": "lfgho",
+    "title": "GHO UPI",
+    "tagline": "Minting GHO tokens by paying in rupees (fiat currency) using UPI (Unified Payment Interface)",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "GHO UPI",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "t3jrb",
+    "slug": "gho-now-pay-later",
+    "url": "https://ethglobal.com/showcase/gho-now-pay-later-t3jrb",
+    "eventSlug": "lfgho",
+    "title": "GHO now pay later",
+    "tagline": "GHO-NPL empowers you to make purchases without needing to sell your valuable crypto assets. With this payment method, you can pay later by borrowing GHO, using your existing crypto holdings as collateral.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "GHO now pay later",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "69nqy",
+    "slug": "lfgho-subpay",
+    "url": "https://ethglobal.com/showcase/lfgho-subpay-69nqy",
+    "eventSlug": "lfgho",
+    "title": "Lfgho-SubPay",
+    "tagline": "\"Lfgho-SubPay\" is an Ethereum smart contract for automating and managing subscriptions using ERC20 tokens.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "Lfgho-SubPay",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "w8sf8",
+    "slug": "crypto-wallet",
+    "url": "https://ethglobal.com/showcase/crypto-wallet-w8sf8",
+    "eventSlug": "lfgho",
+    "title": "Crypto Wallet",
+    "tagline": "Crypto Wallet where you can see the balances and quick descriptions of each of your tokens!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Crypto Wallet",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "tjirb",
+    "slug": "gho-nft-market",
+    "url": "https://ethglobal.com/showcase/gho-nft-market-tjirb",
+    "eventSlug": "lfgho",
+    "title": "GHO NFT Market",
+    "tagline": "An AAVE for NFTs where we act as a facilitator for GHO for people to borrow against their uTokens minted by fractionalizing their NFTs on the flooring.io platform.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GHO NFT Market",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "w3oay",
+    "slug": "lord-of-the-solvers",
+    "url": "https://ethglobal.com/showcase/lord-of-the-solvers-w3oay",
+    "eventSlug": "lfgho",
+    "title": "Lord of the solvers",
+    "tagline": "FHE and ML powered user intent solver, ensuring user privacy and facilitating web2 like experience.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Lord of the solvers",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "fey2f",
+    "slug": "gho-trade-vaults",
+    "url": "https://ethglobal.com/showcase/gho-trade-vaults-fey2f",
+    "eventSlug": "lfgho",
+    "title": "GHO Trade Vaults",
+    "tagline": "A revolutionary DeFi platform for fixed-price asset trading with GHO tokens. Eliminate slippage, ensure fair value trades, and engage in a secure, decentralized trading environment. Redefine your trading experience!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GHO Trade Vaults",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "jth3o",
+    "slug": "gho-sensei",
+    "url": "https://ethglobal.com/showcase/gho-sensei-jth3o",
+    "eventSlug": "lfgho",
+    "title": "GHO Sensei",
+    "tagline": "I modified the oSnap module to create a natural language contract to distribute GHO. To help write the contract, I created an AI framework for quickly building and deploying new agents, and prompts for writing optimistic governance rules.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GHO Sensei",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "yvtgi",
+    "slug": "gho-m",
+    "url": "https://ethglobal.com/showcase/gho-m-yvtgi",
+    "eventSlug": "lfgho",
+    "title": "Gho-M",
+    "tagline": "Gho-M ~ Where Conversations and Consensus Converge. GhoM is a Web3-based application designed for secure and smart and seaamless payments and messaging.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "Gho-M",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "o3jtm",
+    "slug": "amighos",
+    "url": "https://ethglobal.com/showcase/amighos-o3jtm",
+    "eventSlug": "lfgho",
+    "title": "AmiGHOs",
+    "tagline": "a seamless way to track, share, and settle expenses among (crypto-native) friends",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AmiGHOs",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "y34ti",
+    "slug": "ghoppa",
+    "url": "https://ethglobal.com/showcase/ghoppa-y34ti",
+    "eventSlug": "lfgho",
+    "title": "GHOPPA",
+    "tagline": "An all-in-one AA wallet for Aave where you can handle all your payments through GHO, automate your debt repayments, and use your assets across multiple chains simultaneously.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GHOPPA",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "v6vnp",
+    "slug": "crossstaking",
+    "url": "https://ethglobal.com/showcase/crossstaking-v6vnp",
+    "eventSlug": "lfgho",
+    "title": "CrossStaking",
+    "tagline": "Cross Chain staking app to allow user to stake gho token from different chains",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "CrossStaking",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "v0fhh",
+    "slug": "debagho",
+    "url": "https://ethglobal.com/showcase/debagho-v0fhh",
+    "eventSlug": "lfgho",
+    "title": "DeBaGHO",
+    "tagline": "An interface for global public to use GHO as their primary token",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DeBaGHO",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "0kz4h",
+    "slug": "weloan",
+    "url": "https://ethglobal.com/showcase/weloan-0kz4h",
+    "eventSlug": "lfgho",
+    "title": "weloan",
+    "tagline": "cloning aave, but trying to make its  UI easy to use and simple.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "weloan",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "gwpxz",
+    "slug": "karma-vouch",
+    "url": "https://ethglobal.com/showcase/karma-vouch-gwpxz",
+    "eventSlug": "lfgho",
+    "title": "Karma Vouch",
+    "tagline": "An on-chain vouch based Karma system for DAOs, enabling a trust based approach for figuring out the legitimacy of an Address",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Karma Vouch",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "0ncgt",
+    "slug": "getgho",
+    "url": "https://ethglobal.com/showcase/getgho-0ncgt",
+    "eventSlug": "lfgho",
+    "title": "GETGHO",
+    "tagline": "An innovative way of accessing the AAVE ecosystem and borrowing GHO in every possible way.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "GETGHO",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "j9yyx",
+    "slug": "aave-checks",
+    "url": "https://ethglobal.com/showcase/aave-checks-j9yyx",
+    "eventSlug": "lfgho",
+    "title": "AAVE Checks",
+    "tagline": "Pay and endose checks/ invoices! All securly authenticated by an AAVE mediator!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AAVE Checks",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "thwhz",
+    "slug": "retro-nfts",
+    "url": "https://ethglobal.com/showcase/retro-nfts-thwhz",
+    "eventSlug": "lfgho",
+    "title": "Retro NFTs",
+    "tagline": "A retro NFT's app based on zelda classics and have seemless experience in intergrating my wallet in to it.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Retro NFTs",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "tjiwk",
+    "slug": "x-chain-gho-payment",
+    "url": "https://ethglobal.com/showcase/x-chain-gho-payment-tjiwk",
+    "eventSlug": "lfgho",
+    "title": "X-chain GHO Payment",
+    "tagline": "A seamless marketplace to buy and sell NFT with GHO (or whatever token you choose)",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "X-chain GHO Payment",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "m0tk7",
+    "slug": "ghoit",
+    "url": "https://ethglobal.com/showcase/ghoit-m0tk7",
+    "eventSlug": "lfgho",
+    "title": "GHOIT",
+    "tagline": "The gateway to a world of secure and transparent transactions, connect, create, and make payment.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GHOIT",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "eaikb",
+    "slug": "ghold-rush",
+    "url": "https://ethglobal.com/showcase/ghold-rush-eaikb",
+    "eventSlug": "lfgho",
+    "title": "GHOld Rush",
+    "tagline": "It is a GHO powerball lottery where people can stake their GHO tokens and receive the prize in GHO tokens if they win.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "GHOld Rush",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "csmoj",
+    "slug": "gho-payment-sdk",
+    "url": "https://ethglobal.com/showcase/gho-payment-sdk-csmoj",
+    "eventSlug": "lfgho",
+    "title": "GHO-payment-SDK",
+    "tagline": "🛠  An SDK for building applications on tops of GHO as payment input.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GHO-payment-SDK",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "ump6q",
+    "slug": "pay-gho",
+    "url": "https://ethglobal.com/showcase/pay-gho-ump6q",
+    "eventSlug": "lfgho",
+    "title": "Pay-GHO",
+    "tagline": "A DeFi payment application for seamlessly paying through GHO",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "Pay-GHO",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "0su87",
+    "slug": "decredit-wallet",
+    "url": "https://ethglobal.com/showcase/decredit-wallet-0su87",
+    "eventSlug": "lfgho",
+    "title": "DeCredit Wallet",
+    "tagline": "Our ERC-4337 compatible wallet works like a credit card for any GHO transaction. You don't need to have any GHO on the balance to perform operations with it, just make sure to pay off your credit later!",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "0w2pp",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "DeCredit Wallet",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Aave",
+          "prizeName": "Integration Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Aave - Integration Prize"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "LFGHO Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 LFGHO Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "7v5nf",
+    "slug": "ghosafe-credit-gsc",
+    "url": "https://ethglobal.com/showcase/ghosafe-credit-gsc-7v5nf",
+    "eventSlug": "lfgho",
+    "title": "GHOsafe Credit (GSC)",
+    "tagline": "Lending platform dependent on the Credit score on the platform",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GHOsafe Credit (GSC)",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "hkisg",
+    "slug": "social-redpack",
+    "url": "https://ethglobal.com/showcase/social-redpack-hkisg",
+    "eventSlug": "lfgho",
+    "title": "Social-Redpack",
+    "tagline": "We use the Family SDK, GHO and CCIP to build a Social Redpack module on our CreatorX platform",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Social-Redpack",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "r97r6",
+    "slug": "letsgho",
+    "url": "https://ethglobal.com/showcase/letsgho-r97r6",
+    "eventSlug": "lfgho",
+    "title": "LetsGHO",
+    "tagline": "LetsGHO is an on-chain payment processor which supports both Credit and Debit payment powered by GHO",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "LetsGHO",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "zxd2z",
+    "slug": "resolution",
+    "url": "https://ethglobal.com/showcase/resolution-zxd2z",
+    "eventSlug": "lfgho",
+    "title": "resolution",
+    "tagline": "Why New Year Resolution doesn't work? Create a task and challenge yourself. Donation and getting rewards!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "resolution",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "cqc5h",
+    "slug": "dework",
+    "url": "https://ethglobal.com/showcase/dework-cqc5h",
+    "eventSlug": "lfgho",
+    "title": "DeWork",
+    "tagline": "A Decentralized freelancing platform connecting businesses and professionals",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "DeWork",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "37cjk",
+    "slug": "lenspay",
+    "url": "https://ethglobal.com/showcase/lenspay-37cjk",
+    "eventSlug": "lfgho",
+    "title": "LensPay",
+    "tagline": "Introducing LensPay: Deposit GHO, get NFT gated access and engage in premium LENS discussions. A cross-chain DeFi and social blend where your insights earn rewards. #LensPay #DeFi #NFT #SocialFi",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "LensPay",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "b7xye",
+    "slug": "lazy-ghost",
+    "url": "https://ethglobal.com/showcase/lazy-ghost-b7xye",
+    "eventSlug": "lfgho",
+    "title": "Lazy Ghost",
+    "tagline": "A web3  lazy payment gateway (Buy Now, Pay Later) , Shop today, pay later effortlessly with our decentralized Buy Now, Pay Later platform.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Lazy Ghost",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "80s7v",
+    "slug": "gho-figure",
+    "url": "https://ethglobal.com/showcase/gho-figure-80s7v",
+    "eventSlug": "lfgho",
+    "title": "GHO Figure",
+    "tagline": "Gho Figure is a new way to do cross chain DeFi using Gilts and Gho",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GHO Figure",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "81ytg",
+    "slug": "auto-echidna",
+    "url": "https://ethglobal.com/showcase/auto-echidna-81ytg",
+    "eventSlug": "lfgho",
+    "title": "Auto Echidna",
+    "tagline": "AutoFuzzer: Smart contract auditing made efficient. It is a CLI tool integrated with ChatGPT that auto-generates Echidna test functions for automated testing. The result helps auditors and developers improve contract security. Streamline your workflow with our powerful solution.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Auto Echidna",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "dcjib",
+    "slug": "savvy",
+    "url": "https://ethglobal.com/showcase/savvy-dcjib",
+    "eventSlug": "lfgho",
+    "title": "SAVVY",
+    "tagline": "SAVVY | DeFi for teens: Project to onboard high school students through schools to DeFi with saving and investing strategies with a safe and educational approach.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SAVVY",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "jjiuq",
+    "slug": "alphagho",
+    "url": "https://ethglobal.com/showcase/alphagho-jjiuq",
+    "eventSlug": "lfgho",
+    "title": "AlphaGHO",
+    "tagline": "One stop shop for all things GHO ranging from payments to arbitrage, completely gasless!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AlphaGHO",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "3z61v",
+    "slug": "paywithgho",
+    "url": "https://ethglobal.com/showcase/paywithgho-3z61v",
+    "eventSlug": "lfgho",
+    "title": "PaywithGHO",
+    "tagline": "Streamlined Payments, Seamless Transactions with easy onramp solution 🎉",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PaywithGHO",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "0hkpx",
+    "slug": "ghoticket",
+    "url": "https://ethglobal.com/showcase/ghoticket-0hkpx",
+    "eventSlug": "lfgho",
+    "title": "GhoTicket",
+    "tagline": "Generate claimable tickets to send GHO without specifying any wallet address. Simple as using cash.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "GhoTicket",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "1ghjt",
+    "slug": "gho-forward",
+    "url": "https://ethglobal.com/showcase/gho-forward-1ghjt",
+    "eventSlug": "lfgho",
+    "title": "Gho Forward",
+    "tagline": "The GHO-Forward project brings numerous benefits to both borrowers and lenders. For borrowers, it opens up opportunities to obtain uncollateralized loans based on their credit scores.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "Gho Forward",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "h2oaf",
+    "slug": "snowflake",
+    "url": "https://ethglobal.com/showcase/snowflake-h2oaf",
+    "eventSlug": "lfgho",
+    "title": "Snowflake",
+    "tagline": "Powerful set of APIs, SDKs, and tools to build and scale a web3 Dapp",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Snowflake",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "yn9qf",
+    "slug": "no-project",
+    "url": "https://ethglobal.com/showcase/no-project-yn9qf",
+    "eventSlug": "lfgho",
+    "title": "No project",
+    "tagline": "............................................................",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "No project",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "vcbj1",
+    "slug": "ve8020gho",
+    "url": "https://ethglobal.com/showcase/ve8020gho-vcbj1",
+    "eventSlug": "lfgho",
+    "title": "ve8020GHO",
+    "tagline": "veGHO20 provides projects with long-term, time-locked GHO-based AMM liquidity, replacing  mercenary yield farmers and market makers. Protocols that adopt ve8020 are eligible for a 25k BAL grant (~$105k) distributed to lockers of veGHO20 BPTs that contain at least 20% GHO weight.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ve8020GHO",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "yt37y",
+    "slug": "aaveghotchi",
+    "url": "https://ethglobal.com/showcase/aaveghotchi-yt37y",
+    "eventSlug": "lfgho",
+    "title": "AaveGHOtchi",
+    "tagline": "Reimagined NFT Collateral with ERC6551 - A merger of NFT and DeFi",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "AaveGHOtchi",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "i7snj",
+    "slug": "awa",
+    "url": "https://ethglobal.com/showcase/awa-i7snj",
+    "eventSlug": "lfgho",
+    "title": "Awa",
+    "tagline": "Group minter - group funds a vault, and delegate to a poolmanager to become a flashminter (facilitator)",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Awa",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "4wzcr",
+    "slug": "gho-energy",
+    "url": "https://ethglobal.com/showcase/gho-energy-4wzcr",
+    "eventSlug": "lfgho",
+    "title": "GHO-Energy",
+    "tagline": "In essence, the Sustainable Energy Project in Africa, driven by onchain mechanics like GHO and Chainlink, becomes a catalyst for positive change. It not only addresses the pressing need for sustainable energy solutions but also pioneers a novel approach to project financing.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "GHO-Energy",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "i6sq5",
+    "slug": "aave-secret-loans",
+    "url": "https://ethglobal.com/showcase/aave-secret-loans-i6sq5",
+    "eventSlug": "lfgho",
+    "title": "Aave Secret Loans",
+    "tagline": "A decentralized application built on blockchain technology, providing a fun and secure way for users to participate in a Secret Santa gift exchange using crypto tokens.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Aave Secret Loans",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "oatod",
+    "slug": "fragola",
+    "url": "https://ethglobal.com/showcase/fragola-oatod",
+    "eventSlug": "lfgho",
+    "title": "FRAGOLA  👻 🍓",
+    "tagline": "FRAGOLA is a framework to create cross-chain GHO facilitators, allowing for the secure minting/burning of GHO on Ethereum while depositing the collateral on a different chain.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "0w2pp"
+    ],
+    "detail": {
+      "title": "FRAGOLA 👻 🍓",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Aave",
+          "prizeName": "Facilitators",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Aave - Facilitators 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "t349j",
+    "slug": "gho-a-stablesail",
+    "url": "https://ethglobal.com/showcase/gho-a-stablesail-t349j",
+    "eventSlug": "lfgho",
+    "title": "GHO a StableSail",
+    "tagline": "GHO : A Stablecoin is a Comprehensive Analysis of the protocol with Visualisation through Dashboard and Real Time Discord Data Bot",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GHO a StableSail",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "e8y2c",
+    "slug": "ghoflow",
+    "url": "https://ethglobal.com/showcase/ghoflow-e8y2c",
+    "eventSlug": "lfgho",
+    "title": "GhoFlow",
+    "tagline": "Payment widget + smart contacts to streamline creation of superfluid subscriptions/streams of GHO, by depositing ETH or some supported token. From 5-6 transactions to 1 (ETH) or 2 (Token approval)!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GhoFlow",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "512r3",
+    "slug": "phirotto",
+    "url": "https://ethglobal.com/showcase/phirotto-512r3",
+    "eventSlug": "lfgho",
+    "title": "Phirotto",
+    "tagline": "A stablecoin reverse airdrop protocol that helps project distruibute unused funds",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Phirotto",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "hm4ta",
+    "slug": "ghoul",
+    "url": "https://ethglobal.com/showcase/ghoul-hm4ta",
+    "eventSlug": "lfgho",
+    "title": "ghoul",
+    "tagline": "Ghoul manage your subscriptions payment by supply the Aave and borrow asset to pay your subscription",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ghoul",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "ckewj",
+    "slug": "boo",
+    "url": "https://ethglobal.com/showcase/boo-ckewj",
+    "eventSlug": "lfgho",
+    "title": "Boo",
+    "tagline": "GHO-focused solution designed to elevate your web3 transaction experience: Painless Transactions, Cost-Free Payments and Private Key Safeguarding",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "0w2pp",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Boo",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Aave",
+          "prizeName": "Integration Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Aave - Integration Prize"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "LFGHO Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 LFGHO Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "6qcog",
+    "slug": "ghostream",
+    "url": "https://ethglobal.com/showcase/ghostream-6qcog",
+    "eventSlug": "lfgho",
+    "title": "GhoStream",
+    "tagline": "A platform where users supply collateral to borrow GHO in a stream, aligning with income flow for new payment use cases. This method gradually mints GHO, reducing risk, and unlocks innovative streaming payment possibilities within a secure framework.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "GhoStream",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "7ncpm",
+    "slug": "cila-omniasseets",
+    "url": "https://ethglobal.com/showcase/cila-omniasseets-7ncpm",
+    "eventSlug": "lfgho",
+    "title": "CILA: Omniasseets",
+    "tagline": "CILA is an innovative omni assets platform transforming ERC-20 token transfers across blockchains. It uniquely enables transfers and commission payments using ERC-20 tokens, offering unmatched flexibility and convenience in the DeFi ecosystem. #CILA #DeFi #Blockchain #ERC20",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CILA: Omniasseets",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "w64wu",
+    "slug": "ghoat",
+    "url": "https://ethglobal.com/showcase/ghoat-w64wu",
+    "eventSlug": "lfgho",
+    "title": "GHOat",
+    "tagline": "The no commission payment gateway for any Web2/Web3 shop to accept and manage GHO. Frictionless Web3 onboarding integrating simple passkey login with zero gas fees and no confusing seed phrases. Businesses can accept GHO payments with an SDK easy to integrate to existing stores.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "GHOat",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "LFGHO Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 LFGHO Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "7qztm",
+    "slug": "lendpact",
+    "url": "https://ethglobal.com/showcase/lendpact-7qztm",
+    "eventSlug": "lfgho",
+    "title": "LendPact",
+    "tagline": "LendPact is a community lending platform where web3 projects can raise money by debt.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "LendPact",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "jms1b",
+    "slug": "esprit",
+    "url": "https://ethglobal.com/showcase/esprit-jms1b",
+    "eventSlug": "lfgho",
+    "title": "Esprit",
+    "tagline": "Esprit is an e-commerce payments solution for both shoppers and merchants with gasless transactions, and an intuitive Web2-like experience. Easily integrate GHO payments into your online store using our WooCommerce plugin or SDK, or download the app for elegant web3 payments.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "0w2pp"
+    ],
+    "detail": {
+      "title": "Esprit",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Aave",
+          "prizeName": "Integration Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Aave - Integration Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "gv6gr",
+    "slug": "pegho",
+    "url": "https://ethglobal.com/showcase/pegho-gv6gr",
+    "eventSlug": "lfgho",
+    "title": "Pegho",
+    "tagline": "Revolutionize payments and finance with our plugin widget! 🚀 Seamlessly embed GHO for cross-chain transactions, borrow/pay with Aave GHO, and yield farm with Aave ETH. Securely connect wallets with WalletConnect. Enhance your app's financial capabilities effortlessly! 💳💸",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Pegho",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "tmnyp",
+    "slug": "topictrove",
+    "url": "https://ethglobal.com/showcase/topictrove-tmnyp",
+    "eventSlug": "lfgho",
+    "title": "TopicTrove",
+    "tagline": "An AI content detection platform, It's a project that wants to revolutionize content writing as we know it. Introducing a revolutionary content platform that redefines the way we value and appreciate creators — a space where ingenuity meets recognition.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "TopicTrove",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "867th",
+    "slug": "gho-bank",
+    "url": "https://ethglobal.com/showcase/gho-bank-867th",
+    "eventSlug": "lfgho",
+    "title": "GHO Bank",
+    "tagline": "A dapp which acts like a bank, who stakes your assets on your behalf on aave v3 market.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GHO Bank",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "r1sxc",
+    "slug": "ironvault",
+    "url": "https://ethglobal.com/showcase/ironvault-r1sxc",
+    "eventSlug": "lfgho",
+    "title": "IRONVAULT",
+    "tagline": "IronVault is a collaborative, decentralized financial platform fostering shared benefits and financial inclusion",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "IRONVAULT",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "g8ke6",
+    "slug": "d4x-meets-blp",
+    "url": "https://ethglobal.com/showcase/d4x-meets-blp-g8ke6",
+    "eventSlug": "lfgho",
+    "title": "D4X meets BLP",
+    "tagline": "A fully new type of leverage pools BLP for the spot margin trading protocol d4x.io utilizes overcollateralized borrowing from AAVE and GHO - Borrowed Leverage Pool (BLP)",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "D4X meets BLP",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "vqyiy",
+    "slug": "zkkey",
+    "url": "https://ethglobal.com/showcase/zkkey-vqyiy",
+    "eventSlug": "lfgho",
+    "title": "zkKey",
+    "tagline": "zkKey is a seamless, walletless experience that simplifies daily transactions, offering unparalleled ease and efficiency for users. Perfect for everyday use.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "zkKey",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "jxxch",
+    "slug": "casper",
+    "url": "https://ethglobal.com/showcase/casper-jxxch",
+    "eventSlug": "lfgho",
+    "title": "Casper",
+    "tagline": "Casper is a widget generator for anyone to receive support via GHO.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "Casper",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "xy6jj",
+    "slug": "rivera-money",
+    "url": "https://ethglobal.com/showcase/rivera-money-xy6jj",
+    "eventSlug": "lfgho",
+    "title": "Rivera Money",
+    "tagline": "Earn risk-free returns on $GHO. ERC-4626 vault for delta-neutral farming.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Rivera Money",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "5pu5s",
+    "slug": "ghofundme",
+    "url": "https://ethglobal.com/showcase/ghofundme-5pu5s",
+    "eventSlug": "lfgho",
+    "title": "GHOFundMe",
+    "tagline": "Incentivization Infrastructure for Lens creators powered by GHO",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GHOFundMe",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "cwh4e",
+    "slug": "arbighost",
+    "url": "https://ethglobal.com/showcase/arbighost-cwh4e",
+    "eventSlug": "lfgho",
+    "title": "ArbiGHOst",
+    "tagline": "\"Revolutionizing DeFi with a GHO liquidation bot. 🤖 Sends on-chain alerts to at-risk users using Chainlink CCIP for precise data. Enhances UX with a sleek ConnectKit-powered frontend. #DeFiSafety #Chainlink #GHO\"",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "ArbiGHOst",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "dor30",
+    "slug": "superwallet",
+    "url": "https://ethglobal.com/showcase/superwallet-dor30",
+    "eventSlug": "lfgho",
+    "title": "SuperWallet",
+    "tagline": "A wallet that allows the sender to send any token and receive it in a specified token (GHO, USDC, or ETH).",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SuperWallet",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "bdwqs",
+    "slug": "community-vault",
+    "url": "https://ethglobal.com/showcase/community-vault-bdwqs",
+    "eventSlug": "lfgho",
+    "title": "Community Vault",
+    "tagline": "Community Vault, providing you the opportunity to deposit GHO and earn APY while unlocking exclusive NFT rewards",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Community Vault",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "2qptw",
+    "slug": "tapquest",
+    "url": "https://ethglobal.com/showcase/tapquest-2qptw",
+    "eventSlug": "lfgho",
+    "title": "TapQuest",
+    "tagline": "Transforming payments and marketing through integrating blockchain, AR, and NFC wearables",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "TapQuest",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "ngdae",
+    "slug": "event-ticketing",
+    "url": "https://ethglobal.com/showcase/event-ticketing-ngdae",
+    "eventSlug": "lfgho",
+    "title": "Event Ticketing",
+    "tagline": "This project is a web3-based event ticketing platform that allows users to create events and buy tickets utilizing blockchain.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Event Ticketing",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "wruot",
+    "slug": "boomie",
+    "url": "https://ethglobal.com/showcase/boomie-wruot",
+    "eventSlug": "lfgho",
+    "title": "Boomie",
+    "tagline": "P2P of USD/MXN remittances using GHO/XOC stablecoins and the MP platform.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Boomie",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "0vxb4",
+    "slug": "hive",
+    "url": "https://ethglobal.com/showcase/hive-0vxb4",
+    "eventSlug": "lfgho",
+    "title": "Hive",
+    "tagline": "A unique dApp blending DeFi with social networking. Utilizing Aave's GHO, it lets influencers, professionals, and celebrities monetize their reputation through NFTs, offering services, and interactive experiences, all backed by a robust Proof of Reputation system.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Hive",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "7hxzb",
+    "slug": "ghomium-assets",
+    "url": "https://ethglobal.com/showcase/ghomium-assets-7hxzb",
+    "eventSlug": "lfgho",
+    "title": "GHOmium assets",
+    "tagline": "GHOmium Assets: Earn GHO by depositing Real-World Assets (RWAs) like bonds, Bitcoin ETFs, and gold. Utilize our smart contract facilitator, Chainlink CCIP integration, and health index dashboard. Unique benefits: Collateral earns interest, and AAVE users get stkAAVE discounts.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GHOmium assets",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "r23uw",
+    "slug": "palborrow",
+    "url": "https://ethglobal.com/showcase/palborrow-r23uw",
+    "eventSlug": "lfgho",
+    "title": "PalBorrow",
+    "tagline": "Check if it's safe to borrow GHO tokens to a friend and send the funds right away",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PalBorrow",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "5edoy",
+    "slug": "adfuel",
+    "url": "https://ethglobal.com/showcase/adfuel-5edoy",
+    "eventSlug": "lfgho",
+    "title": "AdFuel",
+    "tagline": "Pay your Gas with Ads. Enjoy gasless GHO transfer experience powered by EIP-2612",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "AdFuel",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "LFGHO Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 LFGHO Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "vy9hq",
+    "slug": "gopay",
+    "url": "https://ethglobal.com/showcase/gopay-vy9hq",
+    "eventSlug": "lfgho",
+    "title": "GoPay",
+    "tagline": "Introducing GoPay, the ultimate Web3 wallet, seamlessly integrating the GHO token for easy utility payments",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GoPay",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "uexf1",
+    "slug": "vibecluv",
+    "url": "https://ethglobal.com/showcase/vibecluv-uexf1",
+    "eventSlug": "lfgho",
+    "title": "vibecluv",
+    "tagline": "web3 appliances on music festivals, concerts, clubs, bars and events",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "vibecluv",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "gexrd",
+    "slug": "hakken",
+    "url": "https://ethglobal.com/showcase/hakken-gexrd",
+    "eventSlug": "lfgho",
+    "title": "Hakken",
+    "tagline": "A journey in a japan street to discover Web3 with first transactions",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Hakken",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "5vix5",
+    "slug": "ghotip",
+    "url": "https://ethglobal.com/showcase/ghotip-5vix5",
+    "eventSlug": "lfgho",
+    "title": "GHOTip",
+    "tagline": "A web app that helps customers to tip anonymously and easily with GHO.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GHOTip",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "98z83",
+    "slug": "logho",
+    "url": "https://ethglobal.com/showcase/logho-98z83",
+    "eventSlug": "lfgho",
+    "title": "LOGHO",
+    "tagline": "loGHO: Revolutionizing crypto access with no on-ramp fees, free GHO minting, and 1:1 USD-based stablecoin mint value. Enjoy easy GHO onboarding, liquidity benefits, and governance incentives.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "LOGHO",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "4gzi1",
+    "slug": "swaphix",
+    "url": "https://ethglobal.com/showcase/swaphix-4gzi1",
+    "eventSlug": "lfgho",
+    "title": "Swaphix",
+    "tagline": "Swaphix is a crypto to fiat payment manager for business implementing payments with GHO stablecoin.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Swaphix",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "qxsja",
+    "slug": "gho-multichain",
+    "url": "https://ethglobal.com/showcase/gho-multichain-qxsja",
+    "eventSlug": "lfgho",
+    "title": "Gho Multichain",
+    "tagline": "enable multichain GHO to create new synergies. Let's build layer for GHO mass adoption",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Gho Multichain",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "xj1va",
+    "slug": "ghopaysdk",
+    "url": "https://ethglobal.com/showcase/ghopaysdk-xj1va",
+    "eventSlug": "lfgho",
+    "title": "GhoPaySDK",
+    "tagline": "Ghopay introduces a virtual on-chain credit card that transforms the way you interact with your assets on Aave. With a simple \"Pay with GHO\" button, experience the freedom of spending without selling and triggering taxable events.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "GhoPaySDK",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "w0ubi",
+    "slug": "ghommerce",
+    "url": "https://ethglobal.com/showcase/ghommerce-w0ubi",
+    "eventSlug": "lfgho",
+    "title": "Ghommerce",
+    "tagline": "Meet Ghommerce: A seamless e-commerce platform revolutionizing merchant transactions. Simplify payments with modular invoicing, versatile integrations, and our SDK. Empower customers to leverage crypto for credit, while merchants can invest earnings",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Ghommerce",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "g5fnj",
+    "slug": "kite",
+    "url": "https://ethglobal.com/showcase/kite-g5fnj",
+    "eventSlug": "lfgho",
+    "title": "Kite",
+    "tagline": "Kite is a BNPL integration with a GHO-backed ERC-4626 vault. Users can conveniently offset interests accrued on their installment payments with yields earned from the Aave marketplace.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Kite",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "qk9me",
+    "slug": "nexus",
+    "url": "https://ethglobal.com/showcase/nexus-qk9me",
+    "eventSlug": "lfgho",
+    "title": "nexus",
+    "tagline": "ERC-4337 is the keystone of a promising Web2-Web3 integration that allows both onboarding and effective “payment solutions”; to build a comprehensive “PAYMENT INFRASTRUCTURE” we concentrate specifically on exploiting and expanding the potential of the “paymaster contract”",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "nexus",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "3jtyy",
+    "slug": "ghocard",
+    "url": "https://ethglobal.com/showcase/ghocard-3jtyy",
+    "eventSlug": "lfgho",
+    "title": "GHOcard",
+    "tagline": "GHO powered crypto off-ramp powered by Aave. Mainly using a card to have an off ramp for GHO and AAVE.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "GHOcard",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "bsb2q",
+    "slug": "gho-grants",
+    "url": "https://ethglobal.com/showcase/gho-grants-bsb2q",
+    "eventSlug": "lfgho",
+    "title": "💰GHO Grants",
+    "tagline": "Project contributions are hard to track and the actual ways DAOs have to reward contributors are not efficient.  Our product aims at distributing a treasury of GHO tokens to project contributors, by checking deliverable quality.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "💰GHO Grants",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "wsxrh",
+    "slug": "ghofund",
+    "url": "https://ethglobal.com/showcase/ghofund-wsxrh",
+    "eventSlug": "lfgho",
+    "title": "GHOFund",
+    "tagline": "A Treasury Management Platform to bring insights and effective management to DAO treasury. The platform is designed to use GHO for day to day operations & payments.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "GHOFund",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "3fb87",
+    "slug": "invoice3-xyz",
+    "url": "https://ethglobal.com/showcase/invoice3-xyz-3fb87",
+    "eventSlug": "lfgho",
+    "title": "invoice3.xyz",
+    "tagline": "Create, pay, and manage crypto invoices all in one flow without needing to create an account",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "831ya",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "invoice3.xyz",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "LFGHO Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 LFGHO Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "40r8i",
+    "slug": "streamline",
+    "url": "https://ethglobal.com/showcase/streamline-40r8i",
+    "eventSlug": "lfgho",
+    "title": "Streamline",
+    "tagline": "Streamline enables web3 companies/projects to leverage their idle treasury funds in order to issue self-repaying cross-chain streaming payments to 3rd parties",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "Streamline",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "iyqw7",
+    "slug": "multikor",
+    "url": "https://ethglobal.com/showcase/multikor-iyqw7",
+    "eventSlug": "lfgho",
+    "title": "MultiKor",
+    "tagline": "A customizable, multi-signature GHO wallet that opens a wide range of possibilities in the GHO payment sector.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MultiKor",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "739es",
+    "slug": "lens-giveaway",
+    "url": "https://ethglobal.com/showcase/lens-giveaway-739es",
+    "eventSlug": "lfgho",
+    "title": "Lens Giveaway",
+    "tagline": "An Open Action Module that allows Lens users to create giveaway publication on Lens Protocol for their community.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Lens Giveaway",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "3mctf",
+    "slug": "pawn",
+    "url": "https://ethglobal.com/showcase/pawn-3mctf",
+    "eventSlug": "lfgho",
+    "title": "Pawn",
+    "tagline": "NFT-Collaterized Lending & Borrowing Platform based on Aave Protocol",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Pawn",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "sy40u",
+    "slug": "ghost-nft-protocol",
+    "url": "https://ethglobal.com/showcase/ghost-nft-protocol-sy40u",
+    "eventSlug": "lfgho",
+    "title": "Ghost NFT Protocol",
+    "tagline": "Facilitator that accepts NFTs as collateral for minting GHO tokens.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "Ghost NFT Protocol",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "dj11m",
+    "slug": "ghodiversitech",
+    "url": "https://ethglobal.com/showcase/ghodiversitech-dj11m",
+    "eventSlug": "lfgho",
+    "title": "GHODiversiTech",
+    "tagline": "A truly chain-independent🔗 stablecoin that integrates a diverse collateral framework, a robust stability mechanism, risk bonds and risk evaluation models! 💰",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GHODiversiTech",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "mwbg7",
+    "slug": "vola",
+    "url": "https://ethglobal.com/showcase/vola-mwbg7",
+    "eventSlug": "lfgho",
+    "title": "Vola",
+    "tagline": "Vola is the only on-chain volatility Swap that offers liquidity as a service.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Vola",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "gy8os",
+    "slug": "ghotoevents",
+    "url": "https://ethglobal.com/showcase/ghotoevents-gy8os",
+    "eventSlug": "lfgho",
+    "title": "GHOToEvents",
+    "tagline": "Transform event coordination with GHO tokens. Our tokenized platform effortlessly syncs RSVPs, allowing organizers to set max capacities. Participants? They pay the RSVP fee in GHO tokens, while we seamlessly integrate payments and unlock the vault utility of GHO..",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GHOToEvents",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "mn6c6",
+    "slug": "ghomni",
+    "url": "https://ethglobal.com/showcase/ghomni-mn6c6",
+    "eventSlug": "lfgho",
+    "title": "GHOmni",
+    "tagline": "Provide developers an abstracted toolkit to build using GHO including recurring payments, credit delegation, borrowing tokens etc.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GHOmni",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "ptohp",
+    "slug": "burra-vault",
+    "url": "https://ethglobal.com/showcase/burra-vault-ptohp",
+    "eventSlug": "lfgho",
+    "title": "Burra Vault",
+    "tagline": "Vault allowing people to borrow GHO at different rates basing on the gho market price,",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Burra Vault",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "LFGHO Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 LFGHO Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "14af7",
+    "slug": "ghoul-finance",
+    "url": "https://ethglobal.com/showcase/ghoul-finance-14af7",
+    "eventSlug": "lfgho",
+    "title": "Ghoul-Finance",
+    "tagline": "Ghoul Finance: Revolutionizing DeFi with Cross-Chain Lending-Borrowing and NFT-based Vaults.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Ghoul-Finance",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "5rp2j",
+    "slug": "chatwallet",
+    "url": "https://ethglobal.com/showcase/chatwallet-5rp2j",
+    "eventSlug": "lfgho",
+    "title": "chatWallet",
+    "tagline": "A multichain GHO erc20 focused  hot wallet  with which you can chat",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "chatWallet",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "8tn6p",
+    "slug": "ghopay-points",
+    "url": "https://ethglobal.com/showcase/ghopay-points-8tn6p",
+    "eventSlug": "lfgho",
+    "title": "GHOPay Points",
+    "tagline": "Decentralised Loyalty Reward System by leveraging GHO across chains.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GHOPay Points",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "rnahj",
+    "slug": "documentation-of-gho",
+    "url": "https://ethglobal.com/showcase/documentation-of-gho-rnahj",
+    "eventSlug": "lfgho",
+    "title": "Documentation of GHO",
+    "tagline": "Improvements and recommendations on the documentation for the GHO stable coin.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Documentation of GHO",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "ja5ou",
+    "slug": "lfg",
+    "url": "https://ethglobal.com/showcase/lfg-ja5ou",
+    "eventSlug": "lfgho",
+    "title": "LFG",
+    "tagline": "Something cool idea we are working on and will be in field of UX",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "LFG",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "c94e5",
+    "slug": "ghobox",
+    "url": "https://ethglobal.com/showcase/ghobox-c94e5",
+    "eventSlug": "lfgho",
+    "title": "GhoBox",
+    "tagline": "GhoBox: Takeout GHO loans backed by your aggregate borrow power across multiple chains without transferring  collateral",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "0w2pp",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "GhoBox",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Aave",
+          "prizeName": "Integration Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Aave - Integration Prize"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "LFGHO Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 LFGHO Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "i252t",
+    "slug": "gho-tunes",
+    "url": "https://ethglobal.com/showcase/gho-tunes-i252t",
+    "eventSlug": "lfgho",
+    "title": "GHO Tunes",
+    "tagline": "Automate recurring payments on Aave using GHO Stablecoin credit delegation and Chainlink Cron based Automation Upkeeps.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GHO Tunes",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "7s6vo",
+    "slug": "ghothique",
+    "url": "https://ethglobal.com/showcase/ghothique-7s6vo",
+    "eventSlug": "lfgho",
+    "title": "ghothique",
+    "tagline": "Ghothique is an On-Chain Cap Table -> Issue equity as RWA digital assets, manage the projects funds with all-founders multisig, facilitate investor's exit automatically, view detailed statistics about the project’s fundraising & finances process",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "0w2pp",
+      "831ya"
+    ],
+    "detail": {
+      "title": "ghothique",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Aave",
+          "prizeName": "Integration Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Aave - Integration Prize"
+        },
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "5mj6w",
+    "slug": "quadrivo",
+    "url": "https://ethglobal.com/showcase/quadrivo-5mj6w",
+    "eventSlug": "lfgho",
+    "title": "Quadrivo",
+    "tagline": "Powerfull sdk and platform for permissionless agreement based credit delegation",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Quadrivo",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "zgriq",
+    "slug": "ghopay",
+    "url": "https://ethglobal.com/showcase/ghopay-zgriq",
+    "eventSlug": "lfgho",
+    "title": "GHOPay",
+    "tagline": "GHOpay | Bridging the Future of Payments with GHO, Inspired by Decentralization🚀",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "GHOPay",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "osf6n",
+    "slug": "lp-money",
+    "url": "https://ethglobal.com/showcase/lp-money-osf6n",
+    "eventSlug": "lfgho",
+    "title": "LP Money",
+    "tagline": "GHO Facilitator that will enable UniV3 LP positions as a collateral for GHO minting. Unlock that capital.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "LP Money",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "fwqsd",
+    "slug": "ghope",
+    "url": "https://ethglobal.com/showcase/ghope-fwqsd",
+    "eventSlug": "lfgho",
+    "title": "GhoPe",
+    "tagline": "Embed seamless, secure GHO stablecoin payments into your app with ease.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GhoPe",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "6g073",
+    "slug": "swallet",
+    "url": "https://ethglobal.com/showcase/swallet-6g073",
+    "eventSlug": "lfgho",
+    "title": "GHOround",
+    "tagline": "An ecosystem for Lending & Borrowing AI Models using ProofOfStake & P2P to mint GHO stablecoin.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GHOround",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "rpv0v",
+    "slug": "rwaave",
+    "url": "https://ethglobal.com/showcase/rwaave-rpv0v",
+    "eventSlug": "lfgho",
+    "title": "rwAave",
+    "tagline": "We are building a permissionless rwa facilitator, that will also support GHO's peg",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "rwAave",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "g65by",
+    "slug": "privacy-gho-token",
+    "url": "https://ethglobal.com/showcase/privacy-gho-token-g65by",
+    "eventSlug": "lfgho",
+    "title": "Privacy GHO Token",
+    "tagline": "We created a privacy layer for GHO stablecoin by allowing the issuance and transfer of GHO while maintaining an encrypted balance.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "Privacy GHO Token",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "gqd2a",
+    "slug": "adme",
+    "url": "https://ethglobal.com/showcase/adme-gqd2a",
+    "eventSlug": "lfgho",
+    "title": "AdMe",
+    "tagline": "A social media app that rewards users through GHO tokens for paying attention and engaging with advertisements.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AdMe",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "aa05s",
+    "slug": "gho-payy",
+    "url": "https://ethglobal.com/showcase/gho-payy-aa05s",
+    "eventSlug": "lfgho",
+    "title": "GHO Payy",
+    "tagline": "Seamless multi-chain GHO stablecoin payments application. GHO payments made super simple!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GHO Payy",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "2fkdf",
+    "slug": "unhodl",
+    "url": "https://ethglobal.com/showcase/unhodl-2fkdf",
+    "eventSlug": "lfgho",
+    "title": "unHODL",
+    "tagline": "NFT collateralized cross-chain GHO facilitator to borrow and earn yield on unused capital",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "unHODL",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "2i2kw",
+    "slug": "egho",
+    "url": "https://ethglobal.com/showcase/egho-2i2kw",
+    "eventSlug": "lfgho",
+    "title": "eGHO",
+    "tagline": "eGHO is an innovative interest-bearing stablecoin based on the AAVE protocol. By depositing aLST assets into the protocol, users can improve capital efficiency, obtain protocol incentives, and own practical stablecoins.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "eGHO",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "30pvq",
+    "slug": "wrappedtogho",
+    "url": "https://ethglobal.com/showcase/wrappedtogho-30pvq",
+    "eventSlug": "lfgho",
+    "title": "WrappedToGho",
+    "tagline": "Multichain Gho Issuance protocol to simplify payments backed by GHO stable coins 1:1",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "WrappedToGho",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "esdvc",
+    "slug": "ghopix",
+    "url": "https://ethglobal.com/showcase/ghopix-esdvc",
+    "eventSlug": "lfgho",
+    "title": "GHOPIX",
+    "tagline": "We created a lending protocol with Sablier NFTs as collateral. It enables borrowing against assets locked in Sablier. Imagine using your salary as collateral.. etc",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GHOPIX",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "j6bnb",
+    "slug": "raise-the-stakes",
+    "url": "https://ethglobal.com/showcase/raise-the-stakes-j6bnb",
+    "eventSlug": "lfgho",
+    "title": "Raise The Stakes",
+    "tagline": "About The \"RaiseTheStakes\" game contract is a suitable for games or applications where players can participate, earn rewards, and interact with their in-game assets.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Raise The Stakes",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "run4x",
+    "slug": "ghoforge-bank",
+    "url": "https://ethglobal.com/showcase/ghoforge-bank-run4x",
+    "eventSlug": "lfgho",
+    "title": "GhoForge Bank",
+    "tagline": "GHO: Revolutionizing Finance with Blockchain, Smart Contracts, P2P Lending! 🚀💡",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GhoForge Bank",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "90eit",
+    "slug": "dooshbank",
+    "url": "https://ethglobal.com/showcase/dooshbank-90eit",
+    "eventSlug": "lfgho",
+    "title": "DooshBank",
+    "tagline": "Invest in your favorite web3 index funds using AAVE GHO. Create your own index fund plan or invest in an existing one. Eat, Sleep, Invest, Repeat",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DooshBank",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "0cd6p",
+    "slug": "payclick",
+    "url": "https://ethglobal.com/showcase/payclick-0cd6p",
+    "eventSlug": "lfgho",
+    "title": "Payclick",
+    "tagline": "Building a decentralized employee management and payment system that is user-friendly, secure, and transparent, paving the way for a more efficient and equitable future of work",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Payclick",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "mmps0",
+    "slug": "rewardrift",
+    "url": "https://ethglobal.com/showcase/rewardrift-mmps0",
+    "eventSlug": "lfgho",
+    "title": "RewardRift",
+    "tagline": "An ecosystem for the influencers to bring their fans to upgrade their content creation skills by donations  ( in the form of shares of the profit ) from their fans which flows back toh the fans who donated after the live demo.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "RewardRift",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "18rxw",
+    "slug": "paygho",
+    "url": "https://ethglobal.com/showcase/paygho-18rxw",
+    "eventSlug": "lfgho",
+    "title": "PAYGHO",
+    "tagline": "It is currently So it's very easy to integrate as a payment method. We made a gaming where users can participate in each round can guess their number which we use API3 QRNG for random number, if the user guessed number is less than random number , user gets reward",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PAYGHO",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "qiyny",
+    "slug": "ghooey",
+    "url": "https://ethglobal.com/showcase/ghooey-qiyny",
+    "eventSlug": "lfgho",
+    "title": "ghooey",
+    "tagline": "ghooey is a versatile drop-in front-end toolkit that helps developers build and integrate Aave widgets in their existing codebase with just HTML markup. The baseline is to help promote the growth the adoption of web3 protocols in web2 products through developer experience.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "0w2pp"
+    ],
+    "detail": {
+      "title": "ghooey",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Aave",
+          "prizeName": "Integration Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Aave - Integration Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "e8cfz",
+    "slug": "aave-ai-agent",
+    "url": "https://ethglobal.com/showcase/aave-ai-agent-e8cfz",
+    "eventSlug": "lfgho",
+    "title": "AAVE AI Agent",
+    "tagline": "AAVE AI Agent specializes in providing concise and straightforward guidance on the Aave protocol, It focuses on lending, borrowing, and understanding Aave's features with a priority on brevity and clarity. Also creating transactions for you",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AAVE AI Agent",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "1qnje",
+    "slug": "pighobank",
+    "url": "https://ethglobal.com/showcase/pighobank-1qnje",
+    "eventSlug": "lfgho",
+    "title": "PiGHOBank",
+    "tagline": "A saving platform that helps you to stash away your cash and resist the temptation to spend it all at once.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PiGHOBank",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "200nt",
+    "slug": "lfraclette",
+    "url": "https://ethglobal.com/showcase/lfraclette-200nt",
+    "eventSlug": "lfgho",
+    "title": "LFRaclette",
+    "tagline": "Multi-Gaming Platform where users can mint and stake their GHO tokens using Vaults to receive R-GHO in order to access the Board Games collection.  Play and enjoy time with you friends with games known worldwide !",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "LFRaclette",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "mae3q",
+    "slug": "ghost",
+    "url": "https://ethglobal.com/showcase/ghost-mae3q",
+    "eventSlug": "lfgho",
+    "title": "GHOst",
+    "tagline": "Ghost is a mobile-native AA smart wallet designed for p2p payments, featuring automatic saving plans and easy-to-use investment features GHO-based.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "0w2pp",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "GHOst",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Aave",
+          "prizeName": "Integration Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Aave - Integration Prize"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "LFGHO Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 LFGHO Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "8mejo",
+    "slug": "arttribute-finance",
+    "url": "https://ethglobal.com/showcase/arttribute-finance-8mejo",
+    "eventSlug": "lfgho",
+    "title": "Arttribute Finance",
+    "tagline": "Arttribute Finance is a platform that empowers visual artists to tokenize their fine-tuned AI art models, enabling fractional ownership and collateralization through GHO tokens. 🖼️💰",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Arttribute Finance",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "w5a79",
+    "slug": "aave-shortcuts",
+    "url": "https://ethglobal.com/showcase/aave-shortcuts-w5a79",
+    "eventSlug": "lfgho",
+    "title": "AAVE Shortcuts",
+    "tagline": "Leverage Account Abstraction to invest & borrow GHO with credit card payment only.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AAVE Shortcuts",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "vnqje",
+    "slug": "ghowoo",
+    "url": "https://ethglobal.com/showcase/ghowoo-vnqje",
+    "eventSlug": "lfgho",
+    "title": "GhoWoo",
+    "tagline": "allow merchants using woocommerce platform to use GHO as thier payment solutions",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "0w2pp",
+      "831ya"
+    ],
+    "detail": {
+      "title": "GhoWoo",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Aave",
+          "prizeName": "Integration Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Aave - Integration Prize"
+        },
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "u3wh5",
+    "slug": "weave",
+    "url": "https://ethglobal.com/showcase/weave-u3wh5",
+    "eventSlug": "lfgho",
+    "title": "Weave",
+    "tagline": "Weave, a \"Meet-to-Earn\" SocialFi project, boosts event visibility by integrating an interactive map and by rewarding the attendees for their participation.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "Weave",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "72n9h",
+    "slug": "gho-zen",
+    "url": "https://ethglobal.com/showcase/gho-zen-72n9h",
+    "eventSlug": "lfgho",
+    "title": "GHO.ZEN",
+    "tagline": "Widget button to embed on sites and pay with GHO. Easy to embed",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GHO.ZEN",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "0aawf",
+    "slug": "exorcise-your-gho",
+    "url": "https://ethglobal.com/showcase/exorcise-your-gho-0aawf",
+    "eventSlug": "lfgho",
+    "title": "Exorcise Your GHO",
+    "tagline": "Use your GHO/USDC and GHO/USDT liquidity positions as collateral to mint GHO",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "0w2pp",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Exorcise Your GHO",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Aave",
+          "prizeName": "Integration Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Aave - Integration Prize"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "LFGHO Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 LFGHO Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "4wmde",
+    "slug": "pripe",
+    "url": "https://ethglobal.com/showcase/pripe-4wmde",
+    "eventSlug": "lfgho",
+    "title": "Pripe",
+    "tagline": "Pripe is a payment gateway that makes GHO payments easy for developers and businesses.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Pripe",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "d738w",
+    "slug": "saml-wallet",
+    "url": "https://ethglobal.com/showcase/saml-wallet-d738w",
+    "eventSlug": "lfgho",
+    "title": "SAML-Wallet",
+    "tagline": "Introducing a SAML token-based wallet : A hackathon project aiming to integrate corporate IdP systems with Web3, enabling secure and efficient digital wallets for smoother adoption of blockchain technology in the business sector.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SAML-Wallet",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "2pgzn",
+    "slug": "rent",
+    "url": "https://ethglobal.com/showcase/rent-2pgzn",
+    "eventSlug": "lfgho",
+    "title": "Rent",
+    "tagline": "Set up and pay your rent with GHO. Earn interest on your deposit and verify your credit on chain",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Rent",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "jrzb6",
+    "slug": "ghounicorns",
+    "url": "https://ethglobal.com/showcase/ghounicorns-jrzb6",
+    "eventSlug": "lfgho",
+    "title": "GHOunicorns",
+    "tagline": "GHOunicorns is a GHO facilitator that mints GHO using Uniswap v3 positions as collateral.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GHOunicorns",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "1r53t",
+    "slug": "ghoprd",
+    "url": "https://ethglobal.com/showcase/ghoprd-1r53t",
+    "eventSlug": "lfgho",
+    "title": "GHOPRD",
+    "tagline": "Simple dapp that allow to make strong predictions using GHO for Web2 and Web3 users",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GHOPRD",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "5trwp",
+    "slug": "spacetokenhunt",
+    "url": "https://ethglobal.com/showcase/spacetokenhunt-5trwp",
+    "eventSlug": "lfgho",
+    "title": "SpaceTokenHunt",
+    "tagline": "🛰️Dive into #SpaceTokenHunt, an interactive game that simplifies learning DeFi! Navigate a spaceship through a crypto universe, understand LTV & Health Factor, and master DeFi strategies risk-free. 🌌 #DeFiEducation #LearnCrypto #BlockchainGaming",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SpaceTokenHunt",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "r77xr",
+    "slug": "spectre-protocol",
+    "url": "https://ethglobal.com/showcase/spectre-protocol-r77xr",
+    "eventSlug": "lfgho",
+    "title": "Spectre Protocol",
+    "tagline": "Spectre Protocol is a p2p platform for collateralised loans using NFTs. Another user can give you the supply needed to borrow GHO through AAVE 👻, if you have no debt at the end of the loan,the supplier will receive the supply plus the APY earn in AAVE and a GHO reward!🤑",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "0w2pp"
+    ],
+    "detail": {
+      "title": "Spectre Protocol",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Aave",
+          "prizeName": "Vaults",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Aave - Vaults 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "z0fny",
+    "slug": "subfluid",
+    "url": "https://ethglobal.com/showcase/subfluid-z0fny",
+    "eventSlug": "lfgho",
+    "title": "Subfluid",
+    "tagline": "Subfluid is a crypto-native subscription protocol implemented with account abstraction and the Aave ecosystem.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Subfluid",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "x84x2",
+    "slug": "gho-eco",
+    "url": "https://ethglobal.com/showcase/gho-eco-x84x2",
+    "eventSlug": "lfgho",
+    "title": "GHO-ECO",
+    "tagline": "GHO-ECO a platform where we connect blockchain and sustainability. Organizations showcase their eco-friendly packaging and products. The best ones get rewarded with GHO tokens. Join us on a journey towards a greener future. Let's Gho Eco !",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GHO-ECO",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "zy4i7",
+    "slug": "flamingo",
+    "url": "https://ethglobal.com/showcase/flamingo-zy4i7",
+    "eventSlug": "lfgho",
+    "title": "Flamingo",
+    "tagline": "As a Flamingo does, GHO needs equilibrium. Let's flamingho!!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Flamingo",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "25z4q",
+    "slug": "liquidflow",
+    "url": "https://ethglobal.com/showcase/liquidflow-25z4q",
+    "eventSlug": "lfgho",
+    "title": "LiquidFlow",
+    "tagline": "Revolutionizing trade finance with our DeFi project: Streamlining global commerce using GHO Token. Featuring user-friendly account abstraction, automated smart contracts, sleek React frontend, and efficient The Graph indexing.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "LiquidFlow",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "9vtzp",
+    "slug": "gclc",
+    "url": "https://ethglobal.com/showcase/gclc-9vtzp",
+    "eventSlug": "lfgho",
+    "title": "GCLC",
+    "tagline": "Web3 GHO-based simple payment system and dNFT credit loan card payment system",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GCLC",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "k7qyj",
+    "slug": "chinghon",
+    "url": "https://ethglobal.com/showcase/chinghon-k7qyj",
+    "eventSlug": "lfgho",
+    "title": "ChinGHOn!",
+    "tagline": "Ask the AAVE Commnunity to collateralize your milestoned GHO loans in the same way you ask for a Grant, get your funds unlocked in a very well known DAO flow and deliver the results to get more funding!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ChinGHOn!",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "kjt3h",
+    "slug": "stokenetf",
+    "url": "https://ethglobal.com/showcase/stokenetf-kjt3h",
+    "eventSlug": "lfgho",
+    "title": "StokenETF",
+    "tagline": "A Web3-based exchange traded fund for securitized tokens using GHO as a stablecoin.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "StokenETF",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "dva30",
+    "slug": "boxedgho",
+    "url": "https://ethglobal.com/showcase/boxedgho-dva30",
+    "eventSlug": "lfgho",
+    "title": "BoxedGHO",
+    "tagline": "Covert GHO & send across any chain into any token using the Box & Smart contract wallet integration",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "BoxedGHO",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "nmd1a",
+    "slug": "ghoptim",
+    "url": "https://ethglobal.com/showcase/ghoptim-nmd1a",
+    "eventSlug": "lfgho",
+    "title": "GHOptim",
+    "tagline": "GHOptim: Efficient, GHO-Denominating Aave-dependent Options Protocol",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GHOptim",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "yvuwx",
+    "slug": "hom3page",
+    "url": "https://ethglobal.com/showcase/hom3page-yvuwx",
+    "eventSlug": "lfgho",
+    "title": "Hom3Page",
+    "tagline": "Home3page is the home of web3. A decentralised wall of interactive web3 blocks that connects the web3 ecosystem and community.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "Hom3Page",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "8vq92",
+    "slug": "ghostie",
+    "url": "https://ethglobal.com/showcase/ghostie-8vq92",
+    "eventSlug": "lfgho",
+    "title": "Ghostie",
+    "tagline": "A web3 platform transforming prize bonds. Enjoy transparent draws and security. Stake your ticket as collateral for GHO borrowing, enhancing your cashflow. Seamlessly integrating blockchain for a cutting-edge and decentralized gaming experience",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "Ghostie",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "wau9w",
+    "slug": "gho-yearnv3-vault",
+    "url": "https://ethglobal.com/showcase/gho-yearnv3-vault-wau9w",
+    "eventSlug": "lfgho",
+    "title": "GHO YearnV3 vault",
+    "tagline": "A Yearn multi-strategy V3 vault that uses the ERC 4626 Standard to aggregate current yield sources available for GHO",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "0w2pp",
+      "831ya"
+    ],
+    "detail": {
+      "title": "GHO YearnV3 vault",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Aave",
+          "prizeName": "Vaults",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Aave - Vaults 2nd place"
+        },
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "zzeaa",
+    "slug": "docinfo",
+    "url": "https://ethglobal.com/showcase/docinfo-zzeaa",
+    "eventSlug": "lfgho",
+    "title": "DocInfo",
+    "tagline": "It is a project to store the medical history of a patient. At the moment, the website works only on Desktop and is a simple MVP.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DocInfo",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "u19ee",
+    "slug": "fiatbasedfacilitator",
+    "url": "https://ethglobal.com/showcase/fiatbasedfacilitator-u19ee",
+    "eventSlug": "lfgho",
+    "title": "FiatBasedFacilitator",
+    "tagline": "Facilitator based on off-chain fiat collateral using proof of reserves",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FiatBasedFacilitator",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "761xd",
+    "slug": "c-d-roulette",
+    "url": "https://ethglobal.com/showcase/c-d-roulette-761xd",
+    "eventSlug": "lfgho",
+    "title": "C.D. Roulette",
+    "tagline": "A modern variation of credit card roulette using smart contracts, the AAVE protocol, and Chainlink oracles to generate provably fair results.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "C.D. Roulette",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "o3hoh",
+    "slug": "rwa-marketplace",
+    "url": "https://ethglobal.com/showcase/rwa-marketplace-o3hoh",
+    "eventSlug": "lfgho",
+    "title": "RWA Marketplace",
+    "tagline": "Market for Real-World Asset (RWA) based synthetics. Our platform offers a controlled marketplace for investors to safely and effectively take exposure to real-world assets, combining the power of financial innovation with the stability of tangible assets.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "RWA Marketplace",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "s26wa",
+    "slug": "ghotunes",
+    "url": "https://ethglobal.com/showcase/ghotunes-s26wa",
+    "eventSlug": "lfgho",
+    "title": "ghoTunes",
+    "tagline": "Decentralizing music discovery where collectors get rewarded for their taste. Users purchase auto generated Spotify playlists from music NFT collectors",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ghoTunes",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "x9rdg",
+    "slug": "gho-zk-facilitator",
+    "url": "https://ethglobal.com/showcase/gho-zk-facilitator-x9rdg",
+    "eventSlug": "lfgho",
+    "title": "GHO ZK Facilitator",
+    "tagline": "L2 Flashminter following AAVE Governance limitation from the Mainnet and returns Rewards to L1",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GHO ZK Facilitator",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "2mgb7",
+    "slug": "lensgho",
+    "url": "https://ethglobal.com/showcase/lensgho-2mgb7",
+    "eventSlug": "lfgho",
+    "title": "LensGHO",
+    "tagline": "GHO themed Lens Protocol web app bridging the gap between DeFi & SoFi. Users can view GHO related lens posts, lens profiles, and connect their wallet to view their own stats.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "LensGHO",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "ysajp",
+    "slug": "ghook",
+    "url": "https://ethglobal.com/showcase/ghook-ysajp",
+    "eventSlug": "lfgho",
+    "title": "GHOOK",
+    "tagline": "A Uniswap v4 manager that allows you to mint gho against your LP positons",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GHOOK",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "rwnb3",
+    "slug": "lfgho-verified-id",
+    "url": "https://ethglobal.com/showcase/lfgho-verified-id-rwnb3",
+    "eventSlug": "lfgho",
+    "title": "LFGHO - Verified ID",
+    "tagline": "GHOID unlocks liquidity for everyday people and empowers credit delegators by providing insights into the creditworthiness of wallet owners. We examine information associated with credit bureaus and other financial sources to create a unique identity linked to a wallet address.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "LFGHO - Verified ID",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "341fc",
+    "slug": "ghosafe",
+    "url": "https://ethglobal.com/showcase/ghosafe-341fc",
+    "eventSlug": "lfgho",
+    "title": "GhoSafe",
+    "tagline": "GhoSafe is a groundbreaking Ethereum-based DeFi platform, offering secure, efficient lending with vaults, credit delegation, and cross-chain collateral. Integrated with Aave and Chainlink, it simplifies and elevates the DeFi experience for lenders and borrowers",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GhoSafe",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "1ttv2",
+    "slug": "ghotel",
+    "url": "https://ethglobal.com/showcase/ghotel-1ttv2",
+    "eventSlug": "lfgho",
+    "title": "Ghotel",
+    "tagline": "Travel voucher (Purposed Bound Money) using GHO token as store of value.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Ghotel",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "pig7a",
+    "slug": "gho-crowdfunding",
+    "url": "https://ethglobal.com/showcase/gho-crowdfunding-pig7a",
+    "eventSlug": "lfgho",
+    "title": "GHO CrowdFunding",
+    "tagline": "A platform that rebuilds unbuilt projects with multiple developers and receives funding with GHO tokens on various chains using CCIP.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GHO CrowdFunding",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "2e5p3",
+    "slug": "simon-wallet",
+    "url": "https://ethglobal.com/showcase/simon-wallet-2e5p3",
+    "eventSlug": "lfgho",
+    "title": "Simon Wallet",
+    "tagline": "Simon Wallet: Revolutionizing  Accounts with Zero Trust and Passkeys. Send GHO seamlessly, earn interest on stablecoins. Non-custodial, user-empowered, ensuring privacy and control. Elevate your aave experience.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Simon Wallet",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "avxwn",
+    "slug": "give-it-a-gho",
+    "url": "https://ethglobal.com/showcase/give-it-a-gho-avxwn",
+    "eventSlug": "lfgho",
+    "title": "Give it a GHO",
+    "tagline": "Give it a GHO thought as a platform like Gitcoin that enables donations in GHO, uses a GHO facilitator upon minting GHOs at depositing.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Give it a GHO",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "shvmi",
+    "slug": "experience-love",
+    "url": "https://ethglobal.com/showcase/experience-love-shvmi",
+    "eventSlug": "lfgho",
+    "title": "Experience Love",
+    "tagline": "'Experience Love,' a metaverse space using Unity and Chainlink VRF for XR where customizable experiences await. The VRF powers asset transactions. It accompanies people to explore their worth, which AI can't replace yet.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Experience Love",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "fm229",
+    "slug": "true-telegram-wallet",
+    "url": "https://ethglobal.com/showcase/true-telegram-wallet-fm229",
+    "eventSlug": "lfgho",
+    "title": "True Telegram Wallet",
+    "tagline": "ERC-4337 wallet based on the Telegram bot with Aave integration",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "True Telegram Wallet",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "hpocp",
+    "slug": "ens2dns",
+    "url": "https://ethglobal.com/showcase/ens2dns-hpocp",
+    "eventSlug": "lfgho",
+    "title": "ENS2DNS",
+    "tagline": "I want to have a look at the ENS resolver contract. How can it be used in a scenario with webhosting by a decentralised compute marketplace/network",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ENS2DNS",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "hh8g0",
+    "slug": "perp-gho",
+    "url": "https://ethglobal.com/showcase/perp-gho-hh8g0",
+    "eventSlug": "lfgho",
+    "title": "PERP-GHO",
+    "tagline": "PERP-GHO is an on-chain perpetual protocol, that gives Traders and Liquidity providers, the opportunity to trade Crypto, Forex, Metals and any Asset pair, using GHO token and Chainlink price oracle, traders can trade pairs like BTC/ETH, BTC/LINK, EUR/BTC, BTC/XAU etc.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "PERP-GHO",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "4t2ry",
+    "slug": "healphi",
+    "url": "https://ethglobal.com/showcase/healphi-4t2ry",
+    "eventSlug": "lfgho",
+    "title": "HealPhi",
+    "tagline": "A place to heal yourself before you hit your rock bottom being an anon.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "HealPhi",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "035a0",
+    "slug": "face2gho",
+    "url": "https://ethglobal.com/showcase/face2gho-035a0",
+    "eventSlug": "lfgho",
+    "title": "Face2GHO",
+    "tagline": "DApp that allows you to send GHO to anybody with a pic of their face!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Face2GHO",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "dzvk1",
+    "slug": "gho-lens",
+    "url": "https://ethglobal.com/showcase/gho-lens-dzvk1",
+    "eventSlug": "lfgho",
+    "title": "GHO Lens",
+    "tagline": "Immerse yourself in the dynamic GHO Ecosystem for real-time insights. Explore Markets, Facilitators, monitor DeFi metrics, and stay informed about network activities.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GHO Lens",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "z52wv",
+    "slug": "gholite",
+    "url": "https://ethglobal.com/showcase/gholite-z52wv",
+    "eventSlug": "lfgho",
+    "title": "GHOLITE",
+    "tagline": "Lite site to interact with Gho token. Quickly borrow or repay your Gho tokens.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "831ya"
+    ],
+    "detail": {
+      "title": "GHOLITE",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [
+        {
+          "sponsor": "Family",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Family - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  },
+  {
+    "id": "hf840",
+    "slug": "piggyvest",
+    "url": "https://ethglobal.com/showcase/piggyvest-hf840",
+    "eventSlug": "lfgho",
+    "title": "PiggyVest",
+    "tagline": "A simple savings app that help Africans hedge against hyperinflation",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PiggyVest",
+      "eventName": "LFGHO",
+      "eventSlug": "lfgho",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:03.187Z"
+  }
+]
