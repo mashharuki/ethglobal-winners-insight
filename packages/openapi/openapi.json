@@ -761,7 +761,9 @@
         "type": "object",
         "required": ["events", "submissions", "winners", "finalists", "sponsors", "prizes"],
         "properties": {
-          "agentEnabled": { "type": "boolean" },
+          "agentEnabled": {
+            "type": "boolean"
+          },
           "events": {
             "type": "integer",
             "minimum": 0
@@ -1071,7 +1073,10 @@
           "history": {
             "type": "array",
             "maxItems": 2,
-            "items": { "type": "string", "maxLength": 400 }
+            "items": {
+              "type": "string",
+              "maxLength": 400
+            }
           },
           "question": {
             "type": "string",
@@ -1084,7 +1089,10 @@
       "ChatRow": {
         "type": "object",
         "properties": {
-          "url": { "type": "string", "format": "uri" },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
           "label": {
             "type": "string"
           },
@@ -1111,9 +1119,51 @@
             "items": {
               "$ref": "#/components/schemas/ChatRow"
             }
+          },
+          "charts": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ChatChart"
+            }
           }
         },
         "required": ["answer", "note", "rows"]
+      },
+      "ChatChart": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "display": {
+            "type": "string",
+            "enum": ["bar", "table"]
+          },
+          "points": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ChatPoint"
+            }
+          }
+        },
+        "required": ["title", "display", "points"]
+      },
+      "ChatPoint": {
+        "type": "object",
+        "properties": {
+          "label": {
+            "type": "string"
+          },
+          "submissions": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "winners": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "required": ["label", "submissions", "winners"]
       }
     }
   }

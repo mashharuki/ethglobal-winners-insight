@@ -2,6 +2,8 @@
 export type * from "./generated/annual-trend.js";
 export type * from "./generated/api-error.js";
 export type * from "./generated/chat-answer.js";
+export type * from "./generated/chat-chart.js";
+export type * from "./generated/chat-point.js";
 export type * from "./generated/chat-question.js";
 export type * from "./generated/chat-row.js";
 export type * from "./generated/dashboard-summary.js";
