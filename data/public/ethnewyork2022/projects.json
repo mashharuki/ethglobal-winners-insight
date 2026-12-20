@@ -1,0 +1,6279 @@
+[
+  {
+    "id": "72aso",
+    "slug": "pusd",
+    "url": "https://ethglobal.com/showcase/pusd-72aso",
+    "eventSlug": "ethnewyork2022",
+    "title": "PUSD",
+    "tagline": "Another ERC-20 that's pegged to the Dollar based on a published contract",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PUSD",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "ynucd",
+    "slug": "attributionx",
+    "url": "https://ethglobal.com/showcase/attributionx-ynucd",
+    "eventSlug": "ethnewyork2022",
+    "title": "AttributionX",
+    "tagline": "Attribution for Advertisers : Facilitate sharing of data in a private way to get attribution calculated.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AttributionX",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "wn8n2",
+    "slug": "optimistic-payments",
+    "url": "https://ethglobal.com/showcase/optimistic-payments-wn8n2",
+    "eventSlug": "ethnewyork2022",
+    "title": "Optimistic Payments",
+    "tagline": "Allow your customers to pay with any token, and receive in your token of choice.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Optimistic Payments",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥉 Uniswap Grants Program — Best Integration",
+        "🚀 Optimism — Just Deploy!"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "a24kg",
+    "slug": "smart",
+    "url": "https://ethglobal.com/showcase/smart-a24kg",
+    "eventSlug": "ethnewyork2022",
+    "title": "Smart",
+    "tagline": "Harbeger NFTs: Price Things based on how much the owner values it",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Smart",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🏊‍♂️ Superfluid — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "s15ep",
+    "slug": "world-wallet",
+    "url": "https://ethglobal.com/showcase/world-wallet-s15ep",
+    "eventSlug": "ethnewyork2022",
+    "title": "world wallet",
+    "tagline": "ZKP HD Wallets using Worldcoin. Using BIP32 and BIP39 to create a universal biometrically proven wallet.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "world wallet",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Worldcoin — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "gzy92",
+    "slug": "focusedprofile",
+    "url": "https://ethglobal.com/showcase/focusedprofile-gzy92",
+    "eventSlug": "ethnewyork2022",
+    "title": "FocusedProfile",
+    "tagline": "One platform to manage all your crypto profile information. Don't go to different places to update your info. Update once and distribute across all your crypto profiles.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FocusedProfile",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥉 ENS — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "1xrgb",
+    "slug": "velvet-capital",
+    "url": "https://ethglobal.com/showcase/velvet-capital-1xrgb",
+    "eventSlug": "ethnewyork2022",
+    "title": "Velvet.Capital",
+    "tagline": "Multi-chain DeFi Protocol that will allow regular users & professionals to create automated crypto portfolios, indexes and other financial products in a few simple clicks. We utilize modern portfolio theory and yield farming to deliver additional yield.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Velvet.Capital",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "fevop",
+    "slug": "raiseblock",
+    "url": "https://ethglobal.com/showcase/raiseblock-fevop",
+    "eventSlug": "ethnewyork2022",
+    "title": "RaiseBlock",
+    "tagline": "Raiseblock is a pooling solution for public goods running on both Optimism Kovan and Polygon Mumbai testnets",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "RaiseBlock",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔟 IPFS/Filecoin — Top 10"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "k2601",
+    "slug": "cross-fader",
+    "url": "https://ethglobal.com/showcase/cross-fader-k2601",
+    "eventSlug": "ethnewyork2022",
+    "title": "Cross Fader",
+    "tagline": "A multi chain privacy mixer. Anonymize transactions on any L2.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Cross Fader",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Connext — Crosschain DeFi"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "n79q8",
+    "slug": "airstreem",
+    "url": "https://ethglobal.com/showcase/airstreem-n79q8",
+    "eventSlug": "ethnewyork2022",
+    "title": "AirStreem",
+    "tagline": "A platform for Fractional NFT rewards Streaming and Trading",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AirStreem",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort — Pool Prize",
+        "🏊‍♂️ Superfluid — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "73kv3",
+    "slug": "8trac",
+    "url": "https://ethglobal.com/showcase/8trac-73kv3",
+    "eventSlug": "ethnewyork2022",
+    "title": "8trac",
+    "tagline": "A music streaming platform where you can stream money directly to the artist wallet while listening.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "8trac",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🏊‍♂️ Superfluid — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "nfbys",
+    "slug": "omni-protocol",
+    "url": "https://ethglobal.com/showcase/omni-protocol-nfbys",
+    "eventSlug": "ethnewyork2022",
+    "title": "OMNI Protocol",
+    "tagline": "A general money market that supports ERC721 (Especially Uniswap V3 LP) and ERC20 assets.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "OMNI Protocol",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "kb89d",
+    "slug": "tactica",
+    "url": "https://ethglobal.com/showcase/tactica-kb89d",
+    "eventSlug": "ethnewyork2022",
+    "title": "Tactica",
+    "tagline": "Tactica is a Decentralized DRM platform that allows complete configurability for licensing configurations.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Tactica",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Boba Network — Best Use",
+        "🚀 Optimism — Just Deploy!"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "j6u9t",
+    "slug": "decentra-date",
+    "url": "https://ethglobal.com/showcase/decentra-date-j6u9t",
+    "eventSlug": "ethnewyork2022",
+    "title": "Decentra Date",
+    "tagline": "Decentralized dating on the blockchain. Each decision is a transaction (but L2 so it's cheaper)",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Decentra Date",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥉 Boba Network — Best Use",
+        "🏊‍♂️ Worldcoin — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "0pcnm",
+    "slug": "liquidity-pool",
+    "url": "https://ethglobal.com/showcase/liquidity-pool-0pcnm",
+    "eventSlug": "ethnewyork2022",
+    "title": "Liquidity Pool",
+    "tagline": "This is a low level interface to a liquidity pool for two tokens. ETH and an ERC-20 Token called spacecoin.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Liquidity Pool",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "sdwg2",
+    "slug": "motivational-wallet",
+    "url": "https://ethglobal.com/showcase/motivational-wallet-sdwg2",
+    "eventSlug": "ethnewyork2022",
+    "title": "Motivational wallet",
+    "tagline": "Motivational Contract - lose your fund if your self-imposed goals are not met",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Motivational wallet",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🆙 Tatum — Up and Coming"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "s6n2z",
+    "slug": "rails",
+    "url": "https://ethglobal.com/showcase/rails-s6n2z",
+    "eventSlug": "ethnewyork2022",
+    "title": "Rails",
+    "tagline": "Rails are dynamically generated, interactive maps that visualise interactions such as transactional and quantitive activity over time.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Rails",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Superfluid — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "6k5q4",
+    "slug": "permiteverywhere",
+    "url": "https://ethglobal.com/showcase/permiteverywhere-6k5q4",
+    "eventSlug": "ethnewyork2022",
+    "title": "PermitEverywhere",
+    "tagline": "The magic of allowance-less permit() for all tokens (even NFTs).",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PermitEverywhere",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "9d8br",
+    "slug": "eth-toolkit",
+    "url": "https://ethglobal.com/showcase/eth-toolkit-9d8br",
+    "eventSlug": "ethnewyork2022",
+    "title": "ETH Toolkit",
+    "tagline": "Simplify your Ethereum toolkit by replacing dozens of bookmarked websites with one that does it all.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ETH Toolkit",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "k9m7b",
+    "slug": "web3-event-check-in-with-proof-of-attendance",
+    "url": "https://ethglobal.com/showcase/web3-event-check-in-with-proof-of-attendance-k9m7b",
+    "eventSlug": "ethnewyork2022",
+    "title": "Web3 Event Check-In With Proof of Attendance",
+    "tagline": "Simple Web3 Based Check-In App using World Coin and Javascript",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Web3 Event Check-In With Proof of Attendance",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "sdhh9",
+    "slug": "ens-dream-journal",
+    "url": "https://ethglobal.com/showcase/ens-dream-journal-sdhh9",
+    "eventSlug": "ethnewyork2022",
+    "title": "ENS Dream Journal",
+    "tagline": "Decentralized Dream Journal utilizing IPFS, ENS Reverse Lookup and WalletConnect",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ENS Dream Journal",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "d40tf",
+    "slug": "zksugar",
+    "url": "https://ethglobal.com/showcase/zksugar-d40tf",
+    "eventSlug": "ethnewyork2022",
+    "title": "ZkSugar",
+    "tagline": "A private and secure way to invest in human relationships, where verified high net worth individuals & attractive people meet.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ZkSugar",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "iz3fu",
+    "slug": "meshlink",
+    "url": "https://ethglobal.com/showcase/meshlink-iz3fu",
+    "eventSlug": "ethnewyork2022",
+    "title": "MeshLink",
+    "tagline": "DApp specific user analytics platform. Think Google analytics for smart contract applications.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MeshLink",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Storj — Best Use",
+        "🥇 Pocket — Best Use",
+        "🏊‍♂️ Pocket — Pool Prize",
+        "🏊‍♂️ Valist — Pool Prize",
+        "🏆 ETHNewYork Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "3fmj4",
+    "slug": "medici-finance",
+    "url": "https://ethglobal.com/showcase/medici-finance-3fmj4",
+    "eventSlug": "ethnewyork2022",
+    "title": "Medici Finance",
+    "tagline": "Co-collateralized lending pool between borrowers and lender with on-chain reputation connected to your WorldID.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Medici Finance",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "khbir",
+    "slug": "nft-gram",
+    "url": "https://ethglobal.com/showcase/nft-gram-khbir",
+    "eventSlug": "ethnewyork2022",
+    "title": "NFT Gram",
+    "tagline": "Connect to NFT Gram, create your own NFT's, and sell them to your fans",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFT Gram",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "8pqpy",
+    "slug": "ricochet-tokens",
+    "url": "https://ethglobal.com/showcase/ricochet-tokens-8pqpy",
+    "eventSlug": "ethnewyork2022",
+    "title": "Ricochet Tokens",
+    "tagline": "Stake LP tokens that automatically claim rewards using Superfluid",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x59d1"
+    ],
+    "detail": {
+      "title": "Ricochet Tokens",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Superfluid — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "qb28p",
+    "slug": "unichat",
+    "url": "https://ethglobal.com/showcase/unichat-qb28p",
+    "eventSlug": "ethnewyork2022",
+    "title": "UniChat",
+    "tagline": "UniChat: An open decentralized protocol for public messaging",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz"
+    ],
+    "detail": {
+      "title": "UniChat",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "1gwt3",
+    "slug": "lens-subgraph-with-epns",
+    "url": "https://ethglobal.com/showcase/lens-subgraph-with-epns-1gwt3",
+    "eventSlug": "ethnewyork2022",
+    "title": "Lens Subgraph with EPNS",
+    "tagline": "Basic subgraph with EPNS on Lens protocol. Handle emitted events and read IPFS data to store it on graph level.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "vxwti",
+      "10a1v",
+      "pfyco"
+    ],
+    "detail": {
+      "title": "Lens Subgraph with EPNS",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🤝 Lens Protocol — \"follow on lens\" or \"sign in with lens\"",
+        "🥈 EPNS — Best Use",
+        "🥇 The Graph — Best New Subgraph"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "nd8rs",
+    "slug": "lunar-nft",
+    "url": "https://ethglobal.com/showcase/lunar-nft-nd8rs",
+    "eventSlug": "ethnewyork2022",
+    "title": "Lunar NFT",
+    "tagline": "Lunar Meta NFT collection for those who want to go to the moon. My very first time project in the web3 space.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Lunar NFT",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "bre3x",
+    "slug": "rightoken",
+    "url": "https://ethglobal.com/showcase/rightoken-bre3x",
+    "eventSlug": "ethnewyork2022",
+    "title": "Rightoken",
+    "tagline": "A marketplace for music rights, owned collectively by artists",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "026zc",
+      "rmkrz"
+    ],
+    "detail": {
+      "title": "Rightoken",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥉 Uniswap Grants Program — Most Innovative",
+        "🚀 Optimism — Just Deploy!"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "3aveb",
+    "slug": "health-avatar-and-mana-tree",
+    "url": "https://ethglobal.com/showcase/health-avatar-and-mana-tree-3aveb",
+    "eventSlug": "ethnewyork2022",
+    "title": "Health Avatar and Mana Tree",
+    "tagline": "Be healthy, and get rewarded in other ecosystems, dapps, and networks... and we build a test 3rd party network to reward you",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz"
+    ],
+    "detail": {
+      "title": "Health Avatar and Mana Tree",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "20882",
+    "slug": "kiwiriser",
+    "url": "https://ethglobal.com/showcase/kiwiriser-20882",
+    "eventSlug": "ethnewyork2022",
+    "title": "KiwiRiser",
+    "tagline": "This project extends the plugins for Apeworx by providing a plugin for Blockscout explorer to increase the diversity.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "oa4ef",
+      "mj2m9"
+    ],
+    "detail": {
+      "title": "KiwiRiser",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Radicle — Prize Pool",
+        "🦍 ApeWorX — Best Ape Plugin"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "9n4o2",
+    "slug": "polycarbonx",
+    "url": "https://ethglobal.com/showcase/polycarbonx-9n4o2",
+    "eventSlug": "ethnewyork2022",
+    "title": "PolyCarbonX",
+    "tagline": "PolyCarbonX is an innovative Peer-to-Peer Carbon Credit system. The aim of the project is to incentivise individuals to reduce their CO2 emissions by earning yields. In this way we can reduce green premium for vehicles by up to 60%.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "fbyii"
+    ],
+    "detail": {
+      "title": "PolyCarbonX",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🆙 Tatum — Up and Coming"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "fs5ph",
+    "slug": "freeganmap",
+    "url": "https://ethglobal.com/showcase/freeganmap-fs5ph",
+    "eventSlug": "ethnewyork2022",
+    "title": "FreeganMap",
+    "tagline": "FreeganMap is an app for discovering and finding free stuff in your city.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "mj2m9"
+    ],
+    "detail": {
+      "title": "FreeganMap",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 ApeWorX — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "kwpve",
+    "slug": "eth-place",
+    "url": "https://ethglobal.com/showcase/eth-place-kwpve",
+    "eventSlug": "ethnewyork2022",
+    "title": "eth/place",
+    "tagline": "A Web3 version of r/Place where users can rent pixels on a blank canvas NFT",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "eth/place",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🎨 Superfluid — Top NFT Project"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "4sbwa",
+    "slug": "nonfungible-forest",
+    "url": "https://ethglobal.com/showcase/nonfungible-forest-4sbwa",
+    "eventSlug": "ethnewyork2022",
+    "title": "Nonfungible Forest",
+    "tagline": "NFT ecosystem which provided additional use cases for the Basic Carbon Tonne (BCT)",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "ygz83"
+    ],
+    "detail": {
+      "title": "Nonfungible Forest",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🥇 Connext — Crosschain NFTs"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "8sz0i",
+    "slug": "web3irl-proof-of-friendship",
+    "url": "https://ethglobal.com/showcase/web3irl-proof-of-friendship-8sz0i",
+    "eventSlug": "ethnewyork2022",
+    "title": "Web3IRL / Proof of Friendship",
+    "tagline": "We wanted to create connections with other people in web3, so we built a simple contract to give both parties an NFT for connecting",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "t5on2"
+    ],
+    "detail": {
+      "title": "Web3IRL / Proof of Friendship",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🏊‍♂️ SKALE — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "w3x1c",
+    "slug": "step-n-mint",
+    "url": "https://ethglobal.com/showcase/step-n-mint-w3x1c",
+    "eventSlug": "ethnewyork2022",
+    "title": "Step N Mint",
+    "tagline": "Step N Mint is a Social Web3 Augmented Reality (AR) game where users can discover and mint new NFTs in the real world and on-the-go.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "f8ku2"
+    ],
+    "detail": {
+      "title": "Step N Mint",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🎨 Polygon — Best NFT",
+        "🥇 Chainlink — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "y6o6k",
+    "slug": "messageinabottle",
+    "url": "https://ethglobal.com/showcase/messageinabottle-y6o6k",
+    "eventSlug": "ethnewyork2022",
+    "title": "MessageInABottle",
+    "tagline": "A fully decentralized, fully anonymized, peer to peer messaging platform, crazy part is how we remain fully anonymous and yet do everything publicly.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "46q4i",
+      "9z8z1"
+    ],
+    "detail": {
+      "title": "MessageInABottle",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🥇 WalletConnect — Best Social",
+        "🥇 Gnosis Chain — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "uh508",
+    "slug": "fomo-nomo",
+    "url": "https://ethglobal.com/showcase/fomo-nomo-uh508",
+    "eventSlug": "ethnewyork2022",
+    "title": "FOMO NOMO",
+    "tagline": "FOMO NOMO is a Web3 event aggregation app for token-gated events that filters your eligibility based on your NFTs. We've got a working front end, and completely mapped out back end.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "46q4i",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "FOMO NOMO",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "❤️ Polygon — Best Impact",
+        "🥉 WalletConnect — Best Social",
+        "🏊‍♂️ Superfluid — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "bht6v",
+    "slug": "cureo",
+    "url": "https://ethglobal.com/showcase/cureo-bht6v",
+    "eventSlug": "ethnewyork2022",
+    "title": "CUREO",
+    "tagline": "Curated NFT pop up art exhibitions to improve the NFT experience",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "CUREO",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "6️⃣ XMTP — XMTP Shout Out"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "i3545",
+    "slug": "commongrants",
+    "url": "https://ethglobal.com/showcase/commongrants-i3545",
+    "eventSlug": "ethnewyork2022",
+    "title": "CommonGrants",
+    "tagline": "Discovery issues, ghosting, and mercenary behavior plague web3 grants. CommonGrants makes it easy for builders to apply and gain reputation in the form of evolving, nontransferable badges. Protocols can lower their risk by streaming payments instead of giving one lump sum.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "vr4u8",
+      "xefox",
+      "10a1v",
+      "x59d1",
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "CommonGrants",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔟 Polygon — Top 10",
+        "🏊‍♂️ Pocket — Pool Prize",
+        "🏊‍♂️ Valist — Pool Prize",
+        "🥇 EPNS — Best Use",
+        "🏊‍♂️ Superfluid — Pool Prize",
+        "🏊‍♂️ Worldcoin — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "pza8i",
+    "slug": "pew",
+    "url": "https://ethglobal.com/showcase/pew-pza8i",
+    "eventSlug": "ethnewyork2022",
+    "title": "Pew",
+    "tagline": "An free and innovative DAO creation tool with an improved governance system which rewards actual contributors with governance power instead of rich whales.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "Pew",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🏊‍♂️ Worldcoin — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "n70wy",
+    "slug": "touch-the-grass",
+    "url": "https://ethglobal.com/showcase/touch-the-grass-n70wy",
+    "eventSlug": "ethnewyork2022",
+    "title": "Touch the Grass",
+    "tagline": "Wordle and Sudoku inspired and generative art mini web game that generates a large canvas of all completed puzzles, and where everyone shares one puzzle until someone completes it and submits their proof of completion to the smart contract",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Touch the Grass",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "ch22o",
+    "slug": "davatar-io-web3-gravatar",
+    "url": "https://ethglobal.com/showcase/davatar-io-web3-gravatar-ch22o",
+    "eventSlug": "ethnewyork2022",
+    "title": "davatar.io - web3 gravatar",
+    "tagline": "Davatar.io is gravatar for web3. https://davatar.io/api/[wallet address or ENS] returns their avatar or a placeholder image",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "i90pd"
+    ],
+    "detail": {
+      "title": "davatar.io - web3 gravatar",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🏊‍♂️ NFTPort — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "crn4z",
+    "slug": "the-wellgorithm",
+    "url": "https://ethglobal.com/showcase/the-wellgorithm-crn4z",
+    "eventSlug": "ethnewyork2022",
+    "title": "The Wellgorithm",
+    "tagline": "Own, Customize, Share, Save or Mint Your Social Media Algorithm",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "vxwti",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "The Wellgorithm",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🤝 Lens Protocol — \"follow on lens\" or \"sign in with lens\"",
+        "🥈 IPFS/Filecoin — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "n3vhk",
+    "slug": "otc-swap",
+    "url": "https://ethglobal.com/showcase/otc-swap-n3vhk",
+    "eventSlug": "ethnewyork2022",
+    "title": "OTC Swap",
+    "tagline": "OTC Swap is a trust-minimized NFT OTC protocol. We support a less dependendent NFT P2P transaction. You don’t need expose your name or sns account any more. The only one thing you need is your web3 address. More privacy, more simple",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv",
+      "nbyyv",
+      "e8ob5"
+    ],
+    "detail": {
+      "title": "OTC Swap",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 XMTP — Best Use",
+        "6️⃣ XMTP — XMTP Shout Out",
+        "🥉 OpenSea — Best Use of Seaport"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "4w6bi",
+    "slug": "subfluid",
+    "url": "https://ethglobal.com/showcase/subfluid-4w6bi",
+    "eventSlug": "ethnewyork2022",
+    "title": "Subfluid",
+    "tagline": "A Superfluid-powered subscription streaming follow module for Lens",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "vxwti",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "Subfluid",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🤝 Lens Protocol — \"follow on lens\" or \"sign in with lens\"",
+        "🏊‍♂️ Superfluid — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "cs85k",
+    "slug": "he-art",
+    "url": "https://ethglobal.com/showcase/he-art-cs85k",
+    "eventSlug": "ethnewyork2022",
+    "title": "HE(ART)",
+    "tagline": "HE(ART) is a gamified DAO governed collective to enable artists and users to take part in the creation and funding of public social good projects.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "t5on2",
+      "10a1v",
+      "f7o0p",
+      "fbyii",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "HE(ART)",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🥇 SKALE — Best Use",
+        "💪 EPNS — Best Use",
+        "🥇 Covalent — Best Use",
+        "🆙 Tatum — Up and Coming",
+        "🔟 IPFS/Filecoin — Top 10"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "ikocu",
+    "slug": "learn3",
+    "url": "https://ethglobal.com/showcase/learn3-ikocu",
+    "eventSlug": "ethnewyork2022",
+    "title": "Learn3",
+    "tagline": "Learn3 is the next generation Web3 education NFT protocol that makes each online course an NFT collection. To enroll in the courses on the platform,  students need to mint an NFT. The course ownership can be resold, refunded in a timespan, shown as profile picture on ENS, etc.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Learn3",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "k1umi",
+    "slug": "performanceflow",
+    "url": "https://ethglobal.com/showcase/performanceflow-k1umi",
+    "eventSlug": "ethnewyork2022",
+    "title": "PerformanceFlow",
+    "tagline": "Payment streams for service providers that are dependent on them meeting performance requirements",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x59d1",
+      "fp1x1"
+    ],
+    "detail": {
+      "title": "PerformanceFlow",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Superfluid — Pool Prize",
+        "🥉 UMA — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "s5fha",
+    "slug": "w3b-glass-tiles",
+    "url": "https://ethglobal.com/showcase/w3b-glass-tiles-s5fha",
+    "eventSlug": "ethnewyork2022",
+    "title": "W3B Glass Tiles",
+    "tagline": "W3B Glass Tiles is a browser based user interface for playing in the Web3 space.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "xefox"
+    ],
+    "detail": {
+      "title": "W3B Glass Tiles",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Valist — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "6nco9",
+    "slug": "makerspool",
+    "url": "https://ethglobal.com/showcase/makerspool-6nco9",
+    "eventSlug": "ethnewyork2022",
+    "title": "MakersPool",
+    "tagline": "MakersPool is bringing funding to makers everywhere. Join and create crowdsourced pools to make video requests. Receive access to all submissions and vote to determine which creator gets paid the pool amount.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MakersPool",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "ww4w9",
+    "slug": "tribe-discovery-service",
+    "url": "https://ethglobal.com/showcase/tribe-discovery-service-ww4w9",
+    "eventSlug": "ethnewyork2022",
+    "title": "Tribe Discovery Service",
+    "tagline": "A tool for NFT collectors to find cross-project micro-tribes based on their NFT holdings.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "ikmn9"
+    ],
+    "detail": {
+      "title": "Tribe Discovery Service",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🥇 Reservoir — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "skmz2",
+    "slug": "blockfuse",
+    "url": "https://ethglobal.com/showcase/blockfuse-skmz2",
+    "eventSlug": "ethnewyork2022",
+    "title": "BlockFuse",
+    "tagline": "Web3 Native Smart Recruitment Platform with Skill-Based Identities",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "vxwti",
+      "fbyii"
+    ],
+    "detail": {
+      "title": "BlockFuse",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔟 Polygon — Top 10",
+        "🥉 Lens Protocol — Best Use",
+        "🆙 Tatum — Up and Coming"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "8kw20",
+    "slug": "pangea",
+    "url": "https://ethglobal.com/showcase/pangea-8kw20",
+    "eventSlug": "ethnewyork2022",
+    "title": "Pangea",
+    "tagline": "first hackathon + shipped dao and dap + built with thirdweb.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Pangea",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "yyj28",
+    "slug": "ethdos",
+    "url": "https://ethglobal.com/showcase/ethdos-yyj28",
+    "eventSlug": "ethnewyork2022",
+    "title": "ETHdos",
+    "tagline": "Presenting ETHdos numbers: measuring degrees of separation of people (akin to Bacon/Erdos numbers) while hiding individual friendships entirely. This is the first of its kind social experiment using the composability of recursive zk snarks.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "rmkrz",
+      "46q4i",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "ETHdos",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "❤️ Optimism — Most Public Goodiest Public Good",
+        "✨ WalletConnect — Best Social",
+        "🏆 ETHNewYork Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "8jx7n",
+    "slug": "svarknet",
+    "url": "https://ethglobal.com/showcase/svarknet-8jx7n",
+    "eventSlug": "ethnewyork2022",
+    "title": "svarknet",
+    "tagline": "We've built a starter app for Starknet, using Svelte and ArgentX.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "svarknet",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "hape1",
+    "slug": "kronos",
+    "url": "https://ethglobal.com/showcase/kronos-hape1",
+    "eventSlug": "ethnewyork2022",
+    "title": "Kronos",
+    "tagline": "___________________________________________________________________________",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Kronos",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "g3wt1",
+    "slug": "fractal",
+    "url": "https://ethglobal.com/showcase/fractal-g3wt1",
+    "eventSlug": "ethnewyork2022",
+    "title": "Fractal",
+    "tagline": "Fractal is a decentralized broadcasting service that allows users to contact holders of their NFTs!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "vr4u8",
+      "f7o0p"
+    ],
+    "detail": {
+      "title": "Fractal",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Pocket — Pool Prize",
+        "🥈 Covalent — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "shtqy",
+    "slug": "safenode",
+    "url": "https://ethglobal.com/showcase/safenode-shtqy",
+    "eventSlug": "ethnewyork2022",
+    "title": "Safenode",
+    "tagline": "Smart anti-fraud/phishing ETH JSON-RPC firewall with visualized transaction simulation",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "rmkrz",
+      "vr4u8",
+      "vr4u8",
+      "fn4k5",
+      "f7o0p",
+      "3zpxc",
+      "e8ob5",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Safenode",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🥈 Pocket — Best Use",
+        "🏊‍♂️ Pocket — Pool Prize",
+        "🤝 Tenderly — Solve an existing real problem",
+        "🥇 Covalent — Best Use",
+        "🥇 Worldcoin — Best Use",
+        "🥉 OpenSea — Best Integration",
+        "🏆 ETHNewYork Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "c53qd",
+    "slug": "pozitions",
+    "url": "https://ethglobal.com/showcase/pozitions-c53qd",
+    "eventSlug": "ethnewyork2022",
+    "title": "Pozitions",
+    "tagline": "Pozition allows users to visually represent their perps futures positions as transferable NFTs",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "pfyco"
+    ],
+    "detail": {
+      "title": "Pozitions",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🥉 The Graph — Best use of Existing Subgraph"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "h7oms",
+    "slug": "echooo-messaging-protocol",
+    "url": "https://ethglobal.com/showcase/echooo-messaging-protocol-h7oms",
+    "eventSlug": "ethnewyork2022",
+    "title": "Echooo Messaging Protocol",
+    "tagline": "A secure and private messaging protocol for web3. Echooo helps users protect messages history and communicate anonymously.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "Echooo Messaging Protocol",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🔟 Polygon — Top 10"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "869mu",
+    "slug": "poolpartynft",
+    "url": "https://ethglobal.com/showcase/poolpartynft-869mu",
+    "eventSlug": "ethnewyork2022",
+    "title": "PoolPartyNFT",
+    "tagline": "Pool Party NFT enables liquidity (USDC loans) for Metaverse Land NFTs at a set interest rate through price prediction and risk assessment. The lands deposited are redistributed to rental protocols and event organizers to increase yield for land holders.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "i90pd",
+      "ikmn9"
+    ],
+    "detail": {
+      "title": "PoolPartyNFT",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🏊‍♂️ NFTPort — Pool Prize",
+        "🥇 Reservoir — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "w26tg",
+    "slug": "space-steaks",
+    "url": "https://ethglobal.com/showcase/space-steaks-w26tg",
+    "eventSlug": "ethnewyork2022",
+    "title": "Space Steaks",
+    "tagline": "Space Steak is a PvP conquest game. We tried to replicate the \"simple mechanics complex strategies\" features of Chess or Go. The main action is staking on planets & winners earn the stakes.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "t5on2"
+    ],
+    "detail": {
+      "title": "Space Steaks",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🥈 SKALE — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "94hds",
+    "slug": "etherscan-to-sourcify",
+    "url": "https://ethglobal.com/showcase/etherscan-to-sourcify-94hds",
+    "eventSlug": "ethnewyork2022",
+    "title": "Etherscan To Sourcify",
+    "tagline": "Verify smart contracts on Sourcify using source files on Etherscan.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Etherscan To Sourcify",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "0y4x8",
+    "slug": "tsukiji",
+    "url": "https://ethglobal.com/showcase/tsukiji-0y4x8",
+    "eventSlug": "ethnewyork2022",
+    "title": "Tsukiji",
+    "tagline": "Tsukiji is built on the Seaport Protocol. We are building the next-generation NFT marketplace. Create orders and asks. We aggregate and matchers are incentivized to match orders.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "2zqzn",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Tsukiji",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Skynet — Best Use",
+        "🏆 ETHNewYork Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "a9rko",
+    "slug": "apartment-referrals",
+    "url": "https://ethglobal.com/showcase/apartment-referrals-a9rko",
+    "eventSlug": "ethnewyork2022",
+    "title": "Apartment Referrals",
+    "tagline": "Apartment Referrals is a platform that makes the renting process a little easier while protecting the user's privacy and the transparency of the apartment process.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "vr4u8",
+      "i90pd",
+      "t5on2"
+    ],
+    "detail": {
+      "title": "Apartment Referrals",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🏊‍♂️ Pocket — Pool Prize",
+        "🏊‍♂️ NFTPort — Pool Prize",
+        "🏊‍♂️ SKALE — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "sifys",
+    "slug": "ethcal",
+    "url": "https://ethglobal.com/showcase/ethcal-sifys",
+    "eventSlug": "ethnewyork2022",
+    "title": "EthCal",
+    "tagline": "Share calendars for events (like a hackathon) using ETH wallets instead of emails",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "EthCal",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "oj659",
+    "slug": "innovation-accelerator-competition-protocol",
+    "url": "https://ethglobal.com/showcase/innovation-accelerator-competition-protocol-oj659",
+    "eventSlug": "ethnewyork2022",
+    "title": "Innovation Accelerator Competition Protocol",
+    "tagline": "Skeleton design for a resource allocation mechanism to accelerate innovation",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz"
+    ],
+    "detail": {
+      "title": "Innovation Accelerator Competition Protocol",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "zxn34",
+    "slug": "open-navi",
+    "url": "https://ethglobal.com/showcase/open-navi-zxn34",
+    "eventSlug": "ethnewyork2022",
+    "title": "Open Navi",
+    "tagline": "Open Navi is a protocol that enables any community (e.g. organization, DAO, protocol) to launch composable PFP NFT collections.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Open Navi",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "isahm",
+    "slug": "na-vi-skills",
+    "url": "https://ethglobal.com/showcase/na-vi-skills-isahm",
+    "eventSlug": "ethnewyork2022",
+    "title": "Na'vi Skills",
+    "tagline": "Na’vi Skills enables anyone to create a modularized non-transferable NFT (”Na’vi”) that visually represents their defining skills and achievements. As you grow over time, your Na’vi grows with you.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "fbyii"
+    ],
+    "detail": {
+      "title": "Na'vi Skills",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🆙 Tatum — Up and Coming"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "xqf4j",
+    "slug": "burn-my-wallet",
+    "url": "https://ethglobal.com/showcase/burn-my-wallet-xqf4j",
+    "eventSlug": "ethnewyork2022",
+    "title": "Burn My Wallet",
+    "tagline": "Burn My Wallet reports your hacked wallet as burnt 🔥 by minting a soul bound (non transferrable) 🪙 token. Easily integrate your dApp with a dead simple API and check for burnt wallets on your favorite projects like XMTP.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "nbyyv",
+      "nbyyv",
+      "46q4i",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Burn My Wallet",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "✨ XMTP — Best Use",
+        "6️⃣ XMTP — XMTP Shout Out",
+        "✨ WalletConnect — Best Social",
+        "🏆 ETHNewYork Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "wavzk",
+    "slug": "cell",
+    "url": "https://ethglobal.com/showcase/cell-wavzk",
+    "eventSlug": "ethnewyork2022",
+    "title": "Cell",
+    "tagline": "Next generation of Social E-commerce for Web3   shop it, show it or web3 it",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Cell",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "oa44j",
+    "slug": "docharacter",
+    "url": "https://ethglobal.com/showcase/docharacter-oa44j",
+    "eventSlug": "ethnewyork2022",
+    "title": "DoCharacter",
+    "tagline": "NFT-character generator based on protocol for bundling NFTs",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "fbyii"
+    ],
+    "detail": {
+      "title": "DoCharacter",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🆙 Tatum — Up and Coming"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "qwwba",
+    "slug": "nfticket",
+    "url": "https://ethglobal.com/showcase/nfticket-qwwba",
+    "eventSlug": "ethnewyork2022",
+    "title": "NFTicket",
+    "tagline": "NFT Ticket and then the user get's airdropped an NFT Lock with a highlight from the game",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "r9t85"
+    ],
+    "detail": {
+      "title": "NFTicket",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥉 Unlock — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "17jt8",
+    "slug": "airblock",
+    "url": "https://ethglobal.com/showcase/airblock-17jt8",
+    "eventSlug": "ethnewyork2022",
+    "title": "AirBlock",
+    "tagline": "A decentralized marketplace for vacation rentals that bring together vacation renters and property owners",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AirBlock",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "4ffak",
+    "slug": "blockhead-ethnewyork-2022",
+    "url": "https://ethglobal.com/showcase/blockhead-ethnewyork-2022-4ffak",
+    "eventSlug": "ethnewyork2022",
+    "title": "Blockhead: ETHNewYork 2022",
+    "tagline": "Blockhead is a super-interface for blockchains, DeFi, and web3 protocols. Users can swap out the data sources powering the views and dashboards, offering a frontend experience that is decentralized, redundant, customizable, transparent, and accessible.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "vr4u8",
+      "oa4ef",
+      "i90pd",
+      "f7o0p"
+    ],
+    "detail": {
+      "title": "Blockhead: ETHNewYork 2022",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🏊‍♂️ Pocket — Pool Prize",
+        "🏊‍♂️ Radicle — Prize Pool",
+        "🏊‍♂️ NFTPort — Pool Prize",
+        "🥈 Covalent — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "vyrxu",
+    "slug": "blacklines",
+    "url": "https://ethglobal.com/showcase/blacklines-vyrxu",
+    "eventSlug": "ethnewyork2022",
+    "title": "Blacklines",
+    "tagline": "Blacklines is a community-generated NFT platform., creating a unique piece of art over time. The idea behind Blacklines is to allow anyone to participate in creating community-generated NFTs.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "t5on2"
+    ],
+    "detail": {
+      "title": "Blacklines",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ SKALE — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "pv1sn",
+    "slug": "non-fungible-copyright-token",
+    "url": "https://ethglobal.com/showcase/non-fungible-copyright-token-pv1sn",
+    "eventSlug": "ethnewyork2022",
+    "title": "Non-Fungible Copyright Token",
+    "tagline": "Non-fungible token for copyright that the owner is able to control the distribution of copies and liscensing to others.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Non-Fungible Copyright Token",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "3pixc",
+    "slug": "ssss-wallet-on-tatum",
+    "url": "https://ethglobal.com/showcase/ssss-wallet-on-tatum-3pixc",
+    "eventSlug": "ethnewyork2022",
+    "title": "SSSS Wallet on Tatum",
+    "tagline": "A Tatum Powered Wallet secured and distributed with Shamir's Secret Sharing",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "fbyii"
+    ],
+    "detail": {
+      "title": "SSSS Wallet on Tatum",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🆙 Tatum — Up and Coming"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "asf8p",
+    "slug": "getsecured",
+    "url": "https://ethglobal.com/showcase/getsecured-asf8p",
+    "eventSlug": "ethnewyork2022",
+    "title": "GETSecured",
+    "tagline": "The holy-grail of security for on-chain/every chain. We implemented a secured blockchain network to protect the smart contract codes at every stage of development and deployment",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "GETSecured",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔟 Polygon — Top 10"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "wa94r",
+    "slug": "openshop",
+    "url": "https://ethglobal.com/showcase/openshop-wa94r",
+    "eventSlug": "ethnewyork2022",
+    "title": "OpenShop",
+    "tagline": "A plugin using REDEEM PROTOCOL that turns Opensea into Shopify.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "OpenShop",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "rdhug",
+    "slug": "dyve",
+    "url": "https://ethglobal.com/showcase/dyve-rdhug",
+    "eventSlug": "ethnewyork2022",
+    "title": "Dyve",
+    "tagline": "Dyve unlocks NFT shorting opportunities with a decentralized & trustless lending and borrowing platform. Hodlers receive premiums to list NFTs,  borrowers pay for the ability to sell those NFTs promising to either return ANY NFT from the collection or forfeit posted collateral.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "qy8m3",
+      "ikmn9"
+    ],
+    "detail": {
+      "title": "Dyve",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🤑 Polygon — Best DeFi",
+        "🥇 Reservoir — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "kwp1j",
+    "slug": "promisingpreneur",
+    "url": "https://ethglobal.com/showcase/promisingpreneur-kwp1j",
+    "eventSlug": "ethnewyork2022",
+    "title": "Promisingpreneur",
+    "tagline": "SUPPORTING THE NEXT GENERATION OF CREATIVES IN LEARNING, EARNING, AND LEVERAGING WITH NFT MEMBERSHIPS",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "t5on2"
+    ],
+    "detail": {
+      "title": "Promisingpreneur",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 SKALE — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "vc9xm",
+    "slug": "regenscore",
+    "url": "https://ethglobal.com/showcase/regenscore-vc9xm",
+    "eventSlug": "ethnewyork2022",
+    "title": "RegenScore",
+    "tagline": "Calculate and show off your on-chain regen activities with your personal RegenScore NFT!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz"
+    ],
+    "detail": {
+      "title": "RegenScore",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "x24r2",
+    "slug": "frens-mobile-app-to-keep-your-connections",
+    "url": "https://ethglobal.com/showcase/frens-mobile-app-to-keep-your-connections-x24r2",
+    "eventSlug": "ethnewyork2022",
+    "title": "Frens: mobile app to keep your connections",
+    "tagline": "Exchange humanity proved business cards and claim the Frens Token for proving your connection between your friends only when you meet them up in person.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "vr4u8",
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "Frens: mobile app to keep your connections",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🏊‍♂️ Pocket — Pool Prize",
+        "🥉 Worldcoin — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "jqm4c",
+    "slug": "truthmachine",
+    "url": "https://ethglobal.com/showcase/truthmachine-jqm4c",
+    "eventSlug": "ethnewyork2022",
+    "title": "TruthMachine",
+    "tagline": "Truth Machine - Party Of Decided Voters Determine Truthfulness/Legitimacy Of Proposals Submitted",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "TruthMachine",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "k97j9",
+    "slug": "split-3",
+    "url": "https://ethglobal.com/showcase/split-3-k97j9",
+    "eventSlug": "ethnewyork2022",
+    "title": "Split/3",
+    "tagline": "Web3 version of Splitwise: Friend-to-friend debt reconciliation and implicit lending app",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "46q4i",
+      "xefox",
+      "xefox"
+    ],
+    "detail": {
+      "title": "Split/3",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 WalletConnect — Best DeFi",
+        "🥇 Valist — Best Use",
+        "🏊‍♂️ Valist — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "8jc21",
+    "slug": "ethernifty",
+    "url": "https://ethglobal.com/showcase/ethernifty-8jc21",
+    "eventSlug": "ethnewyork2022",
+    "title": "Ethernifty",
+    "tagline": "Ethernifty platform that allows custom creation and minting for a custom non tradeable token (SBT)  with a mission guide that can include optional ERC-20 tokens and custom oracle contract integrations.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "vr4u8",
+      "oa4ef",
+      "t5on2",
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "Ethernifty",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🏊‍♂️ Pocket — Pool Prize",
+        "🏊‍♂️ Radicle — Prize Pool",
+        "🏊‍♂️ SKALE — Pool Prize",
+        "🏊‍♂️ Worldcoin — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "gup2s",
+    "slug": "quadratic-voting-with-world-id",
+    "url": "https://ethglobal.com/showcase/quadratic-voting-with-world-id-gup2s",
+    "eventSlug": "ethnewyork2022",
+    "title": "Quadratic Voting with World ID",
+    "tagline": "Chain agnostic onchain quadratic voting, enforced by zero knowledge proofs",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Quadratic Voting with World ID",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "4vxfk",
+    "slug": "subkey",
+    "url": "https://ethglobal.com/showcase/subkey-4vxfk",
+    "eventSlug": "ethnewyork2022",
+    "title": "SubKey",
+    "tagline": "SubKey is a key management layer which allows granting specific permissions to any smart contract. No more private keys sharing! If you need to provide access to your assets to someone - share a SubKey.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "2gzxu"
+    ],
+    "detail": {
+      "title": "SubKey",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Gnosis Safe — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "2gw8a",
+    "slug": "dropz",
+    "url": "https://ethglobal.com/showcase/dropz-2gw8a",
+    "eventSlug": "ethnewyork2022",
+    "title": "Dropz",
+    "tagline": "Dropz is an airdrop eligibility standard and onboarding platform for web3 users. Dropz eliminates Sybil Attacks on airdrops (airdrop farmers) with proof-of-personhood verification through Worldcoin and calculates a web3 engagement score for end users.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "vr4u8",
+      "xefox",
+      "xefox",
+      "pfyco",
+      "2zqzn",
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "Dropz",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Pocket — Pool Prize",
+        "🥇 Valist — Best Use",
+        "🏊‍♂️ Valist — Pool Prize",
+        "🥇 The Graph — Best use of Existing Subgraph",
+        "🥈 Skynet — Best Use",
+        "🏊‍♂️ Worldcoin — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "135nx",
+    "slug": "nftlive",
+    "url": "https://ethglobal.com/showcase/nftlive-135nx",
+    "eventSlug": "ethnewyork2022",
+    "title": "NFTLive",
+    "tagline": "LiveNFT - a live streaming social commerce app for NFTs. Users can live stream their NFT collections and get bids all in one app.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "46q4i",
+      "mdb6w"
+    ],
+    "detail": {
+      "title": "NFTLive",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "✨ WalletConnect — Best Social",
+        "🥉 Livepeer — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "kyphr",
+    "slug": "lensurance",
+    "url": "https://ethglobal.com/showcase/lensurance-kyphr",
+    "eventSlug": "ethnewyork2022",
+    "title": "lensurance",
+    "tagline": "collect module for lens protocol which only allows a single collect per person.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "lensurance",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Worldcoin — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "smcje",
+    "slug": "period-dapp",
+    "url": "https://ethglobal.com/showcase/period-dapp-smcje",
+    "eventSlug": "ethnewyork2022",
+    "title": "Period dApp",
+    "tagline": "period dapp strives to empower menstruating people with ownership and choice over how their menstrual data is shared and stored.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "oa4ef",
+      "fbyii"
+    ],
+    "detail": {
+      "title": "Period dApp",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Radicle — Prize Pool",
+        "📀 Tatum — Best Data Project"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "af2x3",
+    "slug": "live-fluid",
+    "url": "https://ethglobal.com/showcase/live-fluid-af2x3",
+    "eventSlug": "ethnewyork2022",
+    "title": "Live.Fluid",
+    "tagline": "Live.fluid is the financial OS for DeFi-native users and communities. We start with simplifying and alignment incentives for smooth and punctual home rental payments.   We run a global hacker house movement (HomeDAO) & Live.fluid modules would help us scale.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "si7bt",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "Live.Fluid",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "💪 Element Finance — Best Fixed Rate Primitives",
+        "🏊‍♂️ Superfluid — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "t6sq7",
+    "slug": "apollo",
+    "url": "https://ethglobal.com/showcase/apollo-t6sq7",
+    "eventSlug": "ethnewyork2022",
+    "title": "Apollo",
+    "tagline": "Preserving and resurfacing your old ideas in order to reverse memetics and preserve identity in a world where we all need to be reminded not to conform",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "oa4ef"
+    ],
+    "detail": {
+      "title": "Apollo",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Radicle — Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "fpatq",
+    "slug": "pearl",
+    "url": "https://ethglobal.com/showcase/pearl-fpatq",
+    "eventSlug": "ethnewyork2022",
+    "title": "Pearl",
+    "tagline": "Keeping up to date with announcements from NFT communities is overwhelming. Through Pearl's mobile app, users can personalize their announcement experience and community managers can use Pearl to send secure messages via our wallet-to-wallet messaging protocol.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "rmkrz",
+      "qy8m3",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Pearl",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🔟 Polygon — Top 10",
+        "🏆 ETHNewYork Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "suay3",
+    "slug": "questnft",
+    "url": "https://ethglobal.com/showcase/questnft-suay3",
+    "eventSlug": "ethnewyork2022",
+    "title": "QuestNFT",
+    "tagline": "Smart contract implementation for quest-based games. Players get NFT accounts that they can use to complete quests and earn XP.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz"
+    ],
+    "detail": {
+      "title": "QuestNFT",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "tgog2",
+    "slug": "public-goods-grid",
+    "url": "https://ethglobal.com/showcase/public-goods-grid-tgog2",
+    "eventSlug": "ethnewyork2022",
+    "title": "Public Goods Grid",
+    "tagline": "Like r/place and www.milliondollarhomepage.com, but with a public goods twist.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz"
+    ],
+    "detail": {
+      "title": "Public Goods Grid",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "q2cr3",
+    "slug": "devote",
+    "url": "https://ethglobal.com/showcase/devote-q2cr3",
+    "eventSlug": "ethnewyork2022",
+    "title": "Devote",
+    "tagline": "A solution for governance, using cutting edge technology with ZKP verification and decentralized storage",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "2zqzn",
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "Devote",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Skynet — Best Use",
+        "🏊‍♂️ Worldcoin — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "0gun6",
+    "slug": "ahoy-ooo-live-screening-of-pal-bot-2",
+    "url": "https://ethglobal.com/showcase/ahoy-ooo-live-screening-of-pal-bot-2-0gun6",
+    "eventSlug": "ethnewyork2022",
+    "title": "Ahoy.ooo | Live Screening of Pal-bot 2",
+    "tagline": "The goal was to live premiere a short indie film “Pal-bot 2” - for a certain duration - using a completely decentralized video stream.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Ahoy.ooo | Live Screening of Pal-bot 2",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "jkxka",
+    "slug": "commads",
+    "url": "https://ethglobal.com/showcase/commads-jkxka",
+    "eventSlug": "ethnewyork2022",
+    "title": "COMMADS",
+    "tagline": "COMMADS allows NFT projects to reward their community for creating viral content.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "COMMADS",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "yv8i8",
+    "slug": "staking-course-design",
+    "url": "https://ethglobal.com/showcase/staking-course-design-yv8i8",
+    "eventSlug": "ethnewyork2022",
+    "title": "Staking Course Design",
+    "tagline": "Online free education is a very powerful tool but how many people use it?",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz"
+    ],
+    "detail": {
+      "title": "Staking Course Design",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "93qo4",
+    "slug": "worktree",
+    "url": "https://ethglobal.com/showcase/worktree-93qo4",
+    "eventSlug": "ethnewyork2022",
+    "title": "Worktree",
+    "tagline": "Worktree is a tool for creating zero-knowledge airdrops for Github contributors.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "si7bt"
+    ],
+    "detail": {
+      "title": "Worktree",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🥇 Element Finance — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "jfdvk",
+    "slug": "decanvas",
+    "url": "https://ethglobal.com/showcase/decanvas-jfdvk",
+    "eventSlug": "ethnewyork2022",
+    "title": "DeCanvas",
+    "tagline": "A decentralised pixel grid canvas, where anyone can change the colour of a pixel on chain.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz"
+    ],
+    "detail": {
+      "title": "DeCanvas",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "w9bg2",
+    "slug": "vitalik-onchian",
+    "url": "https://ethglobal.com/showcase/vitalik-onchian-w9bg2",
+    "eventSlug": "ethnewyork2022",
+    "title": "vitalik onchian",
+    "tagline": "Vitalik Onchain, degen's favourite way to discover Vitalik.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "oa4ef"
+    ],
+    "detail": {
+      "title": "vitalik onchian",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "⛓ Optimism — Best Project That Shouldn’t Be on a Blockchain but Is Anyway",
+        "🏊‍♂️ Radicle — Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "w0bpz",
+    "slug": "mirano-pay",
+    "url": "https://ethglobal.com/showcase/mirano-pay-w0bpz",
+    "eventSlug": "ethnewyork2022",
+    "title": "Mirano Pay",
+    "tagline": "Multi-chain trusted payment ecosystem for LATAM ---------------",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "2ixf3",
+      "rmkrz",
+      "oa4ef",
+      "xefox",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "Mirano Pay",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Swivel — Best Use",
+        "🚀 Optimism — Just Deploy!",
+        "🏊‍♂️ Radicle — Prize Pool",
+        "🏊‍♂️ Valist — Pool Prize",
+        "🏊‍♂️ Superfluid — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "dud1g",
+    "slug": "decengame",
+    "url": "https://ethglobal.com/showcase/decengame-dud1g",
+    "eventSlug": "ethnewyork2022",
+    "title": "DecenGame",
+    "tagline": "DecenGame is a Monopoly game in Discord of tokenized real estate",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "t5on2",
+      "fbyii"
+    ],
+    "detail": {
+      "title": "DecenGame",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 SKALE — Best Use",
+        "🎮 Tatum — Best Gaming Project"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "2otg1",
+    "slug": "many-safes",
+    "url": "https://ethglobal.com/showcase/many-safes-2otg1",
+    "eventSlug": "ethnewyork2022",
+    "title": "many safes",
+    "tagline": "deploy the Gnosis Safe (v1.3) contracts on many networks for free",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz"
+    ],
+    "detail": {
+      "title": "many safes",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "wxtu0",
+    "slug": "2inch",
+    "url": "https://ethglobal.com/showcase/2inch-wxtu0",
+    "eventSlug": "ethnewyork2022",
+    "title": "2inch",
+    "tagline": "Leverage the power of the multi-chain world to get the best possible price on your token swaps using 2inch - the first cross-chain DEX aggregator powered by the #1 DEX aggregator you already know and love.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "if0ri"
+    ],
+    "detail": {
+      "title": "2inch",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 1Inch — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "7yyip",
+    "slug": "nfticket",
+    "url": "https://ethglobal.com/showcase/nfticket-7yyip",
+    "eventSlug": "ethnewyork2022",
+    "title": "NFTickets",
+    "tagline": "We built an NFT ticketing system that solves for double-spending, coordination problems, and identification. We are launched on multiple chains, use ZK Proofs for safety, and bring on-chain governance to event organization to streamline the process for attendees and organizers.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFTickets",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "jihud",
+    "slug": "chedda",
+    "url": "https://ethglobal.com/showcase/chedda-jihud",
+    "eventSlug": "ethnewyork2022",
+    "title": "CHEDDA'",
+    "tagline": "A win-win finance solution for both lenders and financiers. Build credit by paying back crypto micro loans on time, get access to bigger and better loan terms. As an investor, get full transparency into who and what you are funding and get social credit for funding more.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CHEDDA'",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "jbrcf",
+    "slug": "eth-profile",
+    "url": "https://ethglobal.com/showcase/eth-profile-jbrcf",
+    "eventSlug": "ethnewyork2022",
+    "title": "ETH Profile",
+    "tagline": "Eth Profile It's an application that allows consolidating public and verified information about the professional and personal profile of a user.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ETH Profile",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "4kcem",
+    "slug": "learning-about-subgraphs",
+    "url": "https://ethglobal.com/showcase/learning-about-subgraphs-4kcem",
+    "eventSlug": "ethnewyork2022",
+    "title": "Learning_About_Subgraphs",
+    "tagline": "Walked through a tutorial of a subgraph and made a subgraph myself that deployed on subgraph / the graph studio",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Learning\\_About\\_Subgraphs",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "y67wa",
+    "slug": "ethboy-epns-push-notifications-for-opensea",
+    "url": "https://ethglobal.com/showcase/ethboy-epns-push-notifications-for-opensea-y67wa",
+    "eventSlug": "ethnewyork2022",
+    "title": "EthBoy - EPNS Push Notifications for OpenSea",
+    "tagline": "Customize your own decentralized EPNS push notifications for NFTs on OpenSea.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "EthBoy - EPNS Push Notifications for OpenSea",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "b7auj",
+    "slug": "nomad-hacker-club",
+    "url": "https://ethglobal.com/showcase/nomad-hacker-club-b7auj",
+    "eventSlug": "ethnewyork2022",
+    "title": "Nomad Hacker Club",
+    "tagline": "Nomad Hacker Club is an NFT membership community for conference goers, hackers, brave new web 3 explorers who want to meet friends and access exclusive perks while traveling. Find your true north with your tribe!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "fbyii"
+    ],
+    "detail": {
+      "title": "Nomad Hacker Club",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🆙 Tatum — Up and Coming"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "qq1jy",
+    "slug": "guidl",
+    "url": "https://ethglobal.com/showcase/guidl-qq1jy",
+    "eventSlug": "ethnewyork2022",
+    "title": "Guidl",
+    "tagline": "Guildl is a guild management platform for sharing player accounts and assets across the Web3 gaming ecosystem.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "26gjy",
+      "2gzxu",
+      "3zpxc",
+      "9zj01",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Guidl",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Cronos — Best Use",
+        "🥉 Gnosis Safe — Best Use",
+        "🏊‍♂️ Worldcoin — Pool Prize",
+        "🔟 IPFS/Filecoin — Top 10",
+        "🏆 ETHNewYork Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "vkit5",
+    "slug": "minauction",
+    "url": "https://ethglobal.com/showcase/minauction-vkit5",
+    "eventSlug": "ethnewyork2022",
+    "title": "MinAuction",
+    "tagline": "An anonymous auction site to perform fair price discovery. Bidders may create offers without revealing their identity and provide a proof of payability. The top bidder can message seller and the seller may accept a bid before time elapses. Only the final winner may be public.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "6wi0d"
+    ],
+    "detail": {
+      "title": "MinAuction",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Mina — 🥇 Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "wcjp4",
+    "slug": "sentinel-staking",
+    "url": "https://ethglobal.com/showcase/sentinel-staking-wcjp4",
+    "eventSlug": "ethnewyork2022",
+    "title": "Sentinel Staking",
+    "tagline": "This is  contract that pools investor capital together to become a superfluid PIC. That role generates a revenue and after a time period it returns deposits with profit",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x59d1"
+    ],
+    "detail": {
+      "title": "Sentinel Staking",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Superfluid — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "rnv0y",
+    "slug": "brentnft",
+    "url": "https://ethglobal.com/showcase/brentnft-rnv0y",
+    "eventSlug": "ethnewyork2022",
+    "title": "BrentNFT",
+    "tagline": "Currently there is no way to lend / loan an NFT and ensure that you'll get it back (without collateral). What we've created is an escrow dApp that lets the borrower sign transactions and interact with the blockchain, and the lender can retrieve their NFT as they please.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f7o0p",
+      "2gzxu"
+    ],
+    "detail": {
+      "title": "BrentNFT",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Covalent — Best Use",
+        "🥈 Gnosis Safe — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "sunj8",
+    "slug": "liquiflow",
+    "url": "https://ethglobal.com/showcase/liquiflow-sunj8",
+    "eventSlug": "ethnewyork2022",
+    "title": "LiquiFlow",
+    "tagline": "Real time DCA'ing into leveraged positions using SuperFluid, Uniswap and aave. DCA by constantly streaming USDC into a contract and periodically receive tokens representing your leveraged positions, which can be burnt and used to sell the leveraged position.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "026zc",
+      "rmkrz",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "LiquiFlow",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Uniswap Grants Program — Most Innovative",
+        "🚀 Optimism — Just Deploy!",
+        "🏊‍♂️ Superfluid — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "waeur",
+    "slug": "lilac",
+    "url": "https://ethglobal.com/showcase/lilac-waeur",
+    "eventSlug": "ethnewyork2022",
+    "title": "Lilac",
+    "tagline": "Lilac is a new paradigm for improving the governance process. It helps DAOs bootstrap data-backed governance mining by empowering and incentivizing long-term, meaningful contributors with rewards according to their on-chain reputation.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "493ck",
+      "46q4i",
+      "oa4ef",
+      "pfyco",
+      "3zpxc",
+      "zjspv"
+    ],
+    "detail": {
+      "title": "Lilac",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 BitDAO — Best Use",
+        "🥈 WalletConnect — Best Social",
+        "🏊‍♂️ Radicle — Prize Pool",
+        "🥈 The Graph — Best use of Existing Subgraph",
+        "🏊‍♂️ Worldcoin — Pool Prize",
+        "🥈 dYdX Grants — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "zoth4",
+    "slug": "flourish-connecting-lens-frens-instantly",
+    "url": "https://ethglobal.com/showcase/flourish-connecting-lens-frens-instantly-zoth4",
+    "eventSlug": "ethnewyork2022",
+    "title": "Flourish - Connecting Lens frens Instantly",
+    "tagline": "Flourish is a @LensProtocol interface that helps people meeting IRL exchange their Lens profiles effortlessly. Check it out: https://flourish-git-zac-mainnet-lfg-zdenham1.vercel.app/",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "vxwti"
+    ],
+    "detail": {
+      "title": "Flourish - Connecting Lens frens Instantly",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Lens Protocol — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "rkp39",
+    "slug": "latte",
+    "url": "https://ethglobal.com/showcase/latte-rkp39",
+    "eventSlug": "ethnewyork2022",
+    "title": "Latte",
+    "tagline": "Interface to save videos for hippo wearable on a decentralized permissionless platform",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Latte",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "pf6qt",
+    "slug": "ensureth",
+    "url": "https://ethglobal.com/showcase/ensureth-pf6qt",
+    "eventSlug": "ethnewyork2022",
+    "title": "Ensureth",
+    "tagline": "Insurance company with liquidity pool which provides money to users that file a claim for a damaged item and/or more.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Ensureth",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "afdab",
+    "slug": "presto",
+    "url": "https://ethglobal.com/showcase/presto-afdab",
+    "eventSlug": "ethnewyork2022",
+    "title": "Presto",
+    "tagline": "Presto is a peer-to-pool NFT lending protocol with asset appraisal and down payment. It aims to provide rare NFT evaluations so that rare assets can be better utilized as collateral. Down payment allows users the ability to lock in an NFT when only fewer funds are available.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "ikmn9"
+    ],
+    "detail": {
+      "title": "Presto",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Reservoir — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "giy1b",
+    "slug": "skube",
+    "url": "https://ethglobal.com/showcase/skube-giy1b",
+    "eventSlug": "ethnewyork2022",
+    "title": "Skube",
+    "tagline": "Skube is building a place for anyone to create an on-chain professional profile.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "fbyii"
+    ],
+    "detail": {
+      "title": "Skube",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔟 Polygon — Top 10",
+        "🆙 Tatum — Up and Coming"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "y5zkw",
+    "slug": "leavs",
+    "url": "https://ethglobal.com/showcase/leavs-y5zkw",
+    "eventSlug": "ethnewyork2022",
+    "title": "Leavs",
+    "tagline": "P2P lending platform making lending money more accessible and efficient",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "vr4u8",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "Leavs",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Pocket — Pool Prize",
+        "🏊‍♂️ Superfluid — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "i0jt5",
+    "slug": "alketh-alchethmy",
+    "url": "https://ethglobal.com/showcase/alketh-alchethmy-i0jt5",
+    "eventSlug": "ethnewyork2022",
+    "title": "Alketh / Alchethmy",
+    "tagline": "Alketh / Alchethmy is a Play to Earn NFTCG. Play, Collect and Trade.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "mnb9g",
+      "rmkrz",
+      "26gjy",
+      "t5on2"
+    ],
+    "detail": {
+      "title": "Alketh / Alchethmy",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Boba Network — Best Use",
+        "🚀 Optimism — Just Deploy!",
+        "🥈 Cronos — Best Use",
+        "🏊‍♂️ SKALE — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "cntfq",
+    "slug": "zkcommonground-by-hashchat",
+    "url": "https://ethglobal.com/showcase/zkcommonground-by-hashchat-cntfq",
+    "eventSlug": "ethnewyork2022",
+    "title": "zkCommonGround by Hashchat",
+    "tagline": "zkCommonGround solves the first-offer dilemma by allowing buyers and sellers to match without disclosing prices",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "zkCommonGround by Hashchat",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "4p3dq",
+    "slug": "wear-2-earn",
+    "url": "https://ethglobal.com/showcase/wear-2-earn-4p3dq",
+    "eventSlug": "ethnewyork2022",
+    "title": "Wear 2 Earn",
+    "tagline": "Wear to earn: our t-shirts empower you to earn money by wearing them. In turn, they enable projects to get viral exposure and reward their most valuable ambassadors.!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz"
+    ],
+    "detail": {
+      "title": "Wear 2 Earn",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "ozwb2",
+    "slug": "zk-kyc-sbt",
+    "url": "https://ethglobal.com/showcase/zk-kyc-sbt-ozwb2",
+    "eventSlug": "ethnewyork2022",
+    "title": "ZK KYC SBT",
+    "tagline": "zero-knowledge know-your-customer and personhood proof soulbound token",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "46q4i",
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "ZK KYC SBT",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🥇 WalletConnect — Best DeFi",
+        "🏊‍♂️ Worldcoin — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "x3706",
+    "slug": "mev-and-me-trustscores-for-market-places",
+    "url": "https://ethglobal.com/showcase/mev-and-me-trustscores-for-market-places-x3706",
+    "eventSlug": "ethnewyork2022",
+    "title": "MEV and me: Trustscores for market places",
+    "tagline": "Basic Idea: Using zkProofs to have a private trust score for merchants on market places. Pivoted into modules built on top of NFT auctions for attack (sniping bot) and defense (commit reveal).",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "ikmn9",
+      "pfyco",
+      "e8ob5"
+    ],
+    "detail": {
+      "title": "MEV and me: Trustscores for market places",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🥇 Reservoir — Best Use",
+        "🥉 The Graph — Best New Subgraph",
+        "🥈 OpenSea — Best Use of Seaport"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "7meh4",
+    "slug": "metamelange",
+    "url": "https://ethglobal.com/showcase/metamelange-7meh4",
+    "eventSlug": "ethnewyork2022",
+    "title": "MetaMelange",
+    "tagline": "Use ML to blend any two ERC-721 tokens together to mint a new expressive NFT, a melange, that is a unique reflection of your individualism.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "ygz83",
+      "fbyii"
+    ],
+    "detail": {
+      "title": "MetaMelange",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Connext — Crosschain NFTs",
+        "🎨 Tatum — Best NFT Project"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "z9izi",
+    "slug": "matic-bike",
+    "url": "https://ethglobal.com/showcase/matic-bike-z9izi",
+    "eventSlug": "ethnewyork2022",
+    "title": "matic-bike",
+    "tagline": "matic-bike, bike renting dApp, NY need this application, I need this app, you need this app!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "matic-bike",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "ika0b",
+    "slug": "mad-finance-impressions",
+    "url": "https://ethglobal.com/showcase/mad-finance-impressions-ika0b",
+    "eventSlug": "ethnewyork2022",
+    "title": "Mad Finance Impressions",
+    "tagline": "Private impressions data for monetizing sponsored web3 social content",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "t5on2"
+    ],
+    "detail": {
+      "title": "Mad Finance Impressions",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ SKALE — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "vtxne",
+    "slug": "granted",
+    "url": "https://ethglobal.com/showcase/granted-vtxne",
+    "eventSlug": "ethnewyork2022",
+    "title": "Granted",
+    "tagline": "Granted is a milestone-based granting solution providing visibility, bidirectional communication & accountability for grantors & grantees- to help all of us builders get further, faster.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "qy8m3",
+      "10a1v",
+      "r9t85"
+    ],
+    "detail": {
+      "title": "Granted",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🔟 Polygon — Top 10",
+        "💪 EPNS — Best Use",
+        "🥇 Unlock — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "52fwh",
+    "slug": "betterworld",
+    "url": "https://ethglobal.com/showcase/betterworld-52fwh",
+    "eventSlug": "ethnewyork2022",
+    "title": "BetterWorld",
+    "tagline": "BetterWorld brings the charitable giving experience to a new generation of philanthropists with an immersive NFT platform powered by live performances",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "mnb9g",
+      "kpdra",
+      "rmkrz",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "BetterWorld",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "✨ Boba Network — Best Use",
+        "🥉 Storj — Best Use",
+        "🚀 Optimism — Just Deploy!",
+        "🔟 IPFS/Filecoin — Top 10"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "kufvo",
+    "slug": "supersig",
+    "url": "https://ethglobal.com/showcase/supersig-kufvo",
+    "eventSlug": "ethnewyork2022",
+    "title": "supersig",
+    "tagline": "Supersig: a Privacy-Preserving Multisig made with Apeworx, Privy, ENS and IPFS",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "vr4u8",
+      "ijybm",
+      "mj2m9"
+    ],
+    "detail": {
+      "title": "supersig",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Pocket — Pool Prize",
+        "🤓 Privy — Most interesting data stored",
+        "🥇 ApeWorX — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "9cqhv",
+    "slug": "super-safe-transfer",
+    "url": "https://ethglobal.com/showcase/super-safe-transfer-9cqhv",
+    "eventSlug": "ethnewyork2022",
+    "title": "Super Safe Transfer",
+    "tagline": "Safe Transfer is a tool that makes blockchain money transfers really safe! No more lost funds because of address misstape or un-deployed multisig!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "2gzxu"
+    ],
+    "detail": {
+      "title": "Super Safe Transfer",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "✨ Gnosis Safe — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "busmu",
+    "slug": "x-chain-arena",
+    "url": "https://ethglobal.com/showcase/x-chain-arena-busmu",
+    "eventSlug": "ethnewyork2022",
+    "title": "x-chain Arena",
+    "tagline": "x-Chain Arena is a medieval 32 bit, gladiator themed NFT game deployed on Cronos and Polygon testnets!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "x-chain Arena",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "knvbp",
+    "slug": "steam-tokenizer",
+    "url": "https://ethglobal.com/showcase/steam-tokenizer-knvbp",
+    "eventSlug": "ethnewyork2022",
+    "title": "Steam Tokenizer",
+    "tagline": "Steam Tokenizer is a tool that bridges Steam digital assets by creating a Non-Fungible Token (NFT) backed by the corresponding asset stored in an escrow. The tool allows tokenizing any tradable asset, including trading cards, profile wallpapers, Dota 2 heroes, and CS:GO skins.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "e8ob5",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Steam Tokenizer",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 OpenSea — Best Integration",
+        "🏆 ETHNewYork Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "ghnjz",
+    "slug": "blndr",
+    "url": "https://ethglobal.com/showcase/blndr-ghnjz",
+    "eventSlug": "ethnewyork2022",
+    "title": "BLNDR",
+    "tagline": "BLNDR is a decentralized application (dApp) on the Ethereum Network that brings modern dating apps to the world of web3.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "BLNDR",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "giy5k",
+    "slug": "safeconnect",
+    "url": "https://ethglobal.com/showcase/safeconnect-giy5k",
+    "eventSlug": "ethnewyork2022",
+    "title": "SafeConnect",
+    "tagline": "A security tool embedded within WalletConnect to warn users of potentially harmful websites.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "46q4i"
+    ],
+    "detail": {
+      "title": "SafeConnect",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "✨ WalletConnect — Best Social"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "bf6ww",
+    "slug": "viewbasedroyaltynft",
+    "url": "https://ethglobal.com/showcase/viewbasedroyaltynft-bf6ww",
+    "eventSlug": "ethnewyork2022",
+    "title": "ViewBasedRoyaltyNFT",
+    "tagline": "NFT owners and content creators today must give up ownership of their NFTs to be compensated for their work. This project aims to allow creators to receive royalties when others want to view their content.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ViewBasedRoyaltyNFT",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "m5vat",
+    "slug": "prospect",
+    "url": "https://ethglobal.com/showcase/prospect-m5vat",
+    "eventSlug": "ethnewyork2022",
+    "title": "prospect",
+    "tagline": "Support your favorite creators by streaming a constant subscription fee and get rewarded with loyalty tokens that can be staked to earn you a share of the creators revenue or used to buy exclusive NFTs or products. The earlier you discover and support, the better.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x59d1"
+    ],
+    "detail": {
+      "title": "prospect",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Superfluid — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "x33bf",
+    "slug": "worldfund",
+    "url": "https://ethglobal.com/showcase/worldfund-x33bf",
+    "eventSlug": "ethnewyork2022",
+    "title": "Worldfund",
+    "tagline": "Create free fundraiser pages powered by smart contracts, with assets and resources managed on IPFS.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv",
+      "i90pd",
+      "f7o0p",
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "Worldfund",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "6️⃣ XMTP — XMTP Shout Out",
+        "🏊‍♂️ NFTPort — Pool Prize",
+        "🥈 Covalent — Best Use",
+        "🏊‍♂️ Worldcoin — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "fez2q",
+    "slug": "gard3n",
+    "url": "https://ethglobal.com/showcase/gard3n-fez2q",
+    "eventSlug": "ethnewyork2022",
+    "title": "Gard3n",
+    "tagline": "A public good, social platform built on a lens, that creates a new way for creators and their fans to blossom together using social tokens. Simple tokenomics with easy to use templates, user friendly UI experience and multimedia creation all in one place.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "qy8m3",
+      "vr4u8",
+      "vxwti",
+      "10a1v",
+      "r9t85"
+    ],
+    "detail": {
+      "title": "Gard3n",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🔟 Polygon — Top 10",
+        "🏊‍♂️ Pocket — Pool Prize",
+        "🤝 Lens Protocol — \"follow on lens\" or \"sign in with lens\"",
+        "💪 EPNS — Best Use",
+        "🥈 Unlock — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "58vur",
+    "slug": "dorknet",
+    "url": "https://ethglobal.com/showcase/dorknet-58vur",
+    "eventSlug": "ethnewyork2022",
+    "title": "DorkNet",
+    "tagline": "Making scientific publishing fair by removing fee extracting publishing companies and creating a better social incentive network for authors, readers and peer reviewers!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "ijybm",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "DorkNet",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🪄 Privy — Most creative",
+        "🔟 IPFS/Filecoin — Top 10"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "fcab4",
+    "slug": "freedombridge",
+    "url": "https://ethglobal.com/showcase/freedombridge-fcab4",
+    "eventSlug": "ethnewyork2022",
+    "title": "FreedomBridge",
+    "tagline": "A cross-chain native bridge for cross-chain native assets without slippage.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz"
+    ],
+    "detail": {
+      "title": "FreedomBridge",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "tc3ea",
+    "slug": "poap-book-club",
+    "url": "https://ethglobal.com/showcase/poap-book-club-tc3ea",
+    "eventSlug": "ethnewyork2022",
+    "title": "POAP Book Club",
+    "tagline": "A Book Club that incentivizes Reading by utilizing POAP, creating new opportunities to discover new artists and authors, and making learning fun while disincentizing secondary sales.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "fbyii"
+    ],
+    "detail": {
+      "title": "POAP Book Club",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🆙 Tatum — Up and Coming"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "5ygnz",
+    "slug": "fund-h3r",
+    "url": "https://ethglobal.com/showcase/fund-h3r-5ygnz",
+    "eventSlug": "ethnewyork2022",
+    "title": "Fund H3r",
+    "tagline": "One-stop shop to donate crypto to organizations supporting women's reproductive rights.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "vr4u8",
+      "x59d1",
+      "2gzxu",
+      "fbyii"
+    ],
+    "detail": {
+      "title": "Fund H3r",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Pocket — Pool Prize",
+        "🏊‍♂️ Superfluid — Pool Prize",
+        "✨ Gnosis Safe — Best Use",
+        "👩‍💻 Tatum — Best Women-Led Project"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "zgy04",
+    "slug": "cross-margin-engine-for-derivatives",
+    "url": "https://ethglobal.com/showcase/cross-margin-engine-for-derivatives-zgy04",
+    "eventSlug": "ethnewyork2022",
+    "title": "Cross-margin Engine for derivatives",
+    "tagline": "Decentralized derivatives exchange with Cross-Margining for different derivative products",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "o8huu"
+    ],
+    "detail": {
+      "title": "Cross-margin Engine for derivatives",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Taxa — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "nn3ra",
+    "slug": "gmfren",
+    "url": "https://ethglobal.com/showcase/gmfren-nn3ra",
+    "eventSlug": "ethnewyork2022",
+    "title": "gmfren",
+    "tagline": "Gmfren is your personal NFT portfolio tracker. Receive daily messages from gmfren as well as real-time updates whenever your listed tokens are sold or you receive a new offer.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "gmfren",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "c087b",
+    "slug": "ftgatedrepo",
+    "url": "https://ethglobal.com/showcase/ftgatedrepo-c087b",
+    "eventSlug": "ethnewyork2022",
+    "title": "ftGatedRepo",
+    "tagline": "(non-)fungible token gated github repo access​​​​​​​​​​​​​​​​​​​​​​​​",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ftGatedRepo",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "b9cef",
+    "slug": "yield-share",
+    "url": "https://ethglobal.com/showcase/yield-share-b9cef",
+    "eventSlug": "ethnewyork2022",
+    "title": "Yield.Share",
+    "tagline": "Support your creators by staking crypto allowing them to receive the interests and receive an NFT as a proof of support",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "2ixf3",
+      "rmkrz",
+      "vr4u8",
+      "xefox",
+      "xefox",
+      "fbyii",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Yield.Share",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Swivel — Best Use",
+        "🚀 Optimism — Just Deploy!",
+        "🏊‍♂️ Pocket — Pool Prize",
+        "🥇 Valist — Best Use",
+        "🏊‍♂️ Valist — Pool Prize",
+        "🆙 Tatum — Up and Coming",
+        "🔟 IPFS/Filecoin — Top 10"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "cbm6v",
+    "slug": "dao-gamify",
+    "url": "https://ethglobal.com/showcase/dao-gamify-cbm6v",
+    "eventSlug": "ethnewyork2022",
+    "title": "DAO-Gamify",
+    "tagline": "Gamify DAO is a dApp to manage tasks for micro-participation and reward them using game mechanisms (XP and LVLs). Members can take tasks and submit proof of completion while admins can create tasks and verify completion.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz"
+    ],
+    "detail": {
+      "title": "DAO-Gamify",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "hyhby",
+    "slug": "beerghain",
+    "url": "https://ethglobal.com/showcase/beerghain-hyhby",
+    "eventSlug": "ethnewyork2022",
+    "title": "Beerghain",
+    "tagline": "Beerghain is a platform that allows for web2 companies to support subscriptions paid out through Superfluid's continuous settlement tech. We also provide these web2 companies with security against continuous settlement defaults by providing an on-chain insurance protocol.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f7o0p",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "Beerghain",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Covalent — Best Use",
+        "🏊‍♂️ Superfluid — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "gjcbr",
+    "slug": "sdao-sorition-based-dao",
+    "url": "https://ethglobal.com/showcase/sdao-sorition-based-dao-gjcbr",
+    "eventSlug": "ethnewyork2022",
+    "title": "sDao: Sorition-based DAO",
+    "tagline": "Our project is a contract that optionally enables any DAO proposal to use sortition for voting. Sortition is the practice of randomly selecting a small group of eligible, unique voters from the wider population (e.g. 10%) to make decisions for the whole group (like a jury panel).",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "493ck",
+      "rmkrz",
+      "f8ku2"
+    ],
+    "detail": {
+      "title": "sDao: Sorition-based DAO",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏃‍♀️ BitDAO — Best Use",
+        "🚀 Optimism — Just Deploy!",
+        "🥇 Chainlink — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "iesmk",
+    "slug": "medichain",
+    "url": "https://ethglobal.com/showcase/medichain-iesmk",
+    "eventSlug": "ethnewyork2022",
+    "title": "Medichain",
+    "tagline": "Empowering individual health record ownership with web3 and decentralization",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Medichain",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "xptrv",
+    "slug": "podcha",
+    "url": "https://ethglobal.com/showcase/podcha-xptrv",
+    "eventSlug": "ethnewyork2022",
+    "title": "Podcha",
+    "tagline": "Podcha hosts your podcast content and allows you to support your favorite creators on the decentralized internet, without any controlling platform in the middle. No more getting banned and losing access to all your followers or content at the whims of large platform companies.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "xefox"
+    ],
+    "detail": {
+      "title": "Podcha",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Valist — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "ywawa",
+    "slug": "xrosslend",
+    "url": "https://ethglobal.com/showcase/xrosslend-ywawa",
+    "eventSlug": "ethnewyork2022",
+    "title": "XrossLend",
+    "tagline": "XrossLend makes possible to rent an NFT and enjoy exclusive perks",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "vr4u8",
+      "oa4ef",
+      "xefox",
+      "t5on2",
+      "fp1x1"
+    ],
+    "detail": {
+      "title": "XrossLend",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🏊‍♂️ Pocket — Pool Prize",
+        "🏊‍♂️ Radicle — Prize Pool",
+        "🏊‍♂️ Valist — Pool Prize",
+        "🏊‍♂️ SKALE — Pool Prize",
+        "🥇 UMA — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "x2kgs",
+    "slug": "reverb",
+    "url": "https://ethglobal.com/showcase/reverb-x2kgs",
+    "eventSlug": "ethnewyork2022",
+    "title": "Reverb",
+    "tagline": "Reverb is your all-in-one music platform and marketplace ecosystem on-chain, built for small and rising indie artists. Reverb was built to incentivize creativity and bridge the artist and listener relationship.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "qy8m3",
+      "vxwti",
+      "mdb6w",
+      "x59d1",
+      "fbyii",
+      "9zj01",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Reverb",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "👩🏽‍💻 Polygon — Best UX",
+        "🥈 Lens Protocol — Best Use",
+        "🥈 Livepeer — Best Use",
+        "🏊‍♂️ Superfluid — Pool Prize",
+        "🥇 Tatum — Best Use",
+        "🔟 IPFS/Filecoin — Top 10",
+        "🏆 ETHNewYork Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "qis0j",
+    "slug": "inprint",
+    "url": "https://ethglobal.com/showcase/inprint-qis0j",
+    "eventSlug": "ethnewyork2022",
+    "title": "InPrint",
+    "tagline": "Inprint is a social media platform where you own your own data.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "vr4u8"
+    ],
+    "detail": {
+      "title": "InPrint",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🏊‍♂️ Pocket — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "s0bu0",
+    "slug": "crypto-bodyguard",
+    "url": "https://ethglobal.com/showcase/crypto-bodyguard-s0bu0",
+    "eventSlug": "ethnewyork2022",
+    "title": "Crypto Bodyguard",
+    "tagline": "A Dapp where you can hire bodyguard and pay them with Crypto",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv",
+      "rmkrz",
+      "vr4u8",
+      "i90pd",
+      "xefox"
+    ],
+    "detail": {
+      "title": "Crypto Bodyguard",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "6️⃣ XMTP — XMTP Shout Out",
+        "🚀 Optimism — Just Deploy!",
+        "🏊‍♂️ Pocket — Pool Prize",
+        "🏊‍♂️ NFTPort — Pool Prize",
+        "🏊‍♂️ Valist — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "f7bqp",
+    "slug": "datmissingsock",
+    "url": "https://ethglobal.com/showcase/datmissingsock-f7bqp",
+    "eventSlug": "ethnewyork2022",
+    "title": "datmissingsock",
+    "tagline": "did you ever lose a sock in the wash machine? own a DMS (datmissingsock) NFT to get a lifetime of sock supply if you ever lose one!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "datmissingsock",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "gvf6a",
+    "slug": "allo",
+    "url": "https://ethglobal.com/showcase/allo-gvf6a",
+    "eventSlug": "ethnewyork2022",
+    "title": "Allo",
+    "tagline": "Allo makes it simple for Web3 companies or DAOs to stream and automate token vesting for their employees, investors, advisors, partners, or community members.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x59d1"
+    ],
+    "detail": {
+      "title": "Allo",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Superfluid — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "6d4ac",
+    "slug": "contx",
+    "url": "https://ethglobal.com/showcase/contx-6d4ac",
+    "eventSlug": "ethnewyork2022",
+    "title": "Contx",
+    "tagline": "This is a new type of CV for the web3 version, called Work CRDL. You will no longer have to struggle with writing a CV or selling yourself. Everyone will be able to take their trust-free CV with them wherever they go, simply by working as usual.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Contx",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔟 IPFS/Filecoin — Top 10"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "9c6um",
+    "slug": "fusion-credit",
+    "url": "https://ethglobal.com/showcase/fusion-credit-9c6um",
+    "eventSlug": "ethnewyork2022",
+    "title": "Fusion Credit",
+    "tagline": "Fusion Credit creates FusionScore that represents a universal reputation score with privacy in mind for the #DeFi markets of the future.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "9z8z1",
+      "t5on2",
+      "f7o0p",
+      "zjspv"
+    ],
+    "detail": {
+      "title": "Fusion Credit",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🥉 Gnosis Chain — Best Use",
+        "🏊‍♂️ SKALE — Pool Prize",
+        "🥈 Covalent — Best Use",
+        "🥉 dYdX Grants — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "r56y1",
+    "slug": "splytto",
+    "url": "https://ethglobal.com/showcase/splytto-r56y1",
+    "eventSlug": "ethnewyork2022",
+    "title": "Splytto",
+    "tagline": "Splytto - a crypto expense splitting Dapp for friends and teams to split their share and settle it amongst themselves.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "vr4u8",
+      "bw7y9",
+      "10a1v",
+      "f7o0p"
+    ],
+    "detail": {
+      "title": "Splytto",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🏊‍♂️ Pocket — Pool Prize",
+        "🥈 ENS — Best Use",
+        "💪 EPNS — Best Use",
+        "🥈 Covalent — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "ez53b",
+    "slug": "visite",
+    "url": "https://ethglobal.com/showcase/visite-ez53b",
+    "eventSlug": "ethnewyork2022",
+    "title": "VISITE",
+    "tagline": "VISITE enables safe, secure and private payment for group travel. It provides an abstraction layer between web3 travellers and Booking.com.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "VISITE",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "jvicf",
+    "slug": "w3b-w-y-webway",
+    "url": "https://ethglobal.com/showcase/w3b-w-y-webway-jvicf",
+    "eventSlug": "ethnewyork2022",
+    "title": "W3B_W@Y (webway)",
+    "tagline": "Promises of a real distributed metaverse fall flat - we already have the tools: blockchain object ID routing and IPFS file sourcing. Grassroots metaverse bends sociality into non-Euclidian heights.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "t5on2",
+      "pfyco",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "W3B\\_W@Y (webway)",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 SKALE — Best Use",
+        "🥈 The Graph — Best New Subgraph",
+        "🥇 IPFS/Filecoin — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "cr27y",
+    "slug": "n3wy0xrk",
+    "url": "https://ethglobal.com/showcase/n3wy0xrk-cr27y",
+    "eventSlug": "ethnewyork2022",
+    "title": "N3WY0xRK",
+    "tagline": "Token and NFT generator with the additional possibility of joining a DAO and DeFi protocols.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "N3WY0xRK",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "co4y8",
+    "slug": "gato",
+    "url": "https://ethglobal.com/showcase/gato-co4y8",
+    "eventSlug": "ethnewyork2022",
+    "title": "Gato",
+    "tagline": "Framework for authorization of wallets into member-only area using on-chain data",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f7o0p"
+    ],
+    "detail": {
+      "title": "Gato",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Covalent — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "cz9m0",
+    "slug": "fair-referral-network",
+    "url": "https://ethglobal.com/showcase/fair-referral-network-cz9m0",
+    "eventSlug": "ethnewyork2022",
+    "title": "Fair Referral Network",
+    "tagline": "Sybil attack proof referral network using Worldcoin Zero Knowledge proof-of-personhood",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "Fair Referral Network",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Worldcoin — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "uymmv",
+    "slug": "ethglobal-dao",
+    "url": "https://ethglobal.com/showcase/ethglobal-dao-uymmv",
+    "eventSlug": "ethnewyork2022",
+    "title": "ETHGlobal DAO",
+    "tagline": "ETHGlobalDAO brings the community of in-person ETH Global hackathons to the blockchain with dynamic NFTs and engaging DAO proposals.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ETHGlobal DAO",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "7wn33",
+    "slug": "covfolio",
+    "url": "https://ethglobal.com/showcase/covfolio-7wn33",
+    "eventSlug": "ethnewyork2022",
+    "title": "CovFolio",
+    "tagline": "Defi dashboard to check portfolio balances and prices ranked from highest value token",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CovFolio",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "6qdzy",
+    "slug": "bluechip-invest",
+    "url": "https://ethglobal.com/showcase/bluechip-invest-6qdzy",
+    "eventSlug": "ethnewyork2022",
+    "title": "Bluechip Invest",
+    "tagline": "NFT Liquidity Provider, NFT Flip Tool, Collective Investment",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "fbyii"
+    ],
+    "detail": {
+      "title": "Bluechip Invest",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🆙 Tatum — Up and Coming"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "z6zu9",
+    "slug": "il-interactive-live-art",
+    "url": "https://ethglobal.com/showcase/il-interactive-live-art-z6zu9",
+    "eventSlug": "ethnewyork2022",
+    "title": "IL (Interactive Live) Art",
+    "tagline": "Interactive Live Art Performance Concept, Participants Generate NFTs!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "kpdra",
+      "i90pd",
+      "t5on2"
+    ],
+    "detail": {
+      "title": "IL (Interactive Live) Art",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Storj — Best Use",
+        "🏊‍♂️ NFTPort — Pool Prize",
+        "🤝 SKALE — Best Partner Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "u0eh0",
+    "slug": "bleepjar",
+    "url": "https://ethglobal.com/showcase/bleepjar-u0eh0",
+    "eventSlug": "ethnewyork2022",
+    "title": "BleepJar",
+    "tagline": "Community based consensus for negative reinforcement or I fucked up.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "BleepJar",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "bd29u",
+    "slug": "ethnyc-muusic-hack",
+    "url": "https://ethglobal.com/showcase/ethnyc-muusic-hack-bd29u",
+    "eventSlug": "ethnewyork2022",
+    "title": "ethnyc-muusic-hack",
+    "tagline": "A curated NFT marketplace exclusive to subscribers w/ Superfluid, Optimism, WalletConnect, and IPFS",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "x59d1",
+      "e8ob5"
+    ],
+    "detail": {
+      "title": "ethnyc-muusic-hack",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🏊‍♂️ Superfluid — Pool Prize",
+        "🥇 OpenSea — Best Use of Seaport"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "vr78b",
+    "slug": "rgo-social-impact",
+    "url": "https://ethglobal.com/showcase/rgo-social-impact-vr78b",
+    "eventSlug": "ethnewyork2022",
+    "title": "RGO Social Impact",
+    "tagline": "Insurance that is Healing Lives & Helping Survivors of Gun Violence",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x59d1",
+      "fbyii"
+    ],
+    "detail": {
+      "title": "RGO Social Impact",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Superfluid — Pool Prize",
+        "🆙 Tatum — Up and Coming"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "pfrsm",
+    "slug": "world-promotional-platform",
+    "url": "https://ethglobal.com/showcase/world-promotional-platform-pfrsm",
+    "eventSlug": "ethnewyork2022",
+    "title": "World Promotional Platform",
+    "tagline": "Decentralized promotional platform built using World Coin for proof of personhood",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "World Promotional Platform",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Worldcoin — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "cpw4i",
+    "slug": "ozen-web-3-0-music-player",
+    "url": "https://ethglobal.com/showcase/ozen-web-3-0-music-player-cpw4i",
+    "eventSlug": "ethnewyork2022",
+    "title": "ōzen Web 3.0 Music Player",
+    "tagline": "We built a Web3 Spotify-disruptor where artists get paid directly in real time with no third-party intermediaries, all on the blockchain",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "t5on2",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "ōzen Web 3.0 Music Player",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 SKALE — Best Use",
+        "🏊‍♂️ Superfluid — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "v5uhw",
+    "slug": "daodash",
+    "url": "https://ethglobal.com/showcase/daodash-v5uhw",
+    "eventSlug": "ethnewyork2022",
+    "title": "DAODash",
+    "tagline": "DAODash is a gamified social experience for web3 contributors.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9z8z1",
+      "f7o0p"
+    ],
+    "detail": {
+      "title": "DAODash",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Gnosis Chain — Best Use",
+        "🥇 Covalent — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "6tx6i",
+    "slug": "etheree",
+    "url": "https://ethglobal.com/showcase/etheree-6tx6i",
+    "eventSlug": "ethnewyork2022",
+    "title": "Etheree",
+    "tagline": "A platform that can help people in need by paying the minimum earnings in the Ethereum ecosystem.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "026zc",
+      "rmkrz"
+    ],
+    "detail": {
+      "title": "Etheree",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Uniswap Grants Program — Best Integration",
+        "🚀 Optimism — Just Deploy!"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "eqci6",
+    "slug": "keep-finance",
+    "url": "https://ethglobal.com/showcase/keep-finance-eqci6",
+    "eventSlug": "ethnewyork2022",
+    "title": "KEEP Finance",
+    "tagline": "Allowing lenders, traders and borrowers to tap into the under-utilised liquidity on lending pools will lead to increased capital efficiency as they act to perform higher leveraged margin trading.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "f7o0p"
+    ],
+    "detail": {
+      "title": "KEEP Finance",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🥈 Covalent — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "0g359",
+    "slug": "phorms",
+    "url": "https://ethglobal.com/showcase/phorms-0g359",
+    "eventSlug": "ethnewyork2022",
+    "title": "Phorms",
+    "tagline": "phorms.xyz is forms 3.0. This of us like the TypeForm for web3. Admins own their form collections and users own their answers",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Phorms",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "gzs3n",
+    "slug": "identi3",
+    "url": "https://ethglobal.com/showcase/identi3-gzs3n",
+    "eventSlug": "ethnewyork2022",
+    "title": "Identi3",
+    "tagline": "Identi3 is a safe, versatile and convenient way to store your user web2 browsing data the web3 way;",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Identi3",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Worldcoin — Pool Prize",
+        "🔟 IPFS/Filecoin — Top 10"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "heoay",
+    "slug": "eth-id",
+    "url": "https://ethglobal.com/showcase/eth-id-heoay",
+    "eventSlug": "ethnewyork2022",
+    "title": "Eth.id",
+    "tagline": "Is your .eth already taken?  Eth.id is your Web 3 profile page: https://chris.eth.id Get a powerful ENS domain that works on both Web and Eth.  No renewals.  Pay once, yours forever.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "Eth.id",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 ENS — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "zq07n",
+    "slug": "the-soulcialites",
+    "url": "https://ethglobal.com/showcase/the-soulcialites-zq07n",
+    "eventSlug": "ethnewyork2022",
+    "title": "The Soulcialites",
+    "tagline": "Supergluing fragmentations across DAOs thru the Good Governance Protocol",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "493ck",
+      "rmkrz",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "The Soulcialites",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 BitDAO — Best Use",
+        "🚀 Optimism — Just Deploy!",
+        "🏊‍♂️ Superfluid — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "7vyt6",
+    "slug": "dribble-dapp",
+    "url": "https://ethglobal.com/showcase/dribble-dapp-7vyt6",
+    "eventSlug": "ethnewyork2022",
+    "title": "Dribble DApp",
+    "tagline": "Dribble is a dApp that auto-streams assets out of inactive wallets and into beneficiary addresses.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x59d1"
+    ],
+    "detail": {
+      "title": "Dribble DApp",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Superfluid — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "e7ya2",
+    "slug": "dexcellence",
+    "url": "https://ethglobal.com/showcase/dexcellence-e7ya2",
+    "eventSlug": "ethnewyork2022",
+    "title": "Dexcellence",
+    "tagline": "Hassle-free and fair DeX - front-running resistant stable prices, private order book, and frictionless experience.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "ygz83",
+      "fbyii",
+      "if0ri"
+    ],
+    "detail": {
+      "title": "Dexcellence",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Connext — Crosschain DeFi",
+        "🆙 Tatum — Up and Coming",
+        "🥇 1Inch — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "z66g9",
+    "slug": "trust-finance",
+    "url": "https://ethglobal.com/showcase/trust-finance-z66g9",
+    "eventSlug": "ethnewyork2022",
+    "title": "Trust Finance",
+    "tagline": "Tools for DAO contributors and freelancers to optimize income and get access to benefits on-chain",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x59d1"
+    ],
+    "detail": {
+      "title": "Trust Finance",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Superfluid — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "u9prm",
+    "slug": "decartography",
+    "url": "https://ethglobal.com/showcase/decartography-u9prm",
+    "eventSlug": "ethnewyork2022",
+    "title": "DeCartography",
+    "tagline": "A graph analysis framework for clustering and labeling wallets with similar behavior, which could be used to encourage pluralism in QV/QF.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz"
+    ],
+    "detail": {
+      "title": "DeCartography",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "7gyaa",
+    "slug": "blobs-lol",
+    "url": "https://ethglobal.com/showcase/blobs-lol-7gyaa",
+    "eventSlug": "ethnewyork2022",
+    "title": "Blobs.lol",
+    "tagline": "Blob is a life style app based on NFT that encourages users to move more, eat healthier and live a better life",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz"
+    ],
+    "detail": {
+      "title": "Blobs.lol",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "nk6b1",
+    "slug": "tokenized-award-badges",
+    "url": "https://ethglobal.com/showcase/tokenized-award-badges-nk6b1",
+    "eventSlug": "ethnewyork2022",
+    "title": "Tokenized Award Badges",
+    "tagline": "Creating and issuing digital badges that represent an accomplishment and are linked to one or more digital assets.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Tokenized Award Badges",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "8gesk",
+    "slug": "nomad-dao",
+    "url": "https://ethglobal.com/showcase/nomad-dao-8gesk",
+    "eventSlug": "ethnewyork2022",
+    "title": "Nomad DAO",
+    "tagline": "NomadDAO is a decentralized platfoform bringing web3 community together. It makes co-living arrangement process easy, trustless and newcommers friendly.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f7o0p",
+      "3zpxc",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Nomad DAO",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Covalent — Best Use",
+        "🥈 Worldcoin — Best Use",
+        "🥈 IPFS/Filecoin — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "zbpww",
+    "slug": "ginft",
+    "url": "https://ethglobal.com/showcase/ginft-zbpww",
+    "eventSlug": "ethnewyork2022",
+    "title": "GiNFT",
+    "tagline": "Gift an NFT to someone without directly revealing it. Recreating the same experience as with real gift unwrapping !",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz"
+    ],
+    "detail": {
+      "title": "GiNFT",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "dkkpe",
+    "slug": "switch",
+    "url": "https://ethglobal.com/showcase/switch-dkkpe",
+    "eventSlug": "ethnewyork2022",
+    "title": "Switch",
+    "tagline": "Web3 twitch with pay per minute billing and instant replay clip NFT drops, using livepeer, superfluid, polygon",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "mdb6w",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "Switch",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Livepeer — Best Use",
+        "🏊‍♂️ Superfluid — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "a6uuj",
+    "slug": "innercircle",
+    "url": "https://ethglobal.com/showcase/innercircle-a6uuj",
+    "eventSlug": "ethnewyork2022",
+    "title": "innerCircle",
+    "tagline": "The professional network that pays users to get jobs, and find like-minded people to build the future of Web3 they dream of together.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "t5on2"
+    ],
+    "detail": {
+      "title": "innerCircle",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ SKALE — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "5umvi",
+    "slug": "boolena",
+    "url": "https://ethglobal.com/showcase/boolena-5umvi",
+    "eventSlug": "ethnewyork2022",
+    "title": "Boolena",
+    "tagline": "Reward your fans for spreading your content! Decentralized AdSense lets you create advertisement campaigns where anyone can become your advertiser; rewarding each referred with a portion of the campaign funds dependent on how many people they referred to your content.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x59d1"
+    ],
+    "detail": {
+      "title": "Boolena",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Superfluid — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "b0g17",
+    "slug": "rancho-del-vote",
+    "url": "https://ethglobal.com/showcase/rancho-del-vote-b0g17",
+    "eventSlug": "ethnewyork2022",
+    "title": "Rancho Del Vote",
+    "tagline": "Ranked choice delegated voting allows you to specify an ordered set of delegates, adjusting your votes down the list to an active delegate if your top choices misses a proposal.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Rancho Del Vote",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "u1cj7",
+    "slug": "mentordao",
+    "url": "https://ethglobal.com/showcase/mentordao-u1cj7",
+    "eventSlug": "ethnewyork2022",
+    "title": "MentorDAO",
+    "tagline": "@_MentorDAO is where junior developers get to learn and earn/",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "oa4ef",
+      "xefox",
+      "f7o0p"
+    ],
+    "detail": {
+      "title": "MentorDAO",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🏊‍♂️ Radicle — Prize Pool",
+        "🏊‍♂️ Valist — Pool Prize",
+        "🥈 Covalent — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "azbtc",
+    "slug": "shipseq",
+    "url": "https://ethglobal.com/showcase/shipseq-azbtc",
+    "eventSlug": "ethnewyork2022",
+    "title": "ShipSeq",
+    "tagline": "Net-zero your package deliveries. (Currently works with Amazon packages delivered by Amazon.)",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ShipSeq",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "aewjz",
+    "slug": "sparta",
+    "url": "https://ethglobal.com/showcase/sparta-aewjz",
+    "eventSlug": "ethnewyork2022",
+    "title": "Sparta",
+    "tagline": "Social fitness platform built on Lens protocol and forked from Lenster.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Sparta",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "3hm13",
+    "slug": "0-card",
+    "url": "https://ethglobal.com/showcase/0-card-3hm13",
+    "eventSlug": "ethnewyork2022",
+    "title": "0 Card",
+    "tagline": "Zero card allows you to link any wallet to a debit card, giving you an instant offramp for stablecoins.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "46q4i"
+    ],
+    "detail": {
+      "title": "0 Card",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🥉 WalletConnect — Best DeFi"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "6kif1",
+    "slug": "gamc",
+    "url": "https://ethglobal.com/showcase/gamc-6kif1",
+    "eventSlug": "ethnewyork2022",
+    "title": "GAMC",
+    "tagline": "Gaming DEX with a summary dashboard of rewards, stakes, & more",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GAMC",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "8dro7",
+    "slug": "shopkeepr",
+    "url": "https://ethglobal.com/showcase/shopkeepr-8dro7",
+    "eventSlug": "ethnewyork2022",
+    "title": "ShopKeepr",
+    "tagline": "NFT primary sale through Seaport using lazy minting and partial fills",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "xefox"
+    ],
+    "detail": {
+      "title": "ShopKeepr",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Valist — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "w2dr6",
+    "slug": "debtfi",
+    "url": "https://ethglobal.com/showcase/debtfi-w2dr6",
+    "eventSlug": "ethnewyork2022",
+    "title": "DebtFi",
+    "tagline": "DebtFi is a decentralized bridge that connects individual investors with high-yield venture debt opportunities to finance top-performing startups in the emerging markets.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "DebtFi",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🏊‍♂️ Superfluid — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "574ro",
+    "slug": "paypay",
+    "url": "https://ethglobal.com/showcase/paypay-574ro",
+    "eventSlug": "ethnewyork2022",
+    "title": "PayPay",
+    "tagline": "Decentralized marketplace protocol for tradeable NFT lending.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "f8ku2",
+      "t5on2",
+      "10a1v",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "PayPay",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🥇 Chainlink — Best Use",
+        "🏊‍♂️ SKALE — Pool Prize",
+        "💪 EPNS — Best Use",
+        "🏊‍♂️ Superfluid — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "s9nsj",
+    "slug": "market3-and-walletscan-a-trusted-marketplace",
+    "url": "https://ethglobal.com/showcase/market3-and-walletscan-a-trusted-marketplace-s9nsj",
+    "eventSlug": "ethnewyork2022",
+    "title": "Market3 & Walletscan: A Trusted Marketplace",
+    "tagline": "Market3 is how we envision a safe, trusted, pseudonymous Marketplace. Market3 WalletScan is a suite of APIs that shows holistic trustworthiness of an address, and Market3 Magic Protocol is a smart contract that gives you control over which community you can sell to and buy from!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nbyyv",
+      "nbyyv"
+    ],
+    "detail": {
+      "title": "Market3 & Walletscan: A Trusted Marketplace",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 XMTP — Best Use",
+        "6️⃣ XMTP — XMTP Shout Out"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "q6pu5",
+    "slug": "artha",
+    "url": "https://ethglobal.com/showcase/artha-q6pu5",
+    "eventSlug": "ethnewyork2022",
+    "title": "Artha",
+    "tagline": "Functional metaverses w/importable data deployed on the blockchain",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz"
+    ],
+    "detail": {
+      "title": "Artha",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "otwdx",
+    "slug": "decentralize-events",
+    "url": "https://ethglobal.com/showcase/decentralize-events-otwdx",
+    "eventSlug": "ethnewyork2022",
+    "title": "Decentralize Events",
+    "tagline": "Decentralized event-platform for blockchain clubs to leverage education.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd",
+      "fbyii"
+    ],
+    "detail": {
+      "title": "Decentralize Events",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ NFTPort — Pool Prize",
+        "🆙 Tatum — Up and Coming"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "bdiuv",
+    "slug": "meta-hack",
+    "url": "https://ethglobal.com/showcase/meta-hack-bdiuv",
+    "eventSlug": "ethnewyork2022",
+    "title": "Meta Hack",
+    "tagline": "FFNFTs lending - Fungible Fractional NFTs lendiing, the best way to unlock the value of NFTs",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Meta Hack",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "igmkq",
+    "slug": "stargaze",
+    "url": "https://ethglobal.com/showcase/stargaze-igmkq",
+    "eventSlug": "ethnewyork2022",
+    "title": "Stargaze",
+    "tagline": "A simple, seamless way to support your favorite open-source projects. Built at the ETH NYC 2022 hackathon.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "Stargaze",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "✨ Optimism — Most Optimistic Hack",
+        "🥇 Superfluid — Best Overall"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "qi3cc",
+    "slug": "metahackers",
+    "url": "https://ethglobal.com/showcase/metahackers-qi3cc",
+    "eventSlug": "ethnewyork2022",
+    "title": "MetaHackers",
+    "tagline": "Manage your social contacts' key shards in MetaMask a MetaMask Snap!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MetaHackers",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "3b6ho",
+    "slug": "quantitativeeasing-eth-debtceiling-eth",
+    "url": "https://ethglobal.com/showcase/quantitativeeasing-eth-debtceiling-eth-3b6ho",
+    "eventSlug": "ethnewyork2022",
+    "title": "quantitativeeasing.eth | debtceiling.eth",
+    "tagline": "A conceptual artwork diptych creating new token pairs (ETH/QE | BTC/USDEBT).",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "quantitativeeasing.eth | debtceiling.eth",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "6zf3z",
+    "slug": "scaffold-eth-remix-run",
+    "url": "https://ethglobal.com/showcase/scaffold-eth-remix-run-6zf3z",
+    "eventSlug": "ethnewyork2022",
+    "title": "Scaffold-ETH Remix.Run",
+    "tagline": "A scaffold-eth inspired Remix.Run React + Hardhat starter kit",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Scaffold-ETH Remix.Run",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "asb1x",
+    "slug": "car-sharing-app-using-nft",
+    "url": "https://ethglobal.com/showcase/car-sharing-app-using-nft-asb1x",
+    "eventSlug": "ethnewyork2022",
+    "title": "Car Sharing App using NFT",
+    "tagline": "My idea is to build a car sharing application using Decentralized ID (DiD) and temporary NFTs assigned to drivers when they book a vehicle",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "Car Sharing App using NFT",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ Worldcoin — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "j3ip3",
+    "slug": "lotta-rolls",
+    "url": "https://ethglobal.com/showcase/lotta-rolls-j3ip3",
+    "eventSlug": "ethnewyork2022",
+    "title": "Lotta Rolls",
+    "tagline": "Lottery Fractionalization by the man himself (Vitalik). Sell EV positive lottery tickets based on your NFTs.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "e8ob5"
+    ],
+    "detail": {
+      "title": "Lotta Rolls",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🥇 OpenSea — Best Integration"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "q2v1t",
+    "slug": "automato",
+    "url": "https://ethglobal.com/showcase/automato-q2v1t",
+    "eventSlug": "ethnewyork2022",
+    "title": "Automato",
+    "tagline": "Automato enables customizable smart contract automation through an easy to use yaml file.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Automato",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "0coga",
+    "slug": "krypt",
+    "url": "https://ethglobal.com/showcase/krypt-0coga",
+    "eventSlug": "ethnewyork2022",
+    "title": "Krypt",
+    "tagline": "Because Crypto has an ever-increasing value, creating savings bonds for children or loved ones will be important. As well as helping you hodl during the hard times.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Krypt",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "nwqe1",
+    "slug": "keyko",
+    "url": "https://ethglobal.com/showcase/keyko-nwqe1",
+    "eventSlug": "ethnewyork2022",
+    "title": "Keyko",
+    "tagline": "Decentralized private key management with a social recovery layer",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "ijybm",
+      "mj2m9",
+      "10a1v",
+      "3zpxc",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Keyko",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🎨 Privy — Best data-driven UX",
+        "🥈 ApeWorX — Best Use",
+        "🥉 EPNS — Best Use",
+        "🏊‍♂️ Worldcoin — Pool Prize",
+        "🥈 IPFS/Filecoin — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "jgj8g",
+    "slug": "cabal",
+    "url": "https://ethglobal.com/showcase/cabal-jgj8g",
+    "eventSlug": "ethnewyork2022",
+    "title": "Cabal",
+    "tagline": "A standard for decentralized user authentication using smart-contracts and off-chain storage",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "xefox",
+      "xefox",
+      "3zpxc",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Cabal",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🥇 Valist — Best Use",
+        "🏊‍♂️ Valist — Pool Prize",
+        "🏊‍♂️ Worldcoin — Pool Prize",
+        "🔟 IPFS/Filecoin — Top 10"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "qfkg6",
+    "slug": "utilities-for-vyper",
+    "url": "https://ethglobal.com/showcase/utilities-for-vyper-qfkg6",
+    "eventSlug": "ethnewyork2022",
+    "title": "Utilities for Vyper",
+    "tagline": "Convenient on-chain state compression via secure hashes and compiler-verified proofs",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Utilities for Vyper",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "d6bwg",
+    "slug": "crowd-funded-cures",
+    "url": "https://ethglobal.com/showcase/crowd-funded-cures-d6bwg",
+    "eventSlug": "ethnewyork2022",
+    "title": "Crowd Funded Cures",
+    "tagline": "DeSci crowdfunding platform to incentivise development of publicgood medicines without reliance on patents by using IP-NFTs & Pay-for-Success (PFS) contracts",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "t5on2"
+    ],
+    "detail": {
+      "title": "Crowd Funded Cures",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊‍♂️ SKALE — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "6jip1",
+    "slug": "lsd-liquid-streaming-derivatives",
+    "url": "https://ethglobal.com/showcase/lsd-liquid-streaming-derivatives-6jip1",
+    "eventSlug": "ethnewyork2022",
+    "title": "LSD (Liquid Streaming Derivatives)",
+    "tagline": "LSD (Liquid Streaming Derivatives) is an open source protocol to create non-custodial liquidity markets for token vesting. Get liquidity for future tokens now. Why wait?",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "xefox",
+      "t5on2",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "LSD (Liquid Streaming Derivatives)",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🏊‍♂️ Valist — Pool Prize",
+        "🏊‍♂️ SKALE — Pool Prize",
+        "🏊‍♂️ Superfluid — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "ngou0",
+    "slug": "earn-while-you-learn",
+    "url": "https://ethglobal.com/showcase/earn-while-you-learn-ngou0",
+    "eventSlug": "ethnewyork2022",
+    "title": "Earn while you learn",
+    "tagline": "Stream tokens to promote learning effectiveness for students in emerging economies",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "x59d1"
+    ],
+    "detail": {
+      "title": "Earn while you learn",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🏊‍♂️ Superfluid — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "nckve",
+    "slug": "nft-safe-launch",
+    "url": "https://ethglobal.com/showcase/nft-safe-launch-nckve",
+    "eventSlug": "ethnewyork2022",
+    "title": "NFT Safe Launch",
+    "tagline": "Extend your ERC-721 smart contract with an on-chain roadmap and invite your minters to governance. No more empty promises and rugg pulls a win win for everyone!",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xefox",
+      "xefox",
+      "fp1x1",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "NFT Safe Launch",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Valist — Best Use",
+        "🏊‍♂️ Valist — Pool Prize",
+        "🥈 UMA — Best Use",
+        "🏆 ETHNewYork Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "di6xu",
+    "slug": "e-t-h-m-g-k",
+    "url": "https://ethglobal.com/showcase/e-t-h-m-g-k-di6xu",
+    "eventSlug": "ethnewyork2022",
+    "title": "E T H M G K",
+    "tagline": "On-chain hierarchical royalties for open source software libraries",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "si7bt"
+    ],
+    "detail": {
+      "title": "E T H M G K",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🎨 Element Finance — Best NFT Derivatives"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "wfpza",
+    "slug": "rward",
+    "url": "https://ethglobal.com/showcase/rward-wfpza",
+    "eventSlug": "ethnewyork2022",
+    "title": "rward",
+    "tagline": "The easiest way to add web3 token incentives to web2 projects",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "fbyii"
+    ],
+    "detail": {
+      "title": "rward",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🆙 Tatum — Up and Coming"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "of43j",
+    "slug": "harambitos",
+    "url": "https://ethglobal.com/showcase/harambitos-of43j",
+    "eventSlug": "ethnewyork2022",
+    "title": "Harambitos",
+    "tagline": "In this project we decided to make a bot that can help on board a user to get testnet eth to interact with Ethereum Networks.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "Harambitos",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🔟 Polygon — Top 10"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "pvq8n",
+    "slug": "sheeth-the-wallet-condom",
+    "url": "https://ethglobal.com/showcase/sheeth-the-wallet-condom-pvq8n",
+    "eventSlug": "ethnewyork2022",
+    "title": "SHEETH, the wallet  condom",
+    "tagline": "A condom for your wallet. SHEETH automatically intercepts your transactions and creates burner wallets to interact with contracts on your behalf. This security layer helps keep your tokens in your main wallets safe from malicious code.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "vr4u8",
+      "vr4u8",
+      "fn4k5",
+      "fbyii"
+    ],
+    "detail": {
+      "title": "SHEETH, the wallet condom",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Optimism — Just Deploy!",
+        "🥉 Pocket — Best Use",
+        "🏊‍♂️ Pocket — Pool Prize",
+        "⚡️Tenderly — Use the full power of Tenderly",
+        "🔒 Tatum — Best Security Project"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "517uo",
+    "slug": "a42",
+    "url": "https://ethglobal.com/showcase/a42-517uo",
+    "eventSlug": "ethnewyork2022",
+    "title": "a42",
+    "tagline": "Unfortunately we decided not to attend the hackathon because some of our team members are not feeling very well.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "a42",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "as01u",
+    "slug": "metafi",
+    "url": "https://ethglobal.com/showcase/metafi-as01u",
+    "eventSlug": "ethnewyork2022",
+    "title": "Metafi",
+    "tagline": "A universal, multi-currency wallet that users can use across web2 and web3",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f8ku2"
+    ],
+    "detail": {
+      "title": "Metafi",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Chainlink — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "t4acu",
+    "slug": "l0yal3",
+    "url": "https://ethglobal.com/showcase/l0yal3-t4acu",
+    "eventSlug": "ethnewyork2022",
+    "title": "L0YAL3",
+    "tagline": "L0YAL3 is the Web3 protocol loyalty program infrastructure and platform.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "026zc",
+      "rmkrz",
+      "xefox",
+      "zjspv"
+    ],
+    "detail": {
+      "title": "L0YAL3",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Uniswap Grants Program — Most Innovative",
+        "🚀 Optimism — Just Deploy!",
+        "🏊‍♂️ Valist — Pool Prize",
+        "🥇 dYdX Grants — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "2z349",
+    "slug": "on-chain-governance-protocol",
+    "url": "https://ethglobal.com/showcase/on-chain-governance-protocol-2z349",
+    "eventSlug": "ethnewyork2022",
+    "title": "On Chain Governance Protocol",
+    "tagline": "Token-based governance system for on-chain protocol upgrades",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "493ck",
+      "rmkrz",
+      "vr4u8"
+    ],
+    "detail": {
+      "title": "On Chain Governance Protocol",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥉 BitDAO — Best Use",
+        "🚀 Optimism — Just Deploy!",
+        "🏊‍♂️ Pocket — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "hzd23",
+    "slug": "blockstories-xyz",
+    "url": "https://ethglobal.com/showcase/blockstories-xyz-hzd23",
+    "eventSlug": "ethnewyork2022",
+    "title": "Blockstories.xyz",
+    "tagline": "The footnote layer of the blockchain. Annotate a series of transactions to create a narrative story about what's happening on the blockchain",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "vxwti",
+      "f7o0p"
+    ],
+    "detail": {
+      "title": "Blockstories.xyz",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔟 Polygon — Top 10",
+        "🤝 Lens Protocol — \"follow on lens\" or \"sign in with lens\"",
+        "🥈 Covalent — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "bdfn3",
+    "slug": "convexswap",
+    "url": "https://ethglobal.com/showcase/convexswap-bdfn3",
+    "eventSlug": "ethnewyork2022",
+    "title": "ConvexSwap",
+    "tagline": "ConvexSwap allows large trades to be streamed over time to reduce slippage and price impact while also minimizing for gas.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "026zc",
+      "2ixf3",
+      "493ck",
+      "rmkrz",
+      "f8ku2",
+      "f7o0p",
+      "x59d1",
+      "if0ri"
+    ],
+    "detail": {
+      "title": "ConvexSwap",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Uniswap Grants Program — Best Integration",
+        "🥉 Swivel — Best Use",
+        "🏃‍♀️ BitDAO — Best Use",
+        "🚀 Optimism — Just Deploy!",
+        "🥇 Chainlink — Best Use",
+        "🥇 Covalent — Best Use",
+        "🤑 Superfluid — Top DeFi Project",
+        "🥉 1Inch — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  },
+  {
+    "id": "kajph",
+    "slug": "pollymorph",
+    "url": "https://ethglobal.com/showcase/pollymorph-kajph",
+    "eventSlug": "ethnewyork2022",
+    "title": "Pollymorph",
+    "tagline": "Pollymorph multiple NFTs together on chain, wrapping the original assets so you can unwrap them at anytime",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "fbyii"
+    ],
+    "detail": {
+      "title": "Pollymorph",
+      "eventName": "ETHNewYork 2022",
+      "eventSlug": "ethnewyork2022",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🆙 Tatum — Up and Coming"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.045Z"
+  }
+]

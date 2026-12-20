@@ -1,0 +1,18 @@
+{
+  "eventSlug": "ethnewyork2022",
+  "startedAt": "2026-12-20T04:47:04.982Z",
+  "finishedAt": "2026-12-20T04:47:05.045Z",
+  "listPages": 8,
+  "cards": 243,
+  "winnerCards": 165,
+  "finalistCards": 9,
+  "detailsRequested": 0,
+  "detailsFetched": 243,
+  "detailsFailed": 0,
+  "prizeLines": 427,
+  "prizeLinesParsed": 0,
+  "prizeParseRate": 0,
+  "creditsConsumed": 0,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}
