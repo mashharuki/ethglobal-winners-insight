@@ -1,0 +1,18 @@
+{
+  "eventSlug": "paris2023",
+  "startedAt": "2026-12-20T04:47:03.794Z",
+  "finishedAt": "2026-12-20T04:47:03.896Z",
+  "listPages": 10,
+  "cards": 320,
+  "winnerCards": 191,
+  "finalistCards": 13,
+  "detailsRequested": 0,
+  "detailsFetched": 320,
+  "detailsFailed": 0,
+  "prizeLines": 369,
+  "prizeLinesParsed": 0,
+  "prizeParseRate": 0,
+  "creditsConsumed": 0,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}
