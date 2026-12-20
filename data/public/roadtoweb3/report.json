@@ -1,0 +1,18 @@
+{
+  "eventSlug": "roadtoweb3",
+  "startedAt": "2026-12-20T04:47:05.206Z",
+  "finishedAt": "2026-12-20T04:47:05.290Z",
+  "listPages": 10,
+  "cards": 308,
+  "winnerCards": 199,
+  "finalistCards": 0,
+  "detailsRequested": 0,
+  "detailsFetched": 308,
+  "detailsFailed": 0,
+  "prizeLines": 287,
+  "prizeLinesParsed": 37,
+  "prizeParseRate": 0.1289198606271777,
+  "creditsConsumed": 0,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}
