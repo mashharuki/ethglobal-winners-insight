@@ -1,0 +1,18 @@
+{
+  "eventSlug": "cannes2026",
+  "startedAt": "2026-12-20T04:46:47.220Z",
+  "finishedAt": "2026-12-20T04:46:47.285Z",
+  "listPages": 9,
+  "cards": 265,
+  "winnerCards": 64,
+  "finalistCards": 9,
+  "detailsRequested": 0,
+  "detailsFetched": 265,
+  "detailsFailed": 0,
+  "prizeLines": 82,
+  "prizeLinesParsed": 82,
+  "prizeParseRate": 1,
+  "creditsConsumed": 0,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}
