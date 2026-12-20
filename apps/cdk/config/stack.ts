@@ -1,9 +1,17 @@
+import { readFileSync } from "node:fs";
+import { resolve } from "node:path";
 import { CorsHttpMethod, HttpMethod } from "aws-cdk-lib/aws-apigatewayv2";
+import { InstanceClass, InstanceSize, InstanceType } from "aws-cdk-lib/aws-ec2";
 import { Runtime } from "aws-cdk-lib/aws-lambda";
 import { RetentionDays } from "aws-cdk-lib/aws-logs";
+import { PostgresEngineVersion } from "aws-cdk-lib/aws-rds";
 import { Duration, RemovalPolicy } from "aws-cdk-lib/core";
 
 // 検証環境の物理名。別の環境を同じアカウント・リージョンに作る場合は接頭辞を分ける。
+// ルートの追加漏れを防ぐため公開 GET 一覧は OpenAPI を正本にする。
+const spec = JSON.parse(
+  readFileSync(resolve(__dirname, "../../../packages/openapi/openapi.json"), "utf8"),
+);
 const prefix = "ewi-dev";
 const functionName = `${prefix}-event-summary`;
 
@@ -11,21 +19,54 @@ const functionName = `${prefix}-event-summary`;
 export const stackConfig = {
   stack: { id: "CdkStack", name: "CdkStack" },
   removalPolicy: RemovalPolicy.DESTROY,
-  database: {
-    secretId: "DatabaseUrl",
-    parameterId: "DatabaseSecretArn",
-    parameter: {
-      type: "String",
-      noEcho: true,
-      description: "Secrets Manager ARN for the read-only PostgreSQL URL",
-    },
+  network: {
+    id: "Network",
+    name: `${prefix}-vpc`,
+    cidr: "10.40.0.0/16",
+    azs: 2,
+    subnet: "Isolated",
+    client: "LambdaClients",
+    db: "PostgresAccess",
+    endpoint: "SecretsAccess",
+    secrets: "SecretsEndpoint",
   },
+  database: {
+    id: "Postgres",
+    name: `${prefix}-postgres`,
+    dbName: "ewi",
+    port: 5432,
+    version: PostgresEngineVersion.VER_16,
+    instanceType: InstanceType.of(InstanceClass.BURSTABLE4_GRAVITON, InstanceSize.MICRO),
+    storage: 20,
+    admin: "ewi_admin",
+    adminName: `${prefix}/postgres/admin`,
+    reader: "ewi_reader",
+    readerId: "ReaderSecret",
+    readerName: `${prefix}/postgres/reader`,
+  },
+  budget: {
+    id: "MonthlyBudget",
+    name: `${prefix}-account-monthly`,
+    emailId: "BudgetEmail",
+    amountId: "MonthlyBudgetUsd",
+    threshold: 80,
+  },
+  importer: {
+    id: "PublicImport",
+    functionName: `${prefix}-public-import`,
+    timeout: Duration.minutes(15),
+    memorySize: 1024,
+    logsId: "ImportLogs",
+    outputId: "ImportFunctionName",
+    concurrency: 1,
+  },
+  runtime: Runtime.NODEJS_26_X,
+  handler: "src/index.handler",
   summary: {
     id: "EventSummary",
     logicalId: "EventSummary9D7D1245",
     functionName,
-    runtime: Runtime.NODEJS_26_X,
-    handler: "src/index.handler",
+    concurrency: 5,
     memorySize: 256,
     timeout: Duration.seconds(15),
   },
@@ -41,7 +82,7 @@ export const stackConfig = {
     name: `${prefix}-dashboard`,
     integrationId: "SummaryIntegration",
     outputId: "ApiBaseUrl",
-    path: "/v1/events/{eventSlug}/summary",
+    paths: Object.keys(spec.paths).filter((path) => spec.paths[path].get),
     method: HttpMethod.GET,
     cors: { allowOrigins: ["*"], allowMethods: [CorsHttpMethod.GET] },
   },
