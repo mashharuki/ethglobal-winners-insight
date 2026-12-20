@@ -1,0 +1,18 @@
+{
+  "eventSlug": "spacewarp",
+  "startedAt": "2026-12-20T04:47:04.348Z",
+  "finishedAt": "2026-12-20T04:47:04.431Z",
+  "listPages": 9,
+  "cards": 276,
+  "winnerCards": 54,
+  "finalistCards": 12,
+  "detailsRequested": 0,
+  "detailsFetched": 276,
+  "detailsFailed": 0,
+  "prizeLines": 71,
+  "prizeLinesParsed": 0,
+  "prizeParseRate": 0,
+  "creditsConsumed": 0,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}

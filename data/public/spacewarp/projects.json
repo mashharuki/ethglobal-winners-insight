@@ -1,0 +1,6048 @@
+[
+  {
+    "id": "eq2jy",
+    "slug": "hefa",
+    "url": "https://ethglobal.com/showcase/hefa-eq2jy",
+    "eventSlug": "spacewarp",
+    "title": "Hefa",
+    "tagline": "It will be beneficial for the healthcare industry  Decentralized health records for hospitals and insurance companies will revolutionize the healthcare industry by providing secure, real-time access to patient data.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Hefa",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "hojhu",
+    "slug": "dealmatch",
+    "url": "https://ethglobal.com/showcase/dealmatch-hojhu",
+    "eventSlug": "spacewarp",
+    "title": "Dealmatch",
+    "tagline": "Deal Matching Platform for clients to make auctions for storage in FIL/custom ERC20 tokens and storage providers to claim these Deals.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Dealmatch",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "i3j1o",
+    "slug": "snniper",
+    "url": "https://ethglobal.com/showcase/snniper-i3j1o",
+    "eventSlug": "spacewarp",
+    "title": "Snniper",
+    "tagline": "Web3-Native solidity snippets for the world's best communities.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Snniper",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "8pzog",
+    "slug": "linkfi",
+    "url": "https://ethglobal.com/showcase/linkfi-8pzog",
+    "eventSlug": "spacewarp",
+    "title": "LinkFi",
+    "tagline": "Create on-chain profile on FVM and mint your own domain with FNS",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "LinkFi",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "nx7d8",
+    "slug": "nft-connect",
+    "url": "https://ethglobal.com/showcase/nft-connect-nx7d8",
+    "eventSlug": "spacewarp",
+    "title": "NFT Connect",
+    "tagline": "Our application enables users to connect with NFT/ENS owners and communicate with them via PUSH Chat. They can also initiate video calls using Huddle01 to express their interest in a specific NFT/ENS and negotiate.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFT Connect",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "yeqtg",
+    "slug": "predict-board",
+    "url": "https://ethglobal.com/showcase/predict-board-yeqtg",
+    "eventSlug": "spacewarp",
+    "title": "Predict Board",
+    "tagline": "Predict Board is a decentralized platform for predicting and betting on real-world events where users can stake FIL token on a question and get exciting and high returns.  We can provide you more returns with the help of external network staking clients.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Predict Board",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "knceo",
+    "slug": "smartran",
+    "url": "https://ethglobal.com/showcase/smartran-knceo",
+    "eventSlug": "spacewarp",
+    "title": "Smartran",
+    "tagline": "Smartran is platform That provides its customer the facility to purchase “Live Money Streaming” NFTs .",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Smartran",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "fqg8d",
+    "slug": "court-fil",
+    "url": "https://ethglobal.com/showcase/court-fil-fqg8d",
+    "eventSlug": "spacewarp",
+    "title": "Court.FIL",
+    "tagline": "This project creates a decentralized platform for courts. It offers an immutable storage solution for evidence and integrates a real-time video calling feature. This allows for secure and transparent court proceedings without the need for physical presence.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Court.FIL",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "t49eb",
+    "slug": "doacs",
+    "url": "https://ethglobal.com/showcase/doacs-t49eb",
+    "eventSlug": "spacewarp",
+    "title": "DoACS",
+    "tagline": "Access Control Service for files on IPFS. Update your files on IPFS and share access with your friends.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DoACS",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "jkxfu",
+    "slug": "vault-tag",
+    "url": "https://ethglobal.com/showcase/vault-tag-jkxfu",
+    "eventSlug": "spacewarp",
+    "title": "Vault Tag",
+    "tagline": "Multi wallet, Multi-sig for any transaction . This certainly adds that additional security.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Vault Tag",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "jmh2r",
+    "slug": "mail3",
+    "url": "https://ethglobal.com/showcase/mail3-jmh2r",
+    "eventSlug": "spacewarp",
+    "title": "mail3",
+    "tagline": "Web3 mail system with better feature like video mail.Mail3 is a blockchain-based email service which Allows users to send e-mail through wallet addresses to anybody",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "mail3",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "7bee1",
+    "slug": "beatboxx",
+    "url": "https://ethglobal.com/showcase/beatboxx-7bee1",
+    "eventSlug": "spacewarp",
+    "title": "BeatBoxx",
+    "tagline": "BeatBoxx is a Decentralized Music, Podcast and Video Service Platform!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "BeatBoxx",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "kw58o",
+    "slug": "lighthousesnap",
+    "url": "https://ethglobal.com/showcase/lighthousesnap-kw58o",
+    "eventSlug": "spacewarp",
+    "title": "LighthouseSnap",
+    "tagline": "Lighthouse snap that makes lighthouse easier.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "LighthouseSnap",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "gsqz6",
+    "slug": "enigma",
+    "url": "https://ethglobal.com/showcase/enigma-gsqz6",
+    "eventSlug": "spacewarp",
+    "title": "ENIGMA",
+    "tagline": "An SDK of token-gated time-encrypted IPFS-based content-sharing app based on pay-per-view having 2 APIs send and get, that takes time, list of receivers and content as input and open contents after paying in valid time frame and uses Merkel-tree based time server for encryption.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ENIGMA",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "nindy",
+    "slug": "rangedex",
+    "url": "https://ethglobal.com/showcase/rangedex-nindy",
+    "eventSlug": "spacewarp",
+    "title": "RangeDex",
+    "tagline": "A minimalistic implementation of tick-based ERC20 DEX based on Uniswap V3",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "RangeDex",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "b8nd1",
+    "slug": "open-knowledge",
+    "url": "https://ethglobal.com/showcase/open-knowledge-b8nd1",
+    "eventSlug": "spacewarp",
+    "title": "Open Knowledge",
+    "tagline": "Open Knowledge is a Decentralized LMS powered by Lighthouse, Filecoin and FVM.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Open Knowledge",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔥 Filecoin & IPFS — 🏊 FVM Jetpacks"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "zkx6g",
+    "slug": "anomity",
+    "url": "https://ethglobal.com/showcase/anomity-zkx6g",
+    "eventSlug": "spacewarp",
+    "title": "Anomity",
+    "tagline": "Anomity is a tool built on top of lens protocol which allows users to speak anonymously, without any trace of their identity or even wallet address.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Anomity",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "qbo4c",
+    "slug": "datatankdao",
+    "url": "https://ethglobal.com/showcase/datatankdao-qbo4c",
+    "eventSlug": "spacewarp",
+    "title": "DataTankDao",
+    "tagline": "A DATA DAO which allows people to monetize their data and allows DAO's to earn passive income via renting the data",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DataTankDao",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "v6uvy",
+    "slug": "spaceblock",
+    "url": "https://ethglobal.com/showcase/spaceblock-v6uvy",
+    "eventSlug": "spacewarp",
+    "title": "SpaceBlock",
+    "tagline": "Choosing Storage based on the requirements.Using Filecoin FVM splitting the starage into Active, Inactive, Bucket",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SpaceBlock",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "xiqb8",
+    "slug": "filecoin-name-service",
+    "url": "https://ethglobal.com/showcase/filecoin-name-service-xiqb8",
+    "eventSlug": "spacewarp",
+    "title": "Filecoin Name service",
+    "tagline": "registry for human readable names on the filecoin virtual machine",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Filecoin Name service",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "6pfng",
+    "slug": "2-to-3",
+    "url": "https://ethglobal.com/showcase/2-to-3-6pfng",
+    "eventSlug": "spacewarp",
+    "title": "2-to-3",
+    "tagline": "2-to-3 can ramp up more public to migrate their data from centralised cloud to filcoin network. create an migration ad with bounty and chill.  No need for huge temporary disk space or high network bandwidth, just outsource!!!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "2-to-3",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "phg3n",
+    "slug": "decentralized-kyc",
+    "url": "https://ethglobal.com/showcase/decentralized-kyc-phg3n",
+    "eventSlug": "spacewarp",
+    "title": "Decentralized kyc",
+    "tagline": "Users can upload their kyc documents to filecoin network through DE-KYC. Storage deal and Data access control will be done on server side of DE-KYC.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Decentralized kyc",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "j0gvb",
+    "slug": "decentivize",
+    "url": "https://ethglobal.com/showcase/decentivize-j0gvb",
+    "eventSlug": "spacewarp",
+    "title": "Decentivize",
+    "tagline": "Cross-chain Fractionalization of NFTs while mapping the fractional tokens to real-world utilities.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Decentivize",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "k1dg5",
+    "slug": "fil-drop",
+    "url": "https://ethglobal.com/showcase/fil-drop-k1dg5",
+    "eventSlug": "spacewarp",
+    "title": "FIL Drop",
+    "tagline": "Fil DRop is a filecoin naming service which used to share data over address",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FIL Drop",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "e98ot",
+    "slug": "blockdrive",
+    "url": "https://ethglobal.com/showcase/blockdrive-e98ot",
+    "eventSlug": "spacewarp",
+    "title": "BlockDrive",
+    "tagline": "A Blockchain Based File storage web application . It uses Ipfs for storing file",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "BlockDrive",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "n18ph",
+    "slug": "zerotherapy",
+    "url": "https://ethglobal.com/showcase/zerotherapy-n18ph",
+    "eventSlug": "spacewarp",
+    "title": "ZeroTherapy",
+    "tagline": "ZeroTherapy is a zero-knowledge-based secure dApp that allows a counselor/therapist to create sessions where participants can join and ask questions anonymously, creating an open and safe environment.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ZeroTherapy",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "3no9b",
+    "slug": "swarms",
+    "url": "https://ethglobal.com/showcase/swarms-3no9b",
+    "eventSlug": "spacewarp",
+    "title": "Swarms",
+    "tagline": "SwarmS is a No Code Tool to create Data DAOs. With SwarmS you can take your Swarm on chain quickly to manage data along with governance.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Swarms",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "y44rt",
+    "slug": "filecoindealcertificate",
+    "url": "https://ethglobal.com/showcase/filecoindealcertificate-y44rt",
+    "eventSlug": "spacewarp",
+    "title": "FilecoinDealCertificate",
+    "tagline": "When a Filecoin storage deal is made, the person concerned can obtain an NFT as proof. That NFT contains information such as the file size and who made the deal on-chain. This could be an incentive for Filecoin sustainability.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FilecoinDealCertificate",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "hh8bq",
+    "slug": "zkfication",
+    "url": "https://ethglobal.com/showcase/zkfication-hh8bq",
+    "eventSlug": "spacewarp",
+    "title": "zkFICATION",
+    "tagline": "zkFICATION is an platform to Issue ZK claims to Storage Providers that can be used to prove facts about them on-chain without revealing any sensitive data",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "zkFICATION",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "rtouh",
+    "slug": "micro-storage-platform",
+    "url": "https://ethglobal.com/showcase/micro-storage-platform-rtouh",
+    "eventSlug": "spacewarp",
+    "title": "Micro-Storage Platform",
+    "tagline": "Anyone with a personal computer can offer a percentage of their machine's storage capacity, act as a micro-storage provider, and participate in Filecoin's storage deals!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Micro-Storage Platform",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "dzh12",
+    "slug": "lens-blog",
+    "url": "https://ethglobal.com/showcase/lens-blog-dzh12",
+    "eventSlug": "spacewarp",
+    "title": "Lens Blog",
+    "tagline": "A decentralized blogging app based on the Lens Protocol provides a secure and transparent platform for users to own, control and monetize their digital content without intermediaries.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Lens Blog",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "wgz1z",
+    "slug": "spacetime",
+    "url": "https://ethglobal.com/showcase/spacetime-wgz1z",
+    "eventSlug": "spacewarp",
+    "title": "Spacetime",
+    "tagline": "FVM based storage derivatives that allow storage providers access to early capital and clients to guaranteed future rates",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Spacetime",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Filecoin & IPFS — 🥇 DeFi Rockets"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "ogpq2",
+    "slug": "researchdao",
+    "url": "https://ethglobal.com/showcase/researchdao-ogpq2",
+    "eventSlug": "spacewarp",
+    "title": "ResearchDAO",
+    "tagline": "DataDAO for research articles based on quadratic voting to perpetually store research papers and incentivize research!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ResearchDAO",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "vav6u",
+    "slug": "warp",
+    "url": "https://ethglobal.com/showcase/warp-vav6u",
+    "eventSlug": "spacewarp",
+    "title": "Warp",
+    "tagline": "A decentralized platform that enables secure file storage and sharing with access control, built with Reactjs, Solidity smart contract, LightHouse SDK, and deployed on the Filecoin Virtual Machine (FVM).",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Warp",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "8em0i",
+    "slug": "fogmeta-data-rebuilder",
+    "url": "https://ethglobal.com/showcase/fogmeta-data-rebuilder-8em0i",
+    "eventSlug": "spacewarp",
+    "title": "FogMeta-Data-Rebuilder",
+    "tagline": "FogMeta Data Rebuilder guarantees N replicas stored on filecoin network, 50% of the storage fund locked in FEVM contract for the initial replicates and the remaining 50% will be used for future replication when the data replicas loss occurs within the term.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "FogMeta-Data-Rebuilder",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "⚓️ Filecoin & IPFS — 🥇 Docking Modules"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "jcmds",
+    "slug": "resolutio",
+    "url": "https://ethglobal.com/showcase/resolutio-jcmds",
+    "eventSlug": "spacewarp",
+    "title": "resolutio",
+    "tagline": "Arbitral Institution powered by Arbiter DAO, to make dispute resolution decentralised",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "resolutio",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "8hn40",
+    "slug": "filswap",
+    "url": "https://ethglobal.com/showcase/filswap-8hn40",
+    "eventSlug": "spacewarp",
+    "title": "FilSwap",
+    "tagline": "FilSwap - A decentralized exchange and Loan system for defi products, with secure storage deals validated on FVM. Trade, swap, manage and borrow with ease!",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "omyxt",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "FilSwap",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔟 Spheron — Top 10",
+        "🏆 FVM Space Warp Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "t8ys8",
+    "slug": "fiskdrive",
+    "url": "https://ethglobal.com/showcase/fiskdrive-t8ys8",
+    "eventSlug": "spacewarp",
+    "title": "FiskDrive",
+    "tagline": "Google drive for web3, allowing decentralized file storage and sharing.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FiskDrive",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "v6gnm",
+    "slug": "encrypted-filecoin-backup-vault",
+    "url": "https://ethglobal.com/showcase/encrypted-filecoin-backup-vault-v6gnm",
+    "eventSlug": "spacewarp",
+    "title": "Encrypted Filecoin Backup Vault",
+    "tagline": "This project is a secure backup solution that utilizes the decentralized storage network of Filecoin to store encrypted data.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Encrypted Filecoin Backup Vault",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "2o8fc",
+    "slug": "eclipse-data-daos-simplified",
+    "url": "https://ethglobal.com/showcase/eclipse-data-daos-simplified-2o8fc",
+    "eventSlug": "spacewarp",
+    "title": "Eclipse - Data DAOs Simplified",
+    "tagline": "Eclipse is a decentralized 'google workspace' for startups & businesses - built with practical usability in mind",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "9zj01",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Eclipse - Data DAOs Simplified",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔥 Filecoin & IPFS — 🏊 FVM Jetpacks",
+        "🏆 FVM Space Warp Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "d1svh",
+    "slug": "nft-marketplace-with-ai",
+    "url": "https://ethglobal.com/showcase/nft-marketplace-with-ai-d1svh",
+    "eventSlug": "spacewarp",
+    "title": "NFT marketplace with AI",
+    "tagline": "The NFT marketplace with encoded images generated AI models. The project has goal to protect linked content of NFT form copying. For that, uses symmetrical and asymmetrical encryption and decryption.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFT marketplace with AI",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "29w25",
+    "slug": "shadownetwork",
+    "url": "https://ethglobal.com/showcase/shadownetwork-29w25",
+    "eventSlug": "spacewarp",
+    "title": "ShadowNetwork",
+    "tagline": "A social network for organizations who prioritize anonymity and privacy (hence the name Shadow Network). With everything a secret organization needs from Encrypted file sharing to secret meeting rooms!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ShadowNetwork",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "x52wq",
+    "slug": "whitehatsecuritydao",
+    "url": "https://ethglobal.com/showcase/whitehatsecuritydao-x52wq",
+    "eventSlug": "spacewarp",
+    "title": "WhitehatSecurityDAO",
+    "tagline": "A Filecoin security DAO that offers decentralized bug bounties for trustless interactions between white-hat hackers and blockchain protocols. No longer do hackers have to worry about not being paid fairly.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "WhitehatSecurityDAO",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "kspmu",
+    "slug": "memories",
+    "url": "https://ethglobal.com/showcase/memories-kspmu",
+    "eventSlug": "spacewarp",
+    "title": "Memories",
+    "tagline": "A Dapp which allows users to timelock a memory through image or video with full privacy and decentralization",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Memories",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "krzs3",
+    "slug": "time-capsule",
+    "url": "https://ethglobal.com/showcase/time-capsule-krzs3",
+    "eventSlug": "spacewarp",
+    "title": "Time Capsule",
+    "tagline": "Blockchain storage is a way of saving data in a decentralized network, which utilizes the unused hard disk space of users across the world to store files.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Time Capsule",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "6s995",
+    "slug": "alithis",
+    "url": "https://ethglobal.com/showcase/alithis-6s995",
+    "eventSlug": "spacewarp",
+    "title": "Alithis",
+    "tagline": "Alithis brings traceability to machine learning models, using the power of filecoin it maps datasets and models resulting in a comprehensive relation of the datatransformations and modeling. It stores such data in a persistent manner by minting an NFT of the dataset and models.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Alithis",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "xvhm2",
+    "slug": "shutternft",
+    "url": "https://ethglobal.com/showcase/shutternft-xvhm2",
+    "eventSlug": "spacewarp",
+    "title": "ShutterNFT",
+    "tagline": "Shutter is a video stock where people can download for free and use it anywhere.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ShutterNFT",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "v1gbm",
+    "slug": "datablocks",
+    "url": "https://ethglobal.com/showcase/datablocks-v1gbm",
+    "eventSlug": "spacewarp",
+    "title": "Datablocks",
+    "tagline": "Datablocks is a set of smart contract primitives to provide the proper building blocks for establishing an incentive-aligned Data DAO on FVM.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "9zj01",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Datablocks",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔥 Filecoin & IPFS — 🏊 FVM Jetpacks",
+        "🏆 FVM Space Warp Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "9fotj",
+    "slug": "chattodownload",
+    "url": "https://ethglobal.com/showcase/chattodownload-9fotj",
+    "eventSlug": "spacewarp",
+    "title": "ChatToDownload",
+    "tagline": "An NFT (Non-Fungible Token) minting app is a software application that allows users to create, manage, and sell unique digital assets on a blockchain network.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ChatToDownload",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "qzopx",
+    "slug": "smartnft",
+    "url": "https://ethglobal.com/showcase/smartnft-qzopx",
+    "eventSlug": "spacewarp",
+    "title": "SmartNFT",
+    "tagline": "Create digital artworks to sell as NFTs using the Stability AI's Stable Diffusion",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SmartNFT",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "crsdd",
+    "slug": "tescrow",
+    "url": "https://ethglobal.com/showcase/tescrow-crsdd",
+    "eventSlug": "spacewarp",
+    "title": "Tescrow",
+    "tagline": "Tescrow is Trusted Escrow. A multi purpose Decentralized escrow protocol to facilitate peer to peer transactions between individuals and DAOs.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Tescrow",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "0h0sx",
+    "slug": "miner-loans",
+    "url": "https://ethglobal.com/showcase/miner-loans-0h0sx",
+    "eventSlug": "spacewarp",
+    "title": "miner-loans",
+    "tagline": "This is a very good idea. It can help the filecoin miners to alleviate their financial pressure.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "miner-loans",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "n6f9e",
+    "slug": "fns",
+    "url": "https://ethglobal.com/showcase/fns-n6f9e",
+    "eventSlug": "spacewarp",
+    "title": "FNS",
+    "tagline": "FNS is based on the Filecoin domain name system developed by Filecoin",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FNS",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "wpmuy",
+    "slug": "testing-filecoin-api",
+    "url": "https://ethglobal.com/showcase/testing-filecoin-api-wpmuy",
+    "eventSlug": "spacewarp",
+    "title": "Testing Filecoin API",
+    "tagline": "We tested Filecoin FEVM API which is supported by Zondax team.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Testing Filecoin API",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "zcfug",
+    "slug": "clover",
+    "url": "https://ethglobal.com/showcase/clover-zcfug",
+    "eventSlug": "spacewarp",
+    "title": "Clover",
+    "tagline": "The DAO Productivity pod. Share messages, files, and even meet; without switching apps.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Clover",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔥 Filecoin & IPFS — 🏊 FVM Jetpacks"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "am2bq",
+    "slug": "yulswap",
+    "url": "https://ethglobal.com/showcase/yulswap-am2bq",
+    "eventSlug": "spacewarp",
+    "title": "YulSwap",
+    "tagline": "Tired of high gas fees on Uniswap? say hi to Yulswap, the most gas efficient implementation of Uniswap v1",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "YulSwap",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "imqfh",
+    "slug": "zktrace",
+    "url": "https://ethglobal.com/showcase/zktrace-imqfh",
+    "eventSlug": "spacewarp",
+    "title": "zkTrace",
+    "tagline": "zkTrace is a privacy supply chain protocol that uses zk proofs and merkle trees to leverage on privacy. It combines blockchain for trustlessness & zero knowledge to provide safe & confidential business processes, correctly order events and increase work flow at no cost (gasless).",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "zkTrace",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "zsdsf",
+    "slug": "eigen",
+    "url": "https://ethglobal.com/showcase/eigen-zsdsf",
+    "eventSlug": "spacewarp",
+    "title": "Eigen",
+    "tagline": "Own your contribution. Be a part of DAOs that create the most fine tuned AI models.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Eigen",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🛸 Filecoin & IPFS — 🥇 FVM Spaceships"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "74jwy",
+    "slug": "docs-universe",
+    "url": "https://ethglobal.com/showcase/docs-universe-74jwy",
+    "eventSlug": "spacewarp",
+    "title": "Docs Universe",
+    "tagline": "Docs Universe is a web based Dapp that allows to store important assets on IPFS instance. Ownership of files is securely recorded on the Ethereum blockchain making it the best platform to store assets",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Docs Universe",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "5kqaa",
+    "slug": "paperwithdata",
+    "url": "https://ethglobal.com/showcase/paperwithdata-5kqaa",
+    "eventSlug": "spacewarp",
+    "title": "PaperWithData",
+    "tagline": "PaperWithData is a DATA DAO, that provide AI integrated Web3 papers/datasets/AI models based on different categories. It comes as a web application and APIs as a service",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PaperWithData",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "akfg0",
+    "slug": "nftrenter",
+    "url": "https://ethglobal.com/showcase/nftrenter-akfg0",
+    "eventSlug": "spacewarp",
+    "title": "NFTRenter",
+    "tagline": "NFT Renter is a decentralized platform for renting NFTs securely & transparently. Uses smart contract to support any NFT from any contract. NFT owners can monetize assets & renters can temporarily access valuable NFTs in a trustless, automated manner.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFTRenter",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "70kvz",
+    "slug": "free-zone",
+    "url": "https://ethglobal.com/showcase/free-zone-70kvz",
+    "eventSlug": "spacewarp",
+    "title": "Free Zone",
+    "tagline": "A decentralized Social Media Platform in Blockchain that uses  Smart Media Tokens for Social consensus algorithm.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Free Zone",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "2p44x",
+    "slug": "filend",
+    "url": "https://ethglobal.com/showcase/filend-2p44x",
+    "eventSlug": "spacewarp",
+    "title": "Filend",
+    "tagline": "Filend is the first algorithmic, autonomous interest rate protocol on the filecoin virtual machine",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Filend",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "23bdw",
+    "slug": "fvm-bot",
+    "url": "https://ethglobal.com/showcase/fvm-bot-23bdw",
+    "eventSlug": "spacewarp",
+    "title": "FVM Bot",
+    "tagline": "FVM Bot is a simple chat Bot built on top of Filecoin HyperSpace Network which uses Filecoin RPC Providers (glif) and Zondax API under the hood and uses PUSH Chat for accessing the bot in a decentralized manner",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "10a1v"
+    ],
+    "detail": {
+      "title": "FVM Bot",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🎨 Push Protocol — Most Creative Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "7b3e9",
+    "slug": "filecoin-scl",
+    "url": "https://ethglobal.com/showcase/filecoin-scl-7b3e9",
+    "eventSlug": "spacewarp",
+    "title": "Filecoin(SCL)",
+    "tagline": "We are a DATA DAO that through a REFI model we seek to compensate each block of data that is stored in the Filecoin blockchain",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Filecoin(SCL)",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "gowot",
+    "slug": "tau",
+    "url": "https://ethglobal.com/showcase/tau-gowot",
+    "eventSlug": "spacewarp",
+    "title": "Tau",
+    "tagline": "Next-gen Decentralized Exchange & Peer-to-Peer Transactions on Hyperspace",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Tau",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "⚓️ Filecoin & IPFS — 🥇 Docking Modules"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "0nhc6",
+    "slug": "streamflix",
+    "url": "https://ethglobal.com/showcase/streamflix-0nhc6",
+    "eventSlug": "spacewarp",
+    "title": "Streamflix",
+    "tagline": "A decentralized gaming & live streaming platform that operates on a decentralized network, providing secure & transparent user experience without intermediaries, giving more control over data & assets",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Streamflix",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "amnuk",
+    "slug": "videowiki",
+    "url": "https://ethglobal.com/showcase/videowiki-amnuk",
+    "eventSlug": "spacewarp",
+    "title": "VideoWiki",
+    "tagline": "This is a collaborative platform for learners and educators to secure learning continuity. We use blockchain based technologies to store, decentralize and distribute the content. Consider the tool as a \"Video Wikipedia for Learners and Creators\".",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "VideoWiki",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "hgsuw",
+    "slug": "fvm",
+    "url": "https://ethglobal.com/showcase/fvm-hgsuw",
+    "eventSlug": "spacewarp",
+    "title": "FVM",
+    "tagline": "A cross chain loan repayment platform to repay the loan on one chain from another.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FVM",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "kac5c",
+    "slug": "storadon",
+    "url": "https://ethglobal.com/showcase/storadon-kac5c",
+    "eventSlug": "spacewarp",
+    "title": "Storadon",
+    "tagline": "STORADON. A protocol for preserving Mastodon communities for eternity on Filecoin using Lighthouse.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Storadon",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "td4tj",
+    "slug": "devpool",
+    "url": "https://ethglobal.com/showcase/devpool-td4tj",
+    "eventSlug": "spacewarp",
+    "title": "DevPool",
+    "tagline": "This is a developer search platform as the name suggests, a pool of developers to chose from. Create you decentralized identity and let the recruiters approach you, instead of you applying to 100s of companies and. Get push notifications straight to your wallet.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DevPool",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "nzjz3",
+    "slug": "w3pay",
+    "url": "https://ethglobal.com/showcase/w3pay-nzjz3",
+    "eventSlug": "spacewarp",
+    "title": "w3pay",
+    "tagline": "W3Pay is a cryptocurrency payment platform. It provides a secure and seamless payment experience, allowing you to send and receive payments in a range of cryptocurrencies.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "w3pay",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "uuo2q",
+    "slug": "degi-locker",
+    "url": "https://ethglobal.com/showcase/degi-locker-uuo2q",
+    "eventSlug": "spacewarp",
+    "title": "DeGi Locker",
+    "tagline": "A ZKP-based credential store and KYC system on FVM and IPFS. Allows clients to trustlessly verify a credential holder's identity.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DeGi Locker",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "r0a2o",
+    "slug": "ctswap",
+    "url": "https://ethglobal.com/showcase/ctswap-r0a2o",
+    "eventSlug": "spacewarp",
+    "title": "CTSwap",
+    "tagline": "An decenteralized exchange with one asset pair(will add more on in future work). ETH/ CD Token",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CTSwap",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "gfeps",
+    "slug": "funpay",
+    "url": "https://ethglobal.com/showcase/funpay-gfeps",
+    "eventSlug": "spacewarp",
+    "title": "FunPay",
+    "tagline": "FunPay is an application that allows users to pay, invest and disburse using cryptocurrencies; the application is deployed on the FileCoin blockchain platform.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FunPay",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "1tsq7",
+    "slug": "zkreport",
+    "url": "https://ethglobal.com/showcase/zkreport-1tsq7",
+    "eventSlug": "spacewarp",
+    "title": "ZKreport",
+    "tagline": "Enhancing Web3 Security with ZKreport. The future of smart contract auditing made more transparent thanks to storing the audit reports on Filecoin with on-chain proof of audit.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ZKreport",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "zk0dg",
+    "slug": "fvm-explore",
+    "url": "https://ethglobal.com/showcase/fvm-explore-zk0dg",
+    "eventSlug": "spacewarp",
+    "title": "FVM Explore",
+    "tagline": "FVM-Explore allows developers to deploy, interact, verify their smart contracts in a user-friendly interface.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "9zj01",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "FVM Explore",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🛠 Filecoin & IPFS — 🥇 Discovery Tools",
+        "🏆 FVM Space Warp Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "8nhd0",
+    "slug": "ipfs-recon",
+    "url": "https://ethglobal.com/showcase/ipfs-recon-8nhd0",
+    "eventSlug": "spacewarp",
+    "title": "IPFS Recon",
+    "tagline": "IPFS Recon offers OSINT reconnaissance on any file on IPFS for malware.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "IPFS Recon",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "40we3",
+    "slug": "sen-chat",
+    "url": "https://ethglobal.com/showcase/sen-chat-40we3",
+    "eventSlug": "spacewarp",
+    "title": "Sen Chat",
+    "tagline": "Senchat is a platform that aims to address the issue of homogenized opinions and the politicization of information by promoting diversity in news and discussions. It is a response to the control of news by one entity or corporation and the stifling of diverse opinions.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Sen Chat",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "y2m3v",
+    "slug": "payview",
+    "url": "https://ethglobal.com/showcase/payview-y2m3v",
+    "eventSlug": "spacewarp",
+    "title": "PayView",
+    "tagline": "Web3 Monetized video platform built on FEVM, Which gives more power to creator instead of a big platform",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PayView",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "mr1ho",
+    "slug": "geofs",
+    "url": "https://ethglobal.com/showcase/geofs-mr1ho",
+    "eventSlug": "spacewarp",
+    "title": "GEOFS",
+    "tagline": "On ramp for the Geodata specialist organization to use decentralized storage.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GEOFS",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "afamy",
+    "slug": "certcentral",
+    "url": "https://ethglobal.com/showcase/certcentral-afamy",
+    "eventSlug": "spacewarp",
+    "title": "CertCentral",
+    "tagline": "Cert Central is an Talent appreciation and recognition platform, where entities like Corporates, Institutions will certify the participates with NFTs. The NFTs contributes to the participates profile and certify their skill set.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CertCentral",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "hnhim",
+    "slug": "spacesnft",
+    "url": "https://ethglobal.com/showcase/spacesnft-hnhim",
+    "eventSlug": "spacewarp",
+    "title": "SPACESNFT",
+    "tagline": "NFT community based dApp - NFT is not just about collections is about building communities.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SPACESNFT",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "p34yq",
+    "slug": "f5",
+    "url": "https://ethglobal.com/showcase/f5-p34yq",
+    "eventSlug": "spacewarp",
+    "title": "F5",
+    "tagline": "F5 is a smart-contract based primitive that incentivises renewal of Filecoin storage deals. And it's as simple as hitting the F5 refresh key.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "F5",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔥 Filecoin & IPFS — 🏊 FVM Jetpacks"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "wwroz",
+    "slug": "honestfil",
+    "url": "https://ethglobal.com/showcase/honestfil-wwroz",
+    "eventSlug": "spacewarp",
+    "title": "HonestFIL",
+    "tagline": "HonestFIL a real-time reserve tracking dashboard for maximum transparency, trust and ease to audit protocols, exchanges or dapps on Filecoin.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "10a1v",
+      "9zj01",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "HonestFIL",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥉 Push Protocol — Best Use",
+        "🛠 Filecoin & IPFS — 🥇 Discovery Tools",
+        "🏆 FVM Space Warp Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "auw2p",
+    "slug": "po-lateral",
+    "url": "https://ethglobal.com/showcase/po-lateral-auw2p",
+    "eventSlug": "spacewarp",
+    "title": "po_lateral",
+    "tagline": "poLateral is an FEVM-based open-source liquidity protocol to provide Filecoin collaterals as a loan for storage providers.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "po\\_lateral",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "pmcvz",
+    "slug": "mini-utopia",
+    "url": "https://ethglobal.com/showcase/mini-utopia-pmcvz",
+    "eventSlug": "spacewarp",
+    "title": "Mini Utopia",
+    "tagline": "Mini Utopia is a virtual world platform and tool set that allows creators and communities to create and trade their own non-fungible tokens (NFTs) within a next generation metaverse.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Mini Utopia",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "9zx0r",
+    "slug": "dna-dynamic-nft-asset",
+    "url": "https://ethglobal.com/showcase/dna-dynamic-nft-asset-9zx0r",
+    "eventSlug": "spacewarp",
+    "title": "DNA - Dynamic NFT Asset",
+    "tagline": "LYNC DNA - a dynamic NFT standard is built on top of Filecoin Virtual Machine. LYNC DNA unlocks easy deployment of Upgradeable assets & dynamic metadata as NFT on FVM.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "omyxt"
+    ],
+    "detail": {
+      "title": "DNA - Dynamic NFT Asset",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔟 Spheron — Top 10"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "0x8gq",
+    "slug": "pitchers",
+    "url": "https://ethglobal.com/showcase/pitchers-0x8gq",
+    "eventSlug": "spacewarp",
+    "title": "Pitchers",
+    "tagline": "A decentralised platform to showcase your product to the global audience and get a chance to pitch your idea to world-class investors.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Pitchers",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "e9w1w",
+    "slug": "play-me",
+    "url": "https://ethglobal.com/showcase/play-me-e9w1w",
+    "eventSlug": "spacewarp",
+    "title": "Play Me",
+    "tagline": "A decentralized music streaming platform is a platform for streaming music that operates on a decentralized network, rather than being controlled by a single centralized entity.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Play Me",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "8ncc8",
+    "slug": "dwetransfer",
+    "url": "https://ethglobal.com/showcase/dwetransfer-8ncc8",
+    "eventSlug": "spacewarp",
+    "title": "DWETransfer",
+    "tagline": "Access controls, encrypted file sharing, & seamless user notifications for download links was so satisfying 🔒🔑 No account needed! Your private key is generated & stored on your browser's local storage!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DWETransfer",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "hdkoz",
+    "slug": "flappyfil",
+    "url": "https://ethglobal.com/showcase/flappyfil-hdkoz",
+    "eventSlug": "spacewarp",
+    "title": "FlappyFIL",
+    "tagline": "FlappyFIL is an exciting and engaging game that adds a new twist to the classic game. With its crypto staking feature and smart contract technology, it is a game that rewards players.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FlappyFIL",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "nrv1v",
+    "slug": "cryptocurrents",
+    "url": "https://ethglobal.com/showcase/cryptocurrents-nrv1v",
+    "eventSlug": "spacewarp",
+    "title": "CryptoCurrents",
+    "tagline": "CryptoCurrents presents Filecoins' first ever DEX. This platform aids in storing various tokens and NFTs of value alike in a secure environment. You can swap tokens, participate in the liquidity pool and earn or simply view the latest trends of tokens in the Marketplace.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CryptoCurrents",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "27okb",
+    "slug": "meta-storage",
+    "url": "https://ethglobal.com/showcase/meta-storage-27okb",
+    "eventSlug": "spacewarp",
+    "title": "META Storage",
+    "tagline": "Web3 Data Onramp that enables automated storage solutions.A user-friendly gateway tool that can speed up the transition to decentralized storage and computation trends.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "META Storage",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "weyya",
+    "slug": "bowled",
+    "url": "https://ethglobal.com/showcase/bowled-weyya",
+    "eventSlug": "spacewarp",
+    "title": "Bowled",
+    "tagline": "Beat your friends in Cricket! Train players, set strategies and lead your team to glory.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Bowled",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "dxm8i",
+    "slug": "helloworld",
+    "url": "https://ethglobal.com/showcase/helloworld-dxm8i",
+    "eventSlug": "spacewarp",
+    "title": "HelloWorld",
+    "tagline": "Decentralized and free content creators project for courses and others",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "HelloWorld",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "dykg7",
+    "slug": "daovoting",
+    "url": "https://ethglobal.com/showcase/daovoting-dykg7",
+    "eventSlug": "spacewarp",
+    "title": "DAOVoting",
+    "tagline": "Vote mechanism based in reputation. DAOvoting is a platform that allow user to votes in proposals, then provide feedback and assign reputation point to each user.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DAOVoting",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "nqobf",
+    "slug": "univmeet01",
+    "url": "https://ethglobal.com/showcase/univmeet01-nqobf",
+    "eventSlug": "spacewarp",
+    "title": "UniVMeet01",
+    "tagline": "Universal Meet Web3 Video Meetings Universal voice/video chat platform for all purposes",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "UniVMeet01",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "f6jvg",
+    "slug": "cryptic",
+    "url": "https://ethglobal.com/showcase/cryptic-f6jvg",
+    "eventSlug": "spacewarp",
+    "title": "Cryptic",
+    "tagline": "Cryptic is perpetual data storage, management and privacy proof multiuser eSignature Dapp",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Cryptic",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "xpg1h",
+    "slug": "flexbuild",
+    "url": "https://ethglobal.com/showcase/flexbuild-xpg1h",
+    "eventSlug": "spacewarp",
+    "title": "FlexBuild",
+    "tagline": "FlexBuild offers a secure, cost-effective and user-friendly website creation platform with drag-and-drop simplicity and Filecoin as payment option, empowering both users and web developers.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "omyxt"
+    ],
+    "detail": {
+      "title": "FlexBuild",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔟 Spheron — Top 10"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "yvys5",
+    "slug": "paradigm",
+    "url": "https://ethglobal.com/showcase/paradigm-yvys5",
+    "eventSlug": "spacewarp",
+    "title": "Paradigm",
+    "tagline": "The Paradigm platform provides under-collateralized loans to Storage Providers (SPs) to upgrade their infrastructure using FIL stakes as collateral. Loan amounts are based on borrower reputation and storing FIL with Filecoin results in a credit score and FIL availability.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Paradigm",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "8jf5o",
+    "slug": "slush",
+    "url": "https://ethglobal.com/showcase/slush-8jf5o",
+    "eventSlug": "spacewarp",
+    "title": "Slush",
+    "tagline": "Slush is a cross-chain bridge deployed on FEVM testnet and Polygon Mumbai testnet",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Slush",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "kou8g",
+    "slug": "nft-storage-bounty",
+    "url": "https://ethglobal.com/showcase/nft-storage-bounty-kou8g",
+    "eventSlug": "spacewarp",
+    "title": "NFT Storage Bounty",
+    "tagline": "NFT Storage Bounty is a bounty creation app for NFT content. Users can input the NFT info, then the system automatically converts IPFS data into Filecoin format, which enables users to create Filecoin deal bounty on NFT content directly.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "NFT Storage Bounty",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔥 Filecoin & IPFS — 🏊 FVM Jetpacks"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "xzj0e",
+    "slug": "iofy",
+    "url": "https://ethglobal.com/showcase/iofy-xzj0e",
+    "eventSlug": "spacewarp",
+    "title": "IOFY",
+    "tagline": "Lease and/or rent IoT devices in a decentralized marketplace.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "IOFY",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "77zqf",
+    "slug": "type-fund",
+    "url": "https://ethglobal.com/showcase/type-fund-77zqf",
+    "eventSlug": "spacewarp",
+    "title": "Type.fund",
+    "tagline": "TypeFund is a typography foundry DAO powered by the FVM. Much like music, the typography business is concentrated in a few foundries that take most of the profit. TypeFund aims to be a community-owned foundry, where type designers are able to access fairer distribution channels.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Type.fund",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "mawy2",
+    "slug": "space-swap",
+    "url": "https://ethglobal.com/showcase/space-swap-mawy2",
+    "eventSlug": "spacewarp",
+    "title": "Space Swap",
+    "tagline": "Spaceswap is a decentralized exchange like Sushiswap, allowing users to securely trade digital assets with low fees",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Space Swap",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "yok1x",
+    "slug": "git-on-fvm",
+    "url": "https://ethglobal.com/showcase/git-on-fvm-yok1x",
+    "eventSlug": "spacewarp",
+    "title": "Git on FVM",
+    "tagline": "Web3 Open Source Protocol using NFT's and Distributed Code Hosting",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Git on FVM",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "jghku",
+    "slug": "denero",
+    "url": "https://ethglobal.com/showcase/denero-jghku",
+    "eventSlug": "spacewarp",
+    "title": "Denero",
+    "tagline": "Our team is building a DeFi aggregator on FEVM. Every blockchain needs protocols like market makers and exchanges to function properly. Our product would deploy several clones of protocols and provide a single dashboard for users to interact with any protocol they wish.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Denero",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "5htad",
+    "slug": "fildex",
+    "url": "https://ethglobal.com/showcase/fildex-5htad",
+    "eventSlug": "spacewarp",
+    "title": "FilDex",
+    "tagline": "A DeFi application with AMM decentralised exchange and lottery built for FEVM.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FilDex",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "e3on1",
+    "slug": "batchsend",
+    "url": "https://ethglobal.com/showcase/batchsend-e3on1",
+    "eventSlug": "spacewarp",
+    "title": "BatchSend",
+    "tagline": "A tool that lets users to send tokens in the Filecoin ecosystem to any number of addresses.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "BatchSend",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "2xpcx",
+    "slug": "gamalaxie",
+    "url": "https://ethglobal.com/showcase/gamalaxie-2xpcx",
+    "eventSlug": "spacewarp",
+    "title": "Gamalaxie",
+    "tagline": "Gamalaxie is a decentralized platform for playing classic arcade games in a 3D virtual world. Players can participate in PvP NFT card-based duels and earn rewards by scoring highest in games like 2048 and Tetris.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Gamalaxie",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "uk6xx",
+    "slug": "fvm-transport",
+    "url": "https://ethglobal.com/showcase/fvm-transport-uk6xx",
+    "eventSlug": "spacewarp",
+    "title": "FVM Transport",
+    "tagline": "Monitoring tools for road incident management and reducing traffic congestion on Filecoin and IPFS, Ethereum blockchain. Crowdsourcing information sharing for better and safer roads with smart contracts compiled to FVM to enable early stage detection and prevention of incidents.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FVM Transport",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "n8pgn",
+    "slug": "mfil",
+    "url": "https://ethglobal.com/showcase/mfil-n8pgn",
+    "eventSlug": "spacewarp",
+    "title": "MFil",
+    "tagline": "MFIL is a decentralized liquidity pledge product based on the FVM originally developed by the MFIL DAO. It generates APR rate revenue for FIL token holders and provides lending funds for storage providers.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MFil",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "jq39i",
+    "slug": "replinet",
+    "url": "https://ethglobal.com/showcase/replinet-jq39i",
+    "eventSlug": "spacewarp",
+    "title": "RepliNet",
+    "tagline": "A replication worker to automatically copy Filecoin deals N times across the network in accordance with the user defined policy based on number of replicas, region selection, latency, price, etc.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "RepliNet",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "xy06j",
+    "slug": "doaad",
+    "url": "https://ethglobal.com/showcase/doaad-xy06j",
+    "eventSlug": "spacewarp",
+    "title": "DOAAD",
+    "tagline": "DOAAD (Decentralized Open Access Article Database) is a set of decentralized applications dedicated to reconstructing the current academic paper publishing process.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DOAAD",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "4p73n",
+    "slug": "phog-compute",
+    "url": "https://ethglobal.com/showcase/phog-compute-4p73n",
+    "eventSlug": "spacewarp",
+    "title": "Phog Compute",
+    "tagline": "PHOG - Peered Hyper Orchestrator Gateway is a Compute over Data(COD) platform for distributed computation which places storage and processing far beyond the \"traditional\" edge of the network. PHOG enables users to spin up resources much like it's done today on the public cloud.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Phog Compute",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "4qstg",
+    "slug": "disco",
+    "url": "https://ethglobal.com/showcase/disco-4qstg",
+    "eventSlug": "spacewarp",
+    "title": "Disco",
+    "tagline": "Disco is a decentralized music database and marketplace. Users can upload information about a music release, or buy and sell NFT music releases within the marketplace.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Disco",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "gqep0",
+    "slug": "fillion-creator-marketplace",
+    "url": "https://ethglobal.com/showcase/fillion-creator-marketplace-gqep0",
+    "eventSlug": "spacewarp",
+    "title": "Fillion Creator Marketplace",
+    "tagline": "An NFT marketplace for artists and creators on the FEVM network, it would allow artists and creators to upload their work, including art, music etc, on the platform which will be stored on the filecoin network, and users can come purchase these work from the creators.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Fillion Creator Marketplace",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "rusv2",
+    "slug": "pinsurance",
+    "url": "https://ethglobal.com/showcase/pinsurance-rusv2",
+    "eventSlug": "spacewarp",
+    "title": "Pinsurance",
+    "tagline": "Pinsurance is a peer-to-peer blockchain-based Defi platform for car insurance.  User can create insurance pools with their peers and pool their premiums in it. Once all peers have contributed the pool is active and users can make claim requests.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Pinsurance",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "wu1ij",
+    "slug": "spacedatabank",
+    "url": "https://ethglobal.com/showcase/spacedatabank-wu1ij",
+    "eventSlug": "spacewarp",
+    "title": "SpaceDataBank",
+    "tagline": "Buying and selling satellite data on blockchain using Lighthouse",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SpaceDataBank",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "8qra4",
+    "slug": "midify",
+    "url": "https://ethglobal.com/showcase/midify-8qra4",
+    "eventSlug": "spacewarp",
+    "title": "MiDiFy",
+    "tagline": "MiDiFy is a  decentralise music streaming service (for midi-based music) with file coin as the backend.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MiDiFy",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "n76qs",
+    "slug": "mainstream",
+    "url": "https://ethglobal.com/showcase/mainstream-n76qs",
+    "eventSlug": "spacewarp",
+    "title": "Mainstream",
+    "tagline": "Hosting platform for slides and presentations for event organizations and speakers",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Mainstream",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "q57xr",
+    "slug": "fritz",
+    "url": "https://ethglobal.com/showcase/fritz-q57xr",
+    "eventSlug": "spacewarp",
+    "title": "Fritz",
+    "tagline": "A dApp which is essentially a modified payment method of various OTT platforms where the user pays according to the watch time hours and not just buy for the whole month.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Fritz",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "9h8v4",
+    "slug": "soulsci",
+    "url": "https://ethglobal.com/showcase/soulsci-9h8v4",
+    "eventSlug": "spacewarp",
+    "title": "SoulSci",
+    "tagline": "SoulSci is a public library platform with decentralized storage for users, using lighthouse",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SoulSci",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "npd87",
+    "slug": "descrow-platforms",
+    "url": "https://ethglobal.com/showcase/descrow-platforms-npd87",
+    "eventSlug": "spacewarp",
+    "title": "Descrow Platforms",
+    "tagline": "We are building a Decentralized escrow services platform where we strive provide more trustless solutions which will provide a clear transparency to Customers , Organisations and Governments using FEVM to bring down frauds and scams drastically.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Descrow Platforms",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "d2iqm",
+    "slug": "daogen",
+    "url": "https://ethglobal.com/showcase/daogen-d2iqm",
+    "eventSlug": "spacewarp",
+    "title": "DAOGen",
+    "tagline": "A base DataDAO that is integrated with Medusa in order to have specific Access Control",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DAOGen",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "jvffe",
+    "slug": "tinytales",
+    "url": "https://ethglobal.com/showcase/tinytales-jvffe",
+    "eventSlug": "spacewarp",
+    "title": "TinyTales",
+    "tagline": "Tinytales - A kid safe DataDAO based on FEVM. TinyTales represents a new and innovative approach to kids safe content.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "TinyTales",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "vx29c",
+    "slug": "buidlers-space",
+    "url": "https://ethglobal.com/showcase/buidlers-space-vx29c",
+    "eventSlug": "spacewarp",
+    "title": "Buidlers.Space",
+    "tagline": "A nft space that can create/trade/buy/bid/ask NFT stuff! A web3 way of creater space that like a web3 amazon/stockx.com",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Buidlers.Space",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "7v9jy",
+    "slug": "fns-lookup-integrated-fns-in-filfox-explorer",
+    "url": "https://ethglobal.com/showcase/fns-lookup-integrated-fns-in-filfox-explorer-7v9jy",
+    "eventSlug": "spacewarp",
+    "title": "FNS Lookup: Integrated FNS in Filfox explorer",
+    "tagline": "We are Filfox Team and we upgrade UI/UX of FNS contracts and app and integrate FNS on Filfox explorer (FNS registrations, FNS name details, display FNS name instead of address, etc) as the first application scenario of the FNS protocol in Space Warp.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "9zj01",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "FNS Lookup: Integrated FNS in Filfox explorer",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "⚓️ Filecoin & IPFS — 🥇 Docking Modules",
+        "🏆 FVM Space Warp Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "ufn1j",
+    "slug": "stargate",
+    "url": "https://ethglobal.com/showcase/stargate-ufn1j",
+    "eventSlug": "spacewarp",
+    "title": "Stargate",
+    "tagline": "Cross-chain bridge and transaction module for FEVM, to facilitate interoperability with EVM chains",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Stargate",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "wtdhn",
+    "slug": "sapo",
+    "url": "https://ethglobal.com/showcase/sapo-wtdhn",
+    "eventSlug": "spacewarp",
+    "title": "Sapo",
+    "tagline": "Sapo is your gateway to decentralized computation on fevm using Bacalhau",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "9zj01",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Sapo",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔥 Filecoin & IPFS — 🏊 FVM Jetpacks",
+        "🏆 FVM Space Warp Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "z0rpt",
+    "slug": "proxima",
+    "url": "https://ethglobal.com/showcase/proxima-z0rpt",
+    "eventSlug": "spacewarp",
+    "title": "Proxima",
+    "tagline": "Join the future of remote meetings with our token gated decentralised platform! Features incl whiteboard, code editor, compiler, transcripts & reports for secure & efficient virtual collaboration. #decentralized #meetings #collaboration",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "v693n"
+    ],
+    "detail": {
+      "title": "Proxima",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Huddle01 — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "ntdkx",
+    "slug": "4ever-data",
+    "url": "https://ethglobal.com/showcase/4ever-data-ntdkx",
+    "eventSlug": "spacewarp",
+    "title": "4Ever.Data",
+    "tagline": "Unleash the power of #fairAI with 4Ever.Data! Our DataDAO rewards contributors, ensures transparency with bias metrics, and provides high-quality datasets. With cutting-edge tech from Filecoin, hosting by Spheron, file upload ease by Lighthouse & notifications via Push.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "4Ever.Data",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔥 Filecoin & IPFS — 🏊 FVM Jetpacks"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "7wgy9",
+    "slug": "the-muses-vault",
+    "url": "https://ethglobal.com/showcase/the-muses-vault-7wgy9",
+    "eventSlug": "spacewarp",
+    "title": "The Muse's Vault",
+    "tagline": "The Muse's Vault is a project based on the study \"Music 2025: the music data dilemma\". In it I consider what new approaches and solutions FVM provides 🤔",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "The Muse's Vault",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "g1d0z",
+    "slug": "filecoininsurance",
+    "url": "https://ethglobal.com/showcase/filecoininsurance-g1d0z",
+    "eventSlug": "spacewarp",
+    "title": "FilecoinInsurance",
+    "tagline": "Insurance Project for Storage Providers, in order to protect them from active faults (e.g. hardware damage, bad standing on the network).",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FilecoinInsurance",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "1485x",
+    "slug": "demu",
+    "url": "https://ethglobal.com/showcase/demu-1485x",
+    "eventSlug": "spacewarp",
+    "title": "Demu",
+    "tagline": "Demu is a decentralized audio platform. It allows for secure sharing, listening and monetization of music, cutting out intermediaries and empowering artists and listeners.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Demu",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "ytxu8",
+    "slug": "trustify",
+    "url": "https://ethglobal.com/showcase/trustify-ytxu8",
+    "eventSlug": "spacewarp",
+    "title": "Trustify",
+    "tagline": "An open, shared, interoperable verifiable credential standard to empower DeFi protocols, DataDAOs, and Filecoin Plus in the FEVM ecosystem.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Trustify",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "sfcrh",
+    "slug": "filespy",
+    "url": "https://ethglobal.com/showcase/filespy-sfcrh",
+    "eventSlug": "spacewarp",
+    "title": "FileSpy",
+    "tagline": "Game that will be hosted on FVM that is multiplayer. It will leverage defi.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FileSpy",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "ntwtw",
+    "slug": "perpetual-storage-loans",
+    "url": "https://ethglobal.com/showcase/perpetual-storage-loans-ntwtw",
+    "eventSlug": "spacewarp",
+    "title": "Perpetual Storage Loans",
+    "tagline": "Perpetual storage agreements, used to enable indefinite term file storage deals. They are structured as a Filecoin loan where the interest is repaid through the perpetual storage of data, and the loan is used to partially collateralize the storage actor.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Perpetual Storage Loans",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "jbc07",
+    "slug": "globe-fil-global-filecoin-storage-discovery",
+    "url": "https://ethglobal.com/showcase/globe-fil-global-filecoin-storage-discovery-jbc07",
+    "eventSlug": "spacewarp",
+    "title": "globe.fil | Global Filecoin storage discovery",
+    "tagline": "Find the perfect Filecoin storage provider for your needs with globe.fil",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "globe.fil | Global Filecoin storage discovery",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "4imqf",
+    "slug": "trustified",
+    "url": "https://ethglobal.com/showcase/trustified-4imqf",
+    "eventSlug": "spacewarp",
+    "title": "Trustified",
+    "tagline": "\"Trustified\" - Truly Certified. A platform to issue verifiable, tamper-proof, and perpetual digital certificates and badges on Blockchain.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "omyxt"
+    ],
+    "detail": {
+      "title": "Trustified",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔟 Spheron — Top 10"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "bmcx3",
+    "slug": "milky-wei",
+    "url": "https://ethglobal.com/showcase/milky-wei-bmcx3",
+    "eventSlug": "spacewarp",
+    "title": "Milky-Wei",
+    "tagline": "A Decentralized Game Development Assets Marketplace. A platform for Indie game  developers that allows for the purchase , selling and storage of game developer assets.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "10a1v"
+    ],
+    "detail": {
+      "title": "Milky-Wei",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Push Protocol — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "vp3h1",
+    "slug": "datadaoverse",
+    "url": "https://ethglobal.com/showcase/datadaoverse-vp3h1",
+    "eventSlug": "spacewarp",
+    "title": "DataDaoVerse",
+    "tagline": "A decentralized dataDAO platform that allows dataDAO creation and management with access control and encryption of data.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DataDaoVerse",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "msey8",
+    "slug": "4eva-storage",
+    "url": "https://ethglobal.com/showcase/4eva-storage-msey8",
+    "eventSlug": "spacewarp",
+    "title": "4eva.storage",
+    "tagline": "Streamline your data storage with 4eva.Storage! Connect your wallet, list your data, and fill a bounty. Approved by our platform, the winning bid from service providers is verified, and the bounty paid. Effortless, secure storage solutions await you!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "4eva.storage",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "3h68u",
+    "slug": "team-archive",
+    "url": "https://ethglobal.com/showcase/team-archive-3h68u",
+    "eventSlug": "spacewarp",
+    "title": "Team Archive",
+    "tagline": "Decentralized team archive platform, 100% manage on IPFS and FEVM",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Team Archive",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "kdo3h",
+    "slug": "superlearn",
+    "url": "https://ethglobal.com/showcase/superlearn-kdo3h",
+    "eventSlug": "spacewarp",
+    "title": "SuperLearn",
+    "tagline": "A course creation platform built over Livepeer,FVM and Superfluid for Learners and content creation",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SuperLearn",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "haiu6",
+    "slug": "multisender-contract",
+    "url": "https://ethglobal.com/showcase/multisender-contract-haiu6",
+    "eventSlug": "spacewarp",
+    "title": "MultiSender contract",
+    "tagline": "Its a smart contract/ actor to facilitate sending the amounts to multiple addressess in a single transaction saving on gas cost.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MultiSender contract",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "2ctkz",
+    "slug": "filqr",
+    "url": "https://ethglobal.com/showcase/filqr-2ctkz",
+    "eventSlug": "spacewarp",
+    "title": "FilQR",
+    "tagline": "First ever decentralized QR Code generator powered by Filecoin and web3.storage",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FilQR",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "gbt8b",
+    "slug": "data-champion",
+    "url": "https://ethglobal.com/showcase/data-champion-gbt8b",
+    "eventSlug": "spacewarp",
+    "title": "Data Champion",
+    "tagline": "It's a data marketplace where individuals and data daos can share and purchase datasets. Even more one can only purchase a sample of the dataset also, that can be used to check on the quality/feasibility of data for your use case. We are focusing on multimedia data only.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Data Champion",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "hkbg2",
+    "slug": "burrito",
+    "url": "https://ethglobal.com/showcase/burrito-hkbg2",
+    "eventSlug": "spacewarp",
+    "title": "Burrito",
+    "tagline": "A trustless reputation system for storage providers on the FVM network",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Burrito",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "o6a90",
+    "slug": "duck-souls",
+    "url": "https://ethglobal.com/showcase/duck-souls-o6a90",
+    "eventSlug": "spacewarp",
+    "title": "Duck Souls",
+    "tagline": "Ducksouls is a mini game where you start buying a duck NFT, that will be you character in the game. The amount that you pay to buy the NFT will be stored in the NFT itself.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Duck Souls",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "fn8ru",
+    "slug": "dao-squad",
+    "url": "https://ethglobal.com/showcase/dao-squad-fn8ru",
+    "eventSlug": "spacewarp",
+    "title": "DAO Squad",
+    "tagline": "DAO shall not kill, DAO shall not steal,  DAO shall play games, and join a Squad",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DAO Squad",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "ew5b2",
+    "slug": "safe-build-zone",
+    "url": "https://ethglobal.com/showcase/safe-build-zone-ew5b2",
+    "eventSlug": "spacewarp",
+    "title": "Safe Build Zone",
+    "tagline": "Safe Build Zone is a platform that allows users to create a Zone in which they can share files with team members, DAO members, artists etc. This all happens in a secure and decentralized way without the need of any database or other centralized services.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Safe Build Zone",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "h65ii",
+    "slug": "dhd-data-healthcare-dao",
+    "url": "https://ethglobal.com/showcase/dhd-data-healthcare-dao-h65ii",
+    "eventSlug": "spacewarp",
+    "title": "DHD - Data Healthcare DAO",
+    "tagline": "We are a Data Healthcare DAO, decentralized platform for securely and transparently managing health data using blockchain technology. It empowers individuals to control and monetize their data while advancing medical research and patient care.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DHD - Data Healthcare DAO",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "j8xkt",
+    "slug": "undercollateralized-storage-deal-auctions",
+    "url": "https://ethglobal.com/showcase/undercollateralized-storage-deal-auctions-j8xkt",
+    "eventSlug": "spacewarp",
+    "title": "Undercollateralized Storage Deal Auctions",
+    "tagline": "Auction off Filecoin storage deal rebates with a small security deposit and get a competitive price.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Undercollateralized Storage Deal Auctions",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "j33ps",
+    "slug": "dart",
+    "url": "https://ethglobal.com/showcase/dart-j33ps",
+    "eventSlug": "spacewarp",
+    "title": "Dart",
+    "tagline": "Dart is a decentralized marketplace where anyone can buy/sell any digital products.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Dart",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "ora9x",
+    "slug": "blockdrive",
+    "url": "https://ethglobal.com/showcase/blockdrive-ora9x",
+    "eventSlug": "spacewarp",
+    "title": "Blockdrive",
+    "tagline": "Blockdrive is a desktop application and command-line tool that allows users to upload and download files using IPFS as an alternative to traditional cloud storage providers such as OneDrive.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Blockdrive",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "a11u2",
+    "slug": "decerts",
+    "url": "https://ethglobal.com/showcase/decerts-a11u2",
+    "eventSlug": "spacewarp",
+    "title": "DeCerts",
+    "tagline": "DeCert is a blockchain-based application that will store and verify documents issued by the college to the students.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DeCerts",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "tuigi",
+    "slug": "creds-protocol",
+    "url": "https://ethglobal.com/showcase/creds-protocol-tuigi",
+    "eventSlug": "spacewarp",
+    "title": "Creds Protocol",
+    "tagline": "Creds-Protocol is a Zero-Knowledge Identity Layer on Filecoin Network",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Creds Protocol",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🛠 Filecoin & IPFS — 🥇 Discovery Tools"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "xc881",
+    "slug": "tenderswap",
+    "url": "https://ethglobal.com/showcase/tenderswap-xc881",
+    "eventSlug": "spacewarp",
+    "title": "TenderSwap",
+    "tagline": "First and tender decentralized exchange (DEX) on the Filcoin blockchain. For users on FVM need to be able to exchange FIL for other tokens issued on-chain.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "TenderSwap",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "3wjt8",
+    "slug": "mementodao",
+    "url": "https://ethglobal.com/showcase/mementodao-3wjt8",
+    "eventSlug": "spacewarp",
+    "title": "MementoDAO",
+    "tagline": "Preservation of memories with a Filecoin DataDAO and e2e platform for event organizers and collectors",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "omyxt"
+    ],
+    "detail": {
+      "title": "MementoDAO",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔟 Spheron — Top 10"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "ju03k",
+    "slug": "solarswap",
+    "url": "https://ethglobal.com/showcase/solarswap-ju03k",
+    "eventSlug": "spacewarp",
+    "title": "SolarSwap",
+    "tagline": "SolarSwap is a new decentralized exchange (DEX) that has forked from Uniswap and aims to be live on Filecoin. This platform offers fast, secure, and decentralized trading with low gas fees, this is an important building block.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SolarSwap",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "m5u4c",
+    "slug": "teambox",
+    "url": "https://ethglobal.com/showcase/teambox-m5u4c",
+    "eventSlug": "spacewarp",
+    "title": "teamBOX",
+    "tagline": "I am building a decentralized business communication platform supporting workspace chat, video conferencing, and file storage.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "teamBOX",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "y5o9m",
+    "slug": "remora",
+    "url": "https://ethglobal.com/showcase/remora-y5o9m",
+    "eventSlug": "spacewarp",
+    "title": "Remora",
+    "tagline": "Onboarding promising and empower storage providers using uncollateralised loans provided by Remora lending pool.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Remora",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "2kmwu",
+    "slug": "muse-filez",
+    "url": "https://ethglobal.com/showcase/muse-filez-2kmwu",
+    "eventSlug": "spacewarp",
+    "title": "Muse Filez",
+    "tagline": "Token gated content inside of IPFS files. Fans can see content in files via a gallery.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Muse Filez",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "c9hd2",
+    "slug": "depto-decentralized-patent-and-trademrk-office",
+    "url": "https://ethglobal.com/showcase/depto-decentralized-patent-and-trademrk-office-c9hd2",
+    "eventSlug": "spacewarp",
+    "title": "DEPTO: Decentralized Patent & Trademrk Office",
+    "tagline": "Provable and decentralized Data DAO for patent provisioning and verification.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "DEPTO: Decentralized Patent & Trademrk Office",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔥 Filecoin & IPFS — 🏊 FVM Jetpacks"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "3b45q",
+    "slug": "reflexperpetual",
+    "url": "https://ethglobal.com/showcase/reflexperpetual-3b45q",
+    "eventSlug": "spacewarp",
+    "title": "ReflexPerpetual",
+    "tagline": "Enables perpetual storage of data on filecoin network by maintaining atleast # amount of copies on the network",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ReflexPerpetual",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "1zpt5",
+    "slug": "interxchange",
+    "url": "https://ethglobal.com/showcase/interxchange-1zpt5",
+    "eventSlug": "spacewarp",
+    "title": "InterXchange",
+    "tagline": "This platform that allows you to borrow ERC-20 tokens using your ERC-721 tokens as collateral, without having to sell your valuable ERC-721 assets just to borrow ERC-20 tokens. A DeFi platform powered by FVM",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "InterXchange",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "64x77",
+    "slug": "forever-more",
+    "url": "https://ethglobal.com/showcase/forever-more-64x77",
+    "eventSlug": "spacewarp",
+    "title": "Forever More",
+    "tagline": "A DAO that manages the renewal of storage deals, with a high replication factor. In a way trying to achieve perpetual storage.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Forever More",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "sanwa",
+    "slug": "datasuite",
+    "url": "https://ethglobal.com/showcase/datasuite-sanwa",
+    "eventSlug": "spacewarp",
+    "title": "DataSuite",
+    "tagline": "A suite of tools that includes an order book-based DEX for clients and Storage Providers, a Data Marketplace, and a Data Bridge for the marketplace to export the data into any other chain.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DataSuite",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "6upka",
+    "slug": "storeasy",
+    "url": "https://ethglobal.com/showcase/storeasy-6upka",
+    "eventSlug": "spacewarp",
+    "title": "Storeasy",
+    "tagline": "Storeasy is a Decentralised Storage Marketplace built over File Coin Virtual Machine, It simplifies the process of storing and retrieving data over FVM and provide FIL bounties to clients when they are willing to buy Full sectors.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Storeasy",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "wwvhp",
+    "slug": "deca-org",
+    "url": "https://ethglobal.com/showcase/deca-org-wwvhp",
+    "eventSlug": "spacewarp",
+    "title": "Deca-Org",
+    "tagline": "Deca-Org is the one-stop destination to take your organisation's day-to-day operations to Filecoin with provable data storage, Cross-Chain bridge, SBT issuance, Video conferencing, live streaming, and much more. Deca-Org is powered by F(E)VM and made for the Filecoin ecosystem.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Deca-Org",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "74tgi",
+    "slug": "fvm-storage-bounty-hub",
+    "url": "https://ethglobal.com/showcase/fvm-storage-bounty-hub-74tgi",
+    "eventSlug": "spacewarp",
+    "title": "FVM Storage Bounty Hub",
+    "tagline": "A Storage Bounty MarketPlace where Clients come and propose their needs while storage providers bid to get the deal Proposals. .",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "v693n"
+    ],
+    "detail": {
+      "title": "FVM Storage Bounty Hub",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥉 Huddle01 — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "k3mpa",
+    "slug": "ipfs-backups",
+    "url": "https://ethglobal.com/showcase/ipfs-backups-k3mpa",
+    "eventSlug": "spacewarp",
+    "title": "IPFS.backups",
+    "tagline": "Backup your database seamlessly from web2 providers (AWS Dynamo )<> IPFS to with a single line of code.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "IPFS.backups",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "48r33",
+    "slug": "filestream-link",
+    "url": "https://ethglobal.com/showcase/filestream-link-48r33",
+    "eventSlug": "spacewarp",
+    "title": "Filestream.link",
+    "tagline": "Filestream is the No-Code Streaming API for the Filecoin Virtual Machine",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Filestream.link",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "97juv",
+    "slug": "incred",
+    "url": "https://ethglobal.com/showcase/incred-97juv",
+    "eventSlug": "spacewarp",
+    "title": "InCred",
+    "tagline": "InCred - Credentialing as a service to Storage Providers on the Filecoin network.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "InCred",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "3k9h4",
+    "slug": "credquest",
+    "url": "https://ethglobal.com/showcase/credquest-3k9h4",
+    "eventSlug": "spacewarp",
+    "title": "CredQuest",
+    "tagline": "Secure, Verifiable Credentials and Collaboration Protocol. Connecting Soul Bound Tribes.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CredQuest",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "uwg3o",
+    "slug": "dora-the-tipsetexplorer",
+    "url": "https://ethglobal.com/showcase/dora-the-tipsetexplorer-uwg3o",
+    "eventSlug": "spacewarp",
+    "title": "Dora, the TipsetExplorer",
+    "tagline": "An FEVM TheGraph-like Events indexer. Index Smart Contracts Events on demand, so they can be used within dApps. Start, Pause and Stop indexing smart contracts; Fault tolerance to service crashes; Automatically generate an Handler code for events, given an ABI; Much more;",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Dora, the TipsetExplorer",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🛸 Filecoin & IPFS — 🥇 FVM Spaceships"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "6rzrn",
+    "slug": "the-journals-dao",
+    "url": "https://ethglobal.com/showcase/the-journals-dao-6rzrn",
+    "eventSlug": "spacewarp",
+    "title": "The Journals DAO",
+    "tagline": "Peer review scientific papers by the DAO then store voted articles",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "v693n"
+    ],
+    "detail": {
+      "title": "The Journals DAO",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥉 Huddle01 — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "jas6q",
+    "slug": "spacedao",
+    "url": "https://ethglobal.com/showcase/spacedao-jas6q",
+    "eventSlug": "spacewarp",
+    "title": "SpaceDAO",
+    "tagline": "A platform that allows user to have access to any kind of data supported by DAO communities formed around a particular data.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SpaceDAO",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "ftry3",
+    "slug": "qourier",
+    "url": "https://ethglobal.com/showcase/qourier-ftry3",
+    "eventSlug": "spacewarp",
+    "title": "Qourier",
+    "tagline": "Infrastructural protocol for combining data between WEB2 ⇠⇢ WEB3",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "10a1v"
+    ],
+    "detail": {
+      "title": "Qourier",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥉 Push Protocol — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "92mma",
+    "slug": "coffeetown",
+    "url": "https://ethglobal.com/showcase/coffeetown-92mma",
+    "eventSlug": "spacewarp",
+    "title": "CoffeeTown",
+    "tagline": "CoffeeTown is a web3 tipping platform for web3 creators.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CoffeeTown",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "xj9tw",
+    "slug": "peacefeb",
+    "url": "https://ethglobal.com/showcase/peacefeb-xj9tw",
+    "eventSlug": "spacewarp",
+    "title": "PeaceFeb",
+    "tagline": "An Undercollateralised Loan Platform Which Let User to Participate in Storage Providing & for SP to Loan with 0 Collateral through Profit-Sharing Model",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "PeaceFeb",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔥 Filecoin & IPFS — 🏊 FVM Jetpacks"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "3m77t",
+    "slug": "filflix",
+    "url": "https://ethglobal.com/showcase/filflix-3m77t",
+    "eventSlug": "spacewarp",
+    "title": "FILFlix",
+    "tagline": "FILFlix is a platform where users can buy/subscribe to content (music, books, videos) directly from the content creators as NFTs",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FILFlix",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "bp5gq",
+    "slug": "catch",
+    "url": "https://ethglobal.com/showcase/catch-bp5gq",
+    "eventSlug": "spacewarp",
+    "title": "CATCH",
+    "tagline": "CATCH is a Dapp making fun interactions and social proofs with photos",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CATCH",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "k8xig",
+    "slug": "sodefi",
+    "url": "https://ethglobal.com/showcase/sodefi-k8xig",
+    "eventSlug": "spacewarp",
+    "title": "SoDeFi",
+    "tagline": "Token gated implementation of a DATA DAO for wellness. Sleep to Earn!!!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SoDeFi",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "e5wkq",
+    "slug": "filesaver",
+    "url": "https://ethglobal.com/showcase/filesaver-e5wkq",
+    "eventSlug": "spacewarp",
+    "title": "FileSaver",
+    "tagline": "FileSaver is a fully decentralized drive for permanent file storage, accessible for both public and private use. Store your files with confidence, knowing they will be stored indefinitely.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "9zj01",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "FileSaver",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔥 Filecoin & IPFS — 🏊 FVM Jetpacks",
+        "🏆 FVM Space Warp Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "s6fgn",
+    "slug": "dants",
+    "url": "https://ethglobal.com/showcase/dants-s6fgn",
+    "eventSlug": "spacewarp",
+    "title": "Dants",
+    "tagline": "A collaborative platform to allow data engineers to create and automate data normalization that can be then use by data analysts",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x2bo0"
+    ],
+    "detail": {
+      "title": "Dants",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "5️⃣ Lighthouse — Top 5"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "2yka2",
+    "slug": "ninja-dash",
+    "url": "https://ethglobal.com/showcase/ninja-dash-2yka2",
+    "eventSlug": "spacewarp",
+    "title": "Ninja Dash",
+    "tagline": "Ninja Dash is amazing platformer game loaded with FVM web3 features and full of fun.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Ninja Dash",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 FVM Space Warp Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "zdk29",
+    "slug": "collectifdao",
+    "url": "https://ethglobal.com/showcase/collectifdao-zdk29",
+    "eventSlug": "spacewarp",
+    "title": "CollectifDAO",
+    "tagline": "CollectifDAO is a non-custodial liquid staking protocol on Filecoin",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "9zj01",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "CollectifDAO",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🛸 Filecoin & IPFS — 🥇 FVM Spaceships",
+        "🏆 FVM Space Warp Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "qnxjn",
+    "slug": "filauth",
+    "url": "https://ethglobal.com/showcase/filauth-qnxjn",
+    "eventSlug": "spacewarp",
+    "title": "filAuth",
+    "tagline": "FilAuth is an Identity and Access Management platform for businesses built on the Filecoin Ethereum Virtual Machine. Our solution makes it easier to manage access to proprietary systems and software.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "filAuth",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "3pwk8",
+    "slug": "fvm-medicare",
+    "url": "https://ethglobal.com/showcase/fvm-medicare-3pwk8",
+    "eventSlug": "spacewarp",
+    "title": "FVM Medicare",
+    "tagline": "A basic application that helps user retrieve and share their medical records on FVM.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FVM Medicare",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "okm1q",
+    "slug": "artifactsdao",
+    "url": "https://ethglobal.com/showcase/artifactsdao-okm1q",
+    "eventSlug": "spacewarp",
+    "title": "ArtifactsDAO",
+    "tagline": "ArtifactsDAO : DataDAO for DeSci Projects build on top of FVM",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ArtifactsDAO",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "k15vu",
+    "slug": "legacy",
+    "url": "https://ethglobal.com/showcase/legacy-k15vu",
+    "eventSlug": "spacewarp",
+    "title": "LEGACY",
+    "tagline": "LEGACY seeks to preserve humanity's history and our individual legacies, \"forever\", through inter-connected memoirs and stories",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "LEGACY",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "zo37t",
+    "slug": "cosmoway",
+    "url": "https://ethglobal.com/showcase/cosmoway-zo37t",
+    "eventSlug": "spacewarp",
+    "title": "Cosmoway",
+    "tagline": "An fully on-chain file access control protocol on FVM and toolkits",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Cosmoway",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "7s78d",
+    "slug": "smblender",
+    "url": "https://ethglobal.com/showcase/smblender-7s78d",
+    "eventSlug": "spacewarp",
+    "title": "SMBLender",
+    "tagline": "SMB Lender is a platform to streamline the lending process for Small-medium sized businesses powered through Filecoin’s FVM.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SMBLender",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "nom3v",
+    "slug": "lytdao",
+    "url": "https://ethglobal.com/showcase/lytdao-nom3v",
+    "eventSlug": "spacewarp",
+    "title": "LytDAO",
+    "tagline": "A DataDAO that enables users to monetise their browsing history.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "LytDAO",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "12yqm",
+    "slug": "fevm-portal",
+    "url": "https://ethglobal.com/showcase/fevm-portal-12yqm",
+    "eventSlug": "spacewarp",
+    "title": "fevm portal",
+    "tagline": "i made a small site where i can have everything regarding fevm in one place",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "omyxt"
+    ],
+    "detail": {
+      "title": "fevm portal",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔟 Spheron — Top 10"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "wiumi",
+    "slug": "everfile",
+    "url": "https://ethglobal.com/showcase/everfile-wiumi",
+    "eventSlug": "spacewarp",
+    "title": "EverFile",
+    "tagline": "Store your files permanently in FileCoin blockchain with EverFile cloud drive",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "EverFile",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "153wj",
+    "slug": "poliswap",
+    "url": "https://ethglobal.com/showcase/poliswap-153wj",
+    "eventSlug": "spacewarp",
+    "title": "PoliSwap",
+    "tagline": "A service exchange platform where users can pay and get paid using Filecoin for services rendered.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PoliSwap",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "9wo9b",
+    "slug": "w3flix",
+    "url": "https://ethglobal.com/showcase/w3flix-9wo9b",
+    "eventSlug": "spacewarp",
+    "title": "W3Flix",
+    "tagline": "Decentralised content streaming platform with abilities to rent, subscribe and purchase audio/video content.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "W3Flix",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "meyhp",
+    "slug": "toshare",
+    "url": "https://ethglobal.com/showcase/toshare-meyhp",
+    "eventSlug": "spacewarp",
+    "title": "ToShare",
+    "tagline": "oshare is a project management platform offering DeFi services through its escrow smart contract, employment tokenization, and efficient communication channels.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ToShare",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "xbygf",
+    "slug": "myawesomeproject",
+    "url": "https://ethglobal.com/showcase/myawesomeproject-xbygf",
+    "eventSlug": "spacewarp",
+    "title": "Myawesomeproject",
+    "tagline": "Our decentralised messaging platform allows you to communicate securely and privately without relying on a central server or authority",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Myawesomeproject",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "6390m",
+    "slug": "data-sanctuary",
+    "url": "https://ethglobal.com/showcase/data-sanctuary-6390m",
+    "eventSlug": "spacewarp",
+    "title": "Data Sanctuary",
+    "tagline": "Data Sanctuary is a secure, decentralized file storage management system",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Data Sanctuary",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "js8ou",
+    "slug": "filnav",
+    "url": "https://ethglobal.com/showcase/filnav-js8ou",
+    "eventSlug": "spacewarp",
+    "title": "FilNav",
+    "tagline": "Find and compare the best decentralized storage providers on the Filecoin network with our easy-to-use tool. Discover providers based on your specific needs and ensure your data is in safe hands with our reputation and QoS systems.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "omyxt"
+    ],
+    "detail": {
+      "title": "FilNav",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔟 Spheron — Top 10"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "hu00j",
+    "slug": "filemarket",
+    "url": "https://ethglobal.com/showcase/filemarket-hu00j",
+    "eventSlug": "spacewarp",
+    "title": "FileMarket",
+    "tagline": "Online shop and storefronts constructor with focusing on store, sell, buy or send any files as NFT 2.0 with new Encrypted FileToken standard on FVM",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "FileMarket",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔥 Filecoin & IPFS — 🏊 FVM Jetpacks"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "dd1u8",
+    "slug": "guardian3",
+    "url": "https://ethglobal.com/showcase/guardian3-dd1u8",
+    "eventSlug": "spacewarp",
+    "title": "Guardian3",
+    "tagline": "Guardian3 provides secure communication between sources(whistleblowers) and journalists by using web3 technology to encrypt messages and documents and store them on FVM blockchain. The service aims to protect the anonymity of sources and ensure secure storage of communications.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Guardian3",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔥 Filecoin & IPFS — 🏊 FVM Jetpacks"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "vtvnm",
+    "slug": "ustore",
+    "url": "https://ethglobal.com/showcase/ustore-vtvnm",
+    "eventSlug": "spacewarp",
+    "title": "Ustore",
+    "tagline": "UStore is a perpetual storage DAO for communities of DIY enthusiasts",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Ustore",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "ms3y8",
+    "slug": "foo-protocol",
+    "url": "https://ethglobal.com/showcase/foo-protocol-ms3y8",
+    "eventSlug": "spacewarp",
+    "title": "Foo Protocol",
+    "tagline": "A decentralised exchange on the Filecoin blockchain, complete with it's own cross-chain bridge, notification feature implemented with Push Protocol, and hosted on the Spheron decentralised server",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Foo Protocol",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔥 Filecoin & IPFS — 🏊 FVM Jetpacks"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "282zk",
+    "slug": "datahotpot",
+    "url": "https://ethglobal.com/showcase/datahotpot-282zk",
+    "eventSlug": "spacewarp",
+    "title": "Datahotpot",
+    "tagline": "Datahotpot - The future of data ownership. Tokenize your datasets as NFTs, monetize and sell with royalties. Join our data marketplace and take control of your data's value today!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x2bo0"
+    ],
+    "detail": {
+      "title": "Datahotpot",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "5️⃣ Lighthouse — Top 5"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "oa5nc",
+    "slug": "bashfile",
+    "url": "https://ethglobal.com/showcase/bashfile-oa5nc",
+    "eventSlug": "spacewarp",
+    "title": "BashFile",
+    "tagline": "BashFile allows users to store their files on the decentralized network for lifetime at a fixed price.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "BashFile",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "fga5u",
+    "slug": "cretodus",
+    "url": "https://ethglobal.com/showcase/cretodus-fga5u",
+    "eventSlug": "spacewarp",
+    "title": "Cretodus",
+    "tagline": "A decentralized data marketplace where any users can upload any data they want to keep it on Filecoin network for data preserving.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Cretodus",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔥 Filecoin & IPFS — 🏊 FVM Jetpacks"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "ijttb",
+    "slug": "authorize",
+    "url": "https://ethglobal.com/showcase/authorize-ijttb",
+    "eventSlug": "spacewarp",
+    "title": "AUTHORize",
+    "tagline": "A decentralized book publishing site for authors, creative writers and readers",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x2bo0"
+    ],
+    "detail": {
+      "title": "AUTHORize",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "5️⃣ Lighthouse — Top 5"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "70uua",
+    "slug": "memo",
+    "url": "https://ethglobal.com/showcase/memo-70uua",
+    "eventSlug": "spacewarp",
+    "title": "Memo",
+    "tagline": "At memo, we offer encrypted storage and token gated access. A user can upload a file, and allow token holders to download the file.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Memo",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "ziqyq",
+    "slug": "anoodfi",
+    "url": "https://ethglobal.com/showcase/anoodfi-ziqyq",
+    "eventSlug": "spacewarp",
+    "title": "anoodfi",
+    "tagline": "Anood is a crypto-synthetic trading protocol that uses a price feed and a liquidity pool to make markets",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "anoodfi",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "purj5",
+    "slug": "the-eden",
+    "url": "https://ethglobal.com/showcase/the-eden-purj5",
+    "eventSlug": "spacewarp",
+    "title": "The Eden",
+    "tagline": "The live-streaming platform only focus on Web3 projects, specially for Web3 gaming, NFT collection and AMA conference",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "The Eden",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "ir7r1",
+    "slug": "spatialdao",
+    "url": "https://ethglobal.com/showcase/spatialdao-ir7r1",
+    "eventSlug": "spacewarp",
+    "title": "SpatialDAO",
+    "tagline": "The Spatial DAO is a blockchain ecosystem built for storing geospatial and weather data on blockchain",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SpatialDAO",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "h86v7",
+    "slug": "miner-dealer-reputation-system",
+    "url": "https://ethglobal.com/showcase/miner-dealer-reputation-system-h86v7",
+    "eventSlug": "spacewarp",
+    "title": "Miner Dealer - Reputation System",
+    "tagline": "The reputation system for SPs is an important reference to make storage and recovery deals in the Filecoin system and is a useful tool for the different players that participate in it. Through a mathematical model applied to the storage provider’s",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Miner Dealer - Reputation System",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "w87wm",
+    "slug": "podship",
+    "url": "https://ethglobal.com/showcase/podship-w87wm",
+    "eventSlug": "spacewarp",
+    "title": "PodShip",
+    "tagline": "PodShip is a Decentralized Podcast Sharing & Streaming Platform. With the power of NFTs, it empowers podcasters to take control of their content and monetize their creations. #PodcastNFTs",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "10a1v"
+    ],
+    "detail": {
+      "title": "PodShip",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Push Protocol — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "3dk7t",
+    "slug": "fvm-lending-protocol",
+    "url": "https://ethglobal.com/showcase/fvm-lending-protocol-3dk7t",
+    "eventSlug": "spacewarp",
+    "title": "FVM Lending Protocol",
+    "tagline": "This project is a lending protocol for Filecoin Storage Provider. Anyone can lend a loan to Storage Providers by depositing FIL into the protocol. To decries the risk of default, SPs are needed to be added to whitelist for borrowing.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FVM Lending Protocol",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "911b4",
+    "slug": "digital-receipt-nft",
+    "url": "https://ethglobal.com/showcase/digital-receipt-nft-911b4",
+    "eventSlug": "spacewarp",
+    "title": "Digital Receipt NFT",
+    "tagline": "A Dapp to issue receipts as NFT and reduce paper receipts.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Digital Receipt NFT",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "wuxrg",
+    "slug": "ficave",
+    "url": "https://ethglobal.com/showcase/ficave-wuxrg",
+    "eventSlug": "spacewarp",
+    "title": "Ficave",
+    "tagline": "Ficave is a decentralised medical documentation system,built on filecoin’s storage network. Ficave is the first medical ledger on the blockchain,which makes it easy to upload,send,receive,and acess medical data’s on chain .",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Ficave",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "247pb",
+    "slug": "fitmint",
+    "url": "https://ethglobal.com/showcase/fitmint-247pb",
+    "eventSlug": "spacewarp",
+    "title": "FitMint",
+    "tagline": "A 7 minute A.I generated workout app that mints NFTs upon completing workouts",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FitMint",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "7pn6h",
+    "slug": "assurage",
+    "url": "https://ethglobal.com/showcase/assurage-7pn6h",
+    "eventSlug": "spacewarp",
+    "title": "Assurage",
+    "tagline": "Assurage is an insurance smart contract platform built on top of Filecoin EVM, which enables Storage Providers to obtain insurance that protects them from slashing penalties, so-called sector fault fees.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Assurage",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "rqgbz",
+    "slug": "chaincast",
+    "url": "https://ethglobal.com/showcase/chaincast-rqgbz",
+    "eventSlug": "spacewarp",
+    "title": "ChainCast",
+    "tagline": "Onchain storage and retrieval of post containing text and image using ipfs",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ChainCast",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "0h2r4",
+    "slug": "trantor",
+    "url": "https://ethglobal.com/showcase/trantor-0h2r4",
+    "eventSlug": "spacewarp",
+    "title": "Trantor",
+    "tagline": "We are creating a system for single smart-contract call file storing. It automates off-chain storage provider negotiations routine by tipping third-party agents. Single payment for all deals and auto prolongation included.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Trantor",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "0z779",
+    "slug": "emily-space-test",
+    "url": "https://ethglobal.com/showcase/emily-space-test-0z779",
+    "eventSlug": "spacewarp",
+    "title": "Emily_Space_Test",
+    "tagline": "--TestData----TestData----TestData----TestData----TestData----TestData",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Emily\\_Space\\_Test",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "c23jo",
+    "slug": "vstorage",
+    "url": "https://ethglobal.com/showcase/vstorage-c23jo",
+    "eventSlug": "spacewarp",
+    "title": "vStorage",
+    "tagline": "Store and manage your files and folders, own your content and share important information. We provide new web3 features with simple user interface for versioning files storage.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "vStorage",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "geca9",
+    "slug": "filend",
+    "url": "https://ethglobal.com/showcase/filend-geca9",
+    "eventSlug": "spacewarp",
+    "title": "FILend",
+    "tagline": "Decentralized undercollaterized lending protocol for Filecoin SPs. Lenders can stake their FIL to lending pools for SPs to borrow. SPs loan terms are based on lending pool characteristics and SP quality attributes.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FILend",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "3kz1g",
+    "slug": "data-spaces-for-education-and-skills",
+    "url": "https://ethglobal.com/showcase/data-spaces-for-education-and-skills-3kz1g",
+    "eventSlug": "spacewarp",
+    "title": "Data Spaces for Education & Skills",
+    "tagline": "Data space portal to facilitate the emergence of sovereign ecosystems of education and skills data in Europe",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Data Spaces for Education & Skills",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "272kp",
+    "slug": "greenquokka",
+    "url": "https://ethglobal.com/showcase/greenquokka-272kp",
+    "eventSlug": "spacewarp",
+    "title": "GreenQuokka",
+    "tagline": "Create, manage and share data while respecting your clients privacy and countries law!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GreenQuokka",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "jod02",
+    "slug": "amadeus-dao",
+    "url": "https://ethglobal.com/showcase/amadeus-dao-jod02",
+    "eventSlug": "spacewarp",
+    "title": "Amadeus DAO",
+    "tagline": "Amadeus is a Data DAO that serves to foster a decentralized database for music data.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Amadeus DAO",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "70g3b",
+    "slug": "zkaggle",
+    "url": "https://ethglobal.com/showcase/zkaggle-70g3b",
+    "eventSlug": "spacewarp",
+    "title": "ZKaggle",
+    "tagline": "Bounty platform for incentivized decentralized computing on FVM",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "x2bo0",
+      "9zj01",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "ZKaggle",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "5️⃣ Lighthouse — Top 5",
+        "🔥 Filecoin & IPFS — 🏊 FVM Jetpacks",
+        "🏆 FVM Space Warp Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "sjg16",
+    "slug": "peerdao",
+    "url": "https://ethglobal.com/showcase/peerdao-sjg16",
+    "eventSlug": "spacewarp",
+    "title": "PeerDAO",
+    "tagline": "A DataDAO for content creators and other users alike where video content proposals are made and DAO members vote on what should be accepted, these videos can only be viewed by the DAO members as well.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PeerDAO",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "6h3ck",
+    "slug": "fianansu",
+    "url": "https://ethglobal.com/showcase/fianansu-6h3ck",
+    "eventSlug": "spacewarp",
+    "title": "FiananSu",
+    "tagline": "Our project \"Fianansu\" completely focuses on creating and promoting DEFI space for the FVM ecosystem. Fianansu consists of the top DEFI products such as Decentralized exchange, Token Bridge and Overcollateralized lending all with in a single platform.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FiananSu",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "9w0hm",
+    "slug": "heroes-of-wallaby",
+    "url": "https://ethglobal.com/showcase/heroes-of-wallaby-9w0hm",
+    "eventSlug": "spacewarp",
+    "title": "Heroes of Wallaby",
+    "tagline": "Heroes Of Wallaby - Pixel Adventure Game with Staking and Rewards",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Heroes of Wallaby",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "o6oih",
+    "slug": "smart-notary-protocol",
+    "url": "https://ethglobal.com/showcase/smart-notary-protocol-o6oih",
+    "eventSlug": "spacewarp",
+    "title": "Smart-Notary-Protocol",
+    "tagline": "A Smart Notary Protocol to ease client onbording to Filecoin network and incentivize notaries to earn rewards making due diligence on clients. try it here ---> https://smart-notary-protocol.com/",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "omyxt"
+    ],
+    "detail": {
+      "title": "Smart-Notary-Protocol",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔟 Spheron — Top 10"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "cwf5h",
+    "slug": "coterie",
+    "url": "https://ethglobal.com/showcase/coterie-cwf5h",
+    "eventSlug": "spacewarp",
+    "title": "Coterie",
+    "tagline": "A platform that enables content creators get paid anonymously and interact with their subscribers in a safe and secure manner.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Coterie",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "yb2ge",
+    "slug": "safenet",
+    "url": "https://ethglobal.com/showcase/safenet-yb2ge",
+    "eventSlug": "spacewarp",
+    "title": "SafeNet",
+    "tagline": "Decentralized disaster recovery platform, a portal for organizing efforts and resources to fight natural disaster events.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SafeNet",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "9getf",
+    "slug": "spinoza",
+    "url": "https://ethglobal.com/showcase/spinoza-9getf",
+    "eventSlug": "spacewarp",
+    "title": "Spinoza",
+    "tagline": "Spinoza is a data dao that combines on-chain lending and amm, to provide undercollateralised loans",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Spinoza",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "nyj17",
+    "slug": "tradecentral",
+    "url": "https://ethglobal.com/showcase/tradecentral-nyj17",
+    "eventSlug": "spacewarp",
+    "title": "tradecentral",
+    "tagline": "A decentralized marketplace that utilizes the web3 platform and Lighthouse technology to enable secure and decentralized storage of all data and files related to the marketplace.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "tradecentral",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "5yfp4",
+    "slug": "carbon-file",
+    "url": "https://ethglobal.com/showcase/carbon-file-5yfp4",
+    "eventSlug": "spacewarp",
+    "title": "Carbon File",
+    "tagline": "Carbon file DAO to calculate the carbon sequestration in soil, convert into carbon credits based on data provided by farmers",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Carbon File",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "fu31n",
+    "slug": "web3tube",
+    "url": "https://ethglobal.com/showcase/web3tube-fu31n",
+    "eventSlug": "spacewarp",
+    "title": "Web3Tube",
+    "tagline": "Web3Tube is a social media platform to create, share and watch videos, without worrying about their privacy.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Web3Tube",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "0u51a",
+    "slug": "kolo-dao-auction-for-sensible-information",
+    "url": "https://ethglobal.com/showcase/kolo-dao-auction-for-sensible-information-0u51a",
+    "eventSlug": "spacewarp",
+    "title": "kolo: DAO auction for sensible information",
+    "tagline": "Censorship resistant trading platform for sensitive information with transparent notary mechanics. Organize auctions, tenders, p2p-sales for exclusive content or services. Crowdfund DeScience projects or online meetings with celebrities. Trade files, storage, computing or access.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x2bo0"
+    ],
+    "detail": {
+      "title": "kolo: DAO auction for sensible information",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "5️⃣ Lighthouse — Top 5"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "cxi1y",
+    "slug": "ennie",
+    "url": "https://ethglobal.com/showcase/ennie-cxi1y",
+    "eventSlug": "spacewarp",
+    "title": "Ennie",
+    "tagline": "Building a dApp around the Ennie-energy -solution, heading to the productive dataDAO",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Ennie",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "t88y8",
+    "slug": "amphi",
+    "url": "https://ethglobal.com/showcase/amphi-t88y8",
+    "eventSlug": "spacewarp",
+    "title": "Amphi",
+    "tagline": "Amphi is a decentralized intelligent language service marketplace. Solve the translation needs of web3 projects like DAO, Gamefi etc, and become the best choice for Web2 translators to join Web3.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Amphi",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "b18vq",
+    "slug": "gov-proposal-editor",
+    "url": "https://ethglobal.com/showcase/gov-proposal-editor-b18vq",
+    "eventSlug": "spacewarp",
+    "title": "Gov Proposal Editor",
+    "tagline": "Gov Proposal Editor simplifies the proposal submission process leveraging Web3.Storage (IPFS + Filecoin), makes it more adapted to Gov (Governor + ERC-721) and also intends to add a privacy layer thanks to Medusa Network.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Gov Proposal Editor",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "fdo7k",
+    "slug": "filestock",
+    "url": "https://ethglobal.com/showcase/filestock-fdo7k",
+    "eventSlug": "spacewarp",
+    "title": "Filestock",
+    "tagline": "Our platform uses blockchain technology to protect and sell digital images. It ensures that photographers are fairly compensated for their work and that the rights to the images are clearly represented. It's a Web3 take on stock photography",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Filestock",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔥 Filecoin & IPFS — 🏊 FVM Jetpacks"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "206em",
+    "slug": "cosmic-chicken",
+    "url": "https://ethglobal.com/showcase/cosmic-chicken-206em",
+    "eventSlug": "spacewarp",
+    "title": "Cosmic Chicken",
+    "tagline": "Provide undercollateralized lending to Storage Providers using Chicken Bond mechanism",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "9zj01",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Cosmic Chicken",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Filecoin & IPFS — 🥇 DeFi Rockets",
+        "🏆 FVM Space Warp Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "cpk19",
+    "slug": "splychain",
+    "url": "https://ethglobal.com/showcase/splychain-cpk19",
+    "eventSlug": "spacewarp",
+    "title": "Splychain",
+    "tagline": "An on-chain delivery  tracking application for orders which allows for tamper-proof and transparent tracking of orders through its delivery life cycle.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Splychain",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "gwb6g",
+    "slug": "onelink",
+    "url": "https://ethglobal.com/showcase/onelink-gwb6g",
+    "eventSlug": "spacewarp",
+    "title": "OneLink",
+    "tagline": "One link to create a own customizable landing page with links and services to their various online platforms and resources with cool features.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "OneLink",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "hakc2",
+    "slug": "datalink-dao",
+    "url": "https://ethglobal.com/showcase/datalink-dao-hakc2",
+    "eventSlug": "spacewarp",
+    "title": "DataLink DAO",
+    "tagline": "DataLink DAO utilizes zero-knowledge technology, oracles, and a monetized data-sharing infrastructure to create the future of identity and data validation.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DataLink DAO",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "ukw1r",
+    "slug": "spacetimedao",
+    "url": "https://ethglobal.com/showcase/spacetimedao-ukw1r",
+    "eventSlug": "spacewarp",
+    "title": "SpacetimeDAO",
+    "tagline": "Data DAO to incentivize citizen coordination with storage deals",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SpacetimeDAO",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "i4jez",
+    "slug": "spatialdao",
+    "url": "https://ethglobal.com/showcase/spatialdao-i4jez",
+    "eventSlug": "spacewarp",
+    "title": "spatialDAO",
+    "tagline": "SpatialDAO is a platform that allows organizations to create and monetize their own dataDAOs (Decentralized Autonomous Organizations) using the Filecoin Ethereum Virtual Machine (FEVM) and the Orbis Protocol as a social layer.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "omyxt"
+    ],
+    "detail": {
+      "title": "spatialDAO",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔟 Spheron — Top 10"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "23fge",
+    "slug": "ballotbox",
+    "url": "https://ethglobal.com/showcase/ballotbox-23fge",
+    "eventSlug": "spacewarp",
+    "title": "Ballotbox",
+    "tagline": "A zkDataDao capable of remarketing data and reputation systems for solo or collected groups. Ballot box automates data sharing and distribution through a smart contract.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Ballotbox",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "231fe",
+    "slug": "sukaverse",
+    "url": "https://ethglobal.com/showcase/sukaverse-231fe",
+    "eventSlug": "spacewarp",
+    "title": "SukaVerse",
+    "tagline": "A collaboration tool for 3D artists to work on a large project(NFT, Game, Movie, or Industrial design), with a git-like capability to keep history and reuse assets from other users.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SukaVerse",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "hovma",
+    "slug": "dagobah",
+    "url": "https://ethglobal.com/showcase/dagobah-hovma",
+    "eventSlug": "spacewarp",
+    "title": "Dagobah",
+    "tagline": "Credit-default swap for client, storage provider and risk taker in Filecoin.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Dagobah",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "c8ey3",
+    "slug": "labio",
+    "url": "https://ethglobal.com/showcase/labio-c8ey3",
+    "eventSlug": "spacewarp",
+    "title": "Labio",
+    "tagline": "A dapp where scientists can save, share and publish their papers with corresponding data. Including profile page and access control for their papers/data for eg. peer reviewers and colleagues.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Labio",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "rfsxm",
+    "slug": "file-genie",
+    "url": "https://ethglobal.com/showcase/file-genie-rfsxm",
+    "eventSlug": "spacewarp",
+    "title": "File Genie",
+    "tagline": "An interface for users to manage and share their files in a decentralised storage system and create and deploy NFTs and Collections easily.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "File Genie",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "y30fw",
+    "slug": "fvm-rooster-bet",
+    "url": "https://ethglobal.com/showcase/fvm-rooster-bet-y30fw",
+    "eventSlug": "spacewarp",
+    "title": "FVM Rooster Bet",
+    "tagline": "Get ready for a thrilling betting experience with our new game inspired by the classic chicken run. Watch live streams and place bets on the action using TFIL tokens on the Filecoin Hyperspace Testnet. Enjoy a secure, transparent, and decentralized platform.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FVM Rooster Bet",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "g1v77",
+    "slug": "stc-dpki",
+    "url": "https://ethglobal.com/showcase/stc-dpki-g1v77",
+    "eventSlug": "spacewarp",
+    "title": "STC-DPKI",
+    "tagline": "Decentralized PKI infrastructure to increase application trust.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "STC-DPKI",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "9mk1g",
+    "slug": "file-bridge",
+    "url": "https://ethglobal.com/showcase/file-bridge-9mk1g",
+    "eventSlug": "spacewarp",
+    "title": "File Bridge",
+    "tagline": "File Bridge is a set of smart contracts combined with a website to let people bridge their tokens and NFT from filecoin blockchain to any other!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "File Bridge",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "aio8h",
+    "slug": "vision-x",
+    "url": "https://ethglobal.com/showcase/vision-x-aio8h",
+    "eventSlug": "spacewarp",
+    "title": "VISION-X",
+    "tagline": "A fully decentralized live streaming and creator platform built using Livepeer.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "mdb6w"
+    ],
+    "detail": {
+      "title": "VISION-X",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Livepeer — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "q7j1h",
+    "slug": "hatcherydao",
+    "url": "https://ethglobal.com/showcase/hatcherydao-q7j1h",
+    "eventSlug": "spacewarp",
+    "title": "HatcheryDAO",
+    "tagline": "A token Gated DAO for Startups to promote their protocol and Investor to invest and buy/sell startup's initial Datas.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "omyxt",
+      "v693n",
+      "mdb6w",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "HatcheryDAO",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔟 Spheron — Top 10",
+        "🥈 Huddle01 — Best Use",
+        "🥇 Livepeer — Best Use",
+        "🔥 Filecoin & IPFS — 🏊 FVM Jetpacks"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "6kiwb",
+    "slug": "shareit",
+    "url": "https://ethglobal.com/showcase/shareit-6kiwb",
+    "eventSlug": "spacewarp",
+    "title": "ShareIt",
+    "tagline": "This dApp is used for storing files and also can be used for sharing files.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ShareIt",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "1nwkw",
+    "slug": "go-fvm-sdk",
+    "url": "https://ethglobal.com/showcase/go-fvm-sdk-1nwkw",
+    "eventSlug": "spacewarp",
+    "title": "go-fvm-sdk",
+    "tagline": "go-fvm-sdk enables GO developers to write FVM contracts in TinyGo.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "go-fvm-sdk",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "xyhnp",
+    "slug": "decentralized-development-protocol",
+    "url": "https://ethglobal.com/showcase/decentralized-development-protocol-xyhnp",
+    "eventSlug": "spacewarp",
+    "title": "Decentralized Development Protocol",
+    "tagline": "DDP is made to give developers the freedom to work on activities and projects they are passionate about. The trust in the system is shared across all actors, which minimizes the possibility of poor quality of work.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Decentralized Development Protocol",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "bb37w",
+    "slug": "bookkeeper",
+    "url": "https://ethglobal.com/showcase/bookkeeper-bb37w",
+    "eventSlug": "spacewarp",
+    "title": "Bookkeeper",
+    "tagline": "Bookkeeper uses alternative data for sustainable women-owned small & medium-sized businesses to improve credit scoring, helping banks & financial institutions make informed & equitable lending decisions while reaching a new market of unscorable applicant",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Bookkeeper",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "aa0pn",
+    "slug": "spex-a-storage-provider-exchange",
+    "url": "https://ethglobal.com/showcase/spex-a-storage-provider-exchange-aa0pn",
+    "eventSlug": "spacewarp",
+    "title": "SPex - A Storage Provider Exchange",
+    "tagline": "SPex is an exchange for storage providers to transfer their ownership, beneficiary or any other potential swap opportunities. Unlike other financial exchanges that dominate with tokens, SPex focus on meeting the needs of SPs to increase liquidity, interaction and interoperability",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "SPex - A Storage Provider Exchange",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔥 Filecoin & IPFS — 🏊 FVM Jetpacks"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "d4asb",
+    "slug": "blockenberg",
+    "url": "https://ethglobal.com/showcase/blockenberg-d4asb",
+    "eventSlug": "spacewarp",
+    "title": "Blockenberg",
+    "tagline": "Blockenberg: Decentralized headless CMS built on Webnative. We provide the content creation interface for your",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Blockenberg",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "m3fs3",
+    "slug": "fill-liquidity-pool-for-storage-providers",
+    "url": "https://ethglobal.com/showcase/fill-liquidity-pool-for-storage-providers-m3fs3",
+    "eventSlug": "spacewarp",
+    "title": "FILL Liquidity Pool for Storage Providers",
+    "tagline": "FILL is a liquidity pool that will be implemented on FVM (Filecoin Virtual Machine) to facilitate a market for FIL token holders to deposit for passive income, and for SPs to borrow FIL for storage providing.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "FILL Liquidity Pool for Storage Providers",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🚀 Filecoin & IPFS — 🥇 DeFi Rockets"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "3re0o",
+    "slug": "de-wordpress-fevm-lighthouse",
+    "url": "https://ethglobal.com/showcase/de-wordpress-fevm-lighthouse-3re0o",
+    "eventSlug": "spacewarp",
+    "title": "de-wordpress-fevm-lighthouse",
+    "tagline": "With SellX3, like WordPress but in Web3, anyone can build their own small business in Web3 with some clicks and even with the freedom to customize their whole web3 DApp!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "de-wordpress-fevm-lighthouse",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔥 Filecoin & IPFS — 🏊 FVM Jetpacks"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "vbqh8",
+    "slug": "fil-peggy",
+    "url": "https://ethglobal.com/showcase/fil-peggy-vbqh8",
+    "eventSlug": "spacewarp",
+    "title": "FIL-Peggy",
+    "tagline": "FIL-Peggy is a series tools to let storage provider custody their miner to smart contract. It provides a trustless way to connect token holder and storage provider.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FIL-Peggy",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "6305m",
+    "slug": "evema",
+    "url": "https://ethglobal.com/showcase/evema-6305m",
+    "eventSlug": "spacewarp",
+    "title": "Evema",
+    "tagline": "This is a decentralized event booking platform, were users can create and manage events",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Evema",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "87kp1",
+    "slug": "filfi-free-your-filecoin-assets",
+    "url": "https://ethglobal.com/showcase/filfi-free-your-filecoin-assets-87kp1",
+    "eventSlug": "spacewarp",
+    "title": "FilFi - free your Filecoin assets",
+    "tagline": "Filfi is an open source liquidity agreement. With the help of FEVM, OpenZeppelin related contracts and upgrade components, a callable solution library of built-in miners and market API supported by Zondax, this protocol mainly implements lending services",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FilFi - free your Filecoin assets",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  },
+  {
+    "id": "jvhhb",
+    "slug": "datahaus",
+    "url": "https://ethglobal.com/showcase/datahaus-jvhhb",
+    "eventSlug": "spacewarp",
+    "title": "DataHaus",
+    "tagline": "DataHaus is a decentralised data economy, built on Filecoin, which provides a reliable web3 data foundation to efficiently handle all data types and uses cases.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "DataHaus",
+      "eventName": "FVM Space Warp",
+      "eventSlug": "spacewarp",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔥 Filecoin & IPFS — 🏊 FVM Jetpacks"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.431Z"
+  }
+]
