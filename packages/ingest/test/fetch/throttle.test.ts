@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
-import { readConfig } from "../src/config.js";
-import { Throttle } from "../src/throttle.js";
-import { FakeClock } from "./helpers.js";
+import { readConfig } from "../../src/config/settings.js";
+import { Throttle } from "../../src/fetch/throttle.js";
+import { FakeClock } from "../helpers.js";
 
 describe("Throttle", () => {
   it("2200ms 未満の間隔は作れない", () => {

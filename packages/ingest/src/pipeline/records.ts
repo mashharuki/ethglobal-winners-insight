@@ -1,9 +1,9 @@
 import type { IngestReport, ListCard, ProjectDetail, ProjectRecord } from "@ewi/shared";
-import { FINALIST_ORG_ID } from "./config.js";
-import type { DetailFetchResult } from "./details.js";
-import type { ScrapeResult } from "./fetcher.js";
-import { parseListHtml } from "./listPages.js";
-import { parseDetailMarkdown } from "./parseDetail.js";
+import { FINALIST_ORG_ID } from "../config/settings.js";
+import type { DetailFetchResult } from "../fetch/details.js";
+import type { ScrapeResult } from "../fetch/fetcher.js";
+import { parseDetailMarkdown } from "../parse/parseDetail.js";
+import { parseListHtml } from "../parse/parseList.js";
 
 /** 賞ロゴが 1 つでも付いたカード（ファイナリストを含む）を受賞作とみなす。 */
 export function isWinnerCard(card: ListCard): boolean {

@@ -1,11 +1,11 @@
 import type { IngestReport, ProjectDetail, ProjectRecord } from "@ewi/shared";
-import type { DetailFetchResult } from "./details.js";
-import { fetchDetailsSequential } from "./details.js";
-import type { PageFetcher } from "./fetcher.js";
-import { crawlEventList } from "./listPages.js";
-import { parseDetailMarkdown } from "./parseDetail.js";
-import { buildRecords, buildReport, isWinnerCard } from "./pipeline.js";
-import type { RawStore } from "./rawStore.js";
+import type { DetailFetchResult } from "../fetch/details.js";
+import { fetchDetailsSequential } from "../fetch/details.js";
+import type { PageFetcher } from "../fetch/fetcher.js";
+import { crawlEventList } from "../fetch/listPages.js";
+import { parseDetailMarkdown } from "../parse/parseDetail.js";
+import type { RawStore } from "../storage/rawStore.js";
+import { buildRecords, buildReport, isWinnerCard } from "./records.js";
 
 export interface IngestOptions {
   eventSlug: string;

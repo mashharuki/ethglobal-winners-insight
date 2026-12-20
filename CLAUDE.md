@@ -12,7 +12,7 @@ pnpm lint         # Biome。整形は pnpm format
 pnpm knip         # 未使用のファイル・export・依存
 pnpm run jscpd    # コードの重複検出。重複率 3% 超で失敗。設定は .jscpd.json（noTips で宣伝表示を抑止）
 pnpm test         # vitest（全パッケージ）
-pnpm --filter @ewi/ingest exec vitest run test/parseDetail.test.ts   # 1 ファイルだけ
+pnpm --filter @ewi/ingest exec vitest run test/parse/parseDetail.test.ts   # 1 ファイルだけ
 
 pnpm ingest <ingest|reparse|load|summary> [--event lisbon2026]       # CLI。詳細は README
 ```
@@ -44,7 +44,7 @@ docs/             M0 調査メモ、記事の下書き
 
 依存は `shared ← db ← ingest` の一方向。`db` から `ingest` を import しない。
 
-取り込みの流れ: `listPages.ts`（一覧 HTML → カード）→ `details.ts`（受賞作の詳細 Markdown）→ `parseDetail.ts`（Winner of を分解）→ `pipeline.ts`（レコードとレポート）→ `output.ts`（data/）→ `@ewi/db`（Postgres）。生データは `rawStore.ts` が `raw/<日付>/<大会>/` に保存し、`reparse` で通信なしに解析し直せる。
+取り込みは `packages/ingest/src/pipeline/ingest.ts` で制御する。`config/` に大会一覧と実行設定、`fetch/` に通信とページ巡回、`parse/` に一覧 HTML・詳細 Markdown の解析を置く。`pipeline/records.ts` でレコードとレポートを組み立て、`storage/` で raw/ と data/ を読み書きする。`reparse` は通信せず保存済みデータを再解析する。
 
 ## 守ること（例外なし）
 

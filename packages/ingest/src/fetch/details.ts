@@ -1,6 +1,6 @@
 import type { ListCard } from "@ewi/shared";
 import ContextDev from "context.dev";
-import { DEFAULT_MAX_AGE_MS } from "./config.js";
+import { DEFAULT_MAX_AGE_MS } from "../config/settings.js";
 import type { PageFetcher } from "./fetcher.js";
 import type { Clock } from "./throttle.js";
 import { systemClock } from "./throttle.js";

@@ -3,17 +3,17 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
 import { connect, loadEvents, migrate } from "@ewi/db";
-import { readConfig } from "./config.js";
-import { fetchDetailsBatch } from "./details.js";
-import { EVENTS } from "./events.js";
-import { ContextDevFetcher } from "./fetcher.js";
-import { runIngest } from "./ingest.js";
-import { ListPageError } from "./listPages.js";
-import { readDataset, readEventDatasets, writeDataset } from "./output.js";
-import { buildRecords, buildReport, isWinnerCard, reparse } from "./pipeline.js";
-import { RawStore } from "./rawStore.js";
-import { summarize, summaryToMarkdown } from "./summary.js";
-import { Throttle } from "./throttle.js";
+import { EVENTS } from "./config/events.js";
+import { readConfig } from "./config/settings.js";
+import { fetchDetailsBatch } from "./fetch/details.js";
+import { ContextDevFetcher } from "./fetch/fetcher.js";
+import { ListPageError } from "./fetch/listPages.js";
+import { Throttle } from "./fetch/throttle.js";
+import { runIngest } from "./pipeline/ingest.js";
+import { buildRecords, buildReport, isWinnerCard, reparse } from "./pipeline/records.js";
+import { summarize, summaryToMarkdown } from "./pipeline/summary.js";
+import { readDataset, readEventDatasets, writeDataset } from "./storage/output.js";
+import { RawStore } from "./storage/rawStore.js";
 
 /** 既定の対象大会。受賞の印が一覧に出ている直近の大会（2026-12 時点）。 */
 const DEFAULT_EVENT = "lisbon2026";

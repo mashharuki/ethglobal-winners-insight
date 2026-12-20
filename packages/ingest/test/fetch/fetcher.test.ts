@@ -1,8 +1,8 @@
 import { describe, expect, it, vi } from "vitest";
-import { ContextDevFetcher } from "../src/fetcher.js";
-import { crawlEventList } from "../src/listPages.js";
-import { Throttle } from "../src/throttle.js";
-import { FakeClock, fixture } from "./helpers.js";
+import { ContextDevFetcher } from "../../src/fetch/fetcher.js";
+import { crawlEventList } from "../../src/fetch/listPages.js";
+import { Throttle } from "../../src/fetch/throttle.js";
+import { FakeClock, fixture } from "../helpers.js";
 
 const scrape = vi.hoisted(() => vi.fn());
 vi.mock("context.dev", () => ({

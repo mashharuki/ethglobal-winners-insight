@@ -25,8 +25,8 @@ export interface RuntimeConfig {
 
 /**
  * 設定を環境変数から読み込むメソッド
- * @param env 
- * @returns 
+ * @param env
+ * @returns
  */
 export function readConfig(env: NodeJS.ProcessEnv = process.env): RuntimeConfig {
   const rawInterval = env.REQUEST_INTERVAL_MS?.trim();

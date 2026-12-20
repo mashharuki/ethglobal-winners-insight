@@ -73,7 +73,7 @@ pnpm ingest summary --event lisbon2026
 
 ### 全大会の一括取得
 
-[大会一覧](packages/ingest/src/events.ts) に登録した72大会を順番に処理します。新しい大会は Showcase の slug を一覧に追加してください。以下は目的別のコマンドです。
+[大会一覧](packages/ingest/src/config/events.ts) に登録した72大会を順番に処理します。新しい大会は Showcase の slug を一覧に追加してください。以下は目的別のコマンドです。
 
 ```bash
 # 全大会の作品一覧だけ
@@ -153,7 +153,14 @@ packages/
     migrations/  Postgres のスキーマ変更（ファイル名順に実行）
     query/       投入用の SQL（テスト専用は query/test/）
     src/         SQL の読み込みと投入処理
-  ingest/     取り込み（一覧・詳細の取得、解析、保存、集計）と CLI
+  ingest/
+    src/cli.ts     コマンドの入口
+    src/config/    大会一覧と実行設定
+    src/fetch/     Context.dev 通信、ページ巡回、リクエスト間隔の制御
+    src/parse/     一覧 HTML と詳細 Markdown の解析
+    src/pipeline/  取り込み、再解析、レポート作成と集計
+    src/storage/   raw/ と data/ の読み書き
+    test/          取得・解析のテスト、結合テスト、架空のデータ
 docs/         調査メモと記事の下書き
 ```
 

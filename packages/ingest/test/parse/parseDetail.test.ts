@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { parseDetailMarkdown, parsePrizeLine } from "../src/parseDetail.js";
-import { fixture } from "./helpers.js";
+import { parseDetailMarkdown, parsePrizeLine } from "../../src/parse/parseDetail.js";
+import { fixture } from "../helpers.js";
 
 describe("parsePrizeLine", () => {
   it("スポンサー・賞名・順位に分ける", () => {

@@ -1,8 +1,8 @@
 import { readFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import type { PageFetcher, ScrapeRequest, ScrapeResult } from "../src/fetcher.js";
-import type { Clock } from "../src/throttle.js";
+import type { PageFetcher, ScrapeRequest, ScrapeResult } from "../src/fetch/fetcher.js";
+import type { Clock } from "../src/fetch/throttle.js";
 
 const dir = path.join(path.dirname(fileURLToPath(import.meta.url)), "fixtures");
 export const fixture = (name: string) => readFileSync(path.join(dir, name), "utf8");

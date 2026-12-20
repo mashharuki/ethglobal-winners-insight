@@ -1,6 +1,6 @@
 import * as cheerio from "cheerio";
 import ContextDev from "context.dev";
-import { DEFAULT_MAX_AGE_MS } from "./config.js";
+import { DEFAULT_MAX_AGE_MS } from "../config/settings.js";
 import type { Throttle } from "./throttle.js";
 
 export interface ScrapeRequest {

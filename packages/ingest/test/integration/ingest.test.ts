@@ -2,13 +2,13 @@ import { mkdtemp } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
-import { runIngest } from "../src/ingest.js";
-import { buildListUrl } from "../src/listPages.js";
-import { readDataset, readReport, writeDataset } from "../src/output.js";
-import { buildRecords, reparse } from "../src/pipeline.js";
-import { RawStore } from "../src/rawStore.js";
-import { summarize, summaryToMarkdown } from "../src/summary.js";
-import { FakeFetcher, fixture } from "./helpers.js";
+import { buildListUrl } from "../../src/fetch/listPages.js";
+import { runIngest } from "../../src/pipeline/ingest.js";
+import { buildRecords, reparse } from "../../src/pipeline/records.js";
+import { summarize, summaryToMarkdown } from "../../src/pipeline/summary.js";
+import { readDataset, readReport, writeDataset } from "../../src/storage/output.js";
+import { RawStore } from "../../src/storage/rawStore.js";
+import { FakeFetcher, fixture } from "../helpers.js";
 
 const EVENT = "testville2099";
 const pages = () => ({

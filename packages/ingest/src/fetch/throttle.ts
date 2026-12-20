@@ -1,4 +1,4 @@
-import { MIN_REQUEST_INTERVAL_MS } from "./config.js";
+import { MIN_REQUEST_INTERVAL_MS } from "../config/settings.js";
 
 export interface Clock {
   now(): number;
