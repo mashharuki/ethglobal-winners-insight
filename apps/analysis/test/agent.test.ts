@@ -1,4 +1,4 @@
-import { mkdtemp, rm } from "node:fs/promises";
+import { mkdir, mkdtemp, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { BedrockRuntimeClient } from "@aws-sdk/client-bedrock-runtime";
@@ -9,6 +9,8 @@ import { expect, it, vi } from "vitest";
 import { instructions, parseOutput } from "../src/projects/agent.js";
 import { analyze, tagsFor } from "../src/projects/batch.js";
 import { contextFor } from "../src/projects/classify.js";
+import { scoreBatch, throttled } from "../src/projects/scoring.js";
+import { candidates, sample } from "../src/projects/selection.js";
 import { checkProject, save } from "../src/projects/store.js";
 
 const record: ProjectRecord = {
@@ -136,4 +138,103 @@ it("比較用の採点は明示した場合だけ受け入れ、資料不足の�
   expect(() => parseOutput(scored(4), true)).toThrow();
   expect(() => parseOutput(JSON.stringify(output), true, true)).toThrow();
   expect(instructions(true, true)).toContain("scores");
+});
+
+const trialRows = Array.from({ length: 10 }, (_, i) => ({
+  ...record,
+  id: "test" + i,
+  isWinner: i < 4,
+  isFinalist: false,
+}));
+const trialInsight = {
+  ...output,
+  review: { ...review, scores: { technicality: 3, originality: 4 } },
+};
+const fakeResponse = { insight: trialInsight, inputTokens: 1000, outputTokens: 500 };
+
+it("母集団の受賞比率に合わせ、ファイル順によらず同じ作品を選ぶ", () => {
+  const first = sample(trialRows, 5, "pilot");
+  expect(first).toHaveLength(5);
+  expect(first.filter((r) => r.isWinner)).toHaveLength(2);
+  expect(sample([...trialRows].reverse(), 5, "pilot")).toEqual(first);
+});
+it("受賞記録のない大会と詳細のない作品を比較対象から除く", async () => {
+  const dir = await mkdtemp(join(tmpdir(), "ewi-selection-"));
+  try {
+    for (const slug of ["a", "b"]) {
+      await mkdir(join(dir, slug));
+      await writeFile(
+        join(dir, slug, "projects.json"),
+        JSON.stringify(
+          trialRows.map((row, i) => ({
+            ...row,
+            eventSlug: slug,
+            isWinner: slug === "a" && i === 0,
+            detail: i === 0 ? null : row.detail,
+          })),
+        ),
+      );
+    }
+    expect(await candidates(dir, ["a", "b"], true)).toHaveLength(9);
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
+});
+it("採点時に辞書外タグを保存せず、範囲外の採点は拒否する", () => {
+  expect(
+    parseOutput(JSON.stringify({ ...trialInsight, tech: ["unknown", "Solidity"] }), true, true),
+  ).toEqual(trialInsight);
+  expect(
+    throttled(
+      new Error("sdk", { cause: Object.assign(new Error(), { name: "ThrottlingException" }) }),
+    ),
+  ).toBe(true);
+  expect(throttled(new Error("timeout"))).toBe(false);
+});
+it("並列数と予算を守り、再開時は成功分をキャッシュからDBに戻す", async () => {
+  const dir = await mkdtemp(join(tmpdir(), "ewi-scoring-"));
+  const save = vi.fn(async () => {});
+  const options = {
+    dir,
+    save,
+    concurrency: 2,
+    resume: true,
+    limit: 5,
+    retries: 0,
+    inputRate: 0.396,
+    outputRate: 3.311,
+  };
+  let active = 0,
+    peak = 0;
+  const run = vi.fn(async () => {
+    peak = Math.max(peak, ++active);
+    await new Promise((resolve) => setTimeout(resolve, 10));
+    active--;
+    return fakeResponse;
+  });
+  try {
+    await expect(scoreBatch(trialRows, { ...options, budget: 0.001 }, run)).rejects.toThrow("予算");
+    expect(run).not.toHaveBeenCalled();
+    await expect(scoreBatch(trialRows, { ...options, budget: 0.01 }, run)).rejects.toThrow("予算");
+    expect(run).toHaveBeenCalledTimes(1);
+    expect(await scoreBatch(trialRows, options, run)).toMatchObject({
+      completed: 5,
+      calls: 4,
+      cached: 1,
+      inputTokens: 4000,
+    });
+    expect(peak).toBe(2);
+    expect(await scoreBatch(trialRows, options, run)).toMatchObject({
+      completed: 5,
+      calls: 0,
+      cached: 5,
+    });
+    expect(run).toHaveBeenCalledTimes(5);
+    expect(save).toHaveBeenCalledTimes(11);
+    expect(await scoreBatch(trialRows, { ...options, resume: false, limit: 1 }, run)).toMatchObject(
+      { calls: 1, cached: 5 },
+    );
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
 });
