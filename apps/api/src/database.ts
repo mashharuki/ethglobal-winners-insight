@@ -1,6 +1,7 @@
 import { readQuery } from "@ewi/db/query";
 import type {
   AnnualTrend,
+  ChatPoint,
   DashboardSummary,
   EventRow,
   EventSummary,
@@ -15,6 +16,7 @@ import { connection } from "./connection.js";
 
 // ファイル名は固定し、リクエストの値はプレースホルダーにだけ渡す。
 const sql = {
+  topicRates: readQuery("api/topic-rates"),
   comparison: readQuery("api/comparison"),
   dashboard: readQuery("api/dashboard"),
   events: readQuery("api/events"),
@@ -67,6 +69,8 @@ export async function getSummary(eventSlug: string) {
 }
 
 export const queries = {
+  topicRates: (event: string | undefined, terms: string[]) =>
+    rows<ChatPoint>(sql.topicRates, [event, terms]),
   comparison: () =>
     rows<{ metric: string; label: string; sample: number; positive: number }>(sql.comparison),
   dashboard: async () => (await rows<DashboardSummary>(sql.dashboard))[0],
