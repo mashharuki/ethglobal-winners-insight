@@ -112,9 +112,33 @@ pnpm ingest load --all-events
 
 既定の対象は `lisbon2026` です。2026 年 12 月時点で、それより新しい大会（`tokyo2026`、`ethonline2026`、`mumbai` など）は一覧に賞ロゴがまだ付いておらず、受賞作を見分けられませんでした。受賞発表が反映されたら `--event` で指定してください。詳しくは [docs/m0-findings.md](docs/m0-findings.md) にまとめています。
 
-## 大会サマリー API
+## ダッシュボード API
 
-[Lambda](apps/api/src/handler.ts) は `GET /v1/events/{eventSlug}/summary` で、提出数・受賞作品数・ファイナリスト数・スポンサー賞を複数獲得した作品数・スポンサー別内訳を返します。[集計 SQL](packages/db/query/event-summary.sql) は説明文や実装方法を取得しません。作品がない登録済み大会は 200、未登録は 404、不正な識別子は 400、DB 障害は 500 です。
+[OpenAPI](packages/openapi/openapi.json) に定義した GET を [Lambda](apps/api/src/handler.ts) で処理します。[集計 SQL](packages/db/query/api/) は説明文や実装方法を取得しません。
+
+| パス | 取得内容 |
+|---|---|
+| `/v1/dashboard/summary` | 全大会の提出・受賞・ファイナリスト数、スポンサー数と賞の件数 |
+| `/v1/events` | 大会名、開催日、提出・受賞・ファイナリスト数 |
+| `/v1/events/{eventSlug}/summary` | 大会別の集計、複数受賞作品数とスポンサー別内訳 |
+| `/v1/projects` | 条件に一致する作品と総件数 |
+| `/v1/projects/{id}` | 公開情報、賞とタグ |
+| `/v1/sponsors` | スポンサー別の賞・作品・大会数 |
+| `/v1/sponsors/{id}/summary` | スポンサー別の大会内訳 |
+| `/v1/trends` | 開催年別の提出・受賞・ファイナリスト数 |
+| `/v1/tags` | タグ別の作品数。タグ付け前は空配列 |
+
+作品検索の条件は `eventSlug`、`sponsorId`、`tag`、`isWinner`、`isFinalist`、`q`（タイトル・タグラインの部分一致）を AND で結合します。ID 順で `limit` は 1〜100（既定 20）、`offset` は 0〜1,000,000（既定 0）です。
+
+```bash
+curl 'http://127.0.0.1:3000/v1/projects?eventSlug=lisbon2026&isWinner=true&limit=5'
+```
+
+受賞数は取得時点の一覧表示に基づきます。未発表でも 0 件になり得ます。ファイナリストは受賞作品数に含め、スポンサー賞の件数から除きます。大会別内訳は当時の表記を使い、横断集計は正規化したスポンサー ID を使います。
+
+開催日を反映するには既存 DB でも再度 `load` を実行してください。日付不明の大会は `year: null` にまとまります。[開催日一覧](packages/db/src/event-dates.ts) は[既存の大会データ](https://github.com/Marcussy34/ethglobal/blob/main/data/events.json) と公式の [Tokyo](https://ethglobal.com/events/tokyo2026)、[Mumbai](https://ethglobal.com/events/mumbai)、[Agentic Markets](https://ethglobal.com/events/agenticmarkets) に基づきます。
+
+### ローカルでの実行
 
 開発用 DB にデータを投入済みなら、次のコマンドでローカル HTTP サーバーを起動できます。未投入の場合は先に `pnpm db:up` と上記の一括投入を実行してください。公開用 JSON からの投入には `--out data/public` を追加します。
 
@@ -133,11 +157,13 @@ API_BASE_URL=http://127.0.0.1:3000 API_EVENT_SLUG=lisbon2026 pnpm api:test
 
 [検証用 CDK 設定](apps/cdk/config/stack.ts) にスタック名、パラメーター、主要リソースの論理 ID と物理名、Lambda の実行設定、公開ルートをまとめています。Lambda は Node.js 26 で動作します。物理名の接頭辞は `ewi-dev` です。既存のスタックに適用する場合は、物理名の指定でリソースが置換される可能性があるため、事前に差分を確認してください。
 
-CloudWatch Logs の保持期間は 1 日です。検証スタックの管理リソースには `DESTROY` を適用し、スタックを削除するとロググループも削除されます。参照先の既存シークレットと PostgreSQL は対象外です。
+**検証用の使い捨て構成です。** スタックを削除すると、管理対象の PostgreSQL、シークレット、ログも削除されます。自動バックアップと削除保護は無効、アプリのログ保持期間は 1 日です。永続データの保管には使わないでください。
 
-`pnpm api:build` は Lambda と SQL を `apps/api/dist/` にまとめます。`pnpm cdk:synth` でも自動ビルドします。CDK は認証不要の HTTP API（GET のみ、全オリジンからの読み取り可）を作成し、URL を `ApiBaseUrl` に出力する構成です。
-
-デプロイ時は Secrets Manager に読み取り専用の PostgreSQL 接続 URL を文字列で格納し、完全な ARN をスタックパラメーター `DatabaseSecretArn` に指定します。Lambda は `DATABASE_SECRET_ARN` を優先します。DB とネットワークはこのスタックの管理外です。プライベート RDS を使う場合はデプロイ前に Lambda の VPC、サブネット、セキュリティグループ、Secrets Manager への通信経路を設定してください。
+- VPC 内の 2 AZ に隔離サブネットを配置します。RDS PostgreSQL 16 はシングル AZ、db.t4g.micro、暗号化 gp3 20 GiB です。NAT Gateway は作成せず、Secrets Manager へはインターフェイスエンドポイント経由で接続します。
+- `pnpm cdk:synth` は 2 つの配布物をビルドし、テンプレートをローカルに生成します。`apps/api/dist/api` は公開用、`apps/api/dist/import` はマイグレーションと公開 JSON を含む管理用です。
+- デプロイ時は予算額 `MonthlyBudgetUsd` と通知先 `BudgetEmail` が必要です。AWS Budgets はアカウント全体の月間実績が 80% を超えた時にメールで通知します。利用を停止する機能はありません。RDS・VPC エンドポイントなどには継続費用が発生します。
+- 初回はスタック出力 `ImportFunctionName` の投入用 Lambda を管理者が空のイベント `{}` で実行します。自動実行や HTTP 公開はしません。スキーマ作成、閲覧ロール設定、全大会の一括投入を行います。再投入は同じ作品 ID を更新します。
+- 投入完了後、出力 `ApiBaseUrl` を `API_BASE_URL` に指定して Newman で疎通確認します。認証不要の GET で全オリジンから読み取れます。API は閲覧用シークレットだけを参照し、管理用接続情報は投入用 Lambda に限定しています。
 
 ### API の型生成とテスト
 
@@ -190,7 +216,7 @@ DATABASE_URL_TEST=postgres://localhost:5432/<使い捨てのDB名> pnpm test
 
 ```
 apps/
-  api/        大会サマリー Lambda とローカル HTTP サーバー
+  api/        公開 API、データ投入 Lambda とローカル HTTP サーバー
   frontend/   React + Vite
   cdk/        AWS CDK アプリ
 packages/
