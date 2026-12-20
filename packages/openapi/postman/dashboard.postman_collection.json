@@ -74,6 +74,188 @@
           }
         }
       ]
+    },
+    {
+      "name": "全大会の集計",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/v1/dashboard/summary"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+              "const body = pm.response.json();",
+              "pm.test(\"大会数と作品数\",()=>{ pm.expect(body.events).to.be.above(0); pm.expect(body.submissions).to.be.at.least(body.winners); });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "大会一覧",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/v1/events"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+              "const body = pm.response.json();",
+              "pm.test(\"対象大会を含む\",()=>pm.expect(body.some(e=>e.eventSlug===pm.variables.get(\"eventSlug\"))).to.be.true);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "大会ごとの作品検索",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/v1/projects?eventSlug={{eventSlug}}&limit=20"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+              "const body = pm.response.json();",
+              "pm.test(\"大会・ページサイズ・件数\",()=>{ pm.expect(body.items.length).to.be.within(1,20); pm.expect(body.total).to.be.at.least(body.items.length); pm.expect(body.items.every(x=>x.eventSlug===pm.variables.get(\"eventSlug\"))).to.be.true; });",
+              "pm.collectionVariables.set(\"projectId\",body.items[0].id);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "作品詳細",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/v1/projects/{{projectId}}"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+              "const body = pm.response.json();",
+              "pm.test(\"指定作品の公開情報だけを返す\",()=>{ pm.expect(body.id).to.eql(pm.collectionVariables.get(\"projectId\")); pm.expect(body).to.have.all.keys(\"id\",\"title\",\"tagline\",\"eventSlug\",\"url\",\"isWinner\",\"isFinalist\",\"prizes\",\"tags\"); });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "スポンサー一覧",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/v1/sponsors"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+              "const body = pm.response.json();",
+              "pm.test(\"スポンサー賞の件数\",()=>pm.expect(body[0].prizes).to.be.at.least(body[0].projects));",
+              "pm.collectionVariables.set(\"sponsorId\",body[0].id);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "スポンサー別内訳",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/v1/sponsors/{{sponsorId}}/summary"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+              "const body = pm.response.json();",
+              "pm.test(\"大会別内訳と総数が一致\",()=>{pm.expect(body.id).to.eql(pm.collectionVariables.get(\"sponsorId\")); pm.expect(body.breakdown.reduce((n,x)=>n+x.prizes,0)).to.eql(body.prizes);});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "開催年別集計",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/v1/trends"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+              "const body = pm.response.json();",
+              "pm.test(\"年ごとの集計値\",()=>{pm.expect(body.length).to.be.above(0); pm.expect(body.every(x=>x.submissions>=x.winners)).to.be.true;});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "タグ一覧",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/v1/tags"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+              "const body = pm.response.json();",
+              "pm.test(\"配列を返す\",()=>pm.expect(body).to.be.an(\"array\"));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "不正なページサイズ",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/v1/projects?limit=0"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 400\", () => pm.response.to.have.status(400));",
+              "const body = pm.response.json();",
+              "pm.test(\"入力エラー\",()=>pm.expect(body.code).to.eql(\"INVALID_PARAMETER\"));"
+            ]
+          }
+        }
+      ]
     }
   ]
 }

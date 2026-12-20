@@ -13,11 +13,30 @@ const summary = examples[200].content["application/json"].example;
 let baseUrl = process.env.API_BASE_URL?.replace(/\/+$/, "");
 let server;
 if (!baseUrl) {
+  const sample = (path) => spec.paths[path].get.responses[200].content["application/json"].example;
+  const routes = new Map(
+    Object.keys(spec.paths).map((path) => [
+      path
+        .replace("{eventSlug}", summary.eventSlug)
+        .replace(
+          "{id}",
+          path.includes("/projects/")
+            ? sample("/v1/projects").items[0].id
+            : sample("/v1/sponsors")[0].id,
+        ),
+      spec.paths[path].get.responses,
+    ]),
+  );
   server = createServer((req, res) => {
-    const ok = req.method === "GET" && req.url === route.replace("{eventSlug}", summary.eventSlug);
-    const status = ok ? 200 : 404;
+    const url = new URL(req.url, "http://localhost");
+    const responses = routes.get(url.pathname);
+    const status = !responses
+      ? 404
+      : url.pathname === "/v1/projects" && url.searchParams.get("limit") === "0"
+        ? 400
+        : 200;
     res.writeHead(status, { "Content-Type": "application/json" });
-    res.end(JSON.stringify(examples[status].content["application/json"].example));
+    res.end(JSON.stringify((responses ?? examples)[status].content["application/json"].example));
   });
   server.listen(0, "127.0.0.1");
   await once(server, "listening");
