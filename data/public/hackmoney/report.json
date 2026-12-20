@@ -1,0 +1,18 @@
+{
+  "eventSlug": "hackmoney",
+  "startedAt": "2026-12-20T04:47:05.837Z",
+  "finishedAt": "2026-12-20T04:47:05.867Z",
+  "listPages": 4,
+  "cards": 115,
+  "winnerCards": 0,
+  "finalistCards": 0,
+  "detailsRequested": 0,
+  "detailsFetched": 115,
+  "detailsFailed": 0,
+  "prizeLines": 0,
+  "prizeLinesParsed": 0,
+  "prizeParseRate": null,
+  "creditsConsumed": 0,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}
