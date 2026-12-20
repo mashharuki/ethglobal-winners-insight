@@ -1,0 +1,18 @@
+{
+  "eventSlug": "sanfrancisco2024",
+  "startedAt": "2026-12-20T05:26:05.908Z",
+  "finishedAt": "2026-12-20T05:35:30.325Z",
+  "listPages": 8,
+  "cards": 225,
+  "winnerCards": 96,
+  "finalistCards": 10,
+  "detailsRequested": 225,
+  "detailsFetched": 225,
+  "detailsFailed": 0,
+  "prizeLines": 203,
+  "prizeLinesParsed": 200,
+  "prizeParseRate": 0.9852216748768473,
+  "creditsConsumed": 225,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}
