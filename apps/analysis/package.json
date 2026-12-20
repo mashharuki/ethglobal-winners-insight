@@ -2,6 +2,9 @@
   "name": "@ewi/analysis",
   "version": "0.1.0",
   "private": true,
+  "exports": {
+    "./chat": "./src/chat.ts"
+  },
   "type": "module",
   "scripts": {
     "cli": "node --env-file-if-exists=../../.env --import tsx src/cli.ts",
