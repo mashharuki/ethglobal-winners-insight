@@ -29,7 +29,7 @@ ETHGlobal Showcase ──(Context.dev Scrape)──▶ raw/<日付>/<大会>/  �
 
 ## セットアップ
 
-Node.js 22 以上と pnpm 10 を使います。
+Node.js 26 と pnpm 10 を使います。nvm を使う場合はリポジトリ直下で `nvm use` を実行します。
 
 ```bash
 pnpm install
@@ -130,6 +130,10 @@ API_BASE_URL=http://127.0.0.1:3000 API_EVENT_SLUG=lisbon2026 pnpm api:test
 ```
 
 ### AWS での実行
+
+[検証用 CDK 設定](apps/cdk/config/stack.ts) にスタック名、パラメーター、主要リソースの論理 ID と物理名、Lambda の実行設定、公開ルートをまとめています。Lambda は Node.js 26 で動作します。物理名の接頭辞は `ewi-dev` です。既存のスタックに適用する場合は、物理名の指定でリソースが置換される可能性があるため、事前に差分を確認してください。
+
+CloudWatch Logs の保持期間は 1 日です。検証スタックの管理リソースには `DESTROY` を適用し、スタックを削除するとロググループも削除されます。参照先の既存シークレットと PostgreSQL は対象外です。
 
 `pnpm api:build` は Lambda と SQL を `apps/api/dist/` にまとめます。`pnpm cdk:synth` でも自動ビルドします。CDK は認証不要の HTTP API（GET のみ、全オリジンからの読み取り可）を作成し、URL を `ApiBaseUrl` に出力する構成です。
 
