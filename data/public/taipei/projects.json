@@ -1,0 +1,6332 @@
+[
+  {
+    "id": "vioyt",
+    "slug": "zhats-me",
+    "url": "https://ethglobal.com/showcase/zhats-me-vioyt",
+    "eventSlug": "taipei",
+    "title": "Zhat's Me",
+    "tagline": "Prove ETHGlobal ticket ownership without revealing your ID documents",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Zhat's Me",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Self Protocol",
+          "prizeName": "Best Self offchain SDK Integration",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Self Protocol - Best Self offchain SDK Integration 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "vhhqa",
+    "slug": "nameflow",
+    "url": "https://ethglobal.com/showcase/nameflow-vhhqa",
+    "eventSlug": "taipei",
+    "title": "NameFlow",
+    "tagline": "NameFlow is an AI-driven gateway for domain-based identity, seamlessly managing on-chain records.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NameFlow",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "World Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "World - World Pool Prize"
+        },
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "q0hgy",
+    "slug": "soulchain",
+    "url": "https://ethglobal.com/showcase/soulchain-q0hgy",
+    "eventSlug": "taipei",
+    "title": "SoulChain",
+    "tagline": "SoulChain preserves your thoughts and voice as AI NFTs, unlocking the path to digital immortality.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SoulChain",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "7hdcr",
+    "slug": "shillo",
+    "url": "https://ethglobal.com/showcase/shillo-7hdcr",
+    "eventSlug": "taipei",
+    "title": "Shillo",
+    "tagline": "AI Token Launchpad – 24/7 shilling, real-time updates, and effortless community growth.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Shillo",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Celo",
+          "prizeName": "Best AI Agent on Celo",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Celo - Best AI Agent on Celo 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "j8mak",
+    "slug": "bens",
+    "url": "https://ethglobal.com/showcase/bens-j8mak",
+    "eventSlug": "taipei",
+    "title": "BENS",
+    "tagline": "ENS-based resolver for private, deterministic B2B wallet addresses",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "BENS",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "World Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "World - World Pool Prize"
+        },
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "ypts7",
+    "slug": "taskvault-ai",
+    "url": "https://ethglobal.com/showcase/taskvault-ai-ypts7",
+    "eventSlug": "taipei",
+    "title": "TaskVault_AI",
+    "tagline": "Privacy-preserving ID, AI evaluation & on-chain rewards. Effortless, instant, and transparent.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "TaskVault\\_AI",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Self Protocol",
+          "prizeName": "Best Self onchain SDK Integration",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Self Protocol - Best Self onchain SDK Integration 1st place"
+        },
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "m2is1",
+    "slug": "coffeeswap",
+    "url": "https://ethglobal.com/showcase/coffeeswap-m2is1",
+    "eventSlug": "taipei",
+    "title": "CoffeeSwap",
+    "tagline": "CoffeeSwap: Trade convenience store coffees securely on a peer-to-peer blockchain platform.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CoffeeSwap",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "World Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "World - World Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "30w9i",
+    "slug": "brainrot",
+    "url": "https://ethglobal.com/showcase/brainrot-30w9i",
+    "eventSlug": "taipei",
+    "title": "Brainrot",
+    "tagline": "Meme. Compete. Earn.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Brainrot",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "y6c3s",
+    "slug": "trader-daddy",
+    "url": "https://ethglobal.com/showcase/trader-daddy-y6c3s",
+    "eventSlug": "taipei",
+    "title": "Trader-daddy",
+    "tagline": "Simplifying crypto with a wallet that automates everything.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Trader-daddy",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "p2xeo",
+    "slug": "globepool",
+    "url": "https://ethglobal.com/showcase/globepool-p2xeo",
+    "eventSlug": "taipei",
+    "title": "GlobePool",
+    "tagline": "Tokenize real-world assets and stake $WLD with one click using World ID with HashKey Tokenised RWAs.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GlobePool",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "World Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "World - World Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "jbtvr",
+    "slug": "portals",
+    "url": "https://ethglobal.com/showcase/portals-jbtvr",
+    "eventSlug": "taipei",
+    "title": "Portals",
+    "tagline": "SDK for Native zkLogin integration on Polygon, leveraging OAuth and OICD",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Portals",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "4wg5y",
+    "slug": "linkforge",
+    "url": "https://ethglobal.com/showcase/linkforge-4wg5y",
+    "eventSlug": "taipei",
+    "title": "LinkForge",
+    "tagline": "AI-powered networking platform for events—match, quest, and earn XP on-chain with LinkForge!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "LinkForge",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "916ug",
+    "slug": "tradeopenttd",
+    "url": "https://ethglobal.com/showcase/tradeopenttd-916ug",
+    "eventSlug": "taipei",
+    "title": "TradeOpenTTD",
+    "tagline": "A mod for the game OpenTTD that lets spectators trade the stock of the players companies",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "TradeOpenTTD",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "awb2a",
+    "slug": "leverager",
+    "url": "https://ethglobal.com/showcase/leverager-awb2a",
+    "eventSlug": "taipei",
+    "title": "Leverager",
+    "tagline": "Leverager is a defi protocol for margin positions for EVM chains",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Leverager",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "226zv",
+    "slug": "hypbtc",
+    "url": "https://ethglobal.com/showcase/hypbtc-226zv",
+    "eventSlug": "taipei",
+    "title": "HypBTC",
+    "tagline": "A privacy-preserving cross-chain token transfer protocol powered by MPC",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "HypBTC",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Hyperlane",
+          "prizeName": "Best Infrastructure",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Hyperlane - Best Infrastructure"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "vksf3",
+    "slug": "nomadia",
+    "url": "https://ethglobal.com/showcase/nomadia-vksf3",
+    "eventSlug": "taipei",
+    "title": "Nomadia",
+    "tagline": "A peer-to-peer currency exchange Mini App built with MiniKit and World ID integration.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Nomadia",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal Taipei 2025 Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal Taipei 2025 Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "tvnij",
+    "slug": "stake-or-rekt",
+    "url": "https://ethglobal.com/showcase/stake-or-rekt-tvnij",
+    "eventSlug": "taipei",
+    "title": "Stake-or-Rekt",
+    "tagline": "Stake or Rekt: Where losers fund your gains and only the bold walk away richer.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Stake-or-Rekt",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "qs690",
+    "slug": "wip",
+    "url": "https://ethglobal.com/showcase/wip-qs690",
+    "eventSlug": "taipei",
+    "title": "WIP",
+    "tagline": "World Improvement Proposals - Scan your passport and begin decentralized delegated democaracy today",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "WIP",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "s48f9",
+    "slug": "crowdera",
+    "url": "https://ethglobal.com/showcase/crowdera-s48f9",
+    "eventSlug": "taipei",
+    "title": "Crowdera",
+    "tagline": "Crowdera 🥷💰 Donate anonymously, earn 🎖 NFT badges, and help 🌍—no spotlight, just silent impact.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Crowdera",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Zircuit",
+          "prizeName": "Best use of EIP-7702",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Zircuit - Best use of EIP-7702"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "m16p3",
+    "slug": "frenz-fi",
+    "url": "https://ethglobal.com/showcase/frenz-fi-m16p3",
+    "eventSlug": "taipei",
+    "title": "Frenz.fi",
+    "tagline": "Agentic Socialcoin Launchpad and Open-Source Branding Platform",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Frenz.fi",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Celo",
+          "prizeName": "Best AI Agent on Celo",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "Celo - Best AI Agent on Celo 3rd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "shhh0",
+    "slug": "admojo",
+    "url": "https://ethglobal.com/showcase/admojo-shhh0",
+    "eventSlug": "taipei",
+    "title": "Admojo",
+    "tagline": "ADMOJO: Real-world ad engagement, tracked and rewarded transparently.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Admojo",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "xqbng",
+    "slug": "pawnstars",
+    "url": "https://ethglobal.com/showcase/pawnstars-xqbng",
+    "eventSlug": "taipei",
+    "title": "PawnStars",
+    "tagline": "PawnStars enables loans with RWAs as collateral, AI-driven pricing, and KYC compliance.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PawnStars",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Self Protocol",
+          "prizeName": "Best Self onchain SDK Integration",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "Self Protocol - Best Self onchain SDK Integration 3rd place"
+        },
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "th3oq",
+    "slug": "vault-royale",
+    "url": "https://ethglobal.com/showcase/vault-royale-th3oq",
+    "eventSlug": "taipei",
+    "title": "Vault Royale",
+    "tagline": "Vault Royale is a battleground of AI-powered DeFi strategies.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Vault Royale",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "cbjyj",
+    "slug": "revora",
+    "url": "https://ethglobal.com/showcase/revora-cbjyj",
+    "eventSlug": "taipei",
+    "title": "Revora",
+    "tagline": "Real estate tokenization platform supporting fractional ownership and yield generation.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Revora",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "World Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "World - World Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "wcrtr",
+    "slug": "fomo",
+    "url": "https://ethglobal.com/showcase/fomo-wcrtr",
+    "eventSlug": "taipei",
+    "title": "FOMO",
+    "tagline": "AI-powered portfolio manager with Fusion+ swaps and backtest frameork.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FOMO",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "06afg",
+    "slug": "magpie",
+    "url": "https://ethglobal.com/showcase/magpie-06afg",
+    "eventSlug": "taipei",
+    "title": "Magpie",
+    "tagline": "Magpie is your AI co-pilot for discovering, executing & protecting crypto investments.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Magpie",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "dwn22",
+    "slug": "chaince",
+    "url": "https://ethglobal.com/showcase/chaince-dwn22",
+    "eventSlug": "taipei",
+    "title": "Chaince",
+    "tagline": "Chaince: Web3 giveaways with 0% fees, provable fairness, and user privacy. Trust the draw!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Chaince",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "ix2jt",
+    "slug": "unisight",
+    "url": "https://ethglobal.com/showcase/unisight-ix2jt",
+    "eventSlug": "taipei",
+    "title": "Unisight",
+    "tagline": "Unisight: AI-powered on-chain data analysis and visualization using natural language.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "if0ri",
+      "qiqkw"
+    ],
+    "detail": {
+      "title": "Unisight",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "1inch",
+          "prizeName": "Use the Dev Portal APIs to streamline your dApp development",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "1inch - Use the Dev Portal APIs to streamline your dApp development 1st place"
+        },
+        {
+          "sponsor": "Zircuit",
+          "prizeName": "Best use of AI",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Zircuit - Best use of AI"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "40vt7",
+    "slug": "sign",
+    "url": "https://ethglobal.com/showcase/sign-40vt7",
+    "eventSlug": "taipei",
+    "title": "開Sign",
+    "tagline": "Decentralized ERC7730 spec curation with AI fraud detection, open challenges, and rewards.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "開Sign",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "4t7dy",
+    "slug": "reputationfi",
+    "url": "https://ethglobal.com/showcase/reputationfi-4t7dy",
+    "eventSlug": "taipei",
+    "title": "ReputationFi",
+    "tagline": "ReputationFi transforms GitHub contributions into verified on-chain reputation for credit and DeFi.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ReputationFi",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "ax3oe",
+    "slug": "betcha",
+    "url": "https://ethglobal.com/showcase/betcha-ax3oe",
+    "eventSlug": "taipei",
+    "title": "Betcha",
+    "tagline": "Betcha – Run it. Prove it. Win it. Bet on your runs with friends.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Betcha",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "ef1xz",
+    "slug": "enspin",
+    "url": "https://ethglobal.com/showcase/enspin-ef1xz",
+    "eventSlug": "taipei",
+    "title": "ENSPin",
+    "tagline": "ENSPin is a self-hostable tool that keeps your IPFS content alive and ENS permanent.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "ENSPin",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Best ENS Infrastructure",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Best ENS Infrastructure"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "owez2",
+    "slug": "hooksonhooks",
+    "url": "https://ethglobal.com/showcase/hooksonhooks-owez2",
+    "eventSlug": "taipei",
+    "title": "HooksOnHooks",
+    "tagline": "Crosschain TWAP into ETH to any EVM blockchain with USDC using Circle CCTP V2",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "HooksOnHooks",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "j6vg1",
+    "slug": "brickfi",
+    "url": "https://ethglobal.com/showcase/brickfi-j6vg1",
+    "eventSlug": "taipei",
+    "title": "BrickFi",
+    "tagline": "Tokenizes real-world assets, enhance liquidity, platform which bridge between TradFi and DeFi.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "6tfor",
+      "inotq",
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "BrickFi",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "HashKey Chain",
+          "prizeName": "Compliance Innovation Track",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "HashKey Chain - Compliance Innovation Track 2nd place"
+        },
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        },
+        {
+          "sponsor": "Polygon",
+          "prizeName": "Real World Assets",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Polygon - Real World Assets"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "rz57h",
+    "slug": "venture-protocol",
+    "url": "https://ethglobal.com/showcase/venture-protocol-rz57h",
+    "eventSlug": "taipei",
+    "title": "Venture Protocol",
+    "tagline": "Venture Protocol is a decentralized token distribution platform built on Base for escrowing",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "t2nc8"
+    ],
+    "detail": {
+      "title": "Venture Protocol",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Metal",
+          "prizeName": "Best Tokenized App",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Metal - Best Tokenized App 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "sn1hq",
+    "slug": "seedy",
+    "url": "https://ethglobal.com/showcase/seedy-sn1hq",
+    "eventSlug": "taipei",
+    "title": "Seedy",
+    "tagline": "On-chain VDF verifier enabling trustless, tamper-resistant randomness on EVM.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "inotq"
+    ],
+    "detail": {
+      "title": "Seedy",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "r5xya",
+    "slug": "kippu",
+    "url": "https://ethglobal.com/showcase/kippu-r5xya",
+    "eventSlug": "taipei",
+    "title": "Kippu",
+    "tagline": "Kippu is an incentive based platform for creating human generated datasets.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Kippu",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "vm1hy",
+    "slug": "zenpass",
+    "url": "https://ethglobal.com/showcase/zenpass-vm1hy",
+    "eventSlug": "taipei",
+    "title": "ZenPass",
+    "tagline": "ZenPass: AR, AI & geo-powered POAPs, Multichain support with AI agents for verified event proof..",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ZenPass",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "0ormc",
+    "slug": "taifei-bazaar",
+    "url": "https://ethglobal.com/showcase/taifei-bazaar-0ormc",
+    "eventSlug": "taipei",
+    "title": "Taifei Bazaar",
+    "tagline": "Taifei Bazaar: 2D DeFAI multiplayer arena inspired by Taiwanese night markets - Explore AI stalls",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "ggpyp",
+      "inotq"
+    ],
+    "detail": {
+      "title": "Taifei Bazaar",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Rootstock",
+          "prizeName": "Everyday DeFi",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Rootstock - Everyday DeFi 1st place"
+        },
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "3to1g",
+    "slug": "foreheads",
+    "url": "https://ethglobal.com/showcase/foreheads-3to1g",
+    "eventSlug": "taipei",
+    "title": "Foreheads",
+    "tagline": "Be anyone 🌟 Explore infinite worlds 🌍 Uncover epic mysteries 🧭 Adventure awaits!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "fjaae"
+    ],
+    "detail": {
+      "title": "Foreheads",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Flow",
+          "prizeName": "Most Killer App Potential",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Flow - Most Killer App Potential 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "dyvp9",
+    "slug": "warbit",
+    "url": "https://ethglobal.com/showcase/warbit-dyvp9",
+    "eventSlug": "taipei",
+    "title": "Warbit",
+    "tagline": "Create Warriors, Battle Opponents, Earn Tokens. Warbit, an arcade game house powered by metal.build",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "t2nc8"
+    ],
+    "detail": {
+      "title": "Warbit",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Metal",
+          "prizeName": "Best Tokenized App",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Metal - Best Tokenized App 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "k3ap3",
+    "slug": "selfsphere",
+    "url": "https://ethglobal.com/showcase/selfsphere-k3ap3",
+    "eventSlug": "taipei",
+    "title": "SelfSphere",
+    "tagline": "Web3 discussions with ZK identity and Sybil resistance via Self protocol.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "inotq",
+      "ipmya"
+    ],
+    "detail": {
+      "title": "SelfSphere",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        },
+        {
+          "sponsor": "Self Protocol",
+          "prizeName": "Best Self offchain SDK Integration",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Self Protocol - Best Self offchain SDK Integration 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "7m4k9",
+    "slug": "equipilot",
+    "url": "https://ethglobal.com/showcase/equipilot-7m4k9",
+    "eventSlug": "taipei",
+    "title": "EquiPilot",
+    "tagline": "EquiPilot: a transparent, data-driven platform to streamline equity for early-stage startups.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "EquiPilot",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "zs4q9",
+    "slug": "7inch",
+    "url": "https://ethglobal.com/showcase/7inch-zs4q9",
+    "eventSlug": "taipei",
+    "title": "7Inch",
+    "tagline": "Securing blockchain transactions by leveraging multiple LLMs to reach consensus on critical actions",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "if0ri"
+    ],
+    "detail": {
+      "title": "7Inch",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "1inch",
+          "prizeName": "Track Portfolios with 1inch",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "1inch - Track Portfolios with 1inch 3rd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "0jmdj",
+    "slug": "the-shill-game",
+    "url": "https://ethglobal.com/showcase/the-shill-game-0jmdj",
+    "eventSlug": "taipei",
+    "title": "The Shill Game",
+    "tagline": "The Shill Game: an AI + blockchain world where characters evolve through talk, tension, and strategy",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "inotq"
+    ],
+    "detail": {
+      "title": "The Shill Game",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "inzjg",
+    "slug": "finix-mcp",
+    "url": "https://ethglobal.com/showcase/finix-mcp-inzjg",
+    "eventSlug": "taipei",
+    "title": "Finix MCP",
+    "tagline": "Claude MCP server for Celo blockchain - Query wallet data, send transactions, use Aave DeFi",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "inotq"
+    ],
+    "detail": {
+      "title": "Finix MCP",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Celo",
+          "prizeName": "Best AI Tooling on Celo",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Best AI Tooling on Celo"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "dduba",
+    "slug": "pesa",
+    "url": "https://ethglobal.com/showcase/pesa-dduba",
+    "eventSlug": "taipei",
+    "title": "Pesa",
+    "tagline": "Pesa helps people in Argentina to buy yield earning USDM and send money to friends via @handles.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "inotq"
+    ],
+    "detail": {
+      "title": "Pesa",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "8g3kf",
+    "slug": "mirrorme",
+    "url": "https://ethglobal.com/showcase/mirrorme-8g3kf",
+    "eventSlug": "taipei",
+    "title": "MirrorMe",
+    "tagline": "Create your own digital twin  based on the WorldID then \"Let your digital twin work for you\"",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MirrorMe",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "zye4r",
+    "slug": "shieldfi",
+    "url": "https://ethglobal.com/showcase/shieldfi-zye4r",
+    "eventSlug": "taipei",
+    "title": "ShieldFI",
+    "tagline": "A decentralized insurance platform built on Base Network using Metal's token infrastructure.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ShieldFI",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "9g9xz",
+    "slug": "ripple",
+    "url": "https://ethglobal.com/showcase/ripple-9g9xz",
+    "eventSlug": "taipei",
+    "title": "Ripple",
+    "tagline": "Ripple: a data collection app aimed towards researchers that utilities a quantitative study methods",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Ripple",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "xooco",
+    "slug": "drop",
+    "url": "https://ethglobal.com/showcase/drop-xooco",
+    "eventSlug": "taipei",
+    "title": "drop",
+    "tagline": "Human-verified drops with human-only access, powered by World ID and Self Protocol",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "drop",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "World Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "World - World Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "ko8jp",
+    "slug": "zkoupon",
+    "url": "https://ethglobal.com/showcase/zkoupon-ko8jp",
+    "eventSlug": "taipei",
+    "title": "ZKoupon",
+    "tagline": "ZKoupon: NFT coupon platform with Self.xyz verification for secure digital coupon management on ETH.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ZKoupon",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "nmum8",
+    "slug": "chain-trivia",
+    "url": "https://ethglobal.com/showcase/chain-trivia-nmum8",
+    "eventSlug": "taipei",
+    "title": "Chain Trivia",
+    "tagline": "Onchain daily trivia: answer crypto Qs, earn NFT badges, and climb Web3 leaderboards.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Chain Trivia",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "o4bc7",
+    "slug": "subcircle",
+    "url": "https://ethglobal.com/showcase/subcircle-o4bc7",
+    "eventSlug": "taipei",
+    "title": "SubCircle",
+    "tagline": "Automated USDC subscriptions with gasless payments using Circle Paymaster and Chainlink on Arbitrum.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SubCircle",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "v47dc",
+    "slug": "agent-taiwan",
+    "url": "https://ethglobal.com/showcase/agent-taiwan-v47dc",
+    "eventSlug": "taipei",
+    "title": "Agent Taiwan",
+    "tagline": "Agent Taiwan is a DeFai agent and a no code social and DeFai agent builder as well",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Agent Taiwan",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "4ja42",
+    "slug": "local-info-network",
+    "url": "https://ethglobal.com/showcase/local-info-network-4ja42",
+    "eventSlug": "taipei",
+    "title": "Local Info Network",
+    "tagline": "A local message system linking QR codes to data relays and on-chain contributor attribution.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Local Info Network",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "664j9",
+    "slug": "eventick",
+    "url": "https://ethglobal.com/showcase/eventick-664j9",
+    "eventSlug": "taipei",
+    "title": "Eventick",
+    "tagline": "Eventick: Secure on-chain tickets with zero fraud, identity verification on World App",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "Eventick",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "World Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "World - World Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "jj3ve",
+    "slug": "dework",
+    "url": "https://ethglobal.com/showcase/dework-jj3ve",
+    "eventSlug": "taipei",
+    "title": "Dework",
+    "tagline": "Web3 escrow for rental deposits—earn yield, ensure fairness and protect tenants with smart contracts",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Dework",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "k9ejw",
+    "slug": "token-voting",
+    "url": "https://ethglobal.com/showcase/token-voting-k9ejw",
+    "eventSlug": "taipei",
+    "title": "Token Voting",
+    "tagline": "Launch custom ERC20 tokens and use them for decentralized governance on the blockchain",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "inotq"
+    ],
+    "detail": {
+      "title": "Token Voting",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "y069f",
+    "slug": "mystic-kaizer",
+    "url": "https://ethglobal.com/showcase/mystic-kaizer-y069f",
+    "eventSlug": "taipei",
+    "title": "Mystic Kaizer",
+    "tagline": "NFT battle dApp with AI-generated art, on-chain logic, social quests & tradable rewards.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "inotq"
+    ],
+    "detail": {
+      "title": "Mystic Kaizer",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "qb8gj",
+    "slug": "versus",
+    "url": "https://ethglobal.com/showcase/versus-qb8gj",
+    "eventSlug": "taipei",
+    "title": "Versus",
+    "tagline": "Versus is a multiplayer survival fps game. Play and earn token rewards directly on-chain.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "xy3ks"
+    ],
+    "detail": {
+      "title": "Versus",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Saga",
+          "prizeName": "Best dApp built on Saga Chainlet",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Saga - Best dApp built on Saga Chainlet 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "ntwgi",
+    "slug": "tokenfriendsmfun",
+    "url": "https://ethglobal.com/showcase/tokenfriendsmfun-ntwgi",
+    "eventSlug": "taipei",
+    "title": "TokenFriendsMFun",
+    "tagline": "TokenFriends & MetalFun: Create, share, and track ERC20 tokens built for crypto newbies.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "TokenFriendsMFun",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "kzyix",
+    "slug": "curvegrid-payroll",
+    "url": "https://ethglobal.com/showcase/curvegrid-payroll-kzyix",
+    "eventSlug": "taipei",
+    "title": "Curvegrid Payroll",
+    "tagline": "Spreadsheet-driven payroll tool with instant cross-chain USDC salaries & automated DeFi integration.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x3xey",
+      "5e2gc"
+    ],
+    "detail": {
+      "title": "Curvegrid Payroll",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Circle",
+          "prizeName": "Implement Hooks for CCTP V2 Transfers",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Circle - Implement Hooks for CCTP V2 Transfers"
+        },
+        {
+          "sponsor": "Curvegrid",
+          "prizeName": "Best Use of MultiBaas Spreadsheet",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Curvegrid - Best Use of MultiBaas Spreadsheet"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "ciu6n",
+    "slug": "octointents",
+    "url": "https://ethglobal.com/showcase/octointents-ciu6n",
+    "eventSlug": "taipei",
+    "title": "OctoIntents",
+    "tagline": "Cross-chain intents with Dutch auction-based solver selection via ERC-7683 & Hyperlane.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "gt566"
+    ],
+    "detail": {
+      "title": "OctoIntents",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Hyperlane",
+          "prizeName": "Best Use of Open Intents Framework",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Hyperlane - Best Use of Open Intents Framework"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "9wfqy",
+    "slug": "boop",
+    "url": "https://ethglobal.com/showcase/boop-9wfqy",
+    "eventSlug": "taipei",
+    "title": "Boop",
+    "tagline": "Embed onchain actions anywhere — swap, tip, or mint directly from X posts or blogs.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Boop",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "siv7w",
+    "slug": "realove",
+    "url": "https://ethglobal.com/showcase/realove-siv7w",
+    "eventSlug": "taipei",
+    "title": "Realove",
+    "tagline": "Realove - the dating app care about users, events-based matching and dating plans provided",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "Realove",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "Best Mini App",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "World - Best Mini App 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "a3q4u",
+    "slug": "poll-master",
+    "url": "https://ethglobal.com/showcase/poll-master-a3q4u",
+    "eventSlug": "taipei",
+    "title": "Poll Master",
+    "tagline": "Deep Research with human feedback through proof-of-human polling",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "Poll Master",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "World Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "World - World Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "4z6oc",
+    "slug": "my-guarding-angel",
+    "url": "https://ethglobal.com/showcase/my-guarding-angel-4z6oc",
+    "eventSlug": "taipei",
+    "title": "My Guarding Angel",
+    "tagline": "Use latest LLM to fetch live data from blockchain and explain everything!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "inotq"
+    ],
+    "detail": {
+      "title": "My Guarding Angel",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "k69cx",
+    "slug": "xuno",
+    "url": "https://ethglobal.com/showcase/xuno-k69cx",
+    "eventSlug": "taipei",
+    "title": "Xuno",
+    "tagline": "A Web3 AI platform for tracking social media trends and executing DeFi transactions seamlessly.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Xuno",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "n3t6h",
+    "slug": "ai-community-fund",
+    "url": "https://ethglobal.com/showcase/ai-community-fund-n3t6h",
+    "eventSlug": "taipei",
+    "title": "AI Community Fund",
+    "tagline": "AI-powered investment fund that allocates assets based on community sentiment analysis.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AI Community Fund",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "jney6",
+    "slug": "video-block-explorer",
+    "url": "https://ethglobal.com/showcase/video-block-explorer-jney6",
+    "eventSlug": "taipei",
+    "title": "Video Block Explorer",
+    "tagline": "Enables users to analyze and explore addresses in blockchain visually",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Video Block Explorer",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "4d6uy",
+    "slug": "intentfi",
+    "url": "https://ethglobal.com/showcase/intentfi-4d6uy",
+    "eventSlug": "taipei",
+    "title": "IntentFi",
+    "tagline": "Turn words into yield. IntentFi lets anyone lend, borrow & earn across chains—just by asking.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "ggpyp",
+      "inotq"
+    ],
+    "detail": {
+      "title": "IntentFi",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Rootstock",
+          "prizeName": "Freestyle Track",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Rootstock - Freestyle Track 2nd place"
+        },
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "831i2",
+    "slug": "brotea-finmentor-ads",
+    "url": "https://ethglobal.com/showcase/brotea-finmentor-ads-831i2",
+    "eventSlug": "taipei",
+    "title": "Brotea FinMentor ADS",
+    "tagline": "Interactive educational platform with AI-driven rewards & blockchain-based sponsored content.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "inotq"
+    ],
+    "detail": {
+      "title": "Brotea FinMentor ADS",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "e2he9",
+    "slug": "absynth",
+    "url": "https://ethglobal.com/showcase/absynth-e2he9",
+    "eventSlug": "taipei",
+    "title": "Absynth",
+    "tagline": "Smart account powered by passkeys, extended cross-chain interoperability via cross-chain protocols.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x3xey"
+    ],
+    "detail": {
+      "title": "Absynth",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Circle",
+          "prizeName": "Build a Smart Wallet with Dynamic Security Controls",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Circle - Build a Smart Wallet with Dynamic Security Controls"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "ii53a",
+    "slug": "snapreward",
+    "url": "https://ethglobal.com/showcase/snapreward-ii53a",
+    "eventSlug": "taipei",
+    "title": "SnapReward",
+    "tagline": "SnapRewards: AI-verified photo challenges with token rewards via Metal API",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SnapReward",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "tgst3",
+    "slug": "creatorshub",
+    "url": "https://ethglobal.com/showcase/creatorshub-tgst3",
+    "eventSlug": "taipei",
+    "title": "CreatorsHub",
+    "tagline": "A decentralized donation system that features convenience and speed, utilizing 1inch's Fusion+",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CreatorsHub",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "cw3hd",
+    "slug": "pocketfunds",
+    "url": "https://ethglobal.com/showcase/pocketfunds-cw3hd",
+    "eventSlug": "taipei",
+    "title": "PocketFunds",
+    "tagline": "A DeFi app for crypto management, merchant payments, and spare change investments in protocols.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "inotq"
+    ],
+    "detail": {
+      "title": "PocketFunds",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "7hq6d",
+    "slug": "ef-ethereumfigther",
+    "url": "https://ethglobal.com/showcase/ef-ethereumfigther-7hq6d",
+    "eventSlug": "taipei",
+    "title": "EthereumFighter",
+    "tagline": "Pin AI-Agents against each other to make them compete in DeFi trading competition using FHE.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "if0ri",
+      "xdat5",
+      "inotq"
+    ],
+    "detail": {
+      "title": "EthereumFighter",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "1inch",
+          "prizeName": "Integrate Fusion+ into your project",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "1inch - Integrate Fusion+ into your project 3rd place"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal Taipei 2025 Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal Taipei 2025 Finalist"
+        },
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "d748e",
+    "slug": "savefi",
+    "url": "https://ethglobal.com/showcase/savefi-d748e",
+    "eventSlug": "taipei",
+    "title": "SaveFi",
+    "tagline": "AI-powered DeFi savings with rewards for discipline and penalties for delays",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "inotq"
+    ],
+    "detail": {
+      "title": "SaveFi",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "job8i",
+    "slug": "twig",
+    "url": "https://ethglobal.com/showcase/twig-job8i",
+    "eventSlug": "taipei",
+    "title": "Twig",
+    "tagline": "An AI-powered, smarter, and more efficient way to interact with Web3.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Twig",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "n2fja",
+    "slug": "ask-ciashen",
+    "url": "https://ethglobal.com/showcase/ask-ciashen-n2fja",
+    "eventSlug": "taipei",
+    "title": "Ask CaiShen",
+    "tagline": "AI god of wealth that help you optimize your DeFi portfolio with reasoning.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Ask CaiShen",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal Taipei 2025 Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal Taipei 2025 Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "fwgur",
+    "slug": "se7en-carnival",
+    "url": "https://ethglobal.com/showcase/se7en-carnival-fwgur",
+    "eventSlug": "taipei",
+    "title": "SE7EN Carnival",
+    "tagline": "Education and NFT collection and minting game that is beginner friendly.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SE7EN Carnival",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "m80x3",
+    "slug": "catkin-network",
+    "url": "https://ethglobal.com/showcase/catkin-network-m80x3",
+    "eventSlug": "taipei",
+    "title": "catkin network",
+    "tagline": "Catkin Network lets merchants accept gasless crypto payments and manage products via 1inch Fusion.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "catkin network",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "x2cd9",
+    "slug": "fan-fate",
+    "url": "https://ethglobal.com/showcase/fan-fate-x2cd9",
+    "eventSlug": "taipei",
+    "title": "Fan Fate",
+    "tagline": "\"Bet on creator rivalries and growth—FanFate turns fan hype into high-stakes prediction markets.\"",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Fan Fate",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "5kyzh",
+    "slug": "ct-go",
+    "url": "https://ethglobal.com/showcase/ct-go-5kyzh",
+    "eventSlug": "taipei",
+    "title": "CT:GO",
+    "tagline": "Shooting game in the Infinite Garden. Using Metal and Threejs",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CT:GO",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "ou2qb",
+    "slug": "dune-wars",
+    "url": "https://ethglobal.com/showcase/dune-wars-ou2qb",
+    "eventSlug": "taipei",
+    "title": "Dune Wars",
+    "tagline": "Dune is a multiplayer AI powered strategy game to conquer territories.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "5e2gc",
+      "inotq"
+    ],
+    "detail": {
+      "title": "Dune Wars",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Curvegrid",
+          "prizeName": "Best Use of MultiBaas on Arbitrum, Celo, Polygon, or Zircuit",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Curvegrid - Best Use of MultiBaas on Arbitrum, Celo, Polygon, or Zircuit 2nd place"
+        },
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "1fyfp",
+    "slug": "village",
+    "url": "https://ethglobal.com/showcase/village-1fyfp",
+    "eventSlug": "taipei",
+    "title": "Village",
+    "tagline": "On-chain social accountability. Hit your goals to earn rewards—or lose your stake.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Village",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "qipk1",
+    "slug": "1inch-sweep",
+    "url": "https://ethglobal.com/showcase/1inch-sweep-qipk1",
+    "eventSlug": "taipei",
+    "title": "1inch Sweep",
+    "tagline": "Universal crypto asset manager with MEV-protected cross-chain swaps",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "1inch Sweep",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "k2tkh",
+    "slug": "locked-vault-dapp",
+    "url": "https://ethglobal.com/showcase/locked-vault-dapp-k2tkh",
+    "eventSlug": "taipei",
+    "title": "Locked Vault DApp",
+    "tagline": "The Time-Locked Vault is a DApp that lets users lock CELO funds until a future date.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "inotq"
+    ],
+    "detail": {
+      "title": "Locked Vault DApp",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "hix9z",
+    "slug": "web3-badminton-club",
+    "url": "https://ethglobal.com/showcase/web3-badminton-club-hix9z",
+    "eventSlug": "taipei",
+    "title": "Web3 Badminton Club",
+    "tagline": "Web3 Badminton Club: An innovative community combining crypto and sports",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Web3 Badminton Club",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "kjmbv",
+    "slug": "humane-banque",
+    "url": "https://ethglobal.com/showcase/humane-banque-kjmbv",
+    "eventSlug": "taipei",
+    "title": "Humane Banque",
+    "tagline": "Sybil-resistant fixed-term lending protocol using World ID verification and Uniswap V4 hooks",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "Humane Banque",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "World Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "World - World Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "9jusg",
+    "slug": "splix",
+    "url": "https://ethglobal.com/showcase/splix-9jusg",
+    "eventSlug": "taipei",
+    "title": "SpliX",
+    "tagline": "Split bills. Pay on any chain. Transparent, efficient, and verifiable",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SpliX",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "azxbc",
+    "slug": "my-self-ticket",
+    "url": "https://ethglobal.com/showcase/my-self-ticket-azxbc",
+    "eventSlug": "taipei",
+    "title": "my-self-ticket",
+    "tagline": "This project uses the Self Protocol to build a ticketing website.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "inotq"
+    ],
+    "detail": {
+      "title": "my-self-ticket",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "oeihx",
+    "slug": "aijudge",
+    "url": "https://ethglobal.com/showcase/aijudge-oeihx",
+    "eventSlug": "taipei",
+    "title": "AIJudge",
+    "tagline": "Evaluate hackathon projects with AI precision. Automate judging and distribute rewards on-chain.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AIJudge",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "8noha",
+    "slug": "dynavest",
+    "url": "https://ethglobal.com/showcase/dynavest-8noha",
+    "eventSlug": "taipei",
+    "title": "DynaVest",
+    "tagline": "DynaVest — your AI-powered gateway to seamless DeFi access.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5",
+      "inotq"
+    ],
+    "detail": {
+      "title": "DynaVest",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal Taipei 2025 Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal Taipei 2025 Finalist"
+        },
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "6gy23",
+    "slug": "defikeep-growing",
+    "url": "https://ethglobal.com/showcase/defikeep-growing-6gy23",
+    "eventSlug": "taipei",
+    "title": "DeFiKeep Growing!",
+    "tagline": "DeFiKeep: Lock your crypto long-term, beat FOMO, and ride the crypto growth curve with discipline.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "ggpyp"
+    ],
+    "detail": {
+      "title": "DeFiKeep Growing!",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Rootstock",
+          "prizeName": "Everyday DeFi",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Rootstock - Everyday DeFi 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "xi02i",
+    "slug": "kycguard",
+    "url": "https://ethglobal.com/showcase/kycguard-xi02i",
+    "eventSlug": "taipei",
+    "title": "KYCGuard",
+    "tagline": "A KYC-compliant token transfer system ensuring verified users can securely exchange and mint tokens.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "6tfor"
+    ],
+    "detail": {
+      "title": "KYCGuard",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "HashKey Chain",
+          "prizeName": "Real-World Asset Tokenization Compliance",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "HashKey Chain - Real-World Asset Tokenization Compliance 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "64bd8",
+    "slug": "tornadocash-zircuit",
+    "url": "https://ethglobal.com/showcase/tornadocash-zircuit-64bd8",
+    "eventSlug": "taipei",
+    "title": "TornadoCash-Zircuit",
+    "tagline": "This project seeks to simplify Tornado Cash's setup so that it uses `Foundry instead of Truffle",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "TornadoCash-Zircuit",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "3us5w",
+    "slug": "staysafe",
+    "url": "https://ethglobal.com/showcase/staysafe-3us5w",
+    "eventSlug": "taipei",
+    "title": "staySafe",
+    "tagline": "StaySafe: Book hostels globally with ZK passport proofs — private, secure, ( gender specific dorms)",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "staySafe",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "miw5k",
+    "slug": "huanbi",
+    "url": "https://ethglobal.com/showcase/huanbi-miw5k",
+    "eventSlug": "taipei",
+    "title": "huanbi",
+    "tagline": "A in-world-app app decentralized exchange providing news, crypto price and games.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "huanbi",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "World Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "World - World Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "twee6",
+    "slug": "gitdontignore",
+    "url": "https://ethglobal.com/showcase/gitdontignore-twee6",
+    "eventSlug": "taipei",
+    "title": "gitDontIgnore",
+    "tagline": "An onchain AI project manager that connects developers and clients, automating software engineering.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "ipmya",
+      "inotq"
+    ],
+    "detail": {
+      "title": "gitDontIgnore",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Self Protocol",
+          "prizeName": "Best Self onchain SDK Integration",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Self Protocol - Best Self onchain SDK Integration 2nd place"
+        },
+        {
+          "sponsor": "Celo",
+          "prizeName": "Best AI Agent on Celo",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Celo - Best AI Agent on Celo 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "89iga",
+    "slug": "agentacts-eth",
+    "url": "https://ethglobal.com/showcase/agentacts-eth-89iga",
+    "eventSlug": "taipei",
+    "title": "AgentActs.eth",
+    "tagline": "AI agents builder using multiple MCPs to automate any workflows!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "if0ri"
+    ],
+    "detail": {
+      "title": "AgentActs.eth",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "1inch",
+          "prizeName": "Integrate Fusion+ into your project",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "1inch - Integrate Fusion+ into your project 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "o5zfm",
+    "slug": "agentv-bot",
+    "url": "https://ethglobal.com/showcase/agentv-bot-o5zfm",
+    "eventSlug": "taipei",
+    "title": "AgentV Bot",
+    "tagline": "Autonomous Telegram bot for crypto portfolio rebalancing using AI + on/off-chain signals.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AgentV Bot",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "1tbvu",
+    "slug": "hook-up-to-amm",
+    "url": "https://ethglobal.com/showcase/hook-up-to-amm-1tbvu",
+    "eventSlug": "taipei",
+    "title": "Hook up to AMM",
+    "tagline": "Using Uniswap v4 Hooks to incentivize long-term liquidity with time-based rewards.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "026zc"
+    ],
+    "detail": {
+      "title": "Hook up to AMM",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Uniswap Foundation",
+          "prizeName": "Uniswap v4 Hook Integrations Runner Up",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Uniswap Foundation - Uniswap v4 Hook Integrations Runner Up"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "i7c1b",
+    "slug": "newsquantar",
+    "url": "https://ethglobal.com/showcase/newsquantar-i7c1b",
+    "eventSlug": "taipei",
+    "title": "NewsQuantar",
+    "tagline": "News-Driven Trading Agent: Powered by Polygon MCP & 1inch APIs",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "if0ri"
+    ],
+    "detail": {
+      "title": "NewsQuantar",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "1inch",
+          "prizeName": "Use the Dev Portal APIs to streamline your dApp development",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "1inch - Use the Dev Portal APIs to streamline your dApp development 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "hbpyp",
+    "slug": "identifi",
+    "url": "https://ethglobal.com/showcase/identifi-hbpyp",
+    "eventSlug": "taipei",
+    "title": "Identifi",
+    "tagline": "A Web3 identity app enabling users to verify age and humanity using Worldcoin and Self Protocol.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc",
+      "inotq"
+    ],
+    "detail": {
+      "title": "Identifi",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "World Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "World - World Pool Prize"
+        },
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "zhfj8",
+    "slug": "vib3",
+    "url": "https://ethglobal.com/showcase/vib3-zhfj8",
+    "eventSlug": "taipei",
+    "title": "Vib3",
+    "tagline": "The app that instantly creates web3 dApps with AI-powered prompts.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Vib3",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "ctrmp",
+    "slug": "cellfi",
+    "url": "https://ethglobal.com/showcase/cellfi-ctrmp",
+    "eventSlug": "taipei",
+    "title": "cellfi",
+    "tagline": "SMS-based peer-to-peer payments using USDC digital currency—no internet required.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "cellfi",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal Taipei 2025 Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal Taipei 2025 Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "yragg",
+    "slug": "aura",
+    "url": "https://ethglobal.com/showcase/aura-yragg",
+    "eventSlug": "taipei",
+    "title": "Aura",
+    "tagline": "Unlock diamond liquidity via fractionalized RWA lending with fixed-income bond-like notes.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "6tfor"
+    ],
+    "detail": {
+      "title": "Aura",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "HashKey Chain",
+          "prizeName": "Real-World Asset Tokenization Compliance",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "HashKey Chain - Real-World Asset Tokenization Compliance 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "zow3d",
+    "slug": "celocontract",
+    "url": "https://ethglobal.com/showcase/celocontract-zow3d",
+    "eventSlug": "taipei",
+    "title": "CeloContract",
+    "tagline": "produce a contract, deploy and test a contract on celo mainnet",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "inotq"
+    ],
+    "detail": {
+      "title": "CeloContract",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "6jrw3",
+    "slug": "catgogo",
+    "url": "https://ethglobal.com/showcase/catgogo-6jrw3",
+    "eventSlug": "taipei",
+    "title": "Catgogo",
+    "tagline": "PokemonGo for Cats, Catgogo is your go to for cat lover that loves taking photos of cats.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Catgogo",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "rsf9w",
+    "slug": "orbitgo",
+    "url": "https://ethglobal.com/showcase/orbitgo-rsf9w",
+    "eventSlug": "taipei",
+    "title": "OrbitGO",
+    "tagline": "OrbitGO: A multichain token dashboard for DAOs to track, visualize, and manage assets in real time.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "if0ri"
+    ],
+    "detail": {
+      "title": "OrbitGO",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "1inch",
+          "prizeName": "Track Portfolios with 1inch",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "1inch - Track Portfolios with 1inch 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "5d5ax",
+    "slug": "franky-agents",
+    "url": "https://ethglobal.com/showcase/franky-agents-5d5ax",
+    "eventSlug": "taipei",
+    "title": "Franky Agents",
+    "tagline": "Monetize old devices by running local LLMs powering AI agents, and earn $FRANKY tokens.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "dwrg7"
+    ],
+    "detail": {
+      "title": "Franky Agents",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Nodit",
+          "prizeName": "Nodit-Powered Apps on Base",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Nodit - Nodit-Powered Apps on Base 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "sbt0n",
+    "slug": "voteguard",
+    "url": "https://ethglobal.com/showcase/voteguard-sbt0n",
+    "eventSlug": "taipei",
+    "title": "VoteGuard",
+    "tagline": "VoteGuard lets you prove your vote is valid without revealing who you are or what you chose.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "inotq"
+    ],
+    "detail": {
+      "title": "VoteGuard",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "agqo4",
+    "slug": "plopl",
+    "url": "https://ethglobal.com/showcase/plopl-agqo4",
+    "eventSlug": "taipei",
+    "title": "Plopl.",
+    "tagline": "PLOPL makes off-chain data trustless and onchain, bridging Web2 to Web3 in a simple way.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Plopl.",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "esqej",
+    "slug": "qwallet-protocol",
+    "url": "https://ethglobal.com/showcase/qwallet-protocol-esqej",
+    "eventSlug": "taipei",
+    "title": "Qwallet Protocol",
+    "tagline": "Real-world payment channels powered by Wise.com, Zk Proofs, Open Intents, and User wallets",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "gt566"
+    ],
+    "detail": {
+      "title": "Qwallet Protocol",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Hyperlane",
+          "prizeName": "Best Use of Open Intents Framework",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Hyperlane - Best Use of Open Intents Framework"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "3mp2d",
+    "slug": "binaryvoting",
+    "url": "https://ethglobal.com/showcase/binaryvoting-3mp2d",
+    "eventSlug": "taipei",
+    "title": "BinaryVoting",
+    "tagline": "Simple Blockchain voting contract with agree/disagree functionality",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "inotq"
+    ],
+    "detail": {
+      "title": "BinaryVoting",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "kxjyo",
+    "slug": "q3x",
+    "url": "https://ethglobal.com/showcase/q3x-kxjyo",
+    "eventSlug": "taipei",
+    "title": "Q3x",
+    "tagline": "AI-powered treasury that turns natural lang into secure crypto ops for teams without dedicated ops.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Q3x",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "omi1w",
+    "slug": "meta-forge",
+    "url": "https://ethglobal.com/showcase/meta-forge-omi1w",
+    "eventSlug": "taipei",
+    "title": "Meta Forge",
+    "tagline": "Meta Forge – A digital platform for online games. Seamless token integration with Metal and Flow",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Meta Forge",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "ckc1v",
+    "slug": "sum-check-tutorial",
+    "url": "https://ethglobal.com/showcase/sum-check-tutorial-ckc1v",
+    "eventSlug": "taipei",
+    "title": "Sum-check Tutorial",
+    "tagline": "A Jupyter notebook that has a detailed description on sum-check protocol works.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Sum-check Tutorial",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "cqbpu",
+    "slug": "breeze",
+    "url": "https://ethglobal.com/showcase/breeze-cqbpu",
+    "eventSlug": "taipei",
+    "title": "Breeze",
+    "tagline": "Breeze is a real-time anonymous chat on World App, connecting you with random people securely.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "Breeze",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "World Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "World - World Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "gbvkm",
+    "slug": "qryptopay",
+    "url": "https://ethglobal.com/showcase/qryptopay-gbvkm",
+    "eventSlug": "taipei",
+    "title": "QryptoPay",
+    "tagline": "Settles QR payments across the world without having local bank account",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "if0ri"
+    ],
+    "detail": {
+      "title": "QryptoPay",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "1inch",
+          "prizeName": "Use the Dev Portal APIs to streamline your dApp development",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "1inch - Use the Dev Portal APIs to streamline your dApp development 3rd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "2bnnf",
+    "slug": "cashme",
+    "url": "https://ethglobal.com/showcase/cashme-2bnnf",
+    "eventSlug": "taipei",
+    "title": "CashMe",
+    "tagline": "A decentralized p2p between Crypto and cash with Trusted Local Businesses",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "ggpyp",
+      "0wyck"
+    ],
+    "detail": {
+      "title": "CashMe",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Rootstock",
+          "prizeName": "Freestyle Track",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Rootstock - Freestyle Track 1st place"
+        },
+        {
+          "sponsor": "Citrea",
+          "prizeName": "Experimental DeFi ₿apps",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Citrea - Experimental DeFi ₿apps"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "i9pcc",
+    "slug": "stockr00t",
+    "url": "https://ethglobal.com/showcase/stockr00t-i9pcc",
+    "eventSlug": "taipei",
+    "title": "Stockr00t",
+    "tagline": "Simulate all purchase on earth to prevent Hoarding and Scalping",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Stockr00t",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "2beqr",
+    "slug": "vibematcher",
+    "url": "https://ethglobal.com/showcase/vibematcher-2beqr",
+    "eventSlug": "taipei",
+    "title": "VibeMatcher",
+    "tagline": "Find your people. Trade some alpha. Burn some Rizz. Farm some Aura.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "VibeMatcher",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "World Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "World - World Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "hcd0f",
+    "slug": "worldchat",
+    "url": "https://ethglobal.com/showcase/worldchat-hcd0f",
+    "eventSlug": "taipei",
+    "title": "WorldChat",
+    "tagline": "A forum application focused on providing a platform for verified human users.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "WorldChat",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "mobno",
+    "slug": "petify",
+    "url": "https://ethglobal.com/showcase/petify-mobno",
+    "eventSlug": "taipei",
+    "title": "Petify",
+    "tagline": "Petify - Decentralized Animal Health Profiles & Trustworthy Pet Care on ETH",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "Petify",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "World Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "World - World Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "nx3h1",
+    "slug": "deeptruth",
+    "url": "https://ethglobal.com/showcase/deeptruth-nx3h1",
+    "eventSlug": "taipei",
+    "title": "DeepTruth",
+    "tagline": "Tamperproof videos via steganography.WorldID,ENS&Self Protocol ensure authenticity across platforms.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc",
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "DeepTruth",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "Best Mini App",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "World - Best Mini App 3rd place"
+        },
+        {
+          "sponsor": "ENS",
+          "prizeName": "Best use of ENS",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "ENS - Best use of ENS 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "3xdf5",
+    "slug": "feedme",
+    "url": "https://ethglobal.com/showcase/feedme-3xdf5",
+    "eventSlug": "taipei",
+    "title": "FeedMe",
+    "tagline": "FeedMe is the fun way to keep track of what your frens have been up to onchain",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FeedMe",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "2ozgu",
+    "slug": "lightsplit",
+    "url": "https://ethglobal.com/showcase/lightsplit-2ozgu",
+    "eventSlug": "taipei",
+    "title": "Lightsplit",
+    "tagline": "Lightsplit is a tool that simplifies splitting expenses in group chats by using USDC payments.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Lightsplit",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "b192j",
+    "slug": "leasenotary",
+    "url": "https://ethglobal.com/showcase/leasenotary-b192j",
+    "eventSlug": "taipei",
+    "title": "LeaseNotary",
+    "tagline": "Solve the rental housing problem by converting paper-based contract into smart contract.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "LeaseNotary",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "6y22f",
+    "slug": "walletpilot",
+    "url": "https://ethglobal.com/showcase/walletpilot-6y22f",
+    "eventSlug": "taipei",
+    "title": "WalletPilot",
+    "tagline": "Effortlessly perform blockchain transfers with our LLM-powered chatbot",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "WalletPilot",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "n6yph",
+    "slug": "buildable",
+    "url": "https://ethglobal.com/showcase/buildable-n6yph",
+    "eventSlug": "taipei",
+    "title": "Buildable",
+    "tagline": "AI-powered Web3 devtool: Build and deploy dApps using natural language prompts.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Buildable",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "k6rpj",
+    "slug": "osy",
+    "url": "https://ethglobal.com/showcase/osy-k6rpj",
+    "eventSlug": "taipei",
+    "title": "OSY",
+    "tagline": "OSY auto-allocates your USDC to the highest APY across DeFi, cross-chain & effortless.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x3xey",
+      "gt566"
+    ],
+    "detail": {
+      "title": "OSY",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Circle",
+          "prizeName": "Build a Multichain USDC Payment System",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Circle - Build a Multichain USDC Payment System"
+        },
+        {
+          "sponsor": "Hyperlane",
+          "prizeName": "Best Use of Hyperlane",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Hyperlane - Best Use of Hyperlane"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "o22xf",
+    "slug": "memeclash",
+    "url": "https://ethglobal.com/showcase/memeclash-o22xf",
+    "eventSlug": "taipei",
+    "title": "MemeClash",
+    "tagline": "Create Meme Coins via AI for battles. Votes for winners. Win rewards, lose burns.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc",
+      "fjaae",
+      "inotq"
+    ],
+    "detail": {
+      "title": "MemeClash",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "World Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "World - World Pool Prize"
+        },
+        {
+          "sponsor": "Flow",
+          "prizeName": "Most Killer App Potential",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "Flow - Most Killer App Potential 3rd place"
+        },
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "et4sx",
+    "slug": "vibe-ai",
+    "url": "https://ethglobal.com/showcase/vibe-ai-et4sx",
+    "eventSlug": "taipei",
+    "title": "Vibe.ai",
+    "tagline": "AI-powered platform that identifies, analyzes, and rewards authentic contributors via interaction",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "inotq"
+    ],
+    "detail": {
+      "title": "Vibe.ai",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "mutd4",
+    "slug": "mcpilot",
+    "url": "https://ethglobal.com/showcase/mcpilot-mutd4",
+    "eventSlug": "taipei",
+    "title": "MCPilot",
+    "tagline": "Allow LLM to interact with blockchain through a secure crypto wallet",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "inotq"
+    ],
+    "detail": {
+      "title": "MCPilot",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "09gu1",
+    "slug": "clink-up",
+    "url": "https://ethglobal.com/showcase/clink-up-09gu1",
+    "eventSlug": "taipei",
+    "title": "Clink Up",
+    "tagline": "Web3 Social Media Platform for users to own and monetise off their own data usage",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x3xey",
+      "dwrg7"
+    ],
+    "detail": {
+      "title": "Clink Up",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Circle",
+          "prizeName": "Enable end users to pay for gas using USDC",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Circle - Enable end users to pay for gas using USDC"
+        },
+        {
+          "sponsor": "Nodit",
+          "prizeName": "Nodit-Powered Apps on Base",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "Nodit - Nodit-Powered Apps on Base 3rd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "iucua",
+    "slug": "trickle",
+    "url": "https://ethglobal.com/showcase/trickle-iucua",
+    "eventSlug": "taipei",
+    "title": "Trickle",
+    "tagline": "Trickle turns spare change into your future cryptocurrency portfolio",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "5e2gc",
+      "dwrg7",
+      "xy3ks"
+    ],
+    "detail": {
+      "title": "Trickle",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Curvegrid",
+          "prizeName": "Best Use of “MultiBaas x AI”",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Curvegrid - Best Use of “MultiBaas x AI”"
+        },
+        {
+          "sponsor": "Nodit",
+          "prizeName": "Nodit-Powered Apps on Base",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Nodit - Nodit-Powered Apps on Base 1st place"
+        },
+        {
+          "sponsor": "Saga",
+          "prizeName": "Best dApp built on Saga Chainlet",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Saga - Best dApp built on Saga Chainlet 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "5qf0u",
+    "slug": "the-mighty-18-and-pals",
+    "url": "https://ethglobal.com/showcase/the-mighty-18-and-pals-5qf0u",
+    "eventSlug": "taipei",
+    "title": "The Mighty 18 & Pals",
+    "tagline": "A fantasy story about the 18 sponsoring companies of ETHGlobal Taipei as superheroes",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "The Mighty 18 & Pals",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "5v0q5",
+    "slug": "defi-ai-agent",
+    "url": "https://ethglobal.com/showcase/defi-ai-agent-5v0q5",
+    "eventSlug": "taipei",
+    "title": "DeFi-AI-Agent",
+    "tagline": "AI-powered investment strategies for your crypto assets with real-time APY data.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DeFi-AI-Agent",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "y8jgi",
+    "slug": "mini-amor",
+    "url": "https://ethglobal.com/showcase/mini-amor-y8jgi",
+    "eventSlug": "taipei",
+    "title": "Mini Amor",
+    "tagline": "Verified humans only. MINI AMOR uses World ID to stop bots, scams, and fake profiles in dating.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "Mini Amor",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "World Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "World - World Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "1xgw3",
+    "slug": "chatdefi-app",
+    "url": "https://ethglobal.com/showcase/chatdefi-app-1xgw3",
+    "eventSlug": "taipei",
+    "title": "chatDeFi.app",
+    "tagline": "Democratizing DeFi trading. Create trading strategies via a chatbot -- no programming required!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "xy3ks",
+      "inotq"
+    ],
+    "detail": {
+      "title": "chatDeFi.app",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Saga",
+          "prizeName": "Best dApp built on Saga Chainlet",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "Saga - Best dApp built on Saga Chainlet 3rd place"
+        },
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "y5jz7",
+    "slug": "ethmail",
+    "url": "https://ethglobal.com/showcase/ethmail-y5jz7",
+    "eventSlug": "taipei",
+    "title": "EthMail",
+    "tagline": "EthMail enables seamless Web3-native invoicing with reduced risk, faster payment confirmation.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "inotq"
+    ],
+    "detail": {
+      "title": "EthMail",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "n1xnh",
+    "slug": "goodhand",
+    "url": "https://ethglobal.com/showcase/goodhand-n1xnh",
+    "eventSlug": "taipei",
+    "title": "GOODHAND",
+    "tagline": "A World ID-powered mini app enabling anyone to create and support real-world impact proposals.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GOODHAND",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "mh2wu",
+    "slug": "kingofweb3knowledge",
+    "url": "https://ethglobal.com/showcase/kingofweb3knowledge-mh2wu",
+    "eventSlug": "taipei",
+    "title": "KingOfWeb3Knowledge",
+    "tagline": "put your web 3 knowledge to test, competing against AI and other ppl!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "KingOfWeb3Knowledge",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "World Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "World - World Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "e3q9a",
+    "slug": "council-100",
+    "url": "https://ethglobal.com/showcase/council-100-e3q9a",
+    "eventSlug": "taipei",
+    "title": "Council_100",
+    "tagline": "AI agents simulate decentralized voting and budget allocation to optimize public goods funding.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "inotq"
+    ],
+    "detail": {
+      "title": "Council\\_100",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "7ycy6",
+    "slug": "register-yo-self",
+    "url": "https://ethglobal.com/showcase/register-yo-self-7ycy6",
+    "eventSlug": "taipei",
+    "title": "Register Yo Self",
+    "tagline": "Self-service identity verification powered by Self for quicker and smoother registration process",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "inotq"
+    ],
+    "detail": {
+      "title": "Register Yo Self",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "xw48i",
+    "slug": "my-project",
+    "url": "https://ethglobal.com/showcase/my-project-xw48i",
+    "eventSlug": "taipei",
+    "title": "my project",
+    "tagline": "Daily Saving Plan that try to Use 7702, EIP-2612 and Relayer Architecture",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "my project",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "td5m6",
+    "slug": "densofi",
+    "url": "https://ethglobal.com/showcase/densofi-td5m6",
+    "eventSlug": "taipei",
+    "title": "Densofi",
+    "tagline": "Unlocking price discovery and liquidity for domain names utilizing DNS, ENS, NFT, SuperchainERC20",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "fjaae"
+    ],
+    "detail": {
+      "title": "Densofi",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Flow",
+          "prizeName": "Best Consumer DeFi",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Flow - Best Consumer DeFi"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "n5h84",
+    "slug": "crossdream",
+    "url": "https://ethglobal.com/showcase/crossdream-n5h84",
+    "eventSlug": "taipei",
+    "title": "CrossDream",
+    "tagline": "Cross Dream is your platform to monitor and managed your liquidity though all the chains",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CrossDream",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "sswpp",
+    "slug": "1inch-wonder-world",
+    "url": "https://ethglobal.com/showcase/1inch-wonder-world-sswpp",
+    "eventSlug": "taipei",
+    "title": "1inch (wonder)World",
+    "tagline": "Worldcoin mini-app that connects real humans to the DeFi ecosystem using AI-agents - through 1Inch",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "1inch (wonder)World",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "World Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "World - World Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "tu0b7",
+    "slug": "emergency",
+    "url": "https://ethglobal.com/showcase/emergency-tu0b7",
+    "eventSlug": "taipei",
+    "title": "Emergency",
+    "tagline": "Emergency is designed to empower individuals and rescue teams during any emergency",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "Emergency",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "World Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "World - World Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "j2t54",
+    "slug": "world-guard",
+    "url": "https://ethglobal.com/showcase/world-guard-j2t54",
+    "eventSlug": "taipei",
+    "title": "World Guard",
+    "tagline": "Verify humans before they join your Telegram group using World ID.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "World Guard",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "World Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "World - World Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "kqh0v",
+    "slug": "balls",
+    "url": "https://ethglobal.com/showcase/balls-kqh0v",
+    "eventSlug": "taipei",
+    "title": "Balls",
+    "tagline": "Gotta catch them balls. A world coin mini app collection game",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Balls",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "g3qxe",
+    "slug": "defensive-security",
+    "url": "https://ethglobal.com/showcase/defensive-security-g3qxe",
+    "eventSlug": "taipei",
+    "title": "Defensive Security",
+    "tagline": "A defensive secure browser that reveals hidden security layers in web app interactions.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Defensive Security",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "5dykm",
+    "slug": "yt-short-generator",
+    "url": "https://ethglobal.com/showcase/yt-short-generator-5dykm",
+    "eventSlug": "taipei",
+    "title": "YT Short Generator",
+    "tagline": "This is an AI powered YT shorts generator for sharing info about Uniswap v4",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "YT Short Generator",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "mfeke",
+    "slug": "stable-and-world-hooks",
+    "url": "https://ethglobal.com/showcase/stable-and-world-hooks-mfeke",
+    "eventSlug": "taipei",
+    "title": "Stable & World hooks",
+    "tagline": "Two Uni V4 dynamic fee hooks, for stablecoins pairs, and WorldID verification!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Stable & World hooks",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "on5rd",
+    "slug": "trusttag",
+    "url": "https://ethglobal.com/showcase/trusttag-on5rd",
+    "eventSlug": "taipei",
+    "title": "TrustTag",
+    "tagline": "Decentralized label database for Web3. Open to anyone, powered by everyone.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "TrustTag",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "World Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "World - World Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "wykmm",
+    "slug": "playroom",
+    "url": "https://ethglobal.com/showcase/playroom-wykmm",
+    "eventSlug": "taipei",
+    "title": "Playroom",
+    "tagline": "Playroom is a wallet for kids, Bitcoin-based child savings — built for long-term and positive value.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "5e2gc",
+      "0wyck"
+    ],
+    "detail": {
+      "title": "Playroom",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Curvegrid",
+          "prizeName": "Best Overall Use of MultiBaas",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Curvegrid - Best Overall Use of MultiBaas"
+        },
+        {
+          "sponsor": "Citrea",
+          "prizeName": "Experimental DeFi ₿apps",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Citrea - Experimental DeFi ₿apps"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "4kiyr",
+    "slug": "loan-protector",
+    "url": "https://ethglobal.com/showcase/loan-protector-4kiyr",
+    "eventSlug": "taipei",
+    "title": "Loan Protector",
+    "tagline": "A New Form of Limit Orders to protect your DeFi Borrow Positions.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Loan Protector",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "q4033",
+    "slug": "touch-grass",
+    "url": "https://ethglobal.com/showcase/touch-grass-q4033",
+    "eventSlug": "taipei",
+    "title": "Touch Grass",
+    "tagline": "Enabling organizations to reimburse real-world expenses for employees, students, and hackers.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Touch Grass",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "751z9",
+    "slug": "communitynotes-fun",
+    "url": "https://ethglobal.com/showcase/communitynotes-fun-751z9",
+    "eventSlug": "taipei",
+    "title": "communitynotes.fun",
+    "tagline": "A prediction market layer for X Community Notes, incentivizing accurate fact-checking",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "communitynotes.fun",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "sd81e",
+    "slug": "luluchill",
+    "url": "https://ethglobal.com/showcase/luluchill-sd81e",
+    "eventSlug": "taipei",
+    "title": "luluchill",
+    "tagline": "Luluchill is a secure RWA platform using Self Protocol and EAS to verify users and pools.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "6tfor"
+    ],
+    "detail": {
+      "title": "luluchill",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "HashKey Chain",
+          "prizeName": "Compliance Innovation Track",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "HashKey Chain - Compliance Innovation Track 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "e59jp",
+    "slug": "buy4me",
+    "url": "https://ethglobal.com/showcase/buy4me-e59jp",
+    "eventSlug": "taipei",
+    "title": "buy4me",
+    "tagline": "This app uses Self protocol for identity verification and delegation",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "inotq"
+    ],
+    "detail": {
+      "title": "buy4me",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "oquvo",
+    "slug": "coffeeworld",
+    "url": "https://ethglobal.com/showcase/coffeeworld-oquvo",
+    "eventSlug": "taipei",
+    "title": "CoffeeWorld",
+    "tagline": "Verify real coffee lovers with WorldID for authentic reviews, live check-ins, and rewards.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "CoffeeWorld",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "World Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "World - World Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "ag764",
+    "slug": "chainimals-lotterfi",
+    "url": "https://ethglobal.com/showcase/chainimals-lotterfi-ag764",
+    "eventSlug": "taipei",
+    "title": "Chainimals LotterFi",
+    "tagline": "Connecting wallet, get DISC NFT pass to join fun Lottery.  Staking in DeFi to leverage asset!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Chainimals LotterFi",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "j99qx",
+    "slug": "confeti",
+    "url": "https://ethglobal.com/showcase/confeti-j99qx",
+    "eventSlug": "taipei",
+    "title": "Confeti",
+    "tagline": "Confeti enables simple & seamless crypto trades for all. Built for tomorrow’s digital economy.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Confeti",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "ftbux",
+    "slug": "how-doxxed-am-i",
+    "url": "https://ethglobal.com/showcase/how-doxxed-am-i-ftbux",
+    "eventSlug": "taipei",
+    "title": "How Doxxed Am I?",
+    "tagline": "\"Chainalysis for privacy hygiene.\" What is your public on-chain behavior revealing?",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "if0ri",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "How Doxxed Am I?",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "1inch",
+          "prizeName": "Track Portfolios with 1inch",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "1inch - Track Portfolios with 1inch 1st place"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal Taipei 2025 Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal Taipei 2025 Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "bg143",
+    "slug": "findmyphotos-app",
+    "url": "https://ethglobal.com/showcase/findmyphotos-app-bg143",
+    "eventSlug": "taipei",
+    "title": "FindMyPhotos.app",
+    "tagline": "⚡Instantly find photos you're in from ETHGlobal events using AI facial recognition tech!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "fjaae",
+      "qiqkw",
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "FindMyPhotos.app",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Flow",
+          "prizeName": "Most Killer App Potential",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Flow - Most Killer App Potential 1st place"
+        },
+        {
+          "sponsor": "Zircuit",
+          "prizeName": "Best Project on Zircuit",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Zircuit - Best Project on Zircuit"
+        },
+        {
+          "sponsor": "Polygon",
+          "prizeName": "Real World Anything",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Polygon - Real World Anything"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "09puz",
+    "slug": "authenpay",
+    "url": "https://ethglobal.com/showcase/authenpay-09puz",
+    "eventSlug": "taipei",
+    "title": "AuthenPay",
+    "tagline": "A wallet-less USDC payment across multiple chains—delivering smooth, secure, seamless Web3 payments.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AuthenPay",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "n97w1",
+    "slug": "wldle-today",
+    "url": "https://ethglobal.com/showcase/wldle-today-n97w1",
+    "eventSlug": "taipei",
+    "title": "WLDLE Today",
+    "tagline": "Solve daily wordles free to claim $DLY or play against others using $WLD—winner takes all!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "WLDLE Today",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "Best Mini App",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "World - Best Mini App 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "pfpe6",
+    "slug": "authentica",
+    "url": "https://ethglobal.com/showcase/authentica-pfpe6",
+    "eventSlug": "taipei",
+    "title": "Authentica",
+    "tagline": "Authentica: A decentralized marketplace for verifying human vs AI-generated content with blockchain",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "gt566",
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "Authentica",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Hyperlane",
+          "prizeName": "Best Use of Hyperlane",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Hyperlane - Best Use of Hyperlane"
+        },
+        {
+          "sponsor": "World",
+          "prizeName": "World Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "World - World Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "3z7fi",
+    "slug": "superworld",
+    "url": "https://ethglobal.com/showcase/superworld-3z7fi",
+    "eventSlug": "taipei",
+    "title": "SuperWorld",
+    "tagline": "The only NEO bank world needs - Pay, Lend, Borrow and Invest",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "SuperWorld",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "World Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "World - World Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "rejxh",
+    "slug": "whoareyou",
+    "url": "https://ethglobal.com/showcase/whoareyou-rejxh",
+    "eventSlug": "taipei",
+    "title": "WhoAreYou",
+    "tagline": "WhoAreYou: The Real-Time \"Address\" Book for the Web3 Ecosystem",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "WhoAreYou",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "bgxdh",
+    "slug": "intent-pay",
+    "url": "https://ethglobal.com/showcase/intent-pay-bgxdh",
+    "eventSlug": "taipei",
+    "title": "Intent-pay",
+    "tagline": "A gasless wallet enabling USDC across chains with intent-based trading in World App.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "Intent-pay",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "World Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "World - World Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "icwe6",
+    "slug": "flash-dao",
+    "url": "https://ethglobal.com/showcase/flash-dao-icwe6",
+    "eventSlug": "taipei",
+    "title": "Flash DAO",
+    "tagline": "An AI-driven, event-triggered system that launches DAOs in minutes to coordinate funding & response",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Flash DAO",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "u1gjk",
+    "slug": "breathezen",
+    "url": "https://ethglobal.com/showcase/breathezen-u1gjk",
+    "eventSlug": "taipei",
+    "title": "BreatheZen",
+    "tagline": "A mindfulness chain app that rewards you for staying calm, built with Web3 and soulbound tokens.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "BreatheZen",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "867d0",
+    "slug": "knowledge-king",
+    "url": "https://ethglobal.com/showcase/knowledge-king-867d0",
+    "eventSlug": "taipei",
+    "title": "knowledge king",
+    "tagline": "Knowledge King is a knowledge game where player answers questions to earn on-chain rewards.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "inotq"
+    ],
+    "detail": {
+      "title": "knowledge king",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "ef8fw",
+    "slug": "mapmint",
+    "url": "https://ethglobal.com/showcase/mapmint-ef8fw",
+    "eventSlug": "taipei",
+    "title": "MapMint",
+    "tagline": "A DePin project that collect real-world data and reward users for their contribution with World coin",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "MapMint",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "World Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "World - World Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "d2c1o",
+    "slug": "watchtower",
+    "url": "https://ethglobal.com/showcase/watchtower-d2c1o",
+    "eventSlug": "taipei",
+    "title": "Watchtower",
+    "tagline": "Atomic Liquidation and Other Actions via 1-time Hooks 4 Sale on Uniswap V4",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "dwrg7",
+      "026zc"
+    ],
+    "detail": {
+      "title": "Watchtower",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Nodit",
+          "prizeName": "Best Multi-chain App with Nodit's Web3 Data API",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Nodit - Best Multi-chain App with Nodit's Web3 Data API 2nd place"
+        },
+        {
+          "sponsor": "Uniswap Foundation",
+          "prizeName": "Uniswap v4 Hook Integrations",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Uniswap Foundation - Uniswap v4 Hook Integrations 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "cz5f2",
+    "slug": "ticketo",
+    "url": "https://ethglobal.com/showcase/ticketo-cz5f2",
+    "eventSlug": "taipei",
+    "title": "Ticketo",
+    "tagline": "World App mini-app for purchasing travel tickets with Worldcoin and USDC.e.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "Ticketo",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "World Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "World - World Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "7eiza",
+    "slug": "ed3n",
+    "url": "https://ethglobal.com/showcase/ed3n-7eiza",
+    "eventSlug": "taipei",
+    "title": "ED3N",
+    "tagline": "SocialFi platform that incentivises hosting/attending of events via platform-native token staking.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "ED3N",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Polygon",
+          "prizeName": "Real World Anything",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Polygon - Real World Anything"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "mwtjb",
+    "slug": "truthtls",
+    "url": "https://ethglobal.com/showcase/truthtls-mwtjb",
+    "eventSlug": "taipei",
+    "title": "TruthTLS",
+    "tagline": "A bare minimum, TLSNotary-like tool built from scratch. Optimized for specific requirements.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "TruthTLS",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "poj85",
+    "slug": "vouchertoken",
+    "url": "https://ethglobal.com/showcase/vouchertoken-poj85",
+    "eventSlug": "taipei",
+    "title": "VoucherToken",
+    "tagline": "ERC1155 vouchers with non-transferable ERC721 merchant certification & instant redemption.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "inotq"
+    ],
+    "detail": {
+      "title": "VoucherToken",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "06a7u",
+    "slug": "bull-ship-agent",
+    "url": "https://ethglobal.com/showcase/bull-ship-agent-06a7u",
+    "eventSlug": "taipei",
+    "title": "Bull Ship Agent",
+    "tagline": "An intent-driven AI trading agent platform that simplifies and enhances automated trading",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Bull Ship Agent",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "q232m",
+    "slug": "donat3",
+    "url": "https://ethglobal.com/showcase/donat3-q232m",
+    "eventSlug": "taipei",
+    "title": "Donat3",
+    "tagline": "Donat3: A donation platform for streamers, enabling secure, transparent, real-time giving.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Donat3",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "xkpqy",
+    "slug": "buy-high-sell-low",
+    "url": "https://ethglobal.com/showcase/buy-high-sell-low-xkpqy",
+    "eventSlug": "taipei",
+    "title": "Buy High, Sell Low",
+    "tagline": "A financial advisor tool with 4 AI family members giving diverse, dynamic, and collaborative advice.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Buy High, Sell Low",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "z39n4",
+    "slug": "club-frenguin",
+    "url": "https://ethglobal.com/showcase/club-frenguin-z39n4",
+    "eventSlug": "taipei",
+    "title": "Club Frenguin",
+    "tagline": "A 2D social garden world with ZK identity, age-gated spaces, and on-chain ENS subdomains.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Club Frenguin",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "vz3uk",
+    "slug": "healthyworld",
+    "url": "https://ethglobal.com/showcase/healthyworld-vz3uk",
+    "eventSlug": "taipei",
+    "title": "HealthyWorld",
+    "tagline": "HealthyWorld is a comprehensive health and wellness tracker built as a mini app",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "HealthyWorld",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "World Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "World - World Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "e9y9r",
+    "slug": "zest",
+    "url": "https://ethglobal.com/showcase/zest-e9y9r",
+    "eventSlug": "taipei",
+    "title": "Zest",
+    "tagline": "Borrow against BTC, earn real yield, and stay stable with user-set rates. Powered by ZEST.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "0wyck"
+    ],
+    "detail": {
+      "title": "Zest",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Citrea",
+          "prizeName": "Best ₿app on Citrea",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Citrea - 🍋 Best ₿app on Citrea"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "tfw2z",
+    "slug": "just-pay",
+    "url": "https://ethglobal.com/showcase/just-pay-tfw2z",
+    "eventSlug": "taipei",
+    "title": "Just Pay",
+    "tagline": "Just Pay sends USDC chainlessly in seconds—no bridges, one balance, one tap, any chain.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "x3xey"
+    ],
+    "detail": {
+      "title": "Just Pay",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Circle",
+          "prizeName": "Build a Multichain USDC Payment System",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Circle - Build a Multichain USDC Payment System"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "91ibs",
+    "slug": "badguy-buy-gas",
+    "url": "https://ethglobal.com/showcase/badguy-buy-gas-91ibs",
+    "eventSlug": "taipei",
+    "title": "BadGuy buy gas",
+    "tagline": "BadGuy is a multi-chain gas dealer protocol and enabling gas providers  earn profit.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "inotq"
+    ],
+    "detail": {
+      "title": "BadGuy buy gas",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "6vg57",
+    "slug": "learn-on-world",
+    "url": "https://ethglobal.com/showcase/learn-on-world-6vg57",
+    "eventSlug": "taipei",
+    "title": "Learn on World",
+    "tagline": "Bitcoin Learning App: Learn Bitcoin basics with World ID sign-in. Interactive lessons, sleek UI! 🚀",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "Learn on World",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "World Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "World - World Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "4fqyw",
+    "slug": "griffin-pledge",
+    "url": "https://ethglobal.com/showcase/griffin-pledge-4fqyw",
+    "eventSlug": "taipei",
+    "title": "Griffin Pledge",
+    "tagline": "To design a reverse crowdfunding app using World Mini App where users contribute to vote on wishes",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "Griffin Pledge",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "World Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "World - World Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "xv07g",
+    "slug": "fortun3-guru",
+    "url": "https://ethglobal.com/showcase/fortun3-guru-xv07g",
+    "eventSlug": "taipei",
+    "title": "fortun3.guru",
+    "tagline": "A decentralized, AI-powered horoscope engine that turns your blockchain data into prophecy.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc",
+      "inotq"
+    ],
+    "detail": {
+      "title": "fortun3.guru",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "World Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "World - World Pool Prize"
+        },
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "y1t5o",
+    "slug": "discuss-ai",
+    "url": "https://ethglobal.com/showcase/discuss-ai-y1t5o",
+    "eventSlug": "taipei",
+    "title": "discuss.ai",
+    "tagline": "Multi-chain discussions for humans, led by intelligent AI agents. A creative way to amplify ideas.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc",
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "discuss.ai",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "World Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "World - World Pool Prize"
+        },
+        {
+          "sponsor": "ENS",
+          "prizeName": "Best use of ENS",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "ENS - Best use of ENS 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "ic16k",
+    "slug": "nekodao",
+    "url": "https://ethglobal.com/showcase/nekodao-ic16k",
+    "eventSlug": "taipei",
+    "title": "NekoDAO",
+    "tagline": "Generate unique NFTs with AI, track their history on-chain, and contribute to existing creations✨",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NekoDAO",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "map8t",
+    "slug": "solva",
+    "url": "https://ethglobal.com/showcase/solva-map8t",
+    "eventSlug": "taipei",
+    "title": "Solva",
+    "tagline": "Empower anyone to receive and transfer funds, instantly & without fees.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "5e2gc",
+      "xdat5",
+      "qy8m3",
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "Solva",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Curvegrid",
+          "prizeName": "Best Use of MultiBaas on Arbitrum, Celo, Polygon, or Zircuit",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Curvegrid - Best Use of MultiBaas on Arbitrum, Celo, Polygon, or Zircuit 1st Place"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal Taipei 2025 Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal Taipei 2025 Finalist"
+        },
+        {
+          "sponsor": "Polygon",
+          "prizeName": "Real World Payments",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Polygon - Real World Payments"
+        },
+        {
+          "sponsor": "ENS",
+          "prizeName": "Best L2 Subname Experience with Durin",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Best L2 Subname Experience with Durin"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "tsrfi",
+    "slug": "snapads",
+    "url": "https://ethglobal.com/showcase/snapads-tsrfi",
+    "eventSlug": "taipei",
+    "title": "SnapAds",
+    "tagline": "Watch ads to cover gas fees! AI Web3 ad platform with Paymaster + MetaMask Snap integration.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "SnapAds",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Polygon",
+          "prizeName": "Real World Anything",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Polygon - Real World Anything"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "gas0a",
+    "slug": "trusted-jobs",
+    "url": "https://ethglobal.com/showcase/trusted-jobs-gas0a",
+    "eventSlug": "taipei",
+    "title": "Trusted-Jobs",
+    "tagline": "Onchain job platform with Self Protocol-based compliance checks and escrowed smart contract rewards.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "inotq"
+    ],
+    "detail": {
+      "title": "Trusted-Jobs",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "s70at",
+    "slug": "cupfi",
+    "url": "https://ethglobal.com/showcase/cupfi-s70at",
+    "eventSlug": "taipei",
+    "title": "CupFi",
+    "tagline": "Save the planet, one sip at a time—get rewarded for using your reusable cup!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "inotq"
+    ],
+    "detail": {
+      "title": "CupFi",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "2o4fp",
+    "slug": "signals",
+    "url": "https://ethglobal.com/showcase/signals-2o4fp",
+    "eventSlug": "taipei",
+    "title": "Signals",
+    "tagline": "More accurate, more rewarding. Financially incentivized BTC price predictions visualized as heat map",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5",
+      "0wyck"
+    ],
+    "detail": {
+      "title": "Signals",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal Taipei 2025 Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal Taipei 2025 Finalist"
+        },
+        {
+          "sponsor": "Citrea",
+          "prizeName": "Best ₿app on Citrea",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Citrea - 🍋 Best ₿app on Citrea"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "snu06",
+    "slug": "paycrosschain",
+    "url": "https://ethglobal.com/showcase/paycrosschain-snu06",
+    "eventSlug": "taipei",
+    "title": "PayCrossChain",
+    "tagline": "DeFi super-app for cross-chain payments, yield optimization and everyday payments",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "dwrg7"
+    ],
+    "detail": {
+      "title": "PayCrossChain",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Nodit",
+          "prizeName": "Best Multi-chain App with Nodit's Web3 Data API",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Nodit - Best Multi-chain App with Nodit's Web3 Data API 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "d6zo2",
+    "slug": "messiah",
+    "url": "https://ethglobal.com/showcase/messiah-d6zo2",
+    "eventSlug": "taipei",
+    "title": "Messiah",
+    "tagline": "Following Messiah's guidance, revealing the code execution logic and safeguarding assets.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "6tfor",
+      "inotq"
+    ],
+    "detail": {
+      "title": "Messiah",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "HashKey Chain",
+          "prizeName": "On-Chain Infrastructure Compliance Innovation",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "HashKey Chain - On-Chain Infrastructure Compliance Innovation"
+        },
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "15h5k",
+    "slug": "intelliguard",
+    "url": "https://ethglobal.com/showcase/intelliguard-15h5k",
+    "eventSlug": "taipei",
+    "title": "IntelliGuard",
+    "tagline": "IntelliGuard, the ultimate transaction AI watchdog, syncing with crypto wallets to provide security.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "inotq"
+    ],
+    "detail": {
+      "title": "IntelliGuard",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "3x9be",
+    "slug": "piggybank",
+    "url": "https://ethglobal.com/showcase/piggybank-3x9be",
+    "eventSlug": "taipei",
+    "title": "PiggyBank",
+    "tagline": "Invest using scattered assets;  Convert all scattered assets into a single token.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PiggyBank",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "ub03g",
+    "slug": "subverse",
+    "url": "https://ethglobal.com/showcase/subverse-ub03g",
+    "eventSlug": "taipei",
+    "title": "Subverse",
+    "tagline": "New Infrastructure for Web3 Subscriptions — making them more secure, transferable, and decentralized",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Subverse",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "6nwof",
+    "slug": "celobrated",
+    "url": "https://ethglobal.com/showcase/celobrated-6nwof",
+    "eventSlug": "taipei",
+    "title": "CELObrated",
+    "tagline": "Launch ERC20 by AI agent to celebrate! Let's get the Celo L2 Pool Prize!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "inotq"
+    ],
+    "detail": {
+      "title": "CELObrated",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "q2s15",
+    "slug": "hoja",
+    "url": "https://ethglobal.com/showcase/hoja-q2s15",
+    "eventSlug": "taipei",
+    "title": "Hoja",
+    "tagline": "A food order platform where only paying customers can leave reviews, ensuring authenticity.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "inotq"
+    ],
+    "detail": {
+      "title": "Hoja",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "osd51",
+    "slug": "desci-researchers",
+    "url": "https://ethglobal.com/showcase/desci-researchers-osd51",
+    "eventSlug": "taipei",
+    "title": "DeSci Researchers",
+    "tagline": "Making research accessible and fun by letting the researchers and others connect in spatial spaces.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DeSci Researchers",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "zfpq5",
+    "slug": "hyperlane-wizard",
+    "url": "https://ethglobal.com/showcase/hyperlane-wizard-zfpq5",
+    "eventSlug": "taipei",
+    "title": "Hyperlane Wizard",
+    "tagline": "An interactive deployer tool to build/visualize Hyperlane's smart contract",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Hyperlane Wizard",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "se95k",
+    "slug": "calary",
+    "url": "https://ethglobal.com/showcase/calary-se95k",
+    "eventSlug": "taipei",
+    "title": "Calary",
+    "tagline": "Calary: Compliance toolkit empowering killer consumer dApps with on-chain payroll, swaps & rewards.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "inotq",
+      "026zc"
+    ],
+    "detail": {
+      "title": "Calary",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        },
+        {
+          "sponsor": "Uniswap Foundation",
+          "prizeName": "Uniswap v4 Hook Integrations Runner Up",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Uniswap Foundation - Uniswap v4 Hook Integrations Runner Up"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "v764f",
+    "slug": "camelsean",
+    "url": "https://ethglobal.com/showcase/camelsean-v764f",
+    "eventSlug": "taipei",
+    "title": "CamelSean",
+    "tagline": "An AI agent that distributes tokens by tracking user interactions.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CamelSean",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "0zivi",
+    "slug": "paytocol",
+    "url": "https://ethglobal.com/showcase/paytocol-0zivi",
+    "eventSlug": "taipei",
+    "title": "Paytocol",
+    "tagline": "Paytocol is an intent based cross-chain streaming payment protocol",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Paytocol",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "sfhsm",
+    "slug": "gateswap",
+    "url": "https://ethglobal.com/showcase/gateswap-sfhsm",
+    "eventSlug": "taipei",
+    "title": "GateSwap",
+    "tagline": "Compliant token swap tasks with identity verification using Self Protocol and 1inch Fusion+",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GateSwap",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "nd9xj",
+    "slug": "mev-pirates",
+    "url": "https://ethglobal.com/showcase/mev-pirates-nd9xj",
+    "eventSlug": "taipei",
+    "title": "MEV-Pirates",
+    "tagline": "Decentralizing MEV and Building a Decentralized Block Builder Network. Yo-Ho-Ho-Ho !",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "MEV-Pirates",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "World Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "World - World Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "ou3m2",
+    "slug": "sunflowersfr",
+    "url": "https://ethglobal.com/showcase/sunflowersfr-ou3m2",
+    "eventSlug": "taipei",
+    "title": "SunFlowerSFR",
+    "tagline": "On-chain KYC means that the user's KYC certification results are stored on the blockchain",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SunFlowerSFR",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "s0ruy",
+    "slug": "worldvisionai",
+    "url": "https://ethglobal.com/showcase/worldvisionai-s0ruy",
+    "eventSlug": "taipei",
+    "title": "WorldVisionAI",
+    "tagline": "Ask the future!!: an AI agent powered by real users and prediction markets.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "WorldVisionAI",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "World Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "World - World Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "ip2mw",
+    "slug": "wecreat3",
+    "url": "https://ethglobal.com/showcase/wecreat3-ip2mw",
+    "eventSlug": "taipei",
+    "title": "Wecreat3",
+    "tagline": "Wecreat3 is a tokenized AI-powered platform where creators, fans & agents grow value together.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Wecreat3",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "k4onm",
+    "slug": "zkotp-wallet",
+    "url": "https://ethglobal.com/showcase/zkotp-wallet-k4onm",
+    "eventSlug": "taipei",
+    "title": "zkOTP Wallet",
+    "tagline": "zkOTP Wallet: A seedless wallet secured by zk-proofs and Google Authenticator TOTP standard.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "zkOTP Wallet",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "dr07w",
+    "slug": "nitro-team",
+    "url": "https://ethglobal.com/showcase/nitro-team-dr07w",
+    "eventSlug": "taipei",
+    "title": "Nitro Team",
+    "tagline": "Chain Abstraction ledger layer for high-performance applications",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "inotq"
+    ],
+    "detail": {
+      "title": "Nitro Team",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "pbgyj",
+    "slug": "memestcutestplatform",
+    "url": "https://ethglobal.com/showcase/memestcutestplatform-pbgyj",
+    "eventSlug": "taipei",
+    "title": "MemestCutestPlatform",
+    "tagline": "A gamified cross-service based MCP platform in a TEE to unify dApps and Web2 apps",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "if0ri",
+      "inotq"
+    ],
+    "detail": {
+      "title": "MemestCutestPlatform",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "1inch",
+          "prizeName": "Integrate Fusion+ into your project",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "1inch - Integrate Fusion+ into your project 2nd place"
+        },
+        {
+          "sponsor": "Celo",
+          "prizeName": "Celo L2 Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Celo - Celo L2 Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "e3513",
+    "slug": "runur",
+    "url": "https://ethglobal.com/showcase/runur-e3513",
+    "eventSlug": "taipei",
+    "title": "runur",
+    "tagline": "Agentic, cross-chain DeFi portfolio manager using natural language to abstract Web3 complexity.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "runur",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "r52yi",
+    "slug": "epo",
+    "url": "https://ethglobal.com/showcase/epo-r52yi",
+    "eventSlug": "taipei",
+    "title": "EPO",
+    "tagline": "EPO: Alternative ENS use case via subdomains & Smart Wallet for onchain profiles.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "EPO",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Best L2 Subname Experience with Durin",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Best L2 Subname Experience with Durin"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  },
+  {
+    "id": "esynm",
+    "slug": "cubix-markonium",
+    "url": "https://ethglobal.com/showcase/cubix-markonium-esynm",
+    "eventSlug": "taipei",
+    "title": "Cubix Markonium",
+    "tagline": "A **3D blockchain** leveraging geometric determinism, zk-SNARKs, and quantum-resistant cryptography",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Cubix Markonium",
+      "eventName": "ETHGlobal Taipei",
+      "eventSlug": "taipei",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.372Z"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "eventSlug": "taipei",
+  "startedAt": "2026-12-20T04:46:48.319Z",
+  "finishedAt": "2026-12-20T04:46:48.372Z",
+  "listPages": 8,
+  "cards": 226,
+  "winnerCards": 114,
+  "finalistCards": 7,
+  "detailsRequested": 0,
+  "detailsFetched": 226,
+  "detailsFailed": 0,
+  "prizeLines": 170,
+  "prizeLinesParsed": 170,
+  "prizeParseRate": 1,
+  "creditsConsumed": 0,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}
