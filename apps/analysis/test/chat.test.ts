@@ -90,3 +90,9 @@ it("テーマ比較の条件と表の指定を渡し、全件集計を回答に�
   });
   expect(requests[1]).toContain("310");
 });
+
+it("英語の指定をモデルに伝え、根拠がない場合も英語で案内する", async () => {
+  const requests = simulate([]);
+  expect(await research("Winners?", [], db, undefined, "en")).toContain("supporting data");
+  expect(requests[0]).toContain("Always answer in English");
+});
