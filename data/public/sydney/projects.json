@@ -1,0 +1,2020 @@
+[
+  {
+    "id": "ne637",
+    "slug": "zkeve",
+    "url": "https://ethglobal.com/showcase/zkeve-ne637",
+    "eventSlug": "sydney",
+    "title": "zKeve",
+    "tagline": "Create events for the community and host according to their votes",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "zKeve",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [
+        {
+          "sponsor": "Worldcoin",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Worldcoin - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "ypqi5",
+    "slug": "erc420-multisig",
+    "url": "https://ethglobal.com/showcase/erc420-multisig-ypqi5",
+    "eventSlug": "sydney",
+    "title": "ERC420 Multisig",
+    "tagline": "tokenized multisig vaults (and other words that make the description box descriptive)",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ERC420 Multisig",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "rb4vd",
+    "slug": "flexfi",
+    "url": "https://ethglobal.com/showcase/flexfi-rb4vd",
+    "eventSlug": "sydney",
+    "title": "FlexFi",
+    "tagline": "Marketplace for tokenised equity offering into Australian-based startups.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FlexFi",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [
+        {
+          "sponsor": "Worldcoin",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Worldcoin - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "5nir5",
+    "slug": "on-chain-personality",
+    "url": "https://ethglobal.com/showcase/on-chain-personality-5nir5",
+    "eventSlug": "sydney",
+    "title": "On-Chain Personality",
+    "tagline": "We classify mainnet users based solely on their on-chain activity and provide additional tooling for exploratory data analysis.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "On-Chain Personality",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "9r638",
+    "slug": "decorp",
+    "url": "https://ethglobal.com/showcase/decorp-9r638",
+    "eventSlug": "sydney",
+    "title": "DeCorp",
+    "tagline": "Form Companies On-Chain. Fully Decentralized and Fully Web3.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DeCorp",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "wvtjg",
+    "slug": "dust-auction",
+    "url": "https://ethglobal.com/showcase/dust-auction-wvtjg",
+    "eventSlug": "sydney",
+    "title": "Dust Auction",
+    "tagline": "Dust Auction is a liquidation protocol for disposing of unwanted assets on a curve that increases over a specified time (similar to a Dutch Auction), such that other users are incentivized to acquire the assets as the discount on them increases.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Dust Auction",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "5kt5e",
+    "slug": "turtleswap",
+    "url": "https://ethglobal.com/showcase/turtleswap-5kt5e",
+    "eventSlug": "sydney",
+    "title": "TurtleSwap",
+    "tagline": "TurtleSwap: A decentralized exchange where only market orders are allowed, leveling the playing field for all traders. Prices fetched from Chainlink ensure fairness. Slow and steady wins the race! 🐢 #DeFi #DEX #Chainlink",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "TurtleSwap",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "1juqr",
+    "slug": "the-rizz-camp",
+    "url": "https://ethglobal.com/showcase/the-rizz-camp-1juqr",
+    "eventSlug": "sydney",
+    "title": "The Rizz Camp",
+    "tagline": "The Rizz Camp is a mentorship program where tech guys can level up their social game.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "The Rizz Camp",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [
+        {
+          "sponsor": "Worldcoin",
+          "prizeName": "Most Creative Use Case",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Worldcoin - Most Creative Use Case"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "pmgqb",
+    "slug": "onchain-raffle",
+    "url": "https://ethglobal.com/showcase/onchain-raffle-pmgqb",
+    "eventSlug": "sydney",
+    "title": "Onchain Raffle",
+    "tagline": "A raffle type game using ERC721 and ERC20 enabling a unique economic mechanism.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Onchain Raffle",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "7i953",
+    "slug": "opinionswap",
+    "url": "https://ethglobal.com/showcase/opinionswap-7i953",
+    "eventSlug": "sydney",
+    "title": "OpinionSwap",
+    "tagline": "🔮 OpinionSwap: Unleash the wisdom of the crowd! 🌍 Predict, bet, and earn on the hottest topics using USDC. 💰 Powered by Base, Optimism, and Mantle. 🌐 Shape the future with every opinion! 📈 #OpinionTrading #Futarchy",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "OpinionSwap",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [
+        {
+          "sponsor": "Unlimit",
+          "prizeName": "Best Use Case of Unlimit Crypto",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Unlimit - Best Use Case of Unlimit Crypto"
+        },
+        {
+          "sponsor": "Chainlink",
+          "prizeName": "Best use of Chainlink CCIP",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Chainlink - Best use of Chainlink CCIP"
+        },
+        {
+          "sponsor": "Worldcoin",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Worldcoin - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "evb84",
+    "slug": "zkenergycrowdfund",
+    "url": "https://ethglobal.com/showcase/zkenergycrowdfund-evb84",
+    "eventSlug": "sydney",
+    "title": "zkenergycrowdfund",
+    "tagline": "A crowdfunding contract for green energy project, with zk to verify sensitive credentials of the project",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "zkenergycrowdfund",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [
+        {
+          "sponsor": "Worldcoin",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Worldcoin - Pool Prize"
+        },
+        {
+          "sponsor": "dabl.club",
+          "prizeName": "Launch an MVP on Polygon Cardona",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "dabl.club - Launch an MVP on Polygon Cardona 3rd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "xarwm",
+    "slug": "zeke",
+    "url": "https://ethglobal.com/showcase/zeke-xarwm",
+    "eventSlug": "sydney",
+    "title": "Zeke",
+    "tagline": "Zeke is the first zero knowledge powered Paypal on/off ramp with Telegram native integration & Account Abstraction for a seemless UX",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Zeke",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [
+        {
+          "sponsor": "Mantle",
+          "prizeName": "Best Infra and Tooling Project",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Mantle - Best Infra and Tooling Project"
+        },
+        {
+          "sponsor": "Nethermind",
+          "prizeName": "Zero-Knowledge (ZK) innovations",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Nethermind - Zero-Knowledge (ZK) innovations"
+        },
+        {
+          "sponsor": "dabl.club",
+          "prizeName": "Zero Knowledge Bounty",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "dabl.club - Zero Knowledge Bounty 2nd place"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal Sydney Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal Sydney Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "bwgz6",
+    "slug": "vanderlinde",
+    "url": "https://ethglobal.com/showcase/vanderlinde-bwgz6",
+    "eventSlug": "sydney",
+    "title": "Vanderlinde",
+    "tagline": "Vanderlinde is your gateway to onboarding web2 people onto web3.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Vanderlinde",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [
+        {
+          "sponsor": "Worldcoin",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Worldcoin - Pool Prize"
+        },
+        {
+          "sponsor": "Base",
+          "prizeName": "Best use of 4337 Account Abstraction",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Base - Best use of 4337 Account Abstraction 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "e7pbe",
+    "slug": "engoggle",
+    "url": "https://ethglobal.com/showcase/engoggle-e7pbe",
+    "eventSlug": "sydney",
+    "title": "Engoggle",
+    "tagline": "Spread a little joy and whimsy, make sure you slip slop slap while you're casting by automatically slapping on some noggles to your Farcaster PFP",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Engoggle",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "kj5h3",
+    "slug": "equinet-sydney-2024",
+    "url": "https://ethglobal.com/showcase/equinet-sydney-2024-kj5h3",
+    "eventSlug": "sydney",
+    "title": "Equinet Sydney 2024",
+    "tagline": "Combine Real World Asset Ownership with WorldCoin Attestations",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Equinet Sydney 2024",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [
+        {
+          "sponsor": "Worldcoin",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Worldcoin - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "ym4jn",
+    "slug": "noun-garden",
+    "url": "https://ethglobal.com/showcase/noun-garden-ym4jn",
+    "eventSlug": "sydney",
+    "title": "Noun Garden",
+    "tagline": "A virtual garden to take a minute to slow down and catch your breath from the fast pace of web3",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Noun Garden",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "uc25t",
+    "slug": "redenvelope",
+    "url": "https://ethglobal.com/showcase/redenvelope-uc25t",
+    "eventSlug": "sydney",
+    "title": "RedEnvelope",
+    "tagline": "Onchain chinese culture red envelope that wraps tokens as gift for a selected group of people to redeem",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "RedEnvelope",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [
+        {
+          "sponsor": "Worldcoin",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Worldcoin - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "w157h",
+    "slug": "bondidao",
+    "url": "https://ethglobal.com/showcase/bondidao-w157h",
+    "eventSlug": "sydney",
+    "title": "BondiDao",
+    "tagline": "A Task List / Crowdfunding Solution on the Blockchain compatible with Australian Law",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "BondiDao",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "1scyx",
+    "slug": "portal",
+    "url": "https://ethglobal.com/showcase/portal-1scyx",
+    "eventSlug": "sydney",
+    "title": "Portal",
+    "tagline": "The gateway to any token. Instantly purchase or bridge to your favourite token on any chain in one click.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Portal",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "498r0",
+    "slug": "deelection-project",
+    "url": "https://ethglobal.com/showcase/deelection-project-498r0",
+    "eventSlug": "sydney",
+    "title": "DeElection Project",
+    "tagline": "#Decentralized election system with real-time results! Users can vote for candidates and view election outcomes instantly. Built using blockchain technology for transparency and security. #Web3",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DeElection Project",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "1nq6z",
+    "slug": "cache-coherence",
+    "url": "https://ethglobal.com/showcase/cache-coherence-1nq6z",
+    "eventSlug": "sydney",
+    "title": "Cache Coherence",
+    "tagline": "Extention of Account Abstract Smart Wallet Using CCIP And World Coin To Recover Lost Keys",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Cache Coherence",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [
+        {
+          "sponsor": "Worldcoin",
+          "prizeName": "Best World ID Usage 2nd Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Worldcoin - Best World ID Usage 2nd Prize"
+        },
+        {
+          "sponsor": "Base",
+          "prizeName": "Best use of 4337 Account Abstraction",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Base - Best use of 4337 Account Abstraction 1st place"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal Sydney Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal Sydney Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "2zo8n",
+    "slug": "fitwiffrens",
+    "url": "https://ethglobal.com/showcase/fitwiffrens-2zo8n",
+    "eventSlug": "sydney",
+    "title": "FitWifFrens",
+    "tagline": "FitWifFrens,  is a commitment device to encourage frens to stay fit or commit to a trackable task together.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FitWifFrens",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [
+        {
+          "sponsor": "Chainlink",
+          "prizeName": "Connect the World with Chainlink",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Chainlink - Connect the World with Chainlink"
+        },
+        {
+          "sponsor": "Worldcoin",
+          "prizeName": "Best World ID Usage 3rd Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Worldcoin - Best World ID Usage 3rd Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "ix6d1",
+    "slug": "tipsytap",
+    "url": "https://ethglobal.com/showcase/tipsytap-ix6d1",
+    "eventSlug": "sydney",
+    "title": "TipsyTap",
+    "tagline": "TipsyTap lets users tip Web3 hosts/venues with any memecoin on BASE. The total tips received act as a reputation score, incentivizing great service. Hosts/venues can withdraw received memecoins, combining fun meme assets with a reputation system for engaging Web3 experiences.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "TipsyTap",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "tz6d0",
+    "slug": "pottery",
+    "url": "https://ethglobal.com/showcase/pottery-tz6d0",
+    "eventSlug": "sydney",
+    "title": "pottery",
+    "tagline": "Pottery is a DeFi protocol that utilises Pendle in order to make a lossless on-chain lottery",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "pottery",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [
+        {
+          "sponsor": "Mantle",
+          "prizeName": "DEFI",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Mantle - DEFI"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "4vuyp",
+    "slug": "zkflex",
+    "url": "https://ethglobal.com/showcase/zkflex-4vuyp",
+    "eventSlug": "sydney",
+    "title": "zkFlex",
+    "tagline": "This project aims to provably verify assets that users claim to have without revealing their Ethereum addresses, thus enhancing privacy and security in digital asset verification.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "jzpj5",
+      "h24ko",
+      "h5ps8"
+    ],
+    "detail": {
+      "title": "zkFlex",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [
+        {
+          "sponsor": "Mantle",
+          "prizeName": "Best NFT, Gaming or Social Project",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Mantle - Best NFT, Gaming or Social Project"
+        },
+        {
+          "sponsor": "dabl.club",
+          "prizeName": "Zero Knowledge Bounty",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "dabl.club - Zero Knowledge Bounty 1st place"
+        },
+        {
+          "sponsor": "Base",
+          "prizeName": "Build an Onchain Product",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "Base - Build an Onchain Product 3rd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "6rnv1",
+    "slug": "zk-oracle-network",
+    "url": "https://ethglobal.com/showcase/zk-oracle-network-6rnv1",
+    "eventSlug": "sydney",
+    "title": "ZK Oracle Network",
+    "tagline": "Introducing ZK Oracle Network, a revolutionary blockchain-based solution that leverages Zero Knowledge Proofs (ZKP) to securely and efficiently validate external data inputs for decentralized applications in a free and permissionless manner",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ZK Oracle Network",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "y9xr3",
+    "slug": "adgi",
+    "url": "https://ethglobal.com/showcase/adgi-y9xr3",
+    "eventSlug": "sydney",
+    "title": "ADGI",
+    "tagline": "Incubated by Durian DAO, Artificial DeGenerate Intelligence is an AI assistant on Telegram that streamlines the process of generating, refining, and posting proposals for DAOs.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ADGI",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "zubi9",
+    "slug": "rip-7212-onboarding",
+    "url": "https://ethglobal.com/showcase/rip-7212-onboarding-zubi9",
+    "eventSlug": "sydney",
+    "title": "RIP-7212 Onboarding",
+    "tagline": "Using Coinbase Smart Wallet, I created an onboarding demo where users do not need to install any extension, store any seed phrases, or pay any gas fees while maintaining a top level of security of their wallet's private key using a combination of RIP-7212 and EIP-4337.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "RIP-7212 Onboarding",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "5p8nw",
+    "slug": "airdroppify",
+    "url": "https://ethglobal.com/showcase/airdroppify-5p8nw",
+    "eventSlug": "sydney",
+    "title": "Airdroppify",
+    "tagline": "Honest airdrops as a service - stop Sybils and bad actors from ruining new protocol launches!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "Airdroppify",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [
+        {
+          "sponsor": "Worldcoin",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Worldcoin - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "ddt22",
+    "slug": "fairraffle",
+    "url": "https://ethglobal.com/showcase/fairraffle-ddt22",
+    "eventSlug": "sydney",
+    "title": "FairRaffle",
+    "tagline": "A Raffle contract that uses World ID On-Chain Integration. It allow every person to participate in the raffle for only once.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "FairRaffle",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [
+        {
+          "sponsor": "Worldcoin",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Worldcoin - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "9yc3i",
+    "slug": "privacy-avengers",
+    "url": "https://ethglobal.com/showcase/privacy-avengers-9yc3i",
+    "eventSlug": "sydney",
+    "title": "Privacy Avengers",
+    "tagline": "We developed a protocol for verifiable machine unlearning, solving AI privacy issues by securely and efficiently detecting and removing user data. Through backdoor attacks and rigorous validation with hypothesis testing and zero-knowledge proofs, transparency is ensured.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "Privacy Avengers",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [
+        {
+          "sponsor": "Worldcoin",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Worldcoin - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "gygv3",
+    "slug": "wooblay",
+    "url": "https://ethglobal.com/showcase/wooblay-gygv3",
+    "eventSlug": "sydney",
+    "title": "Wooblay",
+    "tagline": "DAO Creation, development and management platform. Build a DAO with our no code tool, develop it with our on-chain contribution tracking and governance,",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Wooblay",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "mbfmy",
+    "slug": "relief-link",
+    "url": "https://ethglobal.com/showcase/relief-link-mbfmy",
+    "eventSlug": "sydney",
+    "title": "Relief Link",
+    "tagline": "\"Sign up to instantly receive aid post-disaster—fully automated through Chainlink Oracles. With Worldcoin and Unlimit enhancing security and simplifying onboarding, quickly fund insurance or access humanitarian aid via wearable NFC technology.\"",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "3zpxc",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Relief Link",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [
+        {
+          "sponsor": "Worldcoin",
+          "prizeName": "Best Public Goods Use Case",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Worldcoin - Best Public Goods Use Case"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal Sydney Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal Sydney Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "b6bws",
+    "slug": "decentral-domination",
+    "url": "https://ethglobal.com/showcase/decentral-domination-b6bws",
+    "eventSlug": "sydney",
+    "title": "Decentral Domination",
+    "tagline": "Embark on a conquest for global supremacy in Decentral Dominations! Strategize, execute and reign supreme in this Ethereum-based strategy game. #DAO #Ethereum. ⚔️🌏",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Decentral Domination",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "hbet5",
+    "slug": "based-accounts",
+    "url": "https://ethglobal.com/showcase/based-accounts-hbet5",
+    "eventSlug": "sydney",
+    "title": "Based Accounts",
+    "tagline": "Intent based account abstraction. The project implements generic intent plugins for user controlled accounts",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Based Accounts",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "ocv5k",
+    "slug": "halo2-merkle",
+    "url": "https://ethglobal.com/showcase/halo2-merkle-ocv5k",
+    "eventSlug": "sydney",
+    "title": "Halo2-merkle",
+    "tagline": "This repo is a attempt(NOT COMPLETE) to create a merkle tree proof and verifier using Halo2. Th commitment scheme uses KZG instead of halo2's IPA",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Halo2-merkle",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "x0nf0",
+    "slug": "freema",
+    "url": "https://ethglobal.com/showcase/freema-x0nf0",
+    "eventSlug": "sydney",
+    "title": "Freema",
+    "tagline": "Freema is a crypto-enabled C2C marketplace operating on Telegram, leveraging chatGPT and Account Abstraction to enhance user experience.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "Freema",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [
+        {
+          "sponsor": "Worldcoin",
+          "prizeName": "Best World ID Usage 1st Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Worldcoin - Best World ID Usage 1st Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "f6pgy",
+    "slug": "rebalancor",
+    "url": "https://ethglobal.com/showcase/rebalancor-f6pgy",
+    "eventSlug": "sydney",
+    "title": "Rebalancor",
+    "tagline": "Automated and decentralized portfolio rebalancing for retail investors based on predefined criteria. Set up a pool with assets, weight bands, and rebalancing cadence, and let Rebalancor handle the rest.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f8ku2"
+    ],
+    "detail": {
+      "title": "Rebalancor",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [
+        {
+          "sponsor": "Chainlink",
+          "prizeName": "Connect the World with Chainlink",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Chainlink - Connect the World with Chainlink"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "drggu",
+    "slug": "fiatx",
+    "url": "https://ethglobal.com/showcase/fiatx-drggu",
+    "eventSlug": "sydney",
+    "title": "FiatX",
+    "tagline": "FiatX is an unstoppable onchain fiat on/off-ramp P2P protocol with decentralized adjudication.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc",
+      "h24ko"
+    ],
+    "detail": {
+      "title": "FiatX",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [
+        {
+          "sponsor": "Worldcoin",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Worldcoin - Pool Prize"
+        },
+        {
+          "sponsor": "dabl.club",
+          "prizeName": "Launch an MVP on Polygon Cardona",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "dabl.club - Launch an MVP on Polygon Cardona 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "j0mx9",
+    "slug": "decentralscribe",
+    "url": "https://ethglobal.com/showcase/decentralscribe-j0mx9",
+    "eventSlug": "sydney",
+    "title": "DeCentralScribe",
+    "tagline": "DeCentralScribe : Where every story is an asset, and every contribution is cherished 🖊️",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "DeCentralScribe",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [
+        {
+          "sponsor": "Worldcoin",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Worldcoin - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "ffnsd",
+    "slug": "gohan-layer",
+    "url": "https://ethglobal.com/showcase/gohan-layer-ffnsd",
+    "eventSlug": "sydney",
+    "title": "Gohan Layer",
+    "tagline": "Gohan-Layer is a proof generate reward system. It integrate with DA and ZKP to provides all chain liquidity.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bk5qx",
+      "910t9"
+    ],
+    "detail": {
+      "title": "Gohan Layer",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [
+        {
+          "sponsor": "Nethermind",
+          "prizeName": "Data Availability and Blobspace",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Nethermind - Data Availability and Blobspace"
+        },
+        {
+          "sponsor": "Avail",
+          "prizeName": "Best appchain/rollup/project built with Avail DA",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Avail - Best appchain/rollup/project built with Avail DA"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "ojo7t",
+    "slug": "alibudahabitbuilder",
+    "url": "https://ethglobal.com/showcase/alibudahabitbuilder-ojo7t",
+    "eventSlug": "sydney",
+    "title": "AlibudaHabitBuilder",
+    "tagline": "Start a new habit with our challenge. Commit by staking and maintaining the habit to succeed. If you fail, half of your stake is used to support public goods, while the other half rewards consistent participants.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "biwnb",
+      "e3t1p",
+      "h5ps8",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "AlibudaHabitBuilder",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [
+        {
+          "sponsor": "Unlimit",
+          "prizeName": "Best Use Case of Unlimit Crypto",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Unlimit - Best Use Case of Unlimit Crypto"
+        },
+        {
+          "sponsor": "NounsDAO",
+          "prizeName": "Best Nounish Public Goods",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "NounsDAO - Best Nounish Public Goods 3rd place"
+        },
+        {
+          "sponsor": "Base",
+          "prizeName": "Build an Onchain Product",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Base - Build an Onchain Product 1st place"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal Sydney Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal Sydney Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "h2bre",
+    "slug": "agent-of-w-a-l-l-e-t",
+    "url": "https://ethglobal.com/showcase/agent-of-w-a-l-l-e-t-h2bre",
+    "eventSlug": "sydney",
+    "title": "Agent of W.A.L.L.E.T",
+    "tagline": "Introducing a Web3 wallet with AI capabilities designed for newcomers. Our AI agents simplify the complexities of Web3, making it accessible and user-friendly for new users.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "Agent of W.A.L.L.E.T",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [
+        {
+          "sponsor": "Worldcoin",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Worldcoin - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "3p080",
+    "slug": "smartvest",
+    "url": "https://ethglobal.com/showcase/smartvest-3p080",
+    "eventSlug": "sydney",
+    "title": "Smartvest",
+    "tagline": "Smartvest is a crypto investment research platform which leverages AI technology to help crypto investors new or seasoned better navigate the complex world of cryptocurrencies.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Smartvest",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "6y5hh",
+    "slug": "connekt",
+    "url": "https://ethglobal.com/showcase/connekt-6y5hh",
+    "eventSlug": "sydney",
+    "title": "ConneKt",
+    "tagline": "Make real connections, win cool stuff!  ConneKt rewards you for meeting people with unique NFT avatars & raffles. Build a better world together! (278 characters)",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f8ku2",
+      "jzpj5",
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "ConneKt",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [
+        {
+          "sponsor": "Chainlink",
+          "prizeName": "Connect the World with Chainlink",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Chainlink - Connect the World with Chainlink"
+        },
+        {
+          "sponsor": "Mantle",
+          "prizeName": "Best NFT, Gaming or Social Project",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Mantle - Best NFT, Gaming or Social Project"
+        },
+        {
+          "sponsor": "Worldcoin",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Worldcoin - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "0b2mv",
+    "slug": "true-reach",
+    "url": "https://ethglobal.com/showcase/true-reach-0b2mv",
+    "eventSlug": "sydney",
+    "title": "True Reach",
+    "tagline": "Proof of personhood ID check and payments off-ramp using MetaMask and Unlimit Crypto",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "True Reach",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [
+        {
+          "sponsor": "Worldcoin",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Worldcoin - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "8hyxg",
+    "slug": "refx",
+    "url": "https://ethglobal.com/showcase/refx-8hyxg",
+    "eventSlug": "sydney",
+    "title": "refX",
+    "tagline": "Unlock Trust: where employment reference checks meet blockchain. Your Ultimate Solution for Reference Checks!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "refX",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [
+        {
+          "sponsor": "Worldcoin",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Worldcoin - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "qb57w",
+    "slug": "weatherbetter",
+    "url": "https://ethglobal.com/showcase/weatherbetter-qb57w",
+    "eventSlug": "sydney",
+    "title": "WeatherBetter",
+    "tagline": "a funny, nounish weather betting product to save your mood! It allows users to bet on the weather of a specific place and date by utilizing the technology of Worldcoin, Base, Chainlink, Unlimit andNounsDao",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "biwnb",
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "WeatherBetter",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [
+        {
+          "sponsor": "Unlimit",
+          "prizeName": "Best Use Case of Unlimit Crypto",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Unlimit - Best Use Case of Unlimit Crypto"
+        },
+        {
+          "sponsor": "Worldcoin",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Worldcoin - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "7pscw",
+    "slug": "learnr-idle-mining",
+    "url": "https://ethglobal.com/showcase/learnr-idle-mining-7pscw",
+    "eventSlug": "sydney",
+    "title": "Learnr Idle Mining",
+    "tagline": "Introducing \"NFT Reinforcement Learning Adventure\"! Unlike Pokémon, our NFT characters are autonomous, evolving with each move. Join us in revolutionizing gaming and NFTs!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "1assb",
+      "bk5qx"
+    ],
+    "detail": {
+      "title": "Learnr Idle Mining",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [
+        {
+          "sponsor": "Lilypad",
+          "prizeName": "Best Lilypad Tooling or Use of Lilypad",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Lilypad - Best Lilypad Tooling or Use of Lilypad 1st place"
+        },
+        {
+          "sponsor": "Nethermind",
+          "prizeName": "AI integration in blockchain",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Nethermind - AI integration in blockchain"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "eqxpi",
+    "slug": "hoverchain",
+    "url": "https://ethglobal.com/showcase/hoverchain-eqxpi",
+    "eventSlug": "sydney",
+    "title": "HoverChain",
+    "tagline": "HoverChain is your window into Ethereum.  Simply select an address, choose a chain, and dive into the data without ever opening a new tab.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "e3t1p",
+      "jzpj5",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "HoverChain",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [
+        {
+          "sponsor": "NounsDAO",
+          "prizeName": "Best Nounish Public Goods",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "NounsDAO - Best Nounish Public Goods 1st place"
+        },
+        {
+          "sponsor": "Mantle",
+          "prizeName": "Best UX Project",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Mantle - Best UX Project"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal Sydney Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal Sydney Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "etztn",
+    "slug": "free-the-aid",
+    "url": "https://ethglobal.com/showcase/free-the-aid-etztn",
+    "eventSlug": "sydney",
+    "title": "Free the Aid",
+    "tagline": "Free the people from dictators and warlords. Give them direct transparent access to humanitarian aid.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "Free the Aid",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [
+        {
+          "sponsor": "Worldcoin",
+          "prizeName": "Best Public Goods Use Case",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Worldcoin - Best Public Goods Use Case"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "s3uio",
+    "slug": "roman-kyoto",
+    "url": "https://ethglobal.com/showcase/roman-kyoto-s3uio",
+    "eventSlug": "sydney",
+    "title": "Roman Kyoto",
+    "tagline": "a MASP (multi asset shielded pool) that allows for users to deposit and transfer ERC20s privately",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "h24ko",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Roman Kyoto",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [
+        {
+          "sponsor": "dabl.club",
+          "prizeName": "Launch an MVP on Polygon Cardona",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "dabl.club - Launch an MVP on Polygon Cardona 1st place"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal Sydney Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal Sydney Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "59jqu",
+    "slug": "paywizard",
+    "url": "https://ethglobal.com/showcase/paywizard-59jqu",
+    "eventSlug": "sydney",
+    "title": "PayWizard",
+    "tagline": "Empowering Just-in-Time Payments for Gas-Dependent Smart Contract based systems",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PayWizard",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "pg8eb",
+    "slug": "backorfade",
+    "url": "https://ethglobal.com/showcase/backorfade-pg8eb",
+    "eventSlug": "sydney",
+    "title": "BackorFade",
+    "tagline": "Perpeptual DEX with the Underlying being Sports Teams.  We enable fans to hodl their favourite teams, in the good times, and the bad.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "BackorFade",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "owxsp",
+    "slug": "crosslink",
+    "url": "https://ethglobal.com/showcase/crosslink-owxsp",
+    "eventSlug": "sydney",
+    "title": "CrossLink",
+    "tagline": "Cross Link harnesses Chainlink CCIP for seamless cross-chain USDC transfers between Fuji and Sepolia networks, enhancing blockchain interoperability.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f8ku2"
+    ],
+    "detail": {
+      "title": "CrossLink",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [
+        {
+          "sponsor": "Chainlink",
+          "prizeName": "Best use of Chainlink CCIP",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Chainlink - Best use of Chainlink CCIP"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "qjvz4",
+    "slug": "restake-regen",
+    "url": "https://ethglobal.com/showcase/restake-regen-qjvz4",
+    "eventSlug": "sydney",
+    "title": "Restake//Regen",
+    "tagline": "An Eigenlayer AVS public good that allows Ethereum validators to pledge their commitment to offset a fraction of the network's carbon emissions by pledging to purchase and retire high-quality carbon credits",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "3zpxc",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Restake//Regen",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [
+        {
+          "sponsor": "Worldcoin",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Worldcoin - Pool Prize"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal Sydney Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal Sydney Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "cu60x",
+    "slug": "imf",
+    "url": "https://ethglobal.com/showcase/imf-cu60x",
+    "eventSlug": "sydney",
+    "title": "IMF",
+    "tagline": "Deposit memecoins to mint up to 50% of LTV as $CMDC stablecoin (Central Meme Digital Currency). Pair $CMDC with a memecoin and provide liquidity to earn the governance token $IMF (International Meme Fund).",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "IMF",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "7j3ur",
+    "slug": "sigops",
+    "url": "https://ethglobal.com/showcase/sigops-7j3ur",
+    "eventSlug": "sydney",
+    "title": "SigOps",
+    "tagline": "Basic Schnorr Signing coordination between two signers on {EVM chain} that moves assets from a 4337 account on {Base} using a Paymaster",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SigOps",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "vi6xx",
+    "slug": "gimmemybloodymoney",
+    "url": "https://ethglobal.com/showcase/gimmemybloodymoney-vi6xx",
+    "eventSlug": "sydney",
+    "title": "GimmeMyBloodyMoney!",
+    "tagline": "This project creates a straightforward way of requesting money. Users can generate a link, which others can click to directly sign the correct transaction.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "e3t1p",
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "GimmeMyBloodyMoney!",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [
+        {
+          "sponsor": "NounsDAO",
+          "prizeName": "Best Nounish Public Goods",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "NounsDAO - Best Nounish Public Goods 2nd place"
+        },
+        {
+          "sponsor": "Worldcoin",
+          "prizeName": "Best World ID Usage Honorable Mention",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Worldcoin - Best World ID Usage Honorable Mention"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "iwf98",
+    "slug": "real-world-ag-assets",
+    "url": "https://ethglobal.com/showcase/real-world-ag-assets-iwf98",
+    "eventSlug": "sydney",
+    "title": "Real World Ag Assets",
+    "tagline": "Farmers in the Global South are Stuck in Poverty. Token Gated Access for Private Real World Agriculture Asset",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "910t9"
+    ],
+    "detail": {
+      "title": "Real World Ag Assets",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [
+        {
+          "sponsor": "Avail",
+          "prizeName": "Best appchain/rollup/project built with Avail DA",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Avail - Best appchain/rollup/project built with Avail DA"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "h5a0y",
+    "slug": "slickci",
+    "url": "https://ethglobal.com/showcase/slickci-h5a0y",
+    "eventSlug": "sydney",
+    "title": "SlickCI",
+    "tagline": "One click deployment of CI/CD workflows on to decentralised cloud infrastructure. Deploy on cheaper, permissionless and decentralised cloud instead of on AWS/GCP",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "biwnb",
+      "1assb",
+      "y9b9g"
+    ],
+    "detail": {
+      "title": "SlickCI",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [
+        {
+          "sponsor": "Unlimit",
+          "prizeName": "Best Use Case of Unlimit Crypto",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Unlimit - Best Use Case of Unlimit Crypto"
+        },
+        {
+          "sponsor": "Lilypad",
+          "prizeName": "Best Lilypad Tooling or Use of Lilypad",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Lilypad - Best Lilypad Tooling or Use of Lilypad 2nd place"
+        },
+        {
+          "sponsor": "Openmesh Network",
+          "prizeName": "Contribution Award",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Openmesh Network - Contribution Award"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "4j05w",
+    "slug": "0xpoll",
+    "url": "https://ethglobal.com/showcase/0xpoll-4j05w",
+    "eventSlug": "sydney",
+    "title": "0xPoll",
+    "tagline": "one citizen per vote platform allowing citizens to vote on legislation in Federal Parliament for gathering consensus and affecting political change",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "3zpxc",
+      "h24ko",
+      "h5ps8",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "0xPoll",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [
+        {
+          "sponsor": "Worldcoin",
+          "prizeName": "Best Governance App",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Worldcoin - Best Governance App"
+        },
+        {
+          "sponsor": "dabl.club",
+          "prizeName": "Zero Knowledge Bounty",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "dabl.club - Zero Knowledge Bounty 3rd place"
+        },
+        {
+          "sponsor": "Base",
+          "prizeName": "Build an Onchain Product",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Base - Build an Onchain Product 2nd place"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal Sydney Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal Sydney Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "6ivcp",
+    "slug": "advisto",
+    "url": "https://ethglobal.com/showcase/advisto-6ivcp",
+    "eventSlug": "sydney",
+    "title": "AdVisto",
+    "tagline": "AdVisto redefines advertising: earn rewards via engagement. Our white-label API suite lets businesses integrate user-centric ad models, enhancing loyalty. Discover products, earn crypto, and bridge Web2 with Web3 using our transparent, blockchain-powered solutions.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "AdVisto",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [
+        {
+          "sponsor": "Worldcoin",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Worldcoin - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "3sfab",
+    "slug": "hivework",
+    "url": "https://ethglobal.com/showcase/hivework-3sfab",
+    "eventSlug": "sydney",
+    "title": "hivework",
+    "tagline": "Today’s freelance platforms such as Upwork are becoming riddled with bots.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "hivework",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [
+        {
+          "sponsor": "Worldcoin",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Worldcoin - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "413m8",
+    "slug": "chargematenouns-46",
+    "url": "https://ethglobal.com/showcase/chargematenouns-46-413m8",
+    "eventSlug": "sydney",
+    "title": "ChargeMateNouns 46",
+    "tagline": "ChargeMateNouns 46 is a community to Reward for Eco-Friendly Driving",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "ChargeMateNouns 46",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [
+        {
+          "sponsor": "Worldcoin",
+          "prizeName": "Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Worldcoin - Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  },
+  {
+    "id": "7tnkp",
+    "slug": "worldcoin-metaverse",
+    "url": "https://ethglobal.com/showcase/worldcoin-metaverse-7tnkp",
+    "eventSlug": "sydney",
+    "title": "Worldcoin Metaverse",
+    "tagline": "The project simplifies complexity for users through 3D experiences, offering integrated web assets, non-text-based internet navigation, and visually engaging explanations of concepts like blockchain.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Worldcoin Metaverse",
+      "eventName": "ETHGlobal Sydney",
+      "eventSlug": "sydney",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:02.944Z"
+  }
+]

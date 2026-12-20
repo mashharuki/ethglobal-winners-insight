@@ -1,0 +1,18 @@
+{
+  "eventSlug": "sydney",
+  "startedAt": "2026-12-20T04:47:02.930Z",
+  "finishedAt": "2026-12-20T04:47:02.944Z",
+  "listPages": 3,
+  "cards": 66,
+  "winnerCards": 29,
+  "finalistCards": 6,
+  "detailsRequested": 0,
+  "detailsFetched": 66,
+  "detailsFailed": 0,
+  "prizeLines": 73,
+  "prizeLinesParsed": 73,
+  "prizeParseRate": 1,
+  "creditsConsumed": 0,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}
