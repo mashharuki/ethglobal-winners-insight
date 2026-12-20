@@ -1,0 +1,18 @@
+{
+  "eventSlug": "hackfs2024",
+  "startedAt": "2026-12-20T04:47:02.893Z",
+  "finishedAt": "2026-12-20T04:47:02.926Z",
+  "listPages": 5,
+  "cards": 157,
+  "winnerCards": 70,
+  "finalistCards": 7,
+  "detailsRequested": 0,
+  "detailsFetched": 157,
+  "detailsFailed": 0,
+  "prizeLines": 120,
+  "prizeLinesParsed": 120,
+  "prizeParseRate": 1,
+  "creditsConsumed": 0,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}
