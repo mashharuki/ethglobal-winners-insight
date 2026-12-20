@@ -2,7 +2,7 @@
 
 ETHGlobal の受賞作を大会ごとに集め、「どのスポンサーの賞を、どんな作品が取っているか」を分析するためのリポジトリです。
 
-大会単位の取り込みに加えて、登録済みの大会の一括取得と中断後の再開に対応しています。ダッシュボード（`apps/frontend/`）やタグ付け（M2）、類似検索（拡張）は後のマイルストーンで追加します。
+大会単位の取り込みに加えて、登録済みの大会の一括取得と中断後の再開に対応しています。辞書と Amazon Bedrock で作品を分類し、ダッシュボード API からタグを検索できます。画面と類似検索は今後の拡張です。
 
 データ出典: [ETHGlobal Showcase](https://ethglobal.com/showcase)
 
@@ -112,6 +112,36 @@ pnpm ingest load --all-events
 
 既定の対象は `lisbon2026` です。2026 年 12 月時点で、それより新しい大会（`tokyo2026`、`ethonline2026`、`mumbai` など）は一覧に賞ロゴがまだ付いておらず、受賞作を見分けられませんでした。受賞発表が反映されたら `--event` で指定してください。詳しくは [docs/m0-findings.md](docs/m0-findings.md) にまとめています。
 
+## 作品分析と審査メモ
+
+[分析 CLI](apps/analysis/src/cli.ts) は手元で実行します。通常は辞書で分類し、`--bedrock` を付けた場合に限り [Strands Agents](https://strandsagents.com/docs/user-guide/sdk/model-providers/amazon-bedrock/) を通じてモデルを呼び出します。既定では DB も更新しません。
+
+```bash
+# 課金なし。公開版ではタイトルとタグラインだけを分類する
+pnpm analyze --all-events --public
+# 手元の詳細データを使って分類し、投入済みの DB に保存する
+pnpm analyze --event lisbon2026 --save-db
+```
+
+### 日本語要約と任意のレビュー
+
+`data/<大会>/projects.json` の作品名・タグライン・説明・実装方法を作品ごとに切り詰め、独立した Agent に渡します。受賞フラグ・賞一覧・作品 URL は入力項目から外します。説明と実装方法の両方がない作品は推論をスキップします。公開版の JSON ではこの 2 項目が除かれているため、推論にはオリジナルの詳細データが必要です。
+
+```bash
+# 課金あり。AWS 認証後に指定した 1 作品のタグ・要約・審査メモを生成
+pnpm analyze --event lisbon2026 --project wbx5i --bedrock --judge --limit 1
+
+# 再推論なし。保存済みの同一結果だけを PostgreSQL に反映
+pnpm analyze --event lisbon2026 --project wbx5i --cache-only --judge --save-db
+```
+
+- `--judge` を省くとタグと日本語要約だけを生成します。[専用スキル](apps/analysis/skills/ethglobal-judge/SKILL.md) は [ethglobal-judge](https://github.com/austintgriffith/ethglobal-judge) の審査観点を提出文向けに翻案しました。[MIT ライセンス](apps/analysis/skills/ethglobal-judge/LICENSE) を同梱しています。Strands の `Skill.fromFile` で指示を読み込み、システムプロンプトに組み込みます。外部ツール実行、Git 履歴・オンチェーン検証、プレゼン採点は行いません。推論結果は未検証の参考情報です。
+- 標準設定は `AWS_REGION=ap-northeast-1`、`BEDROCK_MODEL_ID=jp.amazon.nova-2-lite-v1:0` です。AWS の既定の認証チェーンを使います。必要な権限は対象の推論プロファイルと配下モデルへの `bedrock:InvokeModelWithResponseStream` です。
+- `--limit` は正の整数です。Bedrock の既定は新規推論 1 作品で、各作品 1 ターン、最大出力 1,600 トークンです。大会単位または `--all-events` で繰り返すと一致するキャッシュを再利用し、未処理の作品へ進みます。入力、モデル、リージョン、指示が変わった場合は再推論します。推論を禁止する場合は `--cache-only` を使います。
+- 成功した応答は `data/analysis/<大会>/<作品ID>-judge.json` または `-summary.json` に逐次保存します。Git 管理外です。出力形式の検証に失敗した場合は停止します。成功結果がなくても実際の推論には料金が発生し得ます。
+- モデルの入力・出力トークン数を集計します。必要に応じて [Bedrock の料金](https://aws.amazon.com/bedrock/pricing/) に合わせ、`BEDROCK_INPUT_USD_PER_MILLION` と `BEDROCK_OUTPUT_USD_PER_MILLION` に 100 万トークンあたりの USD 単価を設定すると、今回成功した新規推論の概算額を表示します。
+- `--save-db` は `DATABASE_URL` のマイグレーションを実行し、取り込み済みの作品ごとにタグと分析結果を保存します。`project_tags` は既存 API に反映され、`project_insights` の要約とレビューは公開されません。AWS の隔離サブネットへの接続や定期実行は含みません。
+
 ## ダッシュボード API
 
 [OpenAPI](packages/openapi/openapi.json) に定義した GET を [Lambda](apps/api/src/handler.ts) で処理します。[集計 SQL](packages/db/query/api/) は説明文や実装方法を取得しません。
@@ -216,6 +246,7 @@ DATABASE_URL_TEST=postgres://localhost:5432/<使い捨てのDB名> pnpm test
 
 ```
 apps/
+  analysis/   辞書分類と Strands・Bedrock による作品分析
   api/        公開 API、データ投入 Lambda とローカル HTTP サーバー
   frontend/   React + Vite
   cdk/        AWS CDK アプリ

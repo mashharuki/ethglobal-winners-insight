@@ -36,6 +36,7 @@ pnpm db:down   # docker compose down（開発用データは残る。消すと�
 ## 構成と依存の向き
 
 ```
+apps/analysis     辞書分類・日本語要約・事前審査（pnpm analyze。--bedrock は実課金）
 apps/api          公開 API とデータ投入 Lambda（pnpm api:dev、pnpm api:build）
 apps/frontend     React + Vite
 apps/cdk          AWS CDK（pnpm cdk:synth）
