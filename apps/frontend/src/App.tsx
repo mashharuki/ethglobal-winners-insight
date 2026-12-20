@@ -1,5 +1,6 @@
 import type { ChatAnswer, ChatQuestion, DashboardSummary } from "@ewi/openapi";
 import { useEffect, useRef, useState } from "react";
+import { Chart } from "./Chart";
 import { AnswerText } from "./Markdown";
 import { readAnswer } from "./stream";
 import "./css/App.css";
@@ -217,7 +218,13 @@ function App() {
             {compose}
             <section className="suggestions">
               <h2>質問の例</h2>
-              {examples.map(([icon, q]) => (
+              {(summary?.agentEnabled
+                ? [
+                    ["M4 19V9m6 10V5m6 14v-7m5 7H2", "東京のAI・DeFi・Walletの受賞率を比較して"],
+                    ...examples.slice(1),
+                  ]
+                : examples
+              ).map(([icon, q]) => (
                 <button type="button" key={q} onClick={() => void ask(q)}>
                   <Icon path={icon} />
                   {q}
@@ -238,28 +245,32 @@ function App() {
                       {result ? (
                         <>
                           <AnswerText text={result.answer} />
+                          {result.charts?.map((chart) => (
+                            <Chart key={JSON.stringify(chart)} chart={chart} />
+                          ))}
                           {result.rows.some((x) => x.url) && <p>検索した作品</p>}
-                          {result.rows.length > 0 && (
-                            <dl>
-                              {result.rows.map((x) => (
-                                <div key={x.url ?? x.label}>
-                                  <dt>
-                                    {x.url?.startsWith("https://ethglobal.com/showcase/") ? (
-                                      <a href={x.url} target="_blank" rel="noreferrer">
-                                        {x.label} ↗
-                                      </a>
-                                    ) : (
-                                      x.label
-                                    )}
-                                  </dt>
-                                  <dd>
-                                    {x.value}
-                                    <small>{x.detail}</small>
-                                  </dd>
-                                </div>
-                              ))}
-                            </dl>
-                          )}
+                          {result.rows.length > 0 &&
+                            (!result.charts?.length || result.rows.some((x) => x.url)) && (
+                              <dl>
+                                {result.rows.map((x) => (
+                                  <div key={x.url ?? x.label}>
+                                    <dt>
+                                      {x.url?.startsWith("https://ethglobal.com/showcase/") ? (
+                                        <a href={x.url} target="_blank" rel="noreferrer">
+                                          {x.label} ↗
+                                        </a>
+                                      ) : (
+                                        x.label
+                                      )}
+                                    </dt>
+                                    <dd>
+                                      {x.value}
+                                      <small>{x.detail}</small>
+                                    </dd>
+                                  </div>
+                                ))}
+                              </dl>
+                            )}
                           <p>{result.note}</p>
                         </>
                       ) : error ? (

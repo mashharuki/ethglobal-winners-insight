@@ -349,3 +349,78 @@ small {
 .markdown th {
   background: #eeedff;
 }
+
+.chart-card {
+  margin: 18px 0;
+  padding: clamp(10px, 2vw, 20px);
+  border: 1px solid #e1e3ef;
+  border-radius: 16px;
+  background: white;
+}
+.chart-card figcaption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-weight: 700;
+}
+.chart-card button {
+  font-size: 13px;
+  flex-shrink: 0;
+  background: #f0efff;
+  padding: 7px 10px;
+  border-radius: 9px;
+}
+.chart-card table {
+  width: 100%;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+.chart-card :is(td, th) {
+  text-align: right;
+  padding: 10px 0;
+  border-bottom: 1px solid #eff0f6;
+}
+.chart-card th:first-child {
+  text-align: left;
+  width: 25%;
+}
+.chart-card :is(td, th):last-child {
+  width: 45%;
+}
+.chart-card thead {
+  color: #60647a;
+  font-size: 12px;
+}
+.track {
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 10px;
+  width: calc(100% - 74px);
+  background: #eeedff;
+  border-radius: 5px;
+}
+.track span {
+  display: block;
+  height: 9px;
+  border-radius: inherit;
+  background: #6156df;
+}
+@media (max-width: 540px) {
+  .chart-card table {
+    font-size: 12px;
+  }
+  .chart-card figcaption {
+    font-size: 14px;
+  }
+  .chart-card :is(td, th):last-child {
+    width: 34%;
+  }
+  .track {
+    display: block;
+    width: 90%;
+    margin: 0 0 4px auto;
+  }
+}
