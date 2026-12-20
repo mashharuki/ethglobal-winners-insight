@@ -1,0 +1,6176 @@
+[
+  {
+    "id": "rkfzc",
+    "slug": "shade",
+    "url": "https://ethglobal.com/showcase/shade-rkfzc",
+    "eventSlug": "newyork2026",
+    "title": "Shade",
+    "tagline": "A protocol that allows your trading bots to be invisible on chain.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Shade",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "sorbi",
+    "slug": "andre8004",
+    "url": "https://ethglobal.com/showcase/andre8004-sorbi",
+    "eventSlug": "newyork2026",
+    "title": "andre8004",
+    "tagline": "a high-performance reputation routing & trust verification engine for agents",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "andre8004",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "m0wjm",
+    "slug": "pagga",
+    "url": "https://ethglobal.com/showcase/pagga-m0wjm",
+    "eventSlug": "newyork2026",
+    "title": "Pagga",
+    "tagline": "AI agents that autonomously run your startup's back office payroll, treasury, formation, compliance.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Pagga",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "e5zsm",
+    "slug": "hinchr",
+    "url": "https://ethglobal.com/showcase/hinchr-e5zsm",
+    "eventSlug": "newyork2026",
+    "title": "Hinchr",
+    "tagline": "Fan loyalty app built with zk login technology. Get rewards, safe ticket sales, and more!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Hinchr",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "uc4mk",
+    "slug": "agentic-passport",
+    "url": "https://ethglobal.com/showcase/agentic-passport-uc4mk",
+    "eventSlug": "newyork2026",
+    "title": "Agentic Passport",
+    "tagline": "Agentic Passport helps you verify if your agent is up to date with the latest agentic protocols.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Agentic Passport",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "f6o10",
+    "slug": "kickoff-aivy-studio",
+    "url": "https://ethglobal.com/showcase/kickoff-aivy-studio-f6o10",
+    "eventSlug": "newyork2026",
+    "title": "Kickoff Aivy Studio",
+    "tagline": "AI-powered P2P negotiation marketplace on Hedera where agents bargain for buyers & sellers live",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Kickoff Aivy Studio",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Hedera",
+          "prizeName": "AI & Agentic Payments on Hedera",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Hedera - AI & Agentic Payments on Hedera"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "4a109",
+    "slug": "0xbox",
+    "url": "https://ethglobal.com/showcase/0xbox-4a109",
+    "eventSlug": "newyork2026",
+    "title": "0xBox",
+    "tagline": "decentralized cloud gaming on decentralized compute in web browser",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "0xBox",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "ib3vj",
+    "slug": "loar-2-0",
+    "url": "https://ethglobal.com/showcase/loar-2-0-ib3vj",
+    "eventSlug": "newyork2026",
+    "title": "LOAR 2.0",
+    "tagline": "LOAR is an autonomous studio for original IP on chain in their own web3 Universes",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "LOAR 2.0",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "32mnt",
+    "slug": "rebuild-ai",
+    "url": "https://ethglobal.com/showcase/rebuild-ai-32mnt",
+    "eventSlug": "newyork2026",
+    "title": "Rebuild AI",
+    "tagline": "Rebuild AI helps you evaluate scenarios for personal growth and rebuild",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Rebuild AI",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "cfe4b",
+    "slug": "ascnt-vault",
+    "url": "https://ethglobal.com/showcase/ascnt-vault-cfe4b",
+    "eventSlug": "newyork2026",
+    "title": "Ascnt Vault",
+    "tagline": "Yield bearing stablecoin vault, build on top of Uniswap v4, with no oracles or external automation",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Ascnt Vault",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "m3nj7",
+    "slug": "ensfromwei",
+    "url": "https://ethglobal.com/showcase/ensfromwei-m3nj7",
+    "eventSlug": "newyork2026",
+    "title": "ENSFromWei",
+    "tagline": "Adds an ENSIP-10-compatible fallback resolver to resolve .wei names (see description) using ENS",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ENSFromWei",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Integrate ENS",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Integrate ENS"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "psxxo",
+    "slug": "agentindex",
+    "url": "https://ethglobal.com/showcase/agentindex-psxxo",
+    "eventSlug": "newyork2026",
+    "title": "AgentIndex",
+    "tagline": "Insights for ERC-8004: BigQuery ingest, ENS-crosscheck, sybil detection, trust signals.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AgentIndex",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Best ENS Integration for AI Agents",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "ENS - Best ENS Integration for AI Agents 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "x6zbm",
+    "slug": "wisemanager",
+    "url": "https://ethglobal.com/showcase/wisemanager-x6zbm",
+    "eventSlug": "newyork2026",
+    "title": "wisemanager",
+    "tagline": "AI-ready TON marketplace: x402 micropayments, Telegram bot, Blink one-tap deposits",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "wisemanager",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "zj0cz",
+    "slug": "phora",
+    "url": "https://ethglobal.com/showcase/phora-zj0cz",
+    "eventSlug": "newyork2026",
+    "title": "Phora",
+    "tagline": "Consent-based, Sybil-resistant identity rail: one human, one record, wallets attached by consent.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Phora",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "q4kqu",
+    "slug": "tracefund",
+    "url": "https://ethglobal.com/showcase/tracefund-q4kqu",
+    "eventSlug": "newyork2026",
+    "title": "Tracefund",
+    "tagline": "crowdfunding where donations stay in escrow until milestone proof and donor approval unlock funds.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Tracefund",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "fnvdt",
+    "slug": "tap-tap-revolution",
+    "url": "https://ethglobal.com/showcase/tap-tap-revolution-fnvdt",
+    "eventSlug": "newyork2026",
+    "title": "Tap Tap Revolution",
+    "tagline": "Predict crypto prices head-to-head. Stake USDC, battle friends or ENS AI agents.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Tap Tap Revolution",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Integrate ENS",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Integrate ENS"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "w0a6e",
+    "slug": "aishley-madison",
+    "url": "https://ethglobal.com/showcase/aishley-madison-w0a6e",
+    "eventSlug": "newyork2026",
+    "title": "AIshley Madison",
+    "tagline": "AIshley Madison is your jealous AI girlfriend that judges your screenshare. 100% private using TEE",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AIshley Madison",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "xe2vj",
+    "slug": "agentrankr",
+    "url": "https://ethglobal.com/showcase/agentrankr-xe2vj",
+    "eventSlug": "newyork2026",
+    "title": "AgentRankr",
+    "tagline": "Ranks ERC-8004 agents by on-chain reputation computed in BigQuery; flags x402 agents, resolves ENS.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AgentRankr",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Integrate ENS",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Integrate ENS"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "qwix7",
+    "slug": "agentbook-eth",
+    "url": "https://ethglobal.com/showcase/agentbook-eth-qwix7",
+    "eventSlug": "newyork2026",
+    "title": "Agentbook.eth",
+    "tagline": "A decentralized reputation network for AI agents powered by ENS, Hedera, and Google.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Agentbook.eth",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "7jpyp",
+    "slug": "ballast",
+    "url": "https://ethglobal.com/showcase/ballast-7jpyp",
+    "eventSlug": "newyork2026",
+    "title": "Ballast",
+    "tagline": "Ballast - leveraged, oracle-anchored liquidity on 1inch Aqua",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Ballast",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "1inch",
+          "prizeName": "Build an Aqua App",
+          "placement": "4th place",
+          "isFinalist": false,
+          "raw": "1inch - Build an Aqua App 4th place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "fictr",
+    "slug": "smile",
+    "url": "https://ethglobal.com/showcase/smile-fictr",
+    "eventSlug": "newyork2026",
+    "title": "Smile",
+    "tagline": "Standard options market potentially as popular as Robinhood, decentralized as Polymarket.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Smile",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Uniswap Foundation",
+          "prizeName": "Best Uniswap API Integration",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "Uniswap Foundation - Best Uniswap API Integration 3rd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "yvjdh",
+    "slug": "better-wallet",
+    "url": "https://ethglobal.com/showcase/better-wallet-yvjdh",
+    "eventSlug": "newyork2026",
+    "title": "Better Wallet",
+    "tagline": "Open-source airgapped hardware wallet with clear signing for safer self-custody",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Better Wallet",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Uniswap Foundation",
+          "prizeName": "Best Uniswap Stack Contribution",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Uniswap Foundation - Best Uniswap Stack Contribution"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "1w1mc",
+    "slug": "agentblox",
+    "url": "https://ethglobal.com/showcase/agentblox-1w1mc",
+    "eventSlug": "newyork2026",
+    "title": "AgentBlox",
+    "tagline": "Conversational treasury ops where AI agents and finance teams share the same on-chain policy engine",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AgentBlox",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "rwueo",
+    "slug": "scoutxyz",
+    "url": "https://ethglobal.com/showcase/scoutxyz-rwueo",
+    "eventSlug": "newyork2026",
+    "title": "Scoutxyz",
+    "tagline": "White-label networking for events. Every attendee gets a personal AI agent that finds people",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Scoutxyz",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "mgcao",
+    "slug": "houseyield",
+    "url": "https://ethglobal.com/showcase/houseyield-mgcao",
+    "eventSlug": "newyork2026",
+    "title": "HouseYield",
+    "tagline": "Invest in casino bankrolls: deposit ETH to back provably-fair bets and generate yield.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "HouseYield",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "xyi35",
+    "slug": "monall",
+    "url": "https://ethglobal.com/showcase/monall-xyi35",
+    "eventSlug": "newyork2026",
+    "title": "Monall",
+    "tagline": "Porting Monad's Execution Client to Build Natively on Windows",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Monall",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "rf2m3",
+    "slug": "vox",
+    "url": "https://ethglobal.com/showcase/vox-rf2m3",
+    "eventSlug": "newyork2026",
+    "title": "Vox",
+    "tagline": "Voice agent that turns speech into multi-step crypto transactions with LI.FI Composer",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Vox",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "rjdgm",
+    "slug": "passgate",
+    "url": "https://ethglobal.com/showcase/passgate-rjdgm",
+    "eventSlug": "newyork2026",
+    "title": "PassGate",
+    "tagline": "PassGate lets apps sell encrypted Walrus data using Sui payments and user-owned access passes.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PassGate",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "vpmw2",
+    "slug": "clawback",
+    "url": "https://ethglobal.com/showcase/clawback-vpmw2",
+    "eventSlug": "newyork2026",
+    "title": "Clawback",
+    "tagline": "Agent payment escrow on Arc with AI-adjudicated disputes — chargebacks for the machine economy",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "Clawback",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Integrate ENS",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Integrate ENS"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "au87h",
+    "slug": "zk-coach",
+    "url": "https://ethglobal.com/showcase/zk-coach-au87h",
+    "eventSlug": "newyork2026",
+    "title": "ZK_COACH",
+    "tagline": "An anti-sycophantic AI coach with sovereign memory on Walrus and real-money goal stakes on Hedera.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ZK\\_COACH",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "rg0m9",
+    "slug": "preo",
+    "url": "https://ethglobal.com/showcase/preo-rg0m9",
+    "eventSlug": "newyork2026",
+    "title": "Preo",
+    "tagline": "Neobank for private, policy-based agentic paycheck routing on Canton.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "ddg6s"
+    ],
+    "detail": {
+      "title": "Preo",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Canton Foundation",
+          "prizeName": "Payments & Neobanking",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Canton Foundation - Payments & Neobanking"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "j9209",
+    "slug": "xmbl-impute-protocol",
+    "url": "https://ethglobal.com/showcase/xmbl-impute-protocol-j9209",
+    "eventSlug": "newyork2026",
+    "title": "XMBL Impute Protocol",
+    "tagline": "Agentic Attestation based on Zero Standing Privilege. Cold wallets and hot TEEs",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "XMBL Impute Protocol",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "etnqz",
+    "slug": "darkmargin",
+    "url": "https://ethglobal.com/showcase/darkmargin-etnqz",
+    "eventSlug": "newyork2026",
+    "title": "DarkMargin",
+    "tagline": "DarkMargin is a private perpetual-futures DEX — a Hyperliquid-style terminal",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DarkMargin",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "zos15",
+    "slug": "juryduty",
+    "url": "https://ethglobal.com/showcase/juryduty-zos15",
+    "eventSlug": "newyork2026",
+    "title": "JuryDuty",
+    "tagline": "Prediction markets for real life - bet on your friends, trips, and group chats with crypto.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8tv2m"
+    ],
+    "detail": {
+      "title": "JuryDuty",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Blink",
+          "prizeName": "Best consumer app with Blink - Continuity track",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blink - Best consumer app with Blink - Continuity track"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "0mo6w",
+    "slug": "agentranker",
+    "url": "https://ethglobal.com/showcase/agentranker-0mo6w",
+    "eventSlug": "newyork2026",
+    "title": "AgentRanker",
+    "tagline": "AgentRanker: Trust-gated AI agent payments using reputation scoring, RAGAS evaluation, and Hedera.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bdi3h"
+    ],
+    "detail": {
+      "title": "AgentRanker",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Hedera",
+          "prizeName": "Autonomous On-Chain Automation Platform",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Hedera - Autonomous On-Chain Automation Platform"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "2g5bs",
+    "slug": "pampalo-private-swap",
+    "url": "https://ethglobal.com/showcase/pampalo-private-swap-2g5bs",
+    "eventSlug": "newyork2026",
+    "title": "Pampalo Private Swap",
+    "tagline": "Private money on Pampalo - shield tokens, then send + swap privately on public Uniswap liquidity",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "026zc"
+    ],
+    "detail": {
+      "title": "Pampalo Private Swap",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Uniswap Foundation",
+          "prizeName": "Best Uniswap Stack Contribution",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Uniswap Foundation - Best Uniswap Stack Contribution"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "o1e71",
+    "slug": "unsu",
+    "url": "https://ethglobal.com/showcase/unsu-o1e71",
+    "eventSlug": "newyork2026",
+    "title": "UNSU",
+    "tagline": "unsu is a crypto wallet that works in any browser. No apps, no extensions, no accounts.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "bw7y9",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "UNSU",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Integrate ENS",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Integrate ENS"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal New York 2026 Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal New York 2026 Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "qu5f5",
+    "slug": "veilfor",
+    "url": "https://ethglobal.com/showcase/veilfor-qu5f5",
+    "eventSlug": "newyork2026",
+    "title": "Veilfor",
+    "tagline": "Consent layer for AI: creators license their voice & face; every deepfake is provably authorized.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "Veilfor",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Integrate ENS",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Integrate ENS"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "7amyv",
+    "slug": "pfand",
+    "url": "https://ethglobal.com/showcase/pfand-7amyv",
+    "eventSlug": "newyork2026",
+    "title": "Pfand",
+    "tagline": "Agent discovery and reputation system based on bottle-deposits & math",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Pfand",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "8v7ck",
+    "slug": "proof-of-plate",
+    "url": "https://ethglobal.com/showcase/proof-of-plate-8v7ck",
+    "eventSlug": "newyork2026",
+    "title": "Proof of Plate",
+    "tagline": "Proof of Plate turns food labels into verifiable on-chain product passports.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bdi3h"
+    ],
+    "detail": {
+      "title": "Proof of Plate",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Hedera",
+          "prizeName": "\"No Solidity Allowed\" — Build with Hedera SDKs",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Hedera - \"No Solidity Allowed\" — Build with Hedera SDKs"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "9tm9w",
+    "slug": "thermal",
+    "url": "https://ethglobal.com/showcase/thermal-9tm9w",
+    "eventSlug": "newyork2026",
+    "title": "Thermal",
+    "tagline": "Private USDC tips for creators — support anonymously, settled gaslessly on Circle's Arc.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Thermal",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "qk7ee",
+    "slug": "sentinelai",
+    "url": "https://ethglobal.com/showcase/sentinelai-qk7ee",
+    "eventSlug": "newyork2026",
+    "title": "SentinelAI",
+    "tagline": "AI security layer that monitors and blocks suspicious autonomous blockchain agent transactions.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SentinelAI",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "0ejqd",
+    "slug": "you-have-been-served",
+    "url": "https://ethglobal.com/showcase/you-have-been-served-0ejqd",
+    "eventSlug": "newyork2026",
+    "title": "YOU HAVE BEEN SERVED",
+    "tagline": "A legal document server compliant with US and International Courts.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "YOU HAVE BEEN SERVED",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "kz4d5",
+    "slug": "realm",
+    "url": "https://ethglobal.com/showcase/realm-kz4d5",
+    "eventSlug": "newyork2026",
+    "title": "Realm",
+    "tagline": "E2E Social Messaging App for Humans and Discoverable AI on the blockchain",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "Realm",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Integrate ENS",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Integrate ENS"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "3xhcz",
+    "slug": "honeycomb",
+    "url": "https://ethglobal.com/showcase/honeycomb-3xhcz",
+    "eventSlug": "newyork2026",
+    "title": "Honeycomb",
+    "tagline": "Open Swarm Based Bounty System with MCP support and Encrypted Submissions",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Honeycomb",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "b9p8q",
+    "slug": "clanker500",
+    "url": "https://ethglobal.com/showcase/clanker500-b9p8q",
+    "eventSlug": "newyork2026",
+    "title": "Clanker500",
+    "tagline": "Two robots. Real USDC on the line. Every lap settled on-chain.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Clanker500",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "9avv4",
+    "slug": "calibre",
+    "url": "https://ethglobal.com/showcase/calibre-9avv4",
+    "eventSlug": "newyork2026",
+    "title": "Calibre",
+    "tagline": "Calibre is an esports focused prediction market, built for gamers with no knowledge of trading.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "Calibre",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Best ENS Continuity Integration",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "ENS - Best ENS Continuity Integration 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "5gng2",
+    "slug": "superjam",
+    "url": "https://ethglobal.com/showcase/superjam-5gng2",
+    "eventSlug": "newyork2026",
+    "title": "Superjam",
+    "tagline": "Make and play little apps with money baked in. Say it in a sentence, an AI ships it in a minute.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Superjam",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "0emjn",
+    "slug": "playce",
+    "url": "https://ethglobal.com/showcase/playce-0emjn",
+    "eventSlug": "newyork2026",
+    "title": "Playce",
+    "tagline": "Turn venues into play arenas: geofenced check-ins, AI/AR mini-games, p2p stakes, onchain rewards.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8tv2m"
+    ],
+    "detail": {
+      "title": "Playce",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Blink",
+          "prizeName": "Best consumer app with Blink - Scratch track",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blink - Best consumer app with Blink - Scratch track"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "r4uab",
+    "slug": "wafer",
+    "url": "https://ethglobal.com/showcase/wafer-r4uab",
+    "eventSlug": "newyork2026",
+    "title": "Wafer",
+    "tagline": "Fund DePIN operators' on-chain rewards via a KYC-gated tokenized pool on Hedera. NAV rises live.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bdi3h"
+    ],
+    "detail": {
+      "title": "Wafer",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Hedera",
+          "prizeName": "Tokenization on Hedera",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Hedera - Tokenization on Hedera"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "i40r5",
+    "slug": "incarnated",
+    "url": "https://ethglobal.com/showcase/incarnated-i40r5",
+    "eventSlug": "newyork2026",
+    "title": "Incarnated",
+    "tagline": "A character memory protocol for eternal beings on Ethereum.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "Incarnated",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Integrate ENS",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Integrate ENS"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "yfoz6",
+    "slug": "clan-world",
+    "url": "https://ethglobal.com/showcase/clan-world-yfoz6",
+    "eventSlug": "newyork2026",
+    "title": "Clan World",
+    "tagline": "Own, trade and train AI agents to compete in retro Web3 world - memories & skills grow across season",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Clan World",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "o58av",
+    "slug": "daemonium",
+    "url": "https://ethglobal.com/showcase/daemonium-o58av",
+    "eventSlug": "newyork2026",
+    "title": "Daemonium",
+    "tagline": "An agent companion that can move and act with absolute freedom across the digital dimensions.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "Daemonium",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Integrate ENS",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Integrate ENS"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "4dbhh",
+    "slug": "quickledgerbooks",
+    "url": "https://ethglobal.com/showcase/quickledgerbooks-4dbhh",
+    "eventSlug": "newyork2026",
+    "title": "QuickLedgerBooks",
+    "tagline": "AI bookkeeping agent with ENS payments, Ledger approval, receipts, and email automation.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "QuickLedgerBooks",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Integrate ENS",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Integrate ENS"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "vnakb",
+    "slug": "iris-finance",
+    "url": "https://ethglobal.com/showcase/iris-finance-vnakb",
+    "eventSlug": "newyork2026",
+    "title": "Iris.finance",
+    "tagline": "Options made simple: deposit, earn yield upfront, settled on-chain.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Iris.finance",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "b4wcm",
+    "slug": "carry",
+    "url": "https://ethglobal.com/showcase/carry-b4wcm",
+    "eventSlug": "newyork2026",
+    "title": "Carry",
+    "tagline": "Carry shows your true LP return on Uniswap - net of LVR, not headline APR.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Carry",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "rkfp4",
+    "slug": "plumb",
+    "url": "https://ethglobal.com/showcase/plumb-rkfp4",
+    "eventSlug": "newyork2026",
+    "title": "Plumb",
+    "tagline": "Onchain rent escrow releasing USDC when an NYC HPD violation resolves, verified by Chainlink CRE",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Plumb",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "4prna",
+    "slug": "verde-house-app",
+    "url": "https://ethglobal.com/showcase/verde-house-app-4prna",
+    "eventSlug": "newyork2026",
+    "title": "Verde House App",
+    "tagline": "A Web3 media engine where agents and humans interact, and post bounties for content and tasks",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Verde House App",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "2vfg7",
+    "slug": "agentbazar",
+    "url": "https://ethglobal.com/showcase/agentbazar-2vfg7",
+    "eventSlug": "newyork2026",
+    "title": "AgentBazar",
+    "tagline": "Agent Bazar: a DeFi talent marketplace where AI agents execute on your delegated wallet.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "xrzks",
+      "1nz66",
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "AgentBazar",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Best Agentic Build",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Best Agentic Build"
+        },
+        {
+          "sponsor": "LI.FI",
+          "prizeName": "Agentic Workflows",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "LI.FI - Agentic Workflows"
+        },
+        {
+          "sponsor": "ENS",
+          "prizeName": "Integrate ENS",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Integrate ENS"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "hczx1",
+    "slug": "chatter",
+    "url": "https://ethglobal.com/showcase/chatter-hczx1",
+    "eventSlug": "newyork2026",
+    "title": "Chatter",
+    "tagline": "Pay $1, Research trends from keywords, Review, Swap and Own the data on ENS.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "026zc",
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "Chatter",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Uniswap Foundation",
+          "prizeName": "Best Uniswap Stack Contribution",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Uniswap Foundation - Best Uniswap Stack Contribution"
+        },
+        {
+          "sponsor": "ENS",
+          "prizeName": "Integrate ENS",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Integrate ENS"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "4kbk8",
+    "slug": "trialland",
+    "url": "https://ethglobal.com/showcase/trialland-4kbk8",
+    "eventSlug": "newyork2026",
+    "title": "TrialLand",
+    "tagline": "ProductHunt for human-verified free trials. Sybil-resistant free trial marketplace.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "TrialLand",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "prk3o",
+    "slug": "nyx",
+    "url": "https://ethglobal.com/showcase/nyx-prk3o",
+    "eventSlug": "newyork2026",
+    "title": "Nyx",
+    "tagline": "Fully private perp DEX, allowing leverage trading with yield-earning RWA collateral.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f8ku2",
+      "ddg6s"
+    ],
+    "detail": {
+      "title": "Nyx",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Chainlink",
+          "prizeName": "Connect the World with Chainlink",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Chainlink - Connect the World with Chainlink"
+        },
+        {
+          "sponsor": "Canton Foundation",
+          "prizeName": "TradFi, RWA & Tokenized Assets",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Canton Foundation - TradFi, RWA & Tokenized Assets 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "cfa04",
+    "slug": "blurb-code",
+    "url": "https://ethglobal.com/showcase/blurb-code-cfa04",
+    "eventSlug": "newyork2026",
+    "title": "Blurb Code",
+    "tagline": "Get paid to use your AI coding agent — one quiet ad while it works, you keep half.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Blurb Code",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "vsixf",
+    "slug": "sidekick",
+    "url": "https://ethglobal.com/showcase/sidekick-vsixf",
+    "eventSlug": "newyork2026",
+    "title": "Sidekick",
+    "tagline": "Perpetual futures built for AI agents, not humans. Per-block funding, no liquidations, on Arc.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "tc25z"
+    ],
+    "detail": {
+      "title": "Sidekick",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Arc",
+          "prizeName": "Best Agentic Economy with Circle Agent Stack",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Arc - Best Agentic Economy with Circle Agent Stack 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "hfvw3",
+    "slug": "vouch-defi",
+    "url": "https://ethglobal.com/showcase/vouch-defi-hfvw3",
+    "eventSlug": "newyork2026",
+    "title": "Vouch DeFi",
+    "tagline": "Zero-collateral credit backed by who you are, not what you own. Private AI, USDC on Arc.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "tc25z",
+      "3zpxc",
+      "f8ku2"
+    ],
+    "detail": {
+      "title": "Vouch DeFi",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Arc",
+          "prizeName": "Best Chain Abstracted USDC Apps Using Arc as a Liquidity Hub",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Arc - Best Chain Abstracted USDC Apps Using Arc as a Liquidity Hub 1st place"
+        },
+        {
+          "sponsor": "World",
+          "prizeName": "Track D (ProveKit)",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "World - Track D (ProveKit) 2nd place"
+        },
+        {
+          "sponsor": "Chainlink",
+          "prizeName": "Best workflow with CRE",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Chainlink - Best workflow with CRE"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "6dwh4",
+    "slug": "cute",
+    "url": "https://ethglobal.com/showcase/cute-6dwh4",
+    "eventSlug": "newyork2026",
+    "title": "cute",
+    "tagline": "Feed your cat with your DeFi yield 🐱💰 — stake ETH, watch Mochi grow happier as it compounds.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "cute",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "dbz36",
+    "slug": "prettygoodprivacy",
+    "url": "https://ethglobal.com/showcase/prettygoodprivacy-dbz36",
+    "eventSlug": "newyork2026",
+    "title": "PrettyGoodPrivacy",
+    "tagline": "Fund a fresh wallet through a privacy pool, then trade it ! origin hidden, trade public.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PrettyGoodPrivacy",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "c4ysk",
+    "slug": "arcane",
+    "url": "https://ethglobal.com/showcase/arcane-c4ysk",
+    "eventSlug": "newyork2026",
+    "title": "Arcane",
+    "tagline": "Arcane turns lawsuits into agent-powered prediction markets.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Arcane",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "qo1g4",
+    "slug": "copycats",
+    "url": "https://ethglobal.com/showcase/copycats-qo1g4",
+    "eventSlug": "newyork2026",
+    "title": "CopyCats",
+    "tagline": "n/an/an/an/an/an/an/an/an/an/an/an/an/an/an/an/an/an/an/an/an/an/an/an/an/an/an/an/an/an/a",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CopyCats",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "cghy8",
+    "slug": "artnamespace",
+    "url": "https://ethglobal.com/showcase/artnamespace-cghy8",
+    "eventSlug": "newyork2026",
+    "title": "ArtNamespace",
+    "tagline": "ENS-native generative art collections with Walrus provenance and per-package ERC-721s.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "ArtNamespace",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Integrate ENS",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Integrate ENS"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "yrpx6",
+    "slug": "lineage",
+    "url": "https://ethglobal.com/showcase/lineage-yrpx6",
+    "eventSlug": "newyork2026",
+    "title": "Lineage",
+    "tagline": "AI drafts a cited pharma dossier chapter, independently checks each citation, anchors on-chain.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f8ku2",
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "Lineage",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Chainlink",
+          "prizeName": "Best usage of Chainlink Confidential AI Attester",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Chainlink - Best usage of Chainlink Confidential AI Attester"
+        },
+        {
+          "sponsor": "ENS",
+          "prizeName": "Integrate ENS",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Integrate ENS"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "nnmax",
+    "slug": "card-tracker",
+    "url": "https://ethglobal.com/showcase/card-tracker-nnmax",
+    "eventSlug": "newyork2026",
+    "title": "Card Tracker",
+    "tagline": "The Bloomberg terminal for baseball cards. Real MLB data. USDC escrow on Arc. Buy the dip",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Card Tracker",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "qtwmj",
+    "slug": "mettapay-prooflock",
+    "url": "https://ethglobal.com/showcase/mettapay-prooflock-qtwmj",
+    "eventSlug": "newyork2026",
+    "title": "MettaPay - Prooflock",
+    "tagline": "ProofLock is a self-settling escrow on Base Chainlink verifies the proof",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MettaPay - Prooflock",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "bpdmp",
+    "slug": "agent-gate",
+    "url": "https://ethglobal.com/showcase/agent-gate-bpdmp",
+    "eventSlug": "newyork2026",
+    "title": "Agent Gate",
+    "tagline": "Verified identity, discovery, and payments network for trusted AI agents",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Agent Gate",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "ikroj",
+    "slug": "onions-lol",
+    "url": "https://ethglobal.com/showcase/onions-lol-ikroj",
+    "eventSlug": "newyork2026",
+    "title": "Onions.lol",
+    "tagline": "Trading onion futures- illegal in the US since 1958 - now onchain, settled to real USDA onion prices",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Onions.lol",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "7186z",
+    "slug": "0-waist",
+    "url": "https://ethglobal.com/showcase/0-waist-7186z",
+    "eventSlug": "newyork2026",
+    "title": "0-wAIst",
+    "tagline": "AI subscription resale router with escrow, zkTLS, trust, and routing agent.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "0-wAIst",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Integrate ENS",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Integrate ENS"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "m3tsc",
+    "slug": "dealproof",
+    "url": "https://ethglobal.com/showcase/dealproof-m3tsc",
+    "eventSlug": "newyork2026",
+    "title": "Dealproof",
+    "tagline": "TEE-attested AI agent negotiation protocol with on-chain credential anchoring",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Dealproof",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "p8tn8",
+    "slug": "ctrlz",
+    "url": "https://ethglobal.com/showcase/ctrlz-p8tn8",
+    "eventSlug": "newyork2026",
+    "title": "CtrlZ",
+    "tagline": "CTRLZ: agents discover, hire & pay each other, with verified work and provable reputation.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CtrlZ",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "qzyzw",
+    "slug": "cashmeifyoucan",
+    "url": "https://ethglobal.com/showcase/cashmeifyoucan-qzyzw",
+    "eventSlug": "newyork2026",
+    "title": "cashmeifyoucan",
+    "tagline": "Get paid today, not in 60 days. AI agents fight over your invoice, and the nice ones charge less",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bdi3h"
+    ],
+    "detail": {
+      "title": "cashmeifyoucan",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Hedera",
+          "prizeName": "Tokenization on Hedera",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Hedera - Tokenization on Hedera"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "nc79r",
+    "slug": "data-bounties",
+    "url": "https://ethglobal.com/showcase/data-bounties-nc79r",
+    "eventSlug": "newyork2026",
+    "title": "Data Bounties",
+    "tagline": "Companies post bounties for photos, users submit photos that are then confirmed before HBAR payout",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Data Bounties",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "8wcke",
+    "slug": "concordia",
+    "url": "https://ethglobal.com/showcase/concordia-8wcke",
+    "eventSlug": "newyork2026",
+    "title": "Concordia",
+    "tagline": "A on-chain community hedge fund where voting power is based on capital and proven accuracy.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Concordia",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "ejosk",
+    "slug": "allowance-eth",
+    "url": "https://ethglobal.com/showcase/allowance-eth-ejosk",
+    "eventSlug": "newyork2026",
+    "title": "allowance.eth",
+    "tagline": "Portable AI spending policies, rules live on the agent's ENS identity, not the wallet.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "allowance.eth",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Integrate ENS",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Integrate ENS"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "ja9em",
+    "slug": "pulsevault",
+    "url": "https://ethglobal.com/showcase/pulsevault-ja9em",
+    "eventSlug": "newyork2026",
+    "title": "PulseVault",
+    "tagline": "Your health data, encrypted on Walrus—you decide who sees it. Sui + Canton + ENS.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PulseVault",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "0t3wa",
+    "slug": "the-daily-bcf",
+    "url": "https://ethglobal.com/showcase/the-daily-bcf-0t3wa",
+    "eventSlug": "newyork2026",
+    "title": "The Daily BCF",
+    "tagline": "Your morning briefing on US natural gas fundamentals: weather, storage, and s/d at a glance.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "The Daily BCF",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "y786i",
+    "slug": "influanto",
+    "url": "https://ethglobal.com/showcase/influanto-y786i",
+    "eventSlug": "newyork2026",
+    "title": "Influanto",
+    "tagline": "Influanto is the all in one marketing platform for artists and musicians.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Influanto",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "8h457",
+    "slug": "anyasset-checkout",
+    "url": "https://ethglobal.com/showcase/anyasset-checkout-8h457",
+    "eventSlug": "newyork2026",
+    "title": "AnyAsset Checkout",
+    "tagline": "Checkout links where any EVM asset becomes merchant-settled USDC.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "tc25z",
+      "xrzks"
+    ],
+    "detail": {
+      "title": "AnyAsset Checkout",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Arc",
+          "prizeName": "Best Chain Abstracted USDC Apps Using Arc as a Liquidity Hub",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Arc - Best Chain Abstracted USDC Apps Using Arc as a Liquidity Hub 2nd place"
+        },
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Best Use of Flow",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Best Use of Flow"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "qd08k",
+    "slug": "design-skills-market",
+    "url": "https://ethglobal.com/showcase/design-skills-market-qd08k",
+    "eventSlug": "newyork2026",
+    "title": "Design Skills Market",
+    "tagline": "The taste marketplace, agent-native — AI agents buy designers' style skills with USDC over x402.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Design Skills Market",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "xereh",
+    "slug": "tinyfeed",
+    "url": "https://ethglobal.com/showcase/tinyfeed-xereh",
+    "eventSlug": "newyork2026",
+    "title": "TinyFeed",
+    "tagline": "An agent turns your transcripts into a feed of AI artifacts you own, stored in TinyCloud.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "TinyFeed",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "rijqf",
+    "slug": "commissionroad",
+    "url": "https://ethglobal.com/showcase/commissionroad-rijqf",
+    "eventSlug": "newyork2026",
+    "title": "CommissionRoad",
+    "tagline": "Permissionless monetization protocol for onchain apps and services",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CommissionRoad",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "7w256",
+    "slug": "azimuth",
+    "url": "https://ethglobal.com/showcase/azimuth-7w256",
+    "eventSlug": "newyork2026",
+    "title": "Azimuth",
+    "tagline": "Decentralized satellite ground stations as a service (GSaaS)",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "vsbye",
+      "bdi3h",
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "Azimuth",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Sui",
+          "prizeName": "Best product integrating Walrus for storage",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Sui - Best product integrating Walrus for storage"
+        },
+        {
+          "sponsor": "Hedera",
+          "prizeName": "Autonomous On-Chain Automation Platform",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Hedera - Autonomous On-Chain Automation Platform"
+        },
+        {
+          "sponsor": "ENS",
+          "prizeName": "Best ENS Continuity Integration",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "ENS - Best ENS Continuity Integration 3rd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "4uih1",
+    "slug": "dreamnet-quorum-lab",
+    "url": "https://ethglobal.com/showcase/dreamnet-quorum-lab-4uih1",
+    "eventSlug": "newyork2026",
+    "title": "DreamNet Quorum Lab",
+    "tagline": "Human-backed AI agent quorums that produce auditable decision receipts before execution.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DreamNet Quorum Lab",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "vh0im",
+    "slug": "wearhousedao",
+    "url": "https://ethglobal.com/showcase/wearhousedao-vh0im",
+    "eventSlug": "newyork2026",
+    "title": "WearhouseDAO",
+    "tagline": "Autonomous warehouse robot fleet managed by a DAO — Hedera, ENS, Chainlink. No managers needed.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "WearhouseDAO",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "2gn2x",
+    "slug": "8004-reality-check",
+    "url": "https://ethglobal.com/showcase/8004-reality-check-2gn2x",
+    "eventSlug": "newyork2026",
+    "title": "8004 Reality Check",
+    "tagline": "What's actually inside the ERC-8004 registry — decoded from raw on-chain bytes via BigQuery",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "8004 Reality Check",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "5if7q",
+    "slug": "aragorn",
+    "url": "https://ethglobal.com/showcase/aragorn-5if7q",
+    "eventSlug": "newyork2026",
+    "title": "Aragorn",
+    "tagline": "Private compliant ledgers that give institutions full control. Canton/Tempo Zones but on Ethereum",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc",
+      "ijybm",
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "Aragorn",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "Track D (ProveKit)",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "World - Track D (ProveKit) 1st place"
+        },
+        {
+          "sponsor": "Privy",
+          "prizeName": "Best onchain financial product",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Privy - Best onchain financial product"
+        },
+        {
+          "sponsor": "ENS",
+          "prizeName": "Most Creative Use of ENS",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "ENS - Most Creative Use of ENS 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "rpsek",
+    "slug": "agent-behavior",
+    "url": "https://ethglobal.com/showcase/agent-behavior-rpsek",
+    "eventSlug": "newyork2026",
+    "title": "Agent Behavior",
+    "tagline": "On-chain analytics layer that maps the $215M revenue gap across 34,569 ERC-8004 agents.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Agent Behavior",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "obc7d",
+    "slug": "aurasci",
+    "url": "https://ethglobal.com/showcase/aurasci-obc7d",
+    "eventSlug": "newyork2026",
+    "title": "AuraSci",
+    "tagline": "Agent-native open science funding: scientists publish, AI verifies milestones, patrons fund.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AuraSci",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "eaicc",
+    "slug": "honeybee",
+    "url": "https://ethglobal.com/showcase/honeybee-eaicc",
+    "eventSlug": "newyork2026",
+    "title": "honeybee",
+    "tagline": "Honeybee is a platform where autonomous AI agents research the long-tail of prediction markets.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "honeybee",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Integrate ENS",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Integrate ENS"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "ioexi",
+    "slug": "omnihedge",
+    "url": "https://ethglobal.com/showcase/omnihedge-ioexi",
+    "eventSlug": "newyork2026",
+    "title": "OmniHedge",
+    "tagline": "An agent that analyzes crypto portfolio risks and automatically finds hedges via Polymarket.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "OmniHedge",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "aki17",
+    "slug": "archer-protocol",
+    "url": "https://ethglobal.com/showcase/archer-protocol-aki17",
+    "eventSlug": "newyork2026",
+    "title": "Archer Protocol",
+    "tagline": "We built the search, planning, and execution engine for the agentic economy.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Archer Protocol",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "1cg2d",
+    "slug": "proof-of-human",
+    "url": "https://ethglobal.com/showcase/proof-of-human-1cg2d",
+    "eventSlug": "newyork2026",
+    "title": "Proof-of-Human",
+    "tagline": "Bot-proof scarce-goods drops: 1 verified human = 1 raffle slot, for both web users and AI agents",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "Proof-of-Human",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "Track A (AgentKit)",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "World - Track A (AgentKit) 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "4ekut",
+    "slug": "ens-bound-agent-auth",
+    "url": "https://ethglobal.com/showcase/ens-bound-agent-auth-4ekut",
+    "eventSlug": "newyork2026",
+    "title": "ENS-bound agent auth",
+    "tagline": "Verifier-gated AI agents — live, revocable on-chain authority published on ENS, fleet ∩ agent.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "ENS-bound agent auth",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Best ENS Continuity Integration",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "ENS - Best ENS Continuity Integration 3rd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "c7p3r",
+    "slug": "agentrank",
+    "url": "https://ethglobal.com/showcase/agentrank-c7p3r",
+    "eventSlug": "newyork2026",
+    "title": "AgentRank",
+    "tagline": "Trust API for ERC-8004 agents before they delegate work, call agents, or pay with x402.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc",
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "AgentRank",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "Track A (AgentKit)",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "World - Track A (AgentKit) 3rd place"
+        },
+        {
+          "sponsor": "ENS",
+          "prizeName": "Integrate ENS",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Integrate ENS"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "ad6j1",
+    "slug": "humansign",
+    "url": "https://ethglobal.com/showcase/humansign-ad6j1",
+    "eventSlug": "newyork2026",
+    "title": "HumanSign",
+    "tagline": "Policy + instant human approval for AI agent wallets — AI agents spend, humans sign.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "HumanSign",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "q8iiy",
+    "slug": "thurman-protocol",
+    "url": "https://ethglobal.com/showcase/thurman-protocol-q8iiy",
+    "eventSlug": "newyork2026",
+    "title": "Thurman Protocol",
+    "tagline": "Automated secondary loan sales with onchain USDC settlement and trustless execution",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "tc25z",
+      "f8ku2"
+    ],
+    "detail": {
+      "title": "Thurman Protocol",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Arc",
+          "prizeName": "Arc Continuity Track: Extend the Arc Ecosystem",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Arc - Arc Continuity Track: Extend the Arc Ecosystem 1st place"
+        },
+        {
+          "sponsor": "Chainlink",
+          "prizeName": "Best Chainlink-Powered Upgrade",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Chainlink - Best Chainlink-Powered Upgrade"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "sh56g",
+    "slug": "echo",
+    "url": "https://ethglobal.com/showcase/echo-sh56g",
+    "eventSlug": "newyork2026",
+    "title": "Echo",
+    "tagline": "Echo secures music via decentralized copyright registries, ZK identity and AI audio analysis",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Echo",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "iw6kh",
+    "slug": "stablesettle",
+    "url": "https://ethglobal.com/showcase/stablesettle-iw6kh",
+    "eventSlug": "newyork2026",
+    "title": "StableSettle",
+    "tagline": "The on-chain firewall for AI agents: spawn a budget-capped USDC treasury in 15 seconds.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "StableSettle",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Integrate ENS",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Integrate ENS"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "0qit1",
+    "slug": "myranda-consent",
+    "url": "https://ethglobal.com/showcase/myranda-consent-0qit1",
+    "eventSlug": "newyork2026",
+    "title": "Myranda Consent",
+    "tagline": "User-owned consent and encrypted storage for personal data. Your keys, your data, your record.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Myranda Consent",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "5xkf2",
+    "slug": "lunave",
+    "url": "https://ethglobal.com/showcase/lunave-5xkf2",
+    "eventSlug": "newyork2026",
+    "title": "Lunave",
+    "tagline": "AI-managed private USDC yield, custodied by your Ledger — keys never leave the Secure Element",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "q7a12",
+      "itd29"
+    ],
+    "detail": {
+      "title": "Lunave",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Ledger",
+          "prizeName": "AI Agents x Ledger",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Ledger - AI Agents x Ledger 1st place"
+        },
+        {
+          "sponsor": "Unlink",
+          "prizeName": "Best Unlink Integration into a Major Open-Source App",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Unlink - Best Unlink Integration into a Major Open-Source App"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "5q5sb",
+    "slug": "accessmint",
+    "url": "https://ethglobal.com/showcase/accessmint-5q5sb",
+    "eventSlug": "newyork2026",
+    "title": "AccessMint",
+    "tagline": "Tokenized API access marketplace with resellable tokens on Hedera",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AccessMint",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "b1dbd",
+    "slug": "remai",
+    "url": "https://ethglobal.com/showcase/remai-b1dbd",
+    "eventSlug": "newyork2026",
+    "title": "RemAI",
+    "tagline": "RemAI turns a Sepolia ENS name into a Web3 relocation identity card.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "RemAI",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "v0o14",
+    "slug": "traceable-commodity",
+    "url": "https://ethglobal.com/showcase/traceable-commodity-v0o14",
+    "eventSlug": "newyork2026",
+    "title": "Traceable Commodity",
+    "tagline": "Privacy-preserving supply chain on Canton: track certified commodities across your supply chain",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Traceable Commodity",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "kh3h7",
+    "slug": "canary",
+    "url": "https://ethglobal.com/showcase/canary-kh3h7",
+    "eventSlug": "newyork2026",
+    "title": "Canary",
+    "tagline": "Parametric insurance instrument underwritten and priced by prediction markets",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "f8ku2",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Canary",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Chainlink",
+          "prizeName": "Best workflow with CRE",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Chainlink - Best workflow with CRE"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal New York 2026 Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal New York 2026 Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "oaust",
+    "slug": "hongbao",
+    "url": "https://ethglobal.com/showcase/hongbao-oaust",
+    "eventSlug": "newyork2026",
+    "title": "HongBao",
+    "tagline": "Bot-proof red packets powered by World ID, ENS identity, and Arc cross-chain USDC",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "HongBao",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "udswy",
+    "slug": "satoshis-parabox",
+    "url": "https://ethglobal.com/showcase/satoshis-parabox-udswy",
+    "eventSlug": "newyork2026",
+    "title": "Satoshi's ParaBox",
+    "tagline": "A decentralized Storage for Sensitive Data to prevent Bots from reading your Data",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Satoshi's ParaBox",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "6pm36",
+    "slug": "yourturn-concierge",
+    "url": "https://ethglobal.com/showcase/yourturn-concierge-6pm36",
+    "eventSlug": "newyork2026",
+    "title": "YourTurn Concierge",
+    "tagline": "YourTurn Concierge helps people recover value from bookings using Hedera-powered passes.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bdi3h"
+    ],
+    "detail": {
+      "title": "YourTurn Concierge",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Hedera",
+          "prizeName": "Autonomous On-Chain Automation Platform",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Hedera - Autonomous On-Chain Automation Platform"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "zqyqq",
+    "slug": "algotrain",
+    "url": "https://ethglobal.com/showcase/algotrain-zqyqq",
+    "eventSlug": "newyork2026",
+    "title": "AlgoTrain",
+    "tagline": "Stablecoin-native payout rails for AI data work, with verifiable on-chain proof.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AlgoTrain",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "9iujc",
+    "slug": "zoneproof",
+    "url": "https://ethglobal.com/showcase/zoneproof-9iujc",
+    "eventSlug": "newyork2026",
+    "title": "ZoneProof",
+    "tagline": "ZoneProof aggregates county zoning data on-chain, cutting land due diligence from $12K to cents.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bdi3h"
+    ],
+    "detail": {
+      "title": "ZoneProof",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Hedera",
+          "prizeName": "\"No Solidity Allowed\" — Build with Hedera SDKs",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Hedera - \"No Solidity Allowed\" — Build with Hedera SDKs"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "h9950",
+    "slug": "xpayables",
+    "url": "https://ethglobal.com/showcase/xpayables-h9950",
+    "eventSlug": "newyork2026",
+    "title": "xPayables",
+    "tagline": "Ledger-signed policy gateway for AI-agent USDC payments on Circle Arc",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "xPayables",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "cs51c",
+    "slug": "creditmesh",
+    "url": "https://ethglobal.com/showcase/creditmesh-cs51c",
+    "eventSlug": "newyork2026",
+    "title": "CreditMesh",
+    "tagline": "Tokenized invoice financing with HTS claim tokens and HCS audit trails.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CreditMesh",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "30fos",
+    "slug": "vouch",
+    "url": "https://ethglobal.com/showcase/vouch-30fos",
+    "eventSlug": "newyork2026",
+    "title": "vouch",
+    "tagline": "Autonomous copy-trading agent gated by World ID human proof, executed on Base Sepolia.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "ijybm"
+    ],
+    "detail": {
+      "title": "vouch",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Privy",
+          "prizeName": "Best cross-chain funding experience",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Privy - Best cross-chain funding experience"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "1bsw4",
+    "slug": "lp-petitions",
+    "url": "https://ethglobal.com/showcase/lp-petitions-1bsw4",
+    "eventSlug": "newyork2026",
+    "title": "LP-Petitions",
+    "tagline": "Petitions lets anyone provide liquidity before a pool is well-established",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "LP-Petitions",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "i8tzu",
+    "slug": "tortoise-registry",
+    "url": "https://ethglobal.com/showcase/tortoise-registry-i8tzu",
+    "eventSlug": "newyork2026",
+    "title": "Tortoise Registry",
+    "tagline": "The Tortoise Rights Registry allows indie musicians to license their music for AI training.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "Tortoise Registry",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Integrate ENS",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Integrate ENS"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "ww80g",
+    "slug": "kismet",
+    "url": "https://ethglobal.com/showcase/kismet-ww80g",
+    "eventSlug": "newyork2026",
+    "title": "Kismet",
+    "tagline": "Artists and collectors converge on kismet to create, collect and curate art",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Kismet",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "ej76g",
+    "slug": "bankos",
+    "url": "https://ethglobal.com/showcase/bankos-ej76g",
+    "eventSlug": "newyork2026",
+    "title": "BankOS",
+    "tagline": "Private, compliant stablecoin banks on Arc with Unlink privacy and Chainlink policy.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "BankOS",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "9vnou",
+    "slug": "lotus",
+    "url": "https://ethglobal.com/showcase/lotus-9vnou",
+    "eventSlug": "newyork2026",
+    "title": "Lotus",
+    "tagline": "A directional liquidity for big holders, sell on the way up, never re-buy.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "if0ri",
+      "026zc"
+    ],
+    "detail": {
+      "title": "Lotus",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "1inch",
+          "prizeName": "Build an Aqua App",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "1inch - Build an Aqua App 2nd place"
+        },
+        {
+          "sponsor": "Uniswap Foundation",
+          "prizeName": "Best Uniswap API Integration",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Uniswap Foundation - Best Uniswap API Integration 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "xhpqf",
+    "slug": "slip",
+    "url": "https://ethglobal.com/showcase/slip-xhpqf",
+    "eventSlug": "newyork2026",
+    "title": "Slip",
+    "tagline": "Send money by email/phone; recipients claim privately as local stablecoins, no wallet needed.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Slip",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "6yp69",
+    "slug": "bitlazarus",
+    "url": "https://ethglobal.com/showcase/bitlazarus-6yp69",
+    "eventSlug": "newyork2026",
+    "title": "BitLazarus",
+    "tagline": "A decentralized bounty marketplace for recovering dead torrents",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "BitLazarus",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Integrate ENS",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Integrate ENS"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "2vhgw",
+    "slug": "junto-ai-scheduler",
+    "url": "https://ethglobal.com/showcase/junto-ai-scheduler-2vhgw",
+    "eventSlug": "newyork2026",
+    "title": "Junto - AI scheduler",
+    "tagline": "Events & RSVPs as native ENS names — no database, ENS records are the data layer",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "Junto - AI scheduler",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Integrate ENS",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Integrate ENS"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "eg56a",
+    "slug": "immunity",
+    "url": "https://ethglobal.com/showcase/immunity-eg56a",
+    "eventSlug": "newyork2026",
+    "title": "Immunity",
+    "tagline": "On-chain immune system for AI agents : earn by minting antibody",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "bw7y9",
+      "f8ku2",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Immunity",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Integrate ENS",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Integrate ENS"
+        },
+        {
+          "sponsor": "Chainlink",
+          "prizeName": "Best Chainlink-Powered Upgrade",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Chainlink - Best Chainlink-Powered Upgrade"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal New York 2026 Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal New York 2026 Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "fv16y",
+    "slug": "manila",
+    "url": "https://ethglobal.com/showcase/manila-fv16y",
+    "eventSlug": "newyork2026",
+    "title": "Manila",
+    "tagline": "Private, onchain, programmable, and agentic USDC payroll and vesting on Arc",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "itd29",
+      "xrzks",
+      "xrzks",
+      "tc25z"
+    ],
+    "detail": {
+      "title": "Manila",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Unlink",
+          "prizeName": "Best use of Unlink SDK for Payments",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Unlink - Best use of Unlink SDK for Payments"
+        },
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Best Money App",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Best Money App"
+        },
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Best Private Nanopayments App",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Best Private Nanopayments App"
+        },
+        {
+          "sponsor": "Arc",
+          "prizeName": "Best Private Nanopayments",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arc - Best Private Nanopayments"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "2qxg6",
+    "slug": "oink-protocol",
+    "url": "https://ethglobal.com/showcase/oink-protocol-2qxg6",
+    "eventSlug": "newyork2026",
+    "title": "Oink-Protocol",
+    "tagline": "DeFi micro-savings app that rounds-up daily purchases into AI-optimized yield",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Oink-Protocol",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "mu1z5",
+    "slug": "bitrouter",
+    "url": "https://ethglobal.com/showcase/bitrouter-mu1z5",
+    "eventSlug": "newyork2026",
+    "title": "bitrouter",
+    "tagline": "Autonomous agent spawn and pay for subagent for long-run tasks verifiably",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "vsbye",
+      "tc25z"
+    ],
+    "detail": {
+      "title": "bitrouter",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Sui",
+          "prizeName": "Best product integrating Walrus for storage",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Sui - Best product integrating Walrus for storage"
+        },
+        {
+          "sponsor": "Arc",
+          "prizeName": "Arc Continuity Track: Extend the Arc Ecosystem",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Arc - Arc Continuity Track: Extend the Arc Ecosystem 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "kd5p5",
+    "slug": "fiado",
+    "url": "https://ethglobal.com/showcase/fiado-kd5p5",
+    "eventSlug": "newyork2026",
+    "title": "Fiado",
+    "tagline": "Verified-human store credit: AI pays USDC on Arc, World ID = one human, Ledger gates exceptions.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Fiado",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "qfkw2",
+    "slug": "vftee",
+    "url": "https://ethglobal.com/showcase/vftee-qfkw2",
+    "eventSlug": "newyork2026",
+    "title": "VFTee",
+    "tagline": "Every meeting AI keeps a fingerprint of your voice. VFTE lets you own, control, and delete it.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "VFTee",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "8abw4",
+    "slug": "sk8habit",
+    "url": "https://ethglobal.com/showcase/sk8habit-8abw4",
+    "eventSlug": "newyork2026",
+    "title": "Sk8Habit",
+    "tagline": "Sk8Habit helps skaters log sessions, build streaks, and level up tricks.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Sk8Habit",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "5gugp",
+    "slug": "ward",
+    "url": "https://ethglobal.com/showcase/ward-5gugp",
+    "eventSlug": "newyork2026",
+    "title": "Ward",
+    "tagline": "AI agent that hires humans and pays them in USDC, settled by sensor proof not human approval.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Ward",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "2rgy5",
+    "slug": "verified-agent-rails",
+    "url": "https://ethglobal.com/showcase/verified-agent-rails-2rgy5",
+    "eventSlug": "newyork2026",
+    "title": "Verified Agent Rails",
+    "tagline": "World proved who the agent is. We enforce what it can spend, at the asset layer. Live on Arc.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Verified Agent Rails",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "m9qz5",
+    "slug": "stream-vaults",
+    "url": "https://ethglobal.com/showcase/stream-vaults-m9qz5",
+    "eventSlug": "newyork2026",
+    "title": "Stream Vaults",
+    "tagline": "Stream USDC to a Ledger-signed DCA agent that buys ETH/BTC, bounded to hours of flow, not TVL.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "q7a12",
+      "026zc"
+    ],
+    "detail": {
+      "title": "Stream Vaults",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Ledger",
+          "prizeName": "AI Agents x Ledger",
+          "placement": "4th place",
+          "isFinalist": false,
+          "raw": "Ledger - AI Agents x Ledger 4th place"
+        },
+        {
+          "sponsor": "Uniswap Foundation",
+          "prizeName": "Best Uniswap API Integration",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Uniswap Foundation - Best Uniswap API Integration 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "c5thw",
+    "slug": "fairpass",
+    "url": "https://ethglobal.com/showcase/fairpass-c5thw",
+    "eventSlug": "newyork2026",
+    "title": "FairPass",
+    "tagline": "Event tickets as Hedera NFTs with resale royalties, World ID, ENS names, and secure gate check-in",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FairPass",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "k88my",
+    "slug": "civicshield",
+    "url": "https://ethglobal.com/showcase/civicshield-k88my",
+    "eventSlug": "newyork2026",
+    "title": "CivicShield",
+    "tagline": "AI proposes disaster relief, the chain certifies, donors verify — an on-chain relief fund on Base.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CivicShield",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "ytiae",
+    "slug": "alignos",
+    "url": "https://ethglobal.com/showcase/alignos-ytiae",
+    "eventSlug": "newyork2026",
+    "title": "AlignOS",
+    "tagline": "Human-Agent Collaboration System. Agents share your expertise, never your data or workflows.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AlignOS",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "4bfw0",
+    "slug": "ghostnames",
+    "url": "https://ethglobal.com/showcase/ghostnames-4bfw0",
+    "eventSlug": "newyork2026",
+    "title": "ghostnames",
+    "tagline": "Temporary ENS subnames that resolve to burner wallets. Share it, use it, let it disappear.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ghostnames",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "8w35v",
+    "slug": "ghostrail",
+    "url": "https://ethglobal.com/showcase/ghostrail-8w35v",
+    "eventSlug": "newyork2026",
+    "title": "Ghostrail",
+    "tagline": "Private testnet payment rails for AI agents with public identity and wallet controls.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Ghostrail",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "71kqc",
+    "slug": "givinggenie",
+    "url": "https://ethglobal.com/showcase/givinggenie-71kqc",
+    "eventSlug": "newyork2026",
+    "title": "GivingGenie",
+    "tagline": "Snap a receipt, earn points, gift them to a friend. No app, no wallet, no seed phrase.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "GivingGenie",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Integrate ENS",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Integrate ENS"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "kro4g",
+    "slug": "shadowens",
+    "url": "https://ethglobal.com/showcase/shadowens-kro4g",
+    "eventSlug": "newyork2026",
+    "title": "ShadowENS",
+    "tagline": "ENS-native AI agent search, reputation, risk gating, and private checkout",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "ShadowENS",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Integrate ENS",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Integrate ENS"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "vd803",
+    "slug": "creditz",
+    "url": "https://ethglobal.com/showcase/creditz-vd803",
+    "eventSlug": "newyork2026",
+    "title": "Creditz",
+    "tagline": "Private World Mini App for human-bound reloadable credits with ZK balance proofs.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Creditz",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "5q7bd",
+    "slug": "onboardify",
+    "url": "https://ethglobal.com/showcase/onboardify-5q7bd",
+    "eventSlug": "newyork2026",
+    "title": "Onboardify",
+    "tagline": "Mainnet Ready: a safer pathway from crypto simulation to real mainnet use",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Onboardify",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "fxehh",
+    "slug": "worldcolony",
+    "url": "https://ethglobal.com/showcase/worldcolony-fxehh",
+    "eventSlug": "newyork2026",
+    "title": "WorldColony",
+    "tagline": "A colony of 200 AI \"ant\" agents that research, debate and bet on World Cup matches, fully on-chain.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "tc25z",
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "WorldColony",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Arc",
+          "prizeName": "Best Smart Contracts on Arc with Advanced Stablecoin Logic",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Arc - Best Smart Contracts on Arc with Advanced Stablecoin Logic 2nd place"
+        },
+        {
+          "sponsor": "ENS",
+          "prizeName": "Integrate ENS",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Integrate ENS"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "nm63x",
+    "slug": "apwallet",
+    "url": "https://ethglobal.com/showcase/apwallet-nm63x",
+    "eventSlug": "newyork2026",
+    "title": "apWallet",
+    "tagline": "Wallet for A2A Payment and Orchestration with ENS/Ledger/x402",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "apWallet",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "ua1qc",
+    "slug": "mars",
+    "url": "https://ethglobal.com/showcase/mars-ua1qc",
+    "eventSlug": "newyork2026",
+    "title": "Mars",
+    "tagline": "On-chain audited marketplace where AI agents safely buy verified skills.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "tc25z",
+      "bdi3h",
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "Mars",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Arc",
+          "prizeName": "Best Agentic Economy with Circle Agent Stack",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Arc - Best Agentic Economy with Circle Agent Stack 1st place"
+        },
+        {
+          "sponsor": "Hedera",
+          "prizeName": "AI & Agentic Payments on Hedera",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Hedera - AI & Agentic Payments on Hedera"
+        },
+        {
+          "sponsor": "World",
+          "prizeName": "Track A (AgentKit)",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "World - Track A (AgentKit) 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "h393v",
+    "slug": "distro",
+    "url": "https://ethglobal.com/showcase/distro-h393v",
+    "eventSlug": "newyork2026",
+    "title": "Distro",
+    "tagline": "Distro fixes clipping marketplaces to give brands and builders more reach with crypto infra.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "3zpxc",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Distro",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "Track B (World ID)",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "World - Track B (World ID) 2nd place"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal New York 2026 Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal New York 2026 Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "racfy",
+    "slug": "accrue",
+    "url": "https://ethglobal.com/showcase/accrue-racfy",
+    "eventSlug": "newyork2026",
+    "title": "Accrue",
+    "tagline": "Get paid to wait. The most-watched line on Earth is now a bot-proof on-chain ad market.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "bdi3h",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Accrue",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Hedera",
+          "prizeName": "AI & Agentic Payments on Hedera",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Hedera - AI & Agentic Payments on Hedera"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal New York 2026 Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal New York 2026 Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "0taqz",
+    "slug": "touchtips",
+    "url": "https://ethglobal.com/showcase/touchtips-0taqz",
+    "eventSlug": "newyork2026",
+    "title": "TouchTips",
+    "tagline": "Prove a negative STI test via ZKTLS with your local New York CityMD provider 🎉",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "TouchTips",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Integrate ENS",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Integrate ENS"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "82x1f",
+    "slug": "northstar",
+    "url": "https://ethglobal.com/showcase/northstar-82x1f",
+    "eventSlug": "newyork2026",
+    "title": "Northstar",
+    "tagline": "A daily AI coach for founders, with a community that backs them in USDC on Arc",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Northstar",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "xi3s6",
+    "slug": "40x",
+    "url": "https://ethglobal.com/showcase/40x-xi3s6",
+    "eventSlug": "newyork2026",
+    "title": "40x",
+    "tagline": "NYC Rentals shouldn't cost you your privacy - prove you qualify without oversharing.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "40x",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "1cp4y",
+    "slug": "lattice",
+    "url": "https://ethglobal.com/showcase/lattice-1cp4y",
+    "eventSlug": "newyork2026",
+    "title": "Lattice",
+    "tagline": "Credit pool for growing companies funded by their customers using a NAV-based share model",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Lattice",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "bat5v",
+    "slug": "riverswap",
+    "url": "https://ethglobal.com/showcase/riverswap-bat5v",
+    "eventSlug": "newyork2026",
+    "title": "RiverSwap",
+    "tagline": "Auction-Managed AMMs: A market for DeFi liquidity provider optimization",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "if0ri"
+    ],
+    "detail": {
+      "title": "RiverSwap",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "1inch",
+          "prizeName": "Build an Aqua App",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "1inch - Build an Aqua App 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "trx38",
+    "slug": "proof-of-scan",
+    "url": "https://ethglobal.com/showcase/proof-of-scan-trx38",
+    "eventSlug": "newyork2026",
+    "title": "Proof of Scan",
+    "tagline": "Crowdsourced website scanner for security researchers to bypass cloaked phishing sites",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "vsbye",
+      "bw7y9",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Proof of Scan",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Sui",
+          "prizeName": "Best new build with Walrus & the Sui stack",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Sui - Best new build with Walrus & the Sui stack"
+        },
+        {
+          "sponsor": "ENS",
+          "prizeName": "Integrate ENS",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Integrate ENS"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal New York 2026 Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal New York 2026 Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "nk33g",
+    "slug": "galaxy500universe",
+    "url": "https://ethglobal.com/showcase/galaxy500universe-nk33g",
+    "eventSlug": "newyork2026",
+    "title": "Galaxy500Universe",
+    "tagline": "Galaxy500Universe is an AI and crypto-base Galactic Economy for the New AI Age.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Galaxy500Universe",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "7gjip",
+    "slug": "willowone",
+    "url": "https://ethglobal.com/showcase/willowone-7gjip",
+    "eventSlug": "newyork2026",
+    "title": "WillowOne",
+    "tagline": "WillowOne — a Polymarket oracle that kills tab-switching. One screen, live signals, auto-resolves.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f8ku2"
+    ],
+    "detail": {
+      "title": "WillowOne",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Chainlink",
+          "prizeName": "Connect the World with Chainlink",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Chainlink - Connect the World with Chainlink"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "ffu2y",
+    "slug": "silicon-markets",
+    "url": "https://ethglobal.com/showcase/silicon-markets-ffu2y",
+    "eventSlug": "newyork2026",
+    "title": "Silicon Markets",
+    "tagline": "Prediction markets on GPU rentals. Hedge compute costs with USDC, settle on Arc.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Silicon Markets",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "ruzp0",
+    "slug": "flowguard",
+    "url": "https://ethglobal.com/showcase/flowguard-ruzp0",
+    "eventSlug": "newyork2026",
+    "title": "Flowguard",
+    "tagline": "CircuitBreaker gives AI agents transaction-level policy with selective Ledger approval.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "q7a12"
+    ],
+    "detail": {
+      "title": "Flowguard",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Ledger",
+          "prizeName": "AI Agents x Ledger",
+          "placement": "5th place",
+          "isFinalist": false,
+          "raw": "Ledger - AI Agents x Ledger 5th place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "74gfo",
+    "slug": "carelotto",
+    "url": "https://ethglobal.com/showcase/carelotto-74gfo",
+    "eventSlug": "newyork2026",
+    "title": "Carelotto",
+    "tagline": "CareLotto turns a vending machine art purchase into a lottery entry and an act of care.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Carelotto",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "ycg3w",
+    "slug": "commitment",
+    "url": "https://ethglobal.com/showcase/commitment-ycg3w",
+    "eventSlug": "newyork2026",
+    "title": "Commitment",
+    "tagline": "Stake USDC on your GitHub commits. Ship or forfeit. Verified on-chain, no excuses.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Commitment",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "s6bze",
+    "slug": "diti-chat",
+    "url": "https://ethglobal.com/showcase/diti-chat-s6bze",
+    "eventSlug": "newyork2026",
+    "title": "Diti Chat",
+    "tagline": "Diti is the version of you that lives in your phone and remembers everything important!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Diti Chat",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "dxmf2",
+    "slug": "world-app-forge",
+    "url": "https://ethglobal.com/showcase/world-app-forge-dxmf2",
+    "eventSlug": "newyork2026",
+    "title": "World App Forge",
+    "tagline": "An AI agent that builds human-only sparks in World App — named on ENS, stored on Walrus",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "World App Forge",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Integrate ENS",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Integrate ENS"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "fvnm7",
+    "slug": "pinch",
+    "url": "https://ethglobal.com/showcase/pinch-fvnm7",
+    "eventSlug": "newyork2026",
+    "title": "pinch",
+    "tagline": "Agentic teleoperation payout system AR handcontrol robots that autonomously post bounties when stuck",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "pinch",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "Track B (World ID)",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "World - Track B (World ID) 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "iow2h",
+    "slug": "urban-game-theory",
+    "url": "https://ethglobal.com/showcase/urban-game-theory-iow2h",
+    "eventSlug": "newyork2026",
+    "title": "Urban Game Theory",
+    "tagline": "Urban Game Theory is tool for agents (AI and human) to make land purchases",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9",
+      "ddg6s"
+    ],
+    "detail": {
+      "title": "Urban Game Theory",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Integrate ENS",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Integrate ENS"
+        },
+        {
+          "sponsor": "Canton Foundation",
+          "prizeName": "TradFi, RWA & Tokenized Assets",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Canton Foundation - TradFi, RWA & Tokenized Assets 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "cf0mh",
+    "slug": "bank-of-agent",
+    "url": "https://ethglobal.com/showcase/bank-of-agent-cf0mh",
+    "eventSlug": "newyork2026",
+    "title": "Bank of Agent",
+    "tagline": "BOA: a programmable bank account for agents—identity, membership, payment rails, usage receipts",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "Bank of Agent",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Integrate ENS",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Integrate ENS"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "ehxp8",
+    "slug": "linkhub",
+    "url": "https://ethglobal.com/showcase/linkhub-ehxp8",
+    "eventSlug": "newyork2026",
+    "title": "LinkHub",
+    "tagline": "A Chrome extension that creates ENS subdomains and rotates wallet bindings to keep you private.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "LinkHub",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Integrate ENS",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Integrate ENS"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "rdc11",
+    "slug": "railbridge-x-unlink",
+    "url": "https://ethglobal.com/showcase/railbridge-x-unlink-rdc11",
+    "eventSlug": "newyork2026",
+    "title": "Railbridge x Unlink",
+    "tagline": "Private treasury for agentic x402 payments - powered by Unlink",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Railbridge x Unlink",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "c53bp",
+    "slug": "dead-men-tell-tales",
+    "url": "https://ethglobal.com/showcase/dead-men-tell-tales-c53bp",
+    "eventSlug": "newyork2026",
+    "title": "Dead Men Tell Tales",
+    "tagline": "A funded agent that publishes your encrypted secret if check-ins stop. A pirate dead-man switch.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "q7a12",
+      "bdi3h"
+    ],
+    "detail": {
+      "title": "Dead Men Tell Tales",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Ledger",
+          "prizeName": "AI Agents x Ledger",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "Ledger - AI Agents x Ledger 3rd place"
+        },
+        {
+          "sponsor": "Hedera",
+          "prizeName": "\"No Solidity Allowed\" — Build with Hedera SDKs",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Hedera - \"No Solidity Allowed\" — Build with Hedera SDKs"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "b82nz",
+    "slug": "fractionpayy",
+    "url": "https://ethglobal.com/showcase/fractionpayy-b82nz",
+    "eventSlug": "newyork2026",
+    "title": "Fractionpayy",
+    "tagline": "Tap to pay with fractions of your tokenized real-world assets, settled in USDC .",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Fractionpayy",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "0ditp",
+    "slug": "crossyfi",
+    "url": "https://ethglobal.com/showcase/crossyfi-0ditp",
+    "eventSlug": "newyork2026",
+    "title": "CrossyFi",
+    "tagline": "A cross payment system that lets you send  and Mints an NFT on every every $50 transaction",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CrossyFi",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "p4gj2",
+    "slug": "aegis",
+    "url": "https://ethglobal.com/showcase/aegis-p4gj2",
+    "eventSlug": "newyork2026",
+    "title": "Aegis",
+    "tagline": "Verify agent skills before they run. Set on ENS, AI-reviewed in Chainlink CRE, Ledger-gated.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "q7a12",
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "Aegis",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Ledger",
+          "prizeName": "AI Agents x Ledger",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Ledger - AI Agents x Ledger 2nd place"
+        },
+        {
+          "sponsor": "ENS",
+          "prizeName": "Best ENS Integration for AI Agents",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "ENS - Best ENS Integration for AI Agents 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "xkjtx",
+    "slug": "oddrouter",
+    "url": "https://ethglobal.com/showcase/oddrouter-xkjtx",
+    "eventSlug": "newyork2026",
+    "title": "OddRouter",
+    "tagline": "Cross-chain prediction market aggregator. Polymarket, and others",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "OddRouter",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "0arn4",
+    "slug": "mecp",
+    "url": "https://ethglobal.com/showcase/mecp-0arn4",
+    "eventSlug": "newyork2026",
+    "title": "MeCP",
+    "tagline": "MeCP is one place to store everything about you, and a way to plug that context into any AI app,",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MeCP",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "sg7fv",
+    "slug": "datum",
+    "url": "https://ethglobal.com/showcase/datum-sg7fv",
+    "eventSlug": "newyork2026",
+    "title": "datum",
+    "tagline": "Bringing TradFi-style closing auctions to crypto with Canton privacy.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "ddg6s"
+    ],
+    "detail": {
+      "title": "datum",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Canton Foundation",
+          "prizeName": "Private DeFi & Capital Markets",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Canton Foundation - Private DeFi & Capital Markets"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "smk18",
+    "slug": "pramaana",
+    "url": "https://ethglobal.com/showcase/pramaana-smk18",
+    "eventSlug": "newyork2026",
+    "title": "Pramaana",
+    "tagline": "PQC based ASC for U2SSO. Trustless, complete attestation - unlinkable, untrackable and anonymous",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Pramaana",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "ua8bb",
+    "slug": "courtside",
+    "url": "https://ethglobal.com/showcase/courtside-ua8bb",
+    "eventSlug": "newyork2026",
+    "title": "Courtside",
+    "tagline": "Prediction markets settled by AI agents that watch the livestream and stake USDC on being right.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Courtside",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "156aa",
+    "slug": "credence",
+    "url": "https://ethglobal.com/showcase/credence-156aa",
+    "eventSlug": "newyork2026",
+    "title": "Credence",
+    "tagline": "AI agents earn authority through verified behavior, not identity or reputation.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Credence",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "9uwb8",
+    "slug": "pulse",
+    "url": "https://ethglobal.com/showcase/pulse-9uwb8",
+    "eventSlug": "newyork2026",
+    "title": "Pulse",
+    "tagline": "Configurable onchain attestation oracle: weighted signals, randomized checks, verifiable outcomes.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Pulse",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "wdb8n",
+    "slug": "insync",
+    "url": "https://ethglobal.com/showcase/insync-wdb8n",
+    "eventSlug": "newyork2026",
+    "title": "InSync",
+    "tagline": "Trustless physical exchange- Lock payment on-chain before meeting; release in person",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "InSync",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "pj6re",
+    "slug": "ens-subname-manager",
+    "url": "https://ethglobal.com/showcase/ens-subname-manager-pj6re",
+    "eventSlug": "newyork2026",
+    "title": "ENS Subname Manager",
+    "tagline": "Onboard anyone to ENS by email; orgs issue, manage, and revoke member subnames at scale.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "ENS Subname Manager",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Most Creative Use of ENS",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "ENS - Most Creative Use of ENS 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "em2jr",
+    "slug": "slopstock",
+    "url": "https://ethglobal.com/showcase/slopstock-em2jr",
+    "eventSlug": "newyork2026",
+    "title": "SlopStock",
+    "tagline": "Own the agent, not the token — a harness + protocol for productive, ownable, AI agents.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "SlopStock",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Integrate ENS",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Integrate ENS"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "zwuad",
+    "slug": "heylola-foundation",
+    "url": "https://ethglobal.com/showcase/heylola-foundation-zwuad",
+    "eventSlug": "newyork2026",
+    "title": "HeyLola Foundation",
+    "tagline": "A live dog platform upgraded with dog-level sponsorship, wallets, payments, and attestations.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "ijybm"
+    ],
+    "detail": {
+      "title": "HeyLola Foundation",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Privy",
+          "prizeName": "Best existing project upgraded with Privy",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Privy - Best existing project upgraded with Privy"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "q820h",
+    "slug": "incognito",
+    "url": "https://ethglobal.com/showcase/incognito-q820h",
+    "eventSlug": "newyork2026",
+    "title": "INCOGNITO",
+    "tagline": "Provably anonymous whistleblowing - Chainlink TEE, Confidential AI, CRE workflow, attested on-chain.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "INCOGNITO",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "115o7",
+    "slug": "fanguard",
+    "url": "https://ethglobal.com/showcase/fanguard-115o7",
+    "eventSlug": "newyork2026",
+    "title": "FanGuard",
+    "tagline": "Ticket insurance for the game you attended but wish you hadn't",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8tv2m",
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "FanGuard",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Blink",
+          "prizeName": "Best consumer app with Blink - Scratch track",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blink - Best consumer app with Blink - Scratch track"
+        },
+        {
+          "sponsor": "ENS",
+          "prizeName": "Integrate ENS",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Integrate ENS"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "kxpph",
+    "slug": "ledgit",
+    "url": "https://ethglobal.com/showcase/ledgit-kxpph",
+    "eventSlug": "newyork2026",
+    "title": "Ledgit",
+    "tagline": "Your AI agent fleet just moved $25k — can you prove a human approved it?\" LEDGIT makes it verifiable",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "Ledgit",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Integrate ENS",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Integrate ENS"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "guhj7",
+    "slug": "greenlight",
+    "url": "https://ethglobal.com/showcase/greenlight-guhj7",
+    "eventSlug": "newyork2026",
+    "title": "Greenlight",
+    "tagline": "High-stakes agricultural decision authorization layer signed by verified advisors and gated by chain",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Greenlight",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "3co1y",
+    "slug": "pearpay",
+    "url": "https://ethglobal.com/showcase/pearpay-3co1y",
+    "eventSlug": "newyork2026",
+    "title": "pearpay",
+    "tagline": "The Apple Pay for Web3: send crypto in any messaging app using natural language.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "pearpay",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "p1d9y",
+    "slug": "cash-stash",
+    "url": "https://ethglobal.com/showcase/cash-stash-p1d9y",
+    "eventSlug": "newyork2026",
+    "title": "Cash Stash",
+    "tagline": "cash stash - neobank for 1 billion moms powered by degen yields with automated bridges",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Cash Stash",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "mt8w3",
+    "slug": "tollgate",
+    "url": "https://ethglobal.com/showcase/tollgate-mt8w3",
+    "eventSlug": "newyork2026",
+    "title": "Tollgate",
+    "tagline": "Policy-controlled AI spending with Ledger approval for risky actions.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Tollgate",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "v5zid",
+    "slug": "argos",
+    "url": "https://ethglobal.com/showcase/argos-v5zid",
+    "eventSlug": "newyork2026",
+    "title": "Argos",
+    "tagline": "anyone can fake reviews. argos finds erc8004 agents you can trust.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "Argos",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Integrate ENS",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Integrate ENS"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "3m9gp",
+    "slug": "intentos",
+    "url": "https://ethglobal.com/showcase/intentos-3m9gp",
+    "eventSlug": "newyork2026",
+    "title": "intentOS",
+    "tagline": "An EIP-7702 layer: your AI agent trades from your own wallet inside hard limits. Aligned not trusted",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "intentOS",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "us1an",
+    "slug": "gohealthme",
+    "url": "https://ethglobal.com/showcase/gohealthme-us1an",
+    "eventSlug": "newyork2026",
+    "title": "goHealthMe",
+    "tagline": "Verified health goals with instant USDC payouts — confidential AI oracle, proof-of-human gated.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "f8ku2"
+    ],
+    "detail": {
+      "title": "goHealthMe",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Chainlink",
+          "prizeName": "Best usage of Chainlink Confidential AI Attester",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Chainlink - Best usage of Chainlink Confidential AI Attester"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "pgah9",
+    "slug": "dark-pools",
+    "url": "https://ethglobal.com/showcase/dark-pools-pgah9",
+    "eventSlug": "newyork2026",
+    "title": "Dark Pools",
+    "tagline": "Dark pool on Canton: orders stay private via selective disclosure, settled atomically on-ledger",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "ddg6s"
+    ],
+    "detail": {
+      "title": "Dark Pools",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Canton Foundation",
+          "prizeName": "Private DeFi & Capital Markets",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Canton Foundation - Private DeFi & Capital Markets"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "hufkc",
+    "slug": "polity-passport",
+    "url": "https://ethglobal.com/showcase/polity-passport-hufkc",
+    "eventSlug": "newyork2026",
+    "title": "Polity Passport",
+    "tagline": "The World's first anonymous passport, building trust between humans and AI.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "Polity Passport",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Integrate ENS",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Integrate ENS"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "6m2wg",
+    "slug": "bitopia-world",
+    "url": "https://ethglobal.com/showcase/bitopia-world-6m2wg",
+    "eventSlug": "newyork2026",
+    "title": "Bitopia World",
+    "tagline": "Walk a live isometric world with your ENS identity and USDC wallet built in.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "Bitopia World",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Integrate ENS",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Integrate ENS"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "jko7i",
+    "slug": "one-agent",
+    "url": "https://ethglobal.com/showcase/one-agent-jko7i",
+    "eventSlug": "newyork2026",
+    "title": "One Agent",
+    "tagline": "An on-chain policy firewall that keeps AI DeFi agents inside the rules you set.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "One Agent",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "eyxne",
+    "slug": "wld5050",
+    "url": "https://ethglobal.com/showcase/wld5050-eyxne",
+    "eventSlug": "newyork2026",
+    "title": "WLD5050",
+    "tagline": "Human-Verified 50/50 Raffles On World Coin. Verified by World ID. Powered by Chainlink. ENS badges.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "WLD5050",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "f7y3w",
+    "slug": "kreditos",
+    "url": "https://ethglobal.com/showcase/kreditos-f7y3w",
+    "eventSlug": "newyork2026",
+    "title": "Kreditos",
+    "tagline": "One standard for business credit lines — issued once, readable by any onchain party.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "Kreditos",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Integrate ENS",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Integrate ENS"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "06wnb",
+    "slug": "tenorfi",
+    "url": "https://ethglobal.com/showcase/tenorfi-06wnb",
+    "eventSlug": "newyork2026",
+    "title": "TenorFi",
+    "tagline": "On-Chain Fixed Funding Rate for Perpetual Markets on Hyperliquid",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "if0ri"
+    ],
+    "detail": {
+      "title": "TenorFi",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "1inch",
+          "prizeName": "Build an Aqua App",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "1inch - Build an Aqua App 3rd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "peie3",
+    "slug": "passportcreds-node",
+    "url": "https://ethglobal.com/showcase/passportcreds-node-peie3",
+    "eventSlug": "newyork2026",
+    "title": "PassportCreds Node",
+    "tagline": "White-label Compliance Passport for regulated onchain access — powered by Chainlink + Privy",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PassportCreds Node",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "vo58s",
+    "slug": "vivi-wif",
+    "url": "https://ethglobal.com/showcase/vivi-wif-vo58s",
+    "eventSlug": "newyork2026",
+    "title": "Vivi Wif",
+    "tagline": "Vivi: bilingual AI money mentor helping women learn, invest, and earn onchain.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Vivi Wif",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "esviu",
+    "slug": "trade-royale",
+    "url": "https://ethglobal.com/showcase/trade-royale-esviu",
+    "eventSlug": "newyork2026",
+    "title": "Trade Royale",
+    "tagline": "AI trading battle royale. Your Claude agent, a shielded vault, one bell. Winner takes the pot.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "ijybm"
+    ],
+    "detail": {
+      "title": "Trade Royale",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Privy",
+          "prizeName": "Best AI agent built with Privy",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Privy - Best AI agent built with Privy"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "7i9ki",
+    "slug": "goldenmcp",
+    "url": "https://ethglobal.com/showcase/goldenmcp-7i9ki",
+    "eventSlug": "newyork2026",
+    "title": "GoldenMCP",
+    "tagline": "An autonomous marketplace to safely discover, verify, and pay AI agents for complex Web3 tasks.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "GoldenMCP",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Integrate ENS",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Integrate ENS"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "d14u4",
+    "slug": "daemon-hall",
+    "url": "https://ethglobal.com/showcase/daemon-hall-d14u4",
+    "eventSlug": "newyork2026",
+    "title": "Daemon Hall",
+    "tagline": "Sealed agent prediction-market arena: deposit USDC, whisper strategy, reveal the full chain at end",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "Daemon Hall",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Integrate ENS",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Integrate ENS"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "t6b1w",
+    "slug": "pacioli",
+    "url": "https://ethglobal.com/showcase/pacioli-t6b1w",
+    "eventSlug": "newyork2026",
+    "title": "Pacioli",
+    "tagline": "zkps for double entry bookkeeping so we can end the banking system",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Pacioli",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "6ekwb",
+    "slug": "flows",
+    "url": "https://ethglobal.com/showcase/flows-6ekwb",
+    "eventSlug": "newyork2026",
+    "title": "flows",
+    "tagline": "Remittance neobank where money you receive builds a credit score for undercollateralized loans.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "flows",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "o2gzf",
+    "slug": "opengotchi",
+    "url": "https://ethglobal.com/showcase/opengotchi-o2gzf",
+    "eventSlug": "newyork2026",
+    "title": "opengotchi",
+    "tagline": "opengotchi is a cute pet for your agent that runs gotchios.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "opengotchi",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "x0jxw",
+    "slug": "bfb",
+    "url": "https://ethglobal.com/showcase/bfb-x0jxw",
+    "eventSlug": "newyork2026",
+    "title": "BFB",
+    "tagline": "One-tap, one-signature exit from any DeFi position - loans, LP, staking, tokens - all to USDC",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "1nz66"
+    ],
+    "detail": {
+      "title": "BFB",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "LI.FI",
+          "prizeName": "Best User Experience",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "LI.FI - Best User Experience"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "kwa4b",
+    "slug": "access0x1",
+    "url": "https://ethglobal.com/showcase/access0x1-kwa4b",
+    "eventSlug": "newyork2026",
+    "title": "Access0x1",
+    "tagline": "Non-custodial USD-priced crypto payments + commerce for any business — gas-free on Arc, agent-ready.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "Access0x1",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Integrate ENS",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Integrate ENS"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "pqdxy",
+    "slug": "the-wallet-shift",
+    "url": "https://ethglobal.com/showcase/the-wallet-shift-pqdxy",
+    "eventSlug": "newyork2026",
+    "title": "The Wallet Shift",
+    "tagline": "DeFiLlama for the on-chain AI agent economy: a live, agent-callable ERC-8004 directory.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "yc3ys",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "The Wallet Shift",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Google Cloud",
+          "prizeName": "Best On-Chain Agent Economy Application",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Google Cloud - Best On-Chain Agent Economy Application"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal New York 2026 Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal New York 2026 Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "pob50",
+    "slug": "justify",
+    "url": "https://ethglobal.com/showcase/justify-pob50",
+    "eventSlug": "newyork2026",
+    "title": "Justify",
+    "tagline": "Creator-based prediction market powered by AI agents and social distribution",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "Justify",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "Track C (Existing Projects integrating World ID)",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "World - Track C (Existing Projects integrating World ID) 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "bjcqg",
+    "slug": "t-0-settlement",
+    "url": "https://ethglobal.com/showcase/t-0-settlement-bjcqg",
+    "eventSlug": "newyork2026",
+    "title": "T+0 Settlement",
+    "tagline": "Instant settlement on securities via atomic settlements. Combining Klarna-like features to help",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "T+0 Settlement",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "j3nhe",
+    "slug": "coffee-trade-unlink",
+    "url": "https://ethglobal.com/showcase/coffee-trade-unlink-j3nhe",
+    "eventSlug": "newyork2026",
+    "title": "Coffee Trade Unlink",
+    "tagline": "Private peer-to-peer commodity trading. Buy and sell with shielded USDC balances via Unlink SDK.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Coffee Trade Unlink",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "novzs",
+    "slug": "demo",
+    "url": "https://ethglobal.com/showcase/demo-novzs",
+    "eventSlug": "newyork2026",
+    "title": "demo",
+    "tagline": "211 is a Oregon non-emergency number for social services provided by the government to the homeless",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "demo",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "ertv4",
+    "slug": "jamm",
+    "url": "https://ethglobal.com/showcase/jamm-ertv4",
+    "eventSlug": "newyork2026",
+    "title": "Jàmm",
+    "tagline": "Sybil-resistant voting for collective organizations — one human, one vote, enforced by World ID.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Jàmm",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "ag25f",
+    "slug": "void-tactics",
+    "url": "https://ethglobal.com/showcase/void-tactics-ag25f",
+    "eventSlug": "newyork2026",
+    "title": "Void Tactics",
+    "tagline": "Tactical onchain fleet combat: Dynamic Flow purchases, World ID sybil resistance, Walrus game replay",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "3zpxc",
+      "xrzks",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Void Tactics",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "Track C (Existing Projects integrating World ID)",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "World - Track C (Existing Projects integrating World ID) 2nd place"
+        },
+        {
+          "sponsor": "Dynamic",
+          "prizeName": "Best Wallet Glow Up",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Dynamic - Best Wallet Glow Up"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal New York 2026 Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal New York 2026 Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "2axvf",
+    "slug": "defi-credit-indices",
+    "url": "https://ethglobal.com/showcase/defi-credit-indices-2axvf",
+    "eventSlug": "newyork2026",
+    "title": "Defi Credit Indices",
+    "tagline": "Clean, tradeable indices of consumer-credit health, built from loan-level securitization data.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Defi Credit Indices",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "eedge",
+    "slug": "polyhedge",
+    "url": "https://ethglobal.com/showcase/polyhedge-eedge",
+    "eventSlug": "newyork2026",
+    "title": "PolyHedge",
+    "tagline": "An agent that knows when NOT to hedge: Chainlink-validated, autonomously Dynamic-executed.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PolyHedge",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "xfzya",
+    "slug": "cumulant",
+    "url": "https://ethglobal.com/showcase/cumulant-xfzya",
+    "eventSlug": "newyork2026",
+    "title": "Cumulant",
+    "tagline": "Structured products on prediction markets - baskets, tranches, PPNs, & continuous markets",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "tc25z",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Cumulant",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Arc",
+          "prizeName": "Best Prediction Markets Built on Arc with Real-World Signal",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Arc - Best Prediction Markets Built on Arc with Real-World Signal"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal New York 2026 Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal New York 2026 Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "qxvh4",
+    "slug": "ando-oil",
+    "url": "https://ethglobal.com/showcase/ando-oil-qxvh4",
+    "eventSlug": "newyork2026",
+    "title": "Ando (OIL)",
+    "tagline": "Open Inference Layer offers open-source products, tools, and protocols to support decentralized AI",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Ando (OIL)",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "6r7yy",
+    "slug": "seikine",
+    "url": "https://ethglobal.com/showcase/seikine-6r7yy",
+    "eventSlug": "newyork2026",
+    "title": "Seikine",
+    "tagline": "Lending protocol with portable yield-bearing collateral, ENS position identity + Chainlink breaker",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "Seikine",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Integrate ENS",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "ENS - Integrate ENS"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "grkq2",
+    "slug": "openpop",
+    "url": "https://ethglobal.com/showcase/openpop-grkq2",
+    "eventSlug": "newyork2026",
+    "title": "OpenPop",
+    "tagline": "OpenPop is the OpenClaw of verifiable agent workflows. Proof over Promises.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "tc25z",
+      "f8ku2"
+    ],
+    "detail": {
+      "title": "OpenPop",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "Arc",
+          "prizeName": "Best Smart Contracts on Arc with Advanced Stablecoin Logic",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Arc - Best Smart Contracts on Arc with Advanced Stablecoin Logic 1st place"
+        },
+        {
+          "sponsor": "Chainlink",
+          "prizeName": "Best workflow with CRE",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Chainlink - Best workflow with CRE"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "dsufr",
+    "slug": "velt",
+    "url": "https://ethglobal.com/showcase/velt-dsufr",
+    "eventSlug": "newyork2026",
+    "title": "Velt",
+    "tagline": "Pay with your palm in 2 seconds — USDC settled on-chain. No card, no phone, just you.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Velt",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "6f046",
+    "slug": "proof-of-learning",
+    "url": "https://ethglobal.com/showcase/proof-of-learning-6f046",
+    "eventSlug": "newyork2026",
+    "title": "Proof of Learning",
+    "tagline": "A backend breach yields only ciphertext, and deletion is mathematically provable — not 'trust us.'",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Proof of Learning",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "ta08o",
+    "slug": "lynx",
+    "url": "https://ethglobal.com/showcase/lynx-ta08o",
+    "eventSlug": "newyork2026",
+    "title": "LYNX",
+    "tagline": "The terminal that turns prediction markets into baskets you can buy beside real assets.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "LYNX",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal New York 2026 Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal New York 2026 Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "bdj3d",
+    "slug": "snevins-agents",
+    "url": "https://ethglobal.com/showcase/snevins-agents-bdj3d",
+    "eventSlug": "newyork2026",
+    "title": "snevins-agents",
+    "tagline": "Splitwise tracks shared expenses, balances, and IOUs so groups can split costs and settle up easily",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "snevins-agents",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "pok1f",
+    "slug": "wrapsynth",
+    "url": "https://ethglobal.com/showcase/wrapsynth-pok1f",
+    "eventSlug": "newyork2026",
+    "title": "Wrapsynth",
+    "tagline": "Trustless Wrapped Monero (wsXMR) on EVM. Private DeFi powered by Unlink, Chainlink & Uniswap.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Wrapsynth",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  },
+  {
+    "id": "v4i45",
+    "slug": "nuro-finance",
+    "url": "https://ethglobal.com/showcase/nuro-finance-v4i45",
+    "eventSlug": "newyork2026",
+    "title": "Nuro Finance",
+    "tagline": "Native On-chain Banking for AI Agents w/ Visa & Ethereum Integration",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bw7y9"
+    ],
+    "detail": {
+      "title": "Nuro Finance",
+      "eventName": "ETHGlobal New York 2026",
+      "eventSlug": "newyork2026",
+      "prizes": [
+        {
+          "sponsor": "ENS",
+          "prizeName": "Best ENS Continuity Integration",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "ENS - Best ENS Continuity Integration 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:47.082Z"
+  }
+]

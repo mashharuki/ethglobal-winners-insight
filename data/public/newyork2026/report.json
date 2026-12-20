@@ -1,0 +1,18 @@
+{
+  "eventSlug": "newyork2026",
+  "startedAt": "2026-12-20T04:46:47.026Z",
+  "finishedAt": "2026-12-20T04:46:47.082Z",
+  "listPages": 8,
+  "cards": 232,
+  "winnerCards": 91,
+  "finalistCards": 10,
+  "detailsRequested": 0,
+  "detailsFetched": 232,
+  "detailsFailed": 0,
+  "prizeLines": 140,
+  "prizeLinesParsed": 140,
+  "prizeParseRate": 1,
+  "creditsConsumed": 0,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}
