@@ -6,6 +6,8 @@ import { connect, migrate } from "@ewi/db";
 import { ProjectRecordSchema } from "@ewi/shared";
 import { modelId, region } from "./config/bedrock.js";
 import { analyze, tagsFor } from "./projects/batch.js";
+import { scoreBatch } from "./projects/scoring.js";
+import { candidates, sample } from "./projects/selection.js";
 import { checkProject, save } from "./projects/store.js";
 
 const data = fileURLToPath(new URL("../../../data/", import.meta.url));
@@ -25,12 +27,19 @@ async function main() {
       bedrock: flag,
       "save-db": flag,
       "cache-only": flag,
+      "eligible-only": flag,
+      "sample-seed": str,
+      "max-cost-usd": str,
+      "dry-run": flag,
+      concurrency: str,
+      retries: str,
+      resume: flag,
       help: flag,
     },
   });
   if (v.help) {
     console.log(
-      "pnpm analyze (--event <slug> | --all-events) [--project <id>] [--limit <件数>] [--public] [--bedrock | --cache-only] [--judge [--score]] [--save-db]",
+      "pnpm analyze (--event <slug> | --all-events) [--project <id>] [--limit <件数>] [--public] [--bedrock | --cache-only] [--judge [--score]] [--save-db]\n一括採点 (--bedrock --judge --score): [--eligible-only] [--sample-seed <文字列>] [--resume] [--concurrency 1..20] [--retries 0..5] [--max-cost-usd <USD>] [--dry-run]",
     );
     return;
   }
@@ -64,6 +73,87 @@ async function main() {
   const events = v.event
     ? [v.event]
     : (await readdir(join(data, "public"))).filter((x) => valid.test(x)).sort();
+  const batch = v.bedrock && v.score && v.judge;
+  const concurrency = Number(v.concurrency ?? 1);
+  const retries = Number(v.retries ?? 0);
+  const budget = v["max-cost-usd"] === undefined ? undefined : Number(v["max-cost-usd"]);
+  const seed = v["sample-seed"];
+  const options = [
+    v.concurrency,
+    v.retries,
+    budget,
+    seed,
+    v["eligible-only"],
+    v.resume,
+    v["dry-run"],
+  ];
+  if (
+    (options.some((x) => x !== undefined) && (!batch || v.project)) ||
+    !Number.isInteger(concurrency) ||
+    concurrency < 1 ||
+    concurrency > 20 ||
+    !Number.isInteger(retries) ||
+    retries < 0 ||
+    retries > 5 ||
+    (seed !== undefined && (!seed.trim() || !v.limit)) ||
+    (budget !== undefined && (!Number.isFinite(budget) || budget <= 0))
+  )
+    throw new Error("一括採点の引数が不正です。--help を確認してください");
+  // 標準単価は東京発の JP Nova 2 Lite 専用。別モデルには流用しない。
+  if (batch && options.some((x) => x !== undefined)) {
+    const standard = modelId === "jp.amazon.nova-2-lite-v1:0" && region === "ap-northeast-1";
+    const input = rates[0] === undefined && standard ? 0.396 : inputRate;
+    const output = rates[1] === undefined && standard ? 3.311 : outputRate;
+    if (!input || !output) throw new Error("一括採点には正の入力・出力単価を指定してください");
+    const pool = await candidates(data, events, Boolean(v["eligible-only"]));
+    // シード指定時は抽出した作品に対象を固定し、キャッシュの件数分だけ別の作品を追加しない。
+    const resume = Boolean(v.resume || seed);
+    const rows = seed ? sample(pool, limit, seed) : resume ? pool.slice(0, limit) : pool;
+    if (!rows.length) throw new Error("対象作品がありません");
+    const size = Math.min(rows.length, limit);
+    const target = rows.slice(0, size);
+    console.log({
+      modelId,
+      region,
+      eligible: pool.length,
+      limit: size,
+      seed,
+      concurrency,
+      resume,
+      retries,
+      budget,
+      events: new Set(target.map((r) => r.eventSlug)).size,
+      winners: target.filter((r) => r.isWinner).length,
+      inputRate: input,
+      outputRate: output,
+      // 事前見積もりは1作品あたり入力1,250・出力500トークンと仮定する。実行中の予算判定は別に行う。
+      estimatedUsdBeforeCache: (size * (1250 * input + 500 * output)) / 1e6,
+    });
+    if (v["dry-run"]) return;
+    if (v["save-db"] && !process.env.DATABASE_URL) throw new Error("DATABASE_URL が未設定です");
+    const db = v["save-db"] ? connect(process.env.DATABASE_URL ?? "") : undefined;
+    try {
+      if (db) {
+        await db.connect();
+        await migrate(db);
+      }
+      await scoreBatch(rows, {
+        dir: join(data, "analysis"),
+        limit,
+        concurrency,
+        resume,
+        retries,
+        budget,
+        inputRate: input,
+        outputRate: output,
+        check: db ? (r) => checkProject(db, r) : undefined,
+        save: db ? (r, report) => save(db, r, report) : undefined,
+      });
+    } finally {
+      await db?.end();
+    }
+    return;
+  }
   if (v["save-db"] && !process.env.DATABASE_URL) throw new Error("DATABASE_URL が未設定です");
   const db = v["save-db"] ? connect(process.env.DATABASE_URL ?? "") : undefined;
   let count = 0,
