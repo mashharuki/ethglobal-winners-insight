@@ -1,0 +1,2550 @@
+[
+  {
+    "id": "6xcy3",
+    "slug": "donate-for-purpose",
+    "url": "https://ethglobal.com/showcase/donate-for-purpose-6xcy3",
+    "eventSlug": "hackfevm",
+    "title": "Donate for purpose",
+    "tagline": "There is corruption all around the place and we aim to fix it",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Donate for purpose",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "bbtue",
+    "slug": "votechain",
+    "url": "https://ethglobal.com/showcase/votechain-bbtue",
+    "eventSlug": "hackfevm",
+    "title": "Votechain",
+    "tagline": "Votefvm is a community driven web3 education platform. We incentivise learning and the upload of quality content by rewarding our learners with tokens for each course completed, and rewarding the content creators with tokens.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Votechain",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "goqd9",
+    "slug": "thegiving-storage-sponsor",
+    "url": "https://ethglobal.com/showcase/thegiving-storage-sponsor-goqd9",
+    "eventSlug": "hackfevm",
+    "title": "theGiving storage sponsor",
+    "tagline": "Proof of concept for a module based plugin for a fundraising sponsor to choose a decentralized way to host the fundraising project.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "theGiving storage sponsor",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "xu7hm",
+    "slug": "spacevm",
+    "url": "https://ethglobal.com/showcase/spacevm-xu7hm",
+    "eventSlug": "hackfevm",
+    "title": "SpacEVM",
+    "tagline": "An NFT marketplace for onchain space atmospheric data, to counter the bad role of agriculture in water usage on our planet. Copernicus data will be reliable, free for the next 40 years, and covers the whole world.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SpacEVM",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "hh608",
+    "slug": "aquanet",
+    "url": "https://ethglobal.com/showcase/aquanet-hh608",
+    "eventSlug": "hackfevm",
+    "title": "Aquanet",
+    "tagline": "Water Quality Verified On-Chain -> Aquanet allows users to get real-time water quality updates through the on-chain data in real-time. This allows for more transparency in water quality to everyday citizens, as well as citizen scientists.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Aquanet",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "wveqg",
+    "slug": "soulmates",
+    "url": "https://ethglobal.com/showcase/soulmates-wveqg",
+    "eventSlug": "hackfevm",
+    "title": "Soulmates",
+    "tagline": "Soulbound tokens with provably stored metadata,  powered by F(E)VM",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Soulmates",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 HackFEVM Finalist",
+        "🏆 Filecoin — Grand Prize for Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "2ceog",
+    "slug": "changedao",
+    "url": "https://ethglobal.com/showcase/changedao-2ceog",
+    "eventSlug": "hackfevm",
+    "title": "ChangeDao",
+    "tagline": "ChangeDAO is DAO to vote on proposals and reward your participation using FEVM",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ChangeDao",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "hvg84",
+    "slug": "3arth",
+    "url": "https://ethglobal.com/showcase/3arth-hvg84",
+    "eventSlug": "hackfevm",
+    "title": "3ARTH",
+    "tagline": "It is a game that promotes the habits of keeping the Earth green by awarding NFTs.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "3ARTH",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "e7tdo",
+    "slug": "oracle",
+    "url": "https://ethglobal.com/showcase/oracle-e7tdo",
+    "eventSlug": "hackfevm",
+    "title": "Oracle",
+    "tagline": "Sample of an Oracle to show how to send/receive data from a script",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Oracle",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "xrmze",
+    "slug": "filzk-nft",
+    "url": "https://ethglobal.com/showcase/filzk-nft-xrmze",
+    "eventSlug": "hackfevm",
+    "title": "FILzk-NFT",
+    "tagline": "FILzk-NFT is an abstraction layer NFT backed by Zero Knowledge Proofs for service provider's identities that any DataDAO can leverage.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FILzk-NFT",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "k5irv",
+    "slug": "fevm-social",
+    "url": "https://ethglobal.com/showcase/fevm-social-k5irv",
+    "eventSlug": "hackfevm",
+    "title": "FEVM Social",
+    "tagline": "Social Premitive like lens on filecoin. Generally didn't get much finished.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FEVM Social",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "dg0oh",
+    "slug": "trug",
+    "url": "https://ethglobal.com/showcase/trug-dg0oh",
+    "eventSlug": "hackfevm",
+    "title": "Trug",
+    "tagline": "Trug is basically a Google Drive killer. Users can store their files & folders in a decentralized way and share them with their piers. Trug also has an inbuilt file marketplace where users can sell their files and receive payments on the Wallaby Testnet.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Trug",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "2dgcs",
+    "slug": "clinidao",
+    "url": "https://ethglobal.com/showcase/clinidao-2dgcs",
+    "eventSlug": "hackfevm",
+    "title": "CliniDAO",
+    "tagline": "To store clinical trial data for drug discovery purpose, accelerating the speed while reducing the cost by the data owner sharing data with other researcher.  The AI/ML component creates additional VALUE-ADD.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CliniDAO",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "785d3",
+    "slug": "allthatdata",
+    "url": "https://ethglobal.com/showcase/allthatdata-785d3",
+    "eventSlug": "hackfevm",
+    "title": "AllThatData",
+    "tagline": "AllThat Data is reinventing COLLABORATION in the most SECURE way!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AllThatData",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "dxg0e",
+    "slug": "scappi",
+    "url": "https://ethglobal.com/showcase/scappi-dxg0e",
+    "eventSlug": "hackfevm",
+    "title": "Scappi",
+    "tagline": "Decentralized, chain-agnostic, authentication protocol. Authenticate a user uniquely using only decentralized resources and no intermediary secret.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Scappi",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "gbyuk",
+    "slug": "ipfsxyara",
+    "url": "https://ethglobal.com/showcase/ipfsxyara-gbyuk",
+    "eventSlug": "hackfevm",
+    "title": "IPFSxYARA",
+    "tagline": "Zk on-chain verification of YARA scans for IPFS cids.  Yara scans bytes for malicious patterns.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "IPFSxYARA",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "y1dbf",
+    "slug": "powerdao",
+    "url": "https://ethglobal.com/showcase/powerdao-y1dbf",
+    "eventSlug": "hackfevm",
+    "title": "PowerDAO",
+    "tagline": "PowerDAO enables miners to sell the future earnings/rewards of a certain amount of mining power with the community.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PowerDAO",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "88ipp",
+    "slug": "polateral",
+    "url": "https://ethglobal.com/showcase/polateral-88ipp",
+    "eventSlug": "hackfevm",
+    "title": "poLateral",
+    "tagline": "poLateral is an FEVM-based open-source liquidity protocol to provide Filecoin collaterals as a loan for storage providers.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "poLateral",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "💰 Filecoin — FEVM & Defi"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "gobv4",
+    "slug": "investorage",
+    "url": "https://ethglobal.com/showcase/investorage-gobv4",
+    "eventSlug": "hackfevm",
+    "title": "Investorage",
+    "tagline": "Investorage - let the interest of the staked money pay for your storage subscription",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Investorage",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Filecoin — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "mnh5t",
+    "slug": "fevm",
+    "url": "https://ethglobal.com/showcase/fevm-mnh5t",
+    "eventSlug": "hackfevm",
+    "title": "FEVM",
+    "tagline": "I had an idea to create a data DAO that can be used by community to analysis data associated with the DAO.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FEVM",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "m7haf",
+    "slug": "uptodata",
+    "url": "https://ethglobal.com/showcase/uptodata-m7haf",
+    "eventSlug": "hackfevm",
+    "title": "UpToData",
+    "tagline": "Let the experts curate & varify your data using DATA DAOs! The experts verify the validity of the storage deals to make sure the data is stored securely and is available for use.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "UpToData",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "wjps4",
+    "slug": "limbo-dao",
+    "url": "https://ethglobal.com/showcase/limbo-dao-wjps4",
+    "eventSlug": "hackfevm",
+    "title": "Limbo DAO",
+    "tagline": "Limbo is a distributed media platform for individuals to share their experiences of corruption, greed and inequality",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Limbo DAO",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "n35gn",
+    "slug": "braceletnft",
+    "url": "https://ethglobal.com/showcase/braceletnft-n35gn",
+    "eventSlug": "hackfevm",
+    "title": "BraceletNFT",
+    "tagline": "FEVM NFT Minting service for customers who have purchased handmade works",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "BraceletNFT",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "uyo8s",
+    "slug": "fevm-data-dao",
+    "url": "https://ethglobal.com/showcase/fevm-data-dao-uyo8s",
+    "eventSlug": "hackfevm",
+    "title": "FEVM-Data-Dao",
+    "tagline": "Data dao where members add data and gets rewards when their data is requested by a client",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FEVM-Data-Dao",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "eeyk3",
+    "slug": "bowled-file-store",
+    "url": "https://ethglobal.com/showcase/bowled-file-store-eeyk3",
+    "eventSlug": "hackfevm",
+    "title": "Bowled - File Store",
+    "tagline": "Bowled is a cricket team management game. As the owner of the team, the user needs to set strategies to win games against other players.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Bowled - File Store",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "8egkb",
+    "slug": "storeama",
+    "url": "https://ethglobal.com/showcase/storeama-8egkb",
+    "eventSlug": "hackfevm",
+    "title": "Storeama",
+    "tagline": "Storeama is a decentralized storage platform on the Filecoin virtual network, it utilizes ipfs and a smart contract to store all kinds of filex, ranging from audio, video and documents",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Storeama",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "wmkqj",
+    "slug": "minerdealer",
+    "url": "https://ethglobal.com/showcase/minerdealer-wmkqj",
+    "eventSlug": "hackfevm",
+    "title": "MinerDealer",
+    "tagline": "The protocol helps increase storage in Filecoin, encouraging miners to have liquidity to operate within the network. Through this technology, it allows the miner to fulfill its obligations, creating a good reputation and allows it to expand.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "MinerDealer",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "💰 Filecoin — FEVM & Defi"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "7gru5",
+    "slug": "crypticvault",
+    "url": "https://ethglobal.com/showcase/crypticvault-7gru5",
+    "eventSlug": "hackfevm",
+    "title": "CrypticVault",
+    "tagline": "CrypticVault is a platform to store your data and give NFT membership-based access to your vault near and dear ones.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CrypticVault",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "dbsqk",
+    "slug": "transfer-of-value-protocol",
+    "url": "https://ethglobal.com/showcase/transfer-of-value-protocol-dbsqk",
+    "eventSlug": "hackfevm",
+    "title": "Transfer Of Value Protocol",
+    "tagline": "The Transfer of Value protocol will help us redefine the rules of a relationship in todays world.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Transfer Of Value Protocol",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "o7bs0",
+    "slug": "web3-data-hub",
+    "url": "https://ethglobal.com/showcase/web3-data-hub-o7bs0",
+    "eventSlug": "hackfevm",
+    "title": "Web3 Data Hub",
+    "tagline": "WEB3 DATA HUB is a place to pull or store datasets or ML models in one line commend. Its a hub that store datasets or models in decentralised way.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Web3 Data Hub",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "36ekz",
+    "slug": "digiblock",
+    "url": "https://ethglobal.com/showcase/digiblock-36ekz",
+    "eventSlug": "hackfevm",
+    "title": "DigiBlock",
+    "tagline": "Soulbound token Dapp to hold our on chain resume. Share your wallet address to share your resume.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DigiBlock",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "57v6u",
+    "slug": "podp-proof-of-data-preservation",
+    "url": "https://ethglobal.com/showcase/podp-proof-of-data-preservation-57v6u",
+    "eventSlug": "hackfevm",
+    "title": "PODP - Proof Of Data Preservation -",
+    "tagline": "PODP is Proof Of Data Preservation. PODP mint the dynamic SBTs based on the Filecoin data preservation status. That SBT proves that \"I'm an actual data preserver in the community.\"",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "PODP - Proof Of Data Preservation -",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "📊 Filecoin — FEVM & Data DAOs"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "izubd",
+    "slug": "minted",
+    "url": "https://ethglobal.com/showcase/minted-izubd",
+    "eventSlug": "hackfevm",
+    "title": "Minted",
+    "tagline": "This project allows users to mint multiple copies of their NFTS on the Wallaby testnet of FEVM using ERC1155 standards contract.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Minted",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "y636b",
+    "slug": "nft-dao",
+    "url": "https://ethglobal.com/showcase/nft-dao-y636b",
+    "eventSlug": "hackfevm",
+    "title": "NFT-DAO",
+    "tagline": "NFT-DAO where users can vote using NFT instead of ERC-20 token.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFT-DAO",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "dbcqr",
+    "slug": "fevm-nft-buddy",
+    "url": "https://ethglobal.com/showcase/fevm-nft-buddy-dbcqr",
+    "eventSlug": "hackfevm",
+    "title": "FEVM-NFT-Buddy",
+    "tagline": "NFT Marketplace deployed on FEVM Blockchain. It works on a listing basis, users can list any NFT on our platform (instead of minting NFT on our platform, which is generally a norm) by entering the NFT contract address, TokenID and Price.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FEVM-NFT-Buddy",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "kk89q",
+    "slug": "onthefiled",
+    "url": "https://ethglobal.com/showcase/onthefiled-kk89q",
+    "eventSlug": "hackfevm",
+    "title": "onTheFILEd",
+    "tagline": "onTheFILEd is a decentralized pronostic platform for the FIFA World Cup 2022 built on the #FVM. The principle is simple: bet on your team, receive tokens from your team and join the community. If it wins, collect the profits.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "onTheFILEd",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "si7z1",
+    "slug": "filstake",
+    "url": "https://ethglobal.com/showcase/filstake-si7z1",
+    "eventSlug": "hackfevm",
+    "title": "Filstake",
+    "tagline": "Filstake is a liquid Staking Pool primitive that allows Filecoin users to earn yield on their FIL by providing storage providers collateral for their operations",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Filstake",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "d1wt6",
+    "slug": "smartran",
+    "url": "https://ethglobal.com/showcase/smartran-d1wt6",
+    "eventSlug": "hackfevm",
+    "title": "Smartran",
+    "tagline": "Smartran functions as an decentralized cheque but in form of NFT that live streams money into wallets.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Smartran",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "fy5qf",
+    "slug": "contentcurationdao",
+    "url": "https://ethglobal.com/showcase/contentcurationdao-fy5qf",
+    "eventSlug": "hackfevm",
+    "title": "ContentCurationDAO",
+    "tagline": "ContentCuratorDAO lets DAO members curate content for various themes by voting & staking their DAO Tokens. The DAO tokens are incentives to Filecoin nodes to store that content longer. The curated content lives on Lens so that anyone can see the best content for that theme.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ContentCurationDAO",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "o0dmg",
+    "slug": "myunderstandingoffevm",
+    "url": "https://ethglobal.com/showcase/myunderstandingoffevm-o0dmg",
+    "eventSlug": "hackfevm",
+    "title": "MyUnderstandingofFEVM",
+    "tagline": "List of all that has been referred during these 48 hours. Enjoyed learning about what FEVM is capable of doing. Looking forward to actually hack in the future",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MyUnderstandingofFEVM",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "zo3rs",
+    "slug": "fvm-bot",
+    "url": "https://ethglobal.com/showcase/fvm-bot-zo3rs",
+    "eventSlug": "hackfevm",
+    "title": "FVM Bot",
+    "tagline": "Real-time notification for any activity relating to any FVM smart contract, actor or FVM wallet; just let the bot know which address you wanna track!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FVM Bot",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "dtsnb",
+    "slug": "tasmia",
+    "url": "https://ethglobal.com/showcase/tasmia-dtsnb",
+    "eventSlug": "hackfevm",
+    "title": "Tasmia",
+    "tagline": "tasmia aims to be a data labeling dao in addition to a marketplace for data",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Tasmia",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "m1npy",
+    "slug": "storefi",
+    "url": "https://ethglobal.com/showcase/storefi-m1npy",
+    "eventSlug": "hackfevm",
+    "title": "StoreFi",
+    "tagline": "A decentralized Auction provider, where potential buyers place competitive bids for Filecoin storage.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "StoreFi",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "9heqr",
+    "slug": "data-bazaar",
+    "url": "https://ethglobal.com/showcase/data-bazaar-9heqr",
+    "eventSlug": "hackfevm",
+    "title": "Data Bazaar",
+    "tagline": "a community forum allows anyone to track popular content just like Hacker.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Data Bazaar",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "hjrcx",
+    "slug": "datawallet",
+    "url": "https://ethglobal.com/showcase/datawallet-hjrcx",
+    "eventSlug": "hackfevm",
+    "title": "DataWallet",
+    "tagline": "Backup protocol with Social Recovery for private and secure storage of backup files",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DataWallet",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "irkt4",
+    "slug": "voteit",
+    "url": "https://ethglobal.com/showcase/voteit-irkt4",
+    "eventSlug": "hackfevm",
+    "title": "VoteIt",
+    "tagline": "Used to vote Suggestion on BLockchains and other information related to web3.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "VoteIt",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "1rvcq",
+    "slug": "de-file-drive",
+    "url": "https://ethglobal.com/showcase/de-file-drive-1rvcq",
+    "eventSlug": "hackfevm",
+    "title": "De-File Drive",
+    "tagline": "A GoogleDrive/Dropbox for files but decentralised powered with e2e file encryption,  private group creation for your friends and file sharing with no link management hassle!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "De-File Drive",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "df4dm",
+    "slug": "jackrabbit-finance",
+    "url": "https://ethglobal.com/showcase/jackrabbit-finance-df4dm",
+    "eventSlug": "hackfevm",
+    "title": "Jackrabbit Finance",
+    "tagline": "Decentralized Bond Exchange built on Filecoin Virtual Machine bringing Bonds to DeFi. http://www.jrt.finance/",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Jackrabbit Finance",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "ob00d",
+    "slug": "deal-lock",
+    "url": "https://ethglobal.com/showcase/deal-lock-ob00d",
+    "eventSlug": "hackfevm",
+    "title": "DEAL-LOCK",
+    "tagline": "A new and efficient way to Time Lock Storage deals on Storage Providers in the Filecoin network.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "DEAL-LOCK",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Filecoin — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "5kifb",
+    "slug": "wayback-machine-eth",
+    "url": "https://ethglobal.com/showcase/wayback-machine-eth-5kifb",
+    "eventSlug": "hackfevm",
+    "title": "Wayback-Machine.eth",
+    "tagline": "InterPlanetary Wayback Machine allows the user to go “back in time” and see how ENS linked dApps looked in the past. It also allows to donate in Filecoin to the preservation of those websites.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Wayback-Machine.eth",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "pcttv",
+    "slug": "filend",
+    "url": "https://ethglobal.com/showcase/filend-pcttv",
+    "eventSlug": "hackfevm",
+    "title": "FILend",
+    "tagline": "FILend | A lending borrowing platform on FEVM, we can lend/borrow in FIL/ETH pair",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FILend",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "3ni5y",
+    "slug": "caratodao-decentralized-tree-registry",
+    "url": "https://ethglobal.com/showcase/caratodao-decentralized-tree-registry-3ni5y",
+    "eventSlug": "hackfevm",
+    "title": "CaratoDAO - Decentralized Tree Registry",
+    "tagline": "A decentralized Tree Registry governed by DAO members, to publicly track all the planting efforts.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CaratoDAO - Decentralized Tree Registry",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "yi824",
+    "slug": "document-verifier",
+    "url": "https://ethglobal.com/showcase/document-verifier-yi824",
+    "eventSlug": "hackfevm",
+    "title": "Document Verifier",
+    "tagline": "docVerifier was a on chain document verifier developed by using SHA256 and FEVM chian",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Document Verifier",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "kyw7j",
+    "slug": "w3mdb",
+    "url": "https://ethglobal.com/showcase/w3mdb-kyw7j",
+    "eventSlug": "hackfevm",
+    "title": "w3mdb",
+    "tagline": "IMDB Movie Rating Platform on Web3 - deployed on the FEVM blockchain",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "w3mdb",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "ypghx",
+    "slug": "gemini",
+    "url": "https://ethglobal.com/showcase/gemini-ypghx",
+    "eventSlug": "hackfevm",
+    "title": "Gemini",
+    "tagline": "Gemini is an on-chain data funnel analysis. Gemini allows builders to identify rising opportunities, attract users in a more proactive way, and adapt their platform with a focus on customer experience.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Gemini",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "y6p79",
+    "slug": "fevm-boost",
+    "url": "https://ethglobal.com/showcase/fevm-boost-y6p79",
+    "eventSlug": "hackfevm",
+    "title": "FEVM-Boost",
+    "tagline": "A Filecoin actor to store proposer's commitment from the mev-boost protocol.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FEVM-Boost",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "inz64",
+    "slug": "web3jobsfevm",
+    "url": "https://ethglobal.com/showcase/web3jobsfevm-inz64",
+    "eventSlug": "hackfevm",
+    "title": "Web3JobsFEVM",
+    "tagline": "Decentralized job board where companies can publish their job postings along with bounties for candidates that reach certain stage and get rejected after.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Web3JobsFEVM",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "uf8zx",
+    "slug": "sndb-social-network-data-bridge",
+    "url": "https://ethglobal.com/showcase/sndb-social-network-data-bridge-uf8zx",
+    "eventSlug": "hackfevm",
+    "title": "SNDB - Social Network Data Bridge",
+    "tagline": "An interoperable social identity that bridges your established connections and reputation from web2 to web3",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SNDB - Social Network Data Bridge",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "jxsjc",
+    "slug": "smoothdata",
+    "url": "https://ethglobal.com/showcase/smoothdata-jxsjc",
+    "eventSlug": "hackfevm",
+    "title": "smoothdata",
+    "tagline": "Creating a data dao for individuals to collectively use with there post.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "smoothdata",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "1gyzr",
+    "slug": "lookup",
+    "url": "https://ethglobal.com/showcase/lookup-1gyzr",
+    "eventSlug": "hackfevm",
+    "title": "Lookup",
+    "tagline": "Lookup - the filecoin search engine and distributed dataset index.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Lookup",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "062wp",
+    "slug": "athena",
+    "url": "https://ethglobal.com/showcase/athena-062wp",
+    "eventSlug": "hackfevm",
+    "title": "Athena",
+    "tagline": "We built a Validium style rollup using Optimism bedrock and FEVM with provable data availability guarantees using Storage Deals",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Athena",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "7uo9p",
+    "slug": "cure-dao",
+    "url": "https://ethglobal.com/showcase/cure-dao-7uo9p",
+    "eventSlug": "hackfevm",
+    "title": "cure dao",
+    "tagline": "Cure dao aggregates sensitive medical data from hospitals, encrypts it, and uploads it to filecoin network. Approved universities and research centers will be able to access data for a fee. On-chain access control and encryption are enabled by leveraging the Medusa contract. #FVM",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "cure dao",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "zwbar",
+    "slug": "spn-dao",
+    "url": "https://ethglobal.com/showcase/spn-dao-zwbar",
+    "eventSlug": "hackfevm",
+    "title": "SPN DAO",
+    "tagline": "SPN stands for spending. Our team has created a data DAO that empowers consumers to turn their data, in particular, their credit card transaction data, into assets and have true ownership over their data.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "SPN DAO",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 HackFEVM Finalist",
+        "🏃‍♀️ Filecoin — Runner Up for Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "2iu0d",
+    "slug": "filito",
+    "url": "https://ethglobal.com/showcase/filito-2iu0d",
+    "eventSlug": "hackfevm",
+    "title": "Filito",
+    "tagline": "Fault-tolerant search by metadata stored in the IPFS decentralized network. The connecting link between the metadata and the user is a smart contract on the Filecoin blockchain (FEVM), which stores the IPFS CID array.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Filito",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "dov75",
+    "slug": "myfevm-truffle-playground",
+    "url": "https://ethglobal.com/showcase/myfevm-truffle-playground-dov75",
+    "eventSlug": "hackfevm",
+    "title": "MyFEVM Truffle Playground",
+    "tagline": "Truffle development tool for FEVM.  Compile, deploy and migration to Wallaby using  the Truffle framework",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MyFEVM Truffle Playground",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "anbpo",
+    "slug": "shale",
+    "url": "https://ethglobal.com/showcase/shale-anbpo",
+    "eventSlug": "hackfevm",
+    "title": "Shale",
+    "tagline": "Shale is aiming to bring cloud computing to Filecoin and make Storage Providers (SPs) directly compete with AWS, Google Cloud, etc..",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Shale",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "swjjq",
+    "slug": "solshare-wallet",
+    "url": "https://ethglobal.com/showcase/solshare-wallet-swjjq",
+    "eventSlug": "hackfevm",
+    "title": "SolShare Wallet",
+    "tagline": "We are the #1 wallet in FEVM that allows you to configure 2FA with 2 different wallets, increasing the security of your transactions and protecting your assets from possible attacks.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "SolShare Wallet",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 HackFEVM Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "hmoip",
+    "slug": "estate-governance",
+    "url": "https://ethglobal.com/showcase/estate-governance-hmoip",
+    "eventSlug": "hackfevm",
+    "title": "Estate Governance",
+    "tagline": "Real Estate Governance powered by FEVM and a suite of Filecoin and Ethereum blockchain protocols and solutions.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Estate Governance",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "mneya",
+    "slug": "filafrique",
+    "url": "https://ethglobal.com/showcase/filafrique-mneya",
+    "eventSlug": "hackfevm",
+    "title": "FILAfrique",
+    "tagline": "Over collateralized Fil backed stablecoins for local African currencies",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "FILAfrique",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Filecoin — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "gsuws",
+    "slug": "archivedmedia",
+    "url": "https://ethglobal.com/showcase/archivedmedia-gsuws",
+    "eventSlug": "hackfevm",
+    "title": "archivedMedia",
+    "tagline": "ArchivedMeta created an NFT collection archived into the filecoin network natively.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "archivedMedia",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "qksh6",
+    "slug": "xyzdao",
+    "url": "https://ethglobal.com/showcase/xyzdao-qksh6",
+    "eventSlug": "hackfevm",
+    "title": "xyzDAO",
+    "tagline": "xyz DAO is an Decentralized Autonomous Organization allowing the DAO members to own their content while earning incentives on it.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "xyzDAO",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "9majy",
+    "slug": "fevm-datadao-boilerplate",
+    "url": "https://ethglobal.com/showcase/fevm-datadao-boilerplate-9majy",
+    "eventSlug": "hackfevm",
+    "title": "FEVM DataDAO boilerplate",
+    "tagline": "Boilerplate project for quick launch of a token governed dataDAO on FEVM",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "FEVM DataDAO boilerplate",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Filecoin — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "whxn2",
+    "slug": "chalkboards",
+    "url": "https://ethglobal.com/showcase/chalkboards-whxn2",
+    "eventSlug": "hackfevm",
+    "title": "Chalkboards",
+    "tagline": "Chalkboard is a NFT marketplace for artists to sell their chalkboard artwork",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Chalkboards",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "qz4gu",
+    "slug": "knowledgedao",
+    "url": "https://ethglobal.com/showcase/knowledgedao-qz4gu",
+    "eventSlug": "hackfevm",
+    "title": "KnowledgeDAO",
+    "tagline": "Knowledge DAO is a platform that allow users to publish content freely over decentralized Storage , Get it verified  by DAO , and Earn rewards in Filecoin",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "KnowledgeDAO",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "a1zu4",
+    "slug": "ncrypt",
+    "url": "https://ethglobal.com/showcase/ncrypt-a1zu4",
+    "eventSlug": "hackfevm",
+    "title": "Ncrypt",
+    "tagline": "Ncrypt is block-chain protected, advanced proof of work application, which can be utilized for claiming the copyrights and patent-ship of your works or creations.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Ncrypt",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "053my",
+    "slug": "detrep",
+    "url": "https://ethglobal.com/showcase/detrep-053my",
+    "eventSlug": "hackfevm",
+    "title": "DeTRep",
+    "tagline": "DeTRep is decentralization Twitter Reputation Platform which will decide the reputation of the Twitter user based on the rating given by the DAO users",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DeTRep",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "zstk5",
+    "slug": "hyperqube",
+    "url": "https://ethglobal.com/showcase/hyperqube-zstk5",
+    "eventSlug": "hackfevm",
+    "title": "Hyperqube",
+    "tagline": "Generates a programmable NFT as digital twin based on health care parameters and personal birth chart date to provide an personalized astrological hero journey.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Hyperqube",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "4pf43",
+    "slug": "comma-ref",
+    "url": "https://ethglobal.com/showcase/comma-ref-4pf43",
+    "eventSlug": "hackfevm",
+    "title": "comma-ref",
+    "tagline": "fun challenging mind games platforms. consists of suduku , skyscraper and Futoshiki",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "comma-ref",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "ywkwn",
+    "slug": "fevm-launch",
+    "url": "https://ethglobal.com/showcase/fevm-launch-ywkwn",
+    "eventSlug": "hackfevm",
+    "title": "FEVM Launch",
+    "tagline": "FEVM launch is an ecosystem that helps Boba ecosystem users and investors to diversify their decentralized finances (DeFi).",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FEVM Launch",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "smy0n",
+    "slug": "dogoq-test-no-participation-in-competition",
+    "url": "https://ethglobal.com/showcase/dogoq-test-no-participation-in-competition-smy0n",
+    "eventSlug": "hackfevm",
+    "title": "DogoQ (test, no participation in competition)",
+    "tagline": "Reputation based breeding of pets: blockchain supporting responsobility and tiny businesses",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DogoQ (test, no participation in competition)",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "vfi4o",
+    "slug": "renown-ity",
+    "url": "https://ethglobal.com/showcase/renown-ity-vfi4o",
+    "eventSlug": "hackfevm",
+    "title": "Renown-ity",
+    "tagline": "Reputation System to track the on-chain activity of a user via granting upgradable NFTs.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Renown-ity",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "r53w3",
+    "slug": "catalogdao",
+    "url": "https://ethglobal.com/showcase/catalogdao-r53w3",
+    "eventSlug": "hackfevm",
+    "title": "CatalogDAO",
+    "tagline": "Catalog is a dMRV Data DAO. Catalog is an incentivized network of regeneration advocates, storage providers, and researchers, working to support local carbon projects.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "CatalogDAO",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 HackFEVM Finalist",
+        "📊 Filecoin — FEVM & Data DAOs"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "4xse4",
+    "slug": "bridgefabric",
+    "url": "https://ethglobal.com/showcase/bridgefabric-4xse4",
+    "eventSlug": "hackfevm",
+    "title": "bridgefabric",
+    "tagline": "BridgeFabric is a distributed serverless system based on web3. It aims to build an easy-to-use decentralized governance serverless system, making every piece of function code generates its value, making it easier for users to compute over on-chain or off-chain data.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "bridgefabric",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "4ew24",
+    "slug": "decentralized-notifications-service",
+    "url": "https://ethglobal.com/showcase/decentralized-notifications-service-4ew24",
+    "eventSlug": "hackfevm",
+    "title": "Decentralized Notifications Service",
+    "tagline": "Decentralized Notification App, where users with their wallet address and other smart contracts can create a channel and send notifications to the targeted user or broadcast to all the subscribers of that channel.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Decentralized Notifications Service",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "oz4vb",
+    "slug": "fafu-files-are-forever-urs-gnosis-safe",
+    "url": "https://ethglobal.com/showcase/fafu-files-are-forever-urs-gnosis-safe-oz4vb",
+    "eventSlug": "hackfevm",
+    "title": "FAFU - Files Are Forever Urs - Gnosis Safe",
+    "tagline": "Gnosis SAFE App for safe DAO/multisig file storage. FAFU allows you to save your community files on any chain via a storage deal on the fly.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "FAFU - Files Are Forever Urs - Gnosis Safe",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Filecoin — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "mr2ab",
+    "slug": "cool-froots",
+    "url": "https://ethglobal.com/showcase/cool-froots-mr2ab",
+    "eventSlug": "hackfevm",
+    "title": "Cool Froots",
+    "tagline": "The Cool Froots are a dynamic NFT collectible with the super power to speak to the world!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Cool Froots",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "4evo0",
+    "slug": "fileth-bridge",
+    "url": "https://ethglobal.com/showcase/fileth-bridge-4evo0",
+    "eventSlug": "hackfevm",
+    "title": "FILETH Bridge",
+    "tagline": "A bridge to send tokens between Filecoin and other blockchain",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FILETH Bridge",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "j3kxn",
+    "slug": "sw-tch",
+    "url": "https://ethglobal.com/showcase/sw-tch-j3kxn",
+    "eventSlug": "hackfevm",
+    "title": "Sw/.tch",
+    "tagline": "decentralized builders network with social proof and referral smart contracts. JSON resumes are on IPFS, stake into connections to show importance, introductions and referrals are paid",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Sw/.tch",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "7a6y8",
+    "slug": "anc3stree",
+    "url": "https://ethglobal.com/showcase/anc3stree-7a6y8",
+    "eventSlug": "hackfevm",
+    "title": "Anc3stree",
+    "tagline": "Data DAO for eternal storage of family trees using smart contracts and filecoin storage.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Anc3stree",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "📊 Filecoin — FEVM & Data DAOs"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "zz5z0",
+    "slug": "datamarket-instant-data-purchase-pages",
+    "url": "https://ethglobal.com/showcase/datamarket-instant-data-purchase-pages-zz5z0",
+    "eventSlug": "hackfevm",
+    "title": "DataMarket: Instant data purchase pages",
+    "tagline": "Datamarket is an open blockchain platform designed to enable anyone to create Data purchase or checkout pages on the FEVM network.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "DataMarket: Instant data purchase pages",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 HackFEVM Finalist",
+        "🏊 Filecoin — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "ty022",
+    "slug": "cryptea",
+    "url": "https://ethglobal.com/showcase/cryptea-ty022",
+    "eventSlug": "hackfevm",
+    "title": "Cryptea",
+    "tagline": "Cryptea is a Blockchain payment processing software for businesses, aimed at making Crypto payments as seamless as Cards are, today.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Cryptea",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "1uiqy",
+    "slug": "nft-next",
+    "url": "https://ethglobal.com/showcase/nft-next-1uiqy",
+    "eventSlug": "hackfevm",
+    "title": "NFT Next",
+    "tagline": "A DataDAO for self-sovereign content allows anyone publish articles, illustrated novels in NFTs and being accessed by the token holders only",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFT Next",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "8up41",
+    "slug": "filehealth",
+    "url": "https://ethglobal.com/showcase/filehealth-8up41",
+    "eventSlug": "hackfevm",
+    "title": "FileHealth",
+    "tagline": "Decentralized Health Records. Patients are able to grant access to authorized doctors.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FileHealth",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "wr5ik",
+    "slug": "distributed-proofs",
+    "url": "https://ethglobal.com/showcase/distributed-proofs-wr5ik",
+    "eventSlug": "hackfevm",
+    "title": "Distributed-Proofs",
+    "tagline": "Distributed_Proofs Transparent Legal System for DAOs used for multiple use cases for agreements or a set of commands with recorded verifiable proofs",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Distributed-Proofs",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "adm6x",
+    "slug": "koios",
+    "url": "https://ethglobal.com/showcase/koios-adm6x",
+    "eventSlug": "hackfevm",
+    "title": "Koios",
+    "tagline": "Koios is the no-code Data Dao platform where you can  Launch, Manage, and Upgrade Data DAOs then enable data publishers, algorithm developers, and consumers to manage and use datasets.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Koios",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 HackFEVM Finalist",
+        "🏃‍♀️ Filecoin — Runner Up for Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "ho2g0",
+    "slug": "fireway",
+    "url": "https://ethglobal.com/showcase/fireway-ho2g0",
+    "eventSlug": "hackfevm",
+    "title": "Fireway",
+    "tagline": "Fireway is a cross-chain data oracle micro framework connecting real-world data and APIs to smart contracts",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Fireway",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "0bv55",
+    "slug": "peerio",
+    "url": "https://ethglobal.com/showcase/peerio-0bv55",
+    "eventSlug": "hackfevm",
+    "title": "peerio",
+    "tagline": "Peerio is a DeSci-application that allows people to submit scholarly articles, which must be peer reviewed as a form of consensus.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "peerio",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Filecoin — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "njspr",
+    "slug": "dripps",
+    "url": "https://ethglobal.com/showcase/dripps-njspr",
+    "eventSlug": "hackfevm",
+    "title": "Dripps",
+    "tagline": "A community-driven social event dapp that helps individuals to find nearby activities, and formations.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Dripps",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "1jyno",
+    "slug": "de-tok",
+    "url": "https://ethglobal.com/showcase/de-tok-1jyno",
+    "eventSlug": "hackfevm",
+    "title": "De-Tok",
+    "tagline": "Decentralised video hosting platform that allows you to Trend-And-Earn by rewarding content creators and immortalising viral videos",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "De-Tok",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "qizv5",
+    "slug": "filtube",
+    "url": "https://ethglobal.com/showcase/filtube-qizv5",
+    "eventSlug": "hackfevm",
+    "title": "FilTube",
+    "tagline": "First ever decentralized video sharing & social media platform on Filecoin blockchain.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FilTube",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "weits",
+    "slug": "midaswap-nft-amm-for-fvm",
+    "url": "https://ethglobal.com/showcase/midaswap-nft-amm-for-fvm-weits",
+    "eventSlug": "hackfevm",
+    "title": "Midaswap(nft amm for fvm)",
+    "tagline": "Midaswap is like uniswap for nft traders and developers(gamefi and lots of web3 dapp) without service fee, which will be the first permissionless,decentralized nft marketplace on fvm,allowing users to swap, creating pools for sale and becoming lp(earn swap fee/accept fraction).",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Midaswap(nft amm for fvm)",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "j5a51",
+    "slug": "deshare",
+    "url": "https://ethglobal.com/showcase/deshare-j5a51",
+    "eventSlug": "hackfevm",
+    "title": "DeShare",
+    "tagline": "We are building a fully decentralized file trading platform DeShare`",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DeShare",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "2w1g5",
+    "slug": "fevm-med",
+    "url": "https://ethglobal.com/showcase/fevm-med-2w1g5",
+    "eventSlug": "hackfevm",
+    "title": "FEVM Med",
+    "tagline": "Medical Counseling, preventive treatment and remediation portal powered by Embark and Filecoin eco-system tools. Enable secure data storage & transparency of medical report data.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FEVM Med",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "43gs7",
+    "slug": "web3vitepress",
+    "url": "https://ethglobal.com/showcase/web3vitepress-43gs7",
+    "eventSlug": "hackfevm",
+    "title": "Web3VitePress",
+    "tagline": "Create your content via VitePress and store on FVM && IPFS, it powered by Vue3, VitePress, NFT.Storage, FVM",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Web3VitePress",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Filecoin — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "czomc",
+    "slug": "fns-filecoin-naming-service",
+    "url": "https://ethglobal.com/showcase/fns-filecoin-naming-service-czomc",
+    "eventSlug": "hackfevm",
+    "title": "FNS: Filecoin Naming Service",
+    "tagline": "FNS is a decentralized name service based on the Filecoin EVM. It resolves Metadata into easy-to-read xxx.fil names. fns.fil subdomains (such as alice.fns.fil) are distinguished from other domains by non-transferable SBT to ensure identity uniqueness.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "FNS: Filecoin Naming Service",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🧱 Filecoin — FEVM Building Blocks"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "5joz6",
+    "slug": "0xroyalty-xyz",
+    "url": "https://ethglobal.com/showcase/0xroyalty-xyz-5joz6",
+    "eventSlug": "hackfevm",
+    "title": "0xRoyalty.xyz",
+    "tagline": "0xRoyalty is a developer leaderboard (linking protocol commercial results to developer contributions).",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "0xRoyalty.xyz",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "j7b4g",
+    "slug": "fevm-lender",
+    "url": "https://ethglobal.com/showcase/fevm-lender-j7b4g",
+    "eventSlug": "hackfevm",
+    "title": "FEVM Lender",
+    "tagline": "Prototype: Dapp FIlecoin Virtual Machine on-chain token Lender",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FEVM Lender",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "7ph1k",
+    "slug": "unoma",
+    "url": "https://ethglobal.com/showcase/unoma-7ph1k",
+    "eventSlug": "hackfevm",
+    "title": "Unoma",
+    "tagline": "Unoma a podcasting platform that utilizes FEVM to create actors to manage podcasting data,",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Unoma",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "8yjb8",
+    "slug": "cleardao",
+    "url": "https://ethglobal.com/showcase/cleardao-8yjb8",
+    "eventSlug": "hackfevm",
+    "title": "ClearDAO",
+    "tagline": "A data DAO to manage urban governance and transparency issues in mexican cities",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ClearDAO",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "j597n",
+    "slug": "zksig-nfts",
+    "url": "https://ethglobal.com/showcase/zksig-nfts-j597n",
+    "eventSlug": "hackfevm",
+    "title": "ZKsig NFTs",
+    "tagline": "Marketplace delegated authorization using NFTs and legally binding agreements",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "ZKsig NFTs",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 HackFEVM Finalist",
+        "🏊 Filecoin — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "f77i2",
+    "slug": "fil-peggy",
+    "url": "https://ethglobal.com/showcase/fil-peggy-f77i2",
+    "eventSlug": "hackfevm",
+    "title": "FIL-Peggy",
+    "tagline": "A playground & lending smart contract based on FVM in which can manage miner, accept deposit from user then send to miner for collateral, and distribute reward to users. Moreover, the smart contract support an upgrade governance implementation.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "FIL-Peggy",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 HackFEVM Finalist",
+        "🏊 Filecoin — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "znzpf",
+    "slug": "credlancer-credentialed-freelancer-protocol",
+    "url": "https://ethglobal.com/showcase/credlancer-credentialed-freelancer-protocol-znzpf",
+    "eventSlug": "hackfevm",
+    "title": "CredLancer: Credentialed Freelancer Protocol",
+    "tagline": "On-chian Credentialing &  Collaboration Platform for Organizations & Freelancers",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "CredLancer: Credentialed Freelancer Protocol",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 HackFEVM Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "cup3k",
+    "slug": "mark3d",
+    "url": "https://ethglobal.com/showcase/mark3d-cup3k",
+    "eventSlug": "hackfevm",
+    "title": "Mark3d",
+    "tagline": "Mark3d - NFT platform form Metaverse builders with Hidden File Tokens (HFT)",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Mark3d",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "wa6h7",
+    "slug": "fevm-green-big-board",
+    "url": "https://ethglobal.com/showcase/fevm-green-big-board-wa6h7",
+    "eventSlug": "hackfevm",
+    "title": "FEVM GREEN BIG BOARD",
+    "tagline": "FEVM GREEN BIG BOARD is a new way for Miners to obtain green powered liquidity",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FEVM GREEN BIG BOARD",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "t58c5",
+    "slug": "fevm-dapp-scaffold",
+    "url": "https://ethglobal.com/showcase/fevm-dapp-scaffold-t58c5",
+    "eventSlug": "hackfevm",
+    "title": "FEVM Dapp Scaffold",
+    "tagline": "A Next Scaffold app to get started quickly with frontend for Filecoin Dapps",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FEVM Dapp Scaffold",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "3m89e",
+    "slug": "project-oasis",
+    "url": "https://ethglobal.com/showcase/project-oasis-3m89e",
+    "eventSlug": "hackfevm",
+    "title": "Project Oasis",
+    "tagline": "Project Oasis is an experimental AI generated art project with 10k NFT blocks. NFT owners can modify their blocks with Stable Diffusion. They can collaborate with their neighbor when creating art.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Project Oasis",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  },
+  {
+    "id": "ncqoy",
+    "slug": "dream-date-world-ddw-ads",
+    "url": "https://ethglobal.com/showcase/dream-date-world-ddw-ads-ncqoy",
+    "eventSlug": "hackfevm",
+    "title": "Dream Date World (DDW Ads)",
+    "tagline": "For our Advertisement partners, we index user data, and give them an interface to show their ad videos to our users",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Dream Date World (DDW Ads)",
+      "eventName": "Hack FEVM",
+      "eventSlug": "hackfevm",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.603Z"
+  }
+]
