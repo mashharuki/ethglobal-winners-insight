@@ -1,0 +1,6084 @@
+[
+  {
+    "id": "70gb3",
+    "slug": "blockscoutlite",
+    "url": "https://ethglobal.com/showcase/blockscoutlite-70gb3",
+    "eventSlug": "prague",
+    "title": "BlockscoutLite",
+    "tagline": "A lite version of Blockscout without some of the complex stuff",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "BlockscoutLite",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "5z0o5",
+    "slug": "mosaic-receipt",
+    "url": "https://ethglobal.com/showcase/mosaic-receipt-5z0o5",
+    "eventSlug": "prague",
+    "title": "Mosaic Receipt",
+    "tagline": "Extension that generates Mosaic image based on the nature and type of transactions",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Mosaic Receipt",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "40d1x",
+    "slug": "truelens",
+    "url": "https://ethglobal.com/showcase/truelens-40d1x",
+    "eventSlug": "prague",
+    "title": "TrueLens",
+    "tagline": "TrueLens: AI-powered multi-chain news verification system with Hedera consensus, vlayer & Pyth",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "TrueLens",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "ke8bj",
+    "slug": "decycle",
+    "url": "https://ethglobal.com/showcase/decycle-ke8bj",
+    "eventSlug": "prague",
+    "title": "Decycle",
+    "tagline": "A smart trash can that automatically separates garbage and rewards users who recycle with tokens",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Decycle",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal Prague 2025 Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal Prague 2025 Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "c14xh",
+    "slug": "housefly",
+    "url": "https://ethglobal.com/showcase/housefly-c14xh",
+    "eventSlug": "prague",
+    "title": "HouseFly",
+    "tagline": "Home search. Fixed forever using the power of verified IDs and private storage",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "HouseFly",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "9se3h",
+    "slug": "zk-loans",
+    "url": "https://ethglobal.com/showcase/zk-loans-9se3h",
+    "eventSlug": "prague",
+    "title": "ZK-Loans",
+    "tagline": "A protocol for uncollateralized lending, harnessing cross-chain reputation backed by zk-proofs.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ZK-Loans",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Rootstock",
+          "prizeName": "Everyday DeFi",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Rootstock - Everyday DeFi 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "ttvsc",
+    "slug": "skillsphere",
+    "url": "https://ethglobal.com/showcase/skillsphere-ttvsc",
+    "eventSlug": "prague",
+    "title": "SkillSphere",
+    "tagline": "SkillSphere enables a freelancers marketplace with strong task completion guarantees and rewards.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SkillSphere",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "t36g2",
+    "slug": "cowdao",
+    "url": "https://ethglobal.com/showcase/cowdao-t36g2",
+    "eventSlug": "prague",
+    "title": "CowDAO",
+    "tagline": "Bet on real-world cows with dynamic NFTs, farm data, and prediction markets in the CowDAO universe.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CowDAO",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "13bxq",
+    "slug": "party-on",
+    "url": "https://ethglobal.com/showcase/party-on-13bxq",
+    "eventSlug": "prague",
+    "title": "Party On",
+    "tagline": "Party On is on-chain social and event management app, where your plans and people click.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Party On",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "mxtfh",
+    "slug": "lockblock",
+    "url": "https://ethglobal.com/showcase/lockblock-mxtfh",
+    "eventSlug": "prague",
+    "title": "LockBlock",
+    "tagline": "Infinite play-to-earn 2d platformer with community made maps",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "LockBlock",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "a3fjg",
+    "slug": "sophos",
+    "url": "https://ethglobal.com/showcase/sophos-a3fjg",
+    "eventSlug": "prague",
+    "title": "Sophos",
+    "tagline": "A decentralized platform for betting on live chess moves using ZKP and state channels.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Sophos",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "8x0c9",
+    "slug": "contragent",
+    "url": "https://ethglobal.com/showcase/contragent-8x0c9",
+    "eventSlug": "prague",
+    "title": "Contragent",
+    "tagline": "Contragent is an AI-powered autonomous crypto trading agent.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Contragent",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Hedera",
+          "prizeName": "AI, Agents & Hedera Services",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Hedera - AI, Agents & Hedera Services 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "jredy",
+    "slug": "bytequeryprotocole",
+    "url": "https://ethglobal.com/showcase/bytequeryprotocole-jredy",
+    "eventSlug": "prague",
+    "title": "ByteQueryProtocole",
+    "tagline": "Privacy-Preserving DAO Data Queries with TEE and Akave storage",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ByteQueryProtocole",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "m99vs",
+    "slug": "memoryplus",
+    "url": "https://ethglobal.com/showcase/memoryplus-m99vs",
+    "eventSlug": "prague",
+    "title": "MemoryPlus",
+    "tagline": "AI-powered Telegram bot with memory storage + multi-chain token data from Ethereum, Flow, Rootstock",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MemoryPlus",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "5gs42",
+    "slug": "blockhead-vision",
+    "url": "https://ethglobal.com/showcase/blockhead-vision-5gs42",
+    "eventSlug": "prague",
+    "title": "blockhead.vision",
+    "tagline": "See what's onchain. A modern, local-first block explorer with a real-time 3D visualization.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "blockhead.vision",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "a3erk",
+    "slug": "a-proof",
+    "url": "https://ethglobal.com/showcase/a-proof-a3erk",
+    "eventSlug": "prague",
+    "title": "a-proof",
+    "tagline": "Services' marketplace where privacy is taken much more seriously then it should've ever been",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "a-proof",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "8y2jw",
+    "slug": "evil-megacorp-auth",
+    "url": "https://ethglobal.com/showcase/evil-megacorp-auth-8y2jw",
+    "eventSlug": "prague",
+    "title": "Evil Megacorp Auth",
+    "tagline": "FaceScan Auth Login / Sign Up system, minting stylized NFTs as access keys.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Evil Megacorp Auth",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "pdaw1",
+    "slug": "fliporflow",
+    "url": "https://ethglobal.com/showcase/fliporflow-pdaw1",
+    "eventSlug": "prague",
+    "title": "FlipOrFlow",
+    "tagline": "Trading and Gamified Collectibles, with Verifiable Randomness onchain",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FlipOrFlow",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "50wq5",
+    "slug": "lieability",
+    "url": "https://ethglobal.com/showcase/lieability-50wq5",
+    "eventSlug": "prague",
+    "title": "LieAbility",
+    "tagline": "Verify authenticity in interviews using facial, speech, and cryptographic analysis.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "LieAbility",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "xqmd3",
+    "slug": "airspace",
+    "url": "https://ethglobal.com/showcase/airspace-xqmd3",
+    "eventSlug": "prague",
+    "title": "Airspace",
+    "tagline": "AirSpace is building the first marketplace to buy, sell, and lease air rights",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Airspace",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "dx0jp",
+    "slug": "smartshoppie",
+    "url": "https://ethglobal.com/showcase/smartshoppie-dx0jp",
+    "eventSlug": "prague",
+    "title": "SmartShoppie",
+    "tagline": "This project combines a simple smart contract with a Web3-enabled React e-commerce frontend.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SmartShoppie",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "4q9d3",
+    "slug": "trade-layer",
+    "url": "https://ethglobal.com/showcase/trade-layer-4q9d3",
+    "eventSlug": "prague",
+    "title": "Trade Layer",
+    "tagline": "Yellow-powered seamless trading with swipe mechanics for rapid positions",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Trade Layer",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Yellow",
+          "prizeName": "Best Use of ERC-7824 and Nitro Protocol",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Yellow - Best Use of ERC-7824 and Nitro Protocol 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "cw3ow",
+    "slug": "vaultify",
+    "url": "https://ethglobal.com/showcase/vaultify-cw3ow",
+    "eventSlug": "prague",
+    "title": "Vaultify",
+    "tagline": "Send time-locked or instant messages, media & tokens with full ownership.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Vaultify",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "r4bss",
+    "slug": "worldstream",
+    "url": "https://ethglobal.com/showcase/worldstream-r4bss",
+    "eventSlug": "prague",
+    "title": "WorldStream",
+    "tagline": "Streaming application inside the worldcoin app with verified humans",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "WorldStream",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "Best Mini App",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "World - Best Mini App 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "uzsox",
+    "slug": "fusionpluston",
+    "url": "https://ethglobal.com/showcase/fusionpluston-uzsox",
+    "eventSlug": "prague",
+    "title": "FusionPlusTON",
+    "tagline": "Extension for 1inch Fusion+ supporting TVM - TON Virtual Machine.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FusionPlusTON",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "fsn3g",
+    "slug": "ontology",
+    "url": "https://ethglobal.com/showcase/ontology-fsn3g",
+    "eventSlug": "prague",
+    "title": "Ontology",
+    "tagline": "Ontology turns every data-labeling task into a crypto micro-bounty",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Ontology",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Protocol Labs",
+          "prizeName": "Build Fair Data Economy with Filecoin x Akave",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Protocol Labs - Build Fair Data Economy with Filecoin x Akave 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "4vwk2",
+    "slug": "flashbid",
+    "url": "https://ethglobal.com/showcase/flashbid-4vwk2",
+    "eventSlug": "prague",
+    "title": "FlashBid",
+    "tagline": "Trustless auctions with zero gas bidding via ERC-7824 state channels.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FlashBid",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "axsvn",
+    "slug": "tknzd-market-p",
+    "url": "https://ethglobal.com/showcase/tknzd-market-p-axsvn",
+    "eventSlug": "prague",
+    "title": "TKNZD_MARKET_P",
+    "tagline": "Tokenized marketplace for real assets with decentralized financing and AI-based verification.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "TKNZD\\_MARKET\\_P",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "nw4yr",
+    "slug": "consentoi",
+    "url": "https://ethglobal.com/showcase/consentoi-nw4yr",
+    "eventSlug": "prague",
+    "title": "Consentoi",
+    "tagline": "Control your captured image. Consent, blur, & receive payments via World ID",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Consentoi",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "ndj7v",
+    "slug": "vebay",
+    "url": "https://ethglobal.com/showcase/vebay-ndj7v",
+    "eventSlug": "prague",
+    "title": "Vebay",
+    "tagline": "Second hand shop with verifiable time and price of purchase",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Vebay",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "7r9p2",
+    "slug": "layergreen",
+    "url": "https://ethglobal.com/showcase/layergreen-7r9p2",
+    "eventSlug": "prague",
+    "title": "LayerGreen",
+    "tagline": "Flare users can now view their onchain carbon emissions, and offset them with Toucan carbon credits",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "LayerGreen",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "j4ezj",
+    "slug": "reloop",
+    "url": "https://ethglobal.com/showcase/reloop-j4ezj",
+    "eventSlug": "prague",
+    "title": "Reloop",
+    "tagline": "We're building the Stripe for Web3—simple, automated crypto subscriptions for users and creators.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Reloop",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "8gwru",
+    "slug": "domain-airdropper",
+    "url": "https://ethglobal.com/showcase/domain-airdropper-8gwru",
+    "eventSlug": "prague",
+    "title": "Domain Airdropper",
+    "tagline": "Permissioned airdrop platform using vlayer email proofs for domain-based NFT distribution",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "Domain Airdropper",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "v7n4q",
+    "slug": "gatedpools",
+    "url": "https://ethglobal.com/showcase/gatedpools-v7n4q",
+    "eventSlug": "prague",
+    "title": "GatedPools",
+    "tagline": "Permissioned UniV4 pools for DAOs—access granted via vLayer email-domain ZK proofs",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GatedPools",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "xf1mm",
+    "slug": "discovery-roulette",
+    "url": "https://ethglobal.com/showcase/discovery-roulette-xf1mm",
+    "eventSlug": "prague",
+    "title": "Discovery Roulette",
+    "tagline": "🎰 Discover amazing websites through blockchain roulette! Built on Flow EVM with 10s cooldown.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "Discovery Roulette",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "xuoxs",
+    "slug": "vgrant",
+    "url": "https://ethglobal.com/showcase/vgrant-xuoxs",
+    "eventSlug": "prague",
+    "title": "vGrant",
+    "tagline": "Automates dev payments on open source issue merge with zk-proof, no delays or approvals.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "vGrant",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "o3wq7",
+    "slug": "8inch",
+    "url": "https://ethglobal.com/showcase/8inch-o3wq7",
+    "eventSlug": "prague",
+    "title": "8inch",
+    "tagline": "EVM <-> APTOS Cross-Chain intent-based swap powered by Fusion+",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf",
+      "if0ri"
+    ],
+    "detail": {
+      "title": "8inch",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        },
+        {
+          "sponsor": "1inch",
+          "prizeName": "Extensions for 1inch Cross-chain Swap (Fusion+)",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "1inch - Extensions for 1inch Cross-chain Swap (Fusion+)"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "p6huf",
+    "slug": "predict-yield",
+    "url": "https://ethglobal.com/showcase/predict-yield-p6huf",
+    "eventSlug": "prague",
+    "title": "Predict Yield",
+    "tagline": "DeFi yield prediction markets on Flare - stake $FXRP, bet on yields, win with verifiable randomness",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "Predict Yield",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "yoxnf",
+    "slug": "chronotrade",
+    "url": "https://ethglobal.com/showcase/chronotrade-yoxnf",
+    "eventSlug": "prague",
+    "title": "ChronoTrade",
+    "tagline": "ChronoTrade is a platform where users trade services using TIME tokens, each representing one hour.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "ChronoTrade",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "yav9z",
+    "slug": "wallet-warden",
+    "url": "https://ethglobal.com/showcase/wallet-warden-yav9z",
+    "eventSlug": "prague",
+    "title": "Wallet Warden",
+    "tagline": "Web3 reputation tracker analyzing Ethereum addresses using 7+ Blockscout APIs for security.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "Wallet Warden",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "sjdnp",
+    "slug": "unlloo-protocol",
+    "url": "https://ethglobal.com/showcase/unlloo-protocol-sjdnp",
+    "eventSlug": "prague",
+    "title": "Unlloo protocol",
+    "tagline": "Reputation matters — Unlloo rewards good behavior with trust, status, and DeFi access.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "Unlloo protocol",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "p00z2",
+    "slug": "noscalp",
+    "url": "https://ethglobal.com/showcase/noscalp-p00z2",
+    "eventSlug": "prague",
+    "title": "noScalp",
+    "tagline": "A ticket-selling platform for social events where only verified users can purchase NFT tickets.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "noScalp",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "bcvx9",
+    "slug": "bitogochi",
+    "url": "https://ethglobal.com/showcase/bitogochi-bcvx9",
+    "eventSlug": "prague",
+    "title": ":bitogochi",
+    "tagline": "A playful Web3 pet on the surface — a limitless hardware-to-chain engine underneath.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "dkzkp",
+      "8kguf"
+    ],
+    "detail": {
+      "title": ":bitogochi",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "LayerZero",
+          "prizeName": "lzRead Track",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "LayerZero - lzRead Track 2nd place"
+        },
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "qhmbp",
+    "slug": "sam",
+    "url": "https://ethglobal.com/showcase/sam-qhmbp",
+    "eventSlug": "prague",
+    "title": "SAM",
+    "tagline": "AI voice assistant application to  make your onchain transactions seemlesly. Multi and Cross Chain",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SAM",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "bdcdz",
+    "slug": "crosschainer",
+    "url": "https://ethglobal.com/showcase/crosschainer-bdcdz",
+    "eventSlug": "prague",
+    "title": "CrossChainer",
+    "tagline": "Allows Flow's Cadence fungible tokens to be traded using 1inch fusion+",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "if0ri"
+    ],
+    "detail": {
+      "title": "CrossChainer",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "1inch",
+          "prizeName": "Extensions for 1inch Cross-chain Swap (Fusion+)",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "1inch - Extensions for 1inch Cross-chain Swap (Fusion+)"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "vqxg8",
+    "slug": "htlc-avm-evm",
+    "url": "https://ethglobal.com/showcase/htlc-avm-evm-vqxg8",
+    "eventSlug": "prague",
+    "title": "HTLC AVM-EVM",
+    "tagline": "Production ready HTLC solution for AVM, fit for purposes of 1inch",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "if0ri"
+    ],
+    "detail": {
+      "title": "HTLC AVM-EVM",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "1inch",
+          "prizeName": "Extensions for 1inch Cross-chain Swap (Fusion+)",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "1inch - Extensions for 1inch Cross-chain Swap (Fusion+)"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "a2fxp",
+    "slug": "tayrich",
+    "url": "https://ethglobal.com/showcase/tayrich-a2fxp",
+    "eventSlug": "prague",
+    "title": "$tayRich",
+    "tagline": "Yield-generating group booking mini-app, leveraging zk-anticipated payments",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "$tayRich",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "xg5gs",
+    "slug": "nanopools",
+    "url": "https://ethglobal.com/showcase/nanopools-xg5gs",
+    "eventSlug": "prague",
+    "title": "NanoPools",
+    "tagline": "On-chain micro-pools for collective funding with escrow logic and optional World ID verification.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "NanoPools",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "uk2n7",
+    "slug": "dust-ops",
+    "url": "https://ethglobal.com/showcase/dust-ops-uk2n7",
+    "eventSlug": "prague",
+    "title": "𝐃𝐔𝐒𝐓.𝐎𝐏𝐒",
+    "tagline": "DUST.OPS is a token sweeper that declutters your wallets and ghosts your exit.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "8kguf",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "𝐃𝐔𝐒𝐓.𝐎𝐏𝐒",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal Prague 2025 Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal Prague 2025 Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "yrbrz",
+    "slug": "walletpersonhood",
+    "url": "https://ethglobal.com/showcase/walletpersonhood-yrbrz",
+    "eventSlug": "prague",
+    "title": "WalletPersonhood",
+    "tagline": "A simple personhood verification system to verify wallets on-chain",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "WalletPersonhood",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "af5us",
+    "slug": "iwasthere",
+    "url": "https://ethglobal.com/showcase/iwasthere-af5us",
+    "eventSlug": "prague",
+    "title": "IWasThere",
+    "tagline": "NFTs as proof of participation in real time events, made easy for web2 normies",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "IWasThere",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "1k3zo",
+    "slug": "filmfund-worldcoin",
+    "url": "https://ethglobal.com/showcase/filmfund-worldcoin-1k3zo",
+    "eventSlug": "prague",
+    "title": "FILMFUND WORLDCOIN",
+    "tagline": "FilmFund.eth: Worldcoin-powered film voting & reviews platform.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FILMFUND WORLDCOIN",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "q4wuw",
+    "slug": "cha-ching",
+    "url": "https://ethglobal.com/showcase/cha-ching-q4wuw",
+    "eventSlug": "prague",
+    "title": "Cha-Ching",
+    "tagline": "Cha-ching: reward open-source devs in crypto the moment PRs are merged—no signups, just cha-ching!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Cha-Ching",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "mhsuv",
+    "slug": "zkdev",
+    "url": "https://ethglobal.com/showcase/zkdev-mhsuv",
+    "eventSlug": "prague",
+    "title": "ZkDev",
+    "tagline": "Verify your code contributions across projects—anonymously and trustlessly using ZK",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ZkDev",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "v64h2",
+    "slug": "wrld-map",
+    "url": "https://ethglobal.com/showcase/wrld-map-v64h2",
+    "eventSlug": "prague",
+    "title": "Wrld Map",
+    "tagline": "WrldMap: Your Globe, Verified! zk-proven travel tracker for unique humans on WorldChain.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "3zpxc",
+      "8kguf",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Wrld Map",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "Best Mini App",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "World - Best Mini App 2nd place"
+        },
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal Prague 2025 Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal Prague 2025 Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "d6zdm",
+    "slug": "decom",
+    "url": "https://ethglobal.com/showcase/decom-d6zdm",
+    "eventSlug": "prague",
+    "title": "DeCom",
+    "tagline": "ERC4626 vault for decentralized companies that allows shares management and fundraising",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "DeCom",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "jgn06",
+    "slug": "trustworthytransfers",
+    "url": "https://ethglobal.com/showcase/trustworthytransfers-jgn06",
+    "eventSlug": "prague",
+    "title": "TrustworthyTransfers",
+    "tagline": "Peer to peer transfers with wise. Verified by Flare data connector.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "TrustworthyTransfers",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "xr505",
+    "slug": "goldman-stacked",
+    "url": "https://ethglobal.com/showcase/goldman-stacked-xr505",
+    "eventSlug": "prague",
+    "title": "Goldman Stacked",
+    "tagline": "AI council vets cross-chain DAO proposals with quadratic voting and blocks whale attacks",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "dkzkp"
+    ],
+    "detail": {
+      "title": "Goldman Stacked",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "LayerZero",
+          "prizeName": "lzRead Track",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "LayerZero - lzRead Track 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "4k2i8",
+    "slug": "mini",
+    "url": "https://ethglobal.com/showcase/mini-4k2i8",
+    "eventSlug": "prague",
+    "title": "Mini",
+    "tagline": "Stealth payments mini app for World Chain using ZK, with benefits for verified humans.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Mini",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "czm88",
+    "slug": "yetris",
+    "url": "https://ethglobal.com/showcase/yetris-czm88",
+    "eventSlug": "prague",
+    "title": "Yetris",
+    "tagline": "Yetris allows for you to prove you're the best tetris player in the world, on chain",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Yetris",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal Prague 2025 Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal Prague 2025 Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "vdknr",
+    "slug": "pingpay",
+    "url": "https://ethglobal.com/showcase/pingpay-vdknr",
+    "eventSlug": "prague",
+    "title": "PingPay",
+    "tagline": "Micro-payment gateway for API services utilizing x402: Internet-native payments",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "ggpyp"
+    ],
+    "detail": {
+      "title": "PingPay",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Rootstock",
+          "prizeName": "RIF Economy",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Rootstock - RIF Economy"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "rkbg9",
+    "slug": "sisifos",
+    "url": "https://ethglobal.com/showcase/sisifos-rkbg9",
+    "eventSlug": "prague",
+    "title": "Sisifos",
+    "tagline": "Sisifos, a lightweight but powerful system that tracks and rewards participation across blockchains",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "Sisifos",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "2chkj",
+    "slug": "capydata",
+    "url": "https://ethglobal.com/showcase/capydata-2chkj",
+    "eventSlug": "prague",
+    "title": "CapyData",
+    "tagline": "Capydata is a gamified way to earn and learn about your data with AI",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "CapyData",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "Best Mini App Honorable Mention",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "World - Best Mini App Honorable Mention"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "a6fiu",
+    "slug": "trust-bazaar",
+    "url": "https://ethglobal.com/showcase/trust-bazaar-a6fiu",
+    "eventSlug": "prague",
+    "title": "Trust Bazaar",
+    "tagline": "Trust-based P2P marketplace using World ID, Smart contract escrow and Blockscout merits",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Trust Bazaar",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "19gnf",
+    "slug": "goulhash",
+    "url": "https://ethglobal.com/showcase/goulhash-19gnf",
+    "eventSlug": "prague",
+    "title": "goulHash",
+    "tagline": "PoC to enable swaps between EVM chains and Cardano in Fusion+",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "if0ri"
+    ],
+    "detail": {
+      "title": "goulHash",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "1inch",
+          "prizeName": "Extensions for 1inch Cross-chain Swap (Fusion+)",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "1inch - Extensions for 1inch Cross-chain Swap (Fusion+)"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "a7w12",
+    "slug": "moleswap",
+    "url": "https://ethglobal.com/showcase/moleswap-a7w12",
+    "eventSlug": "prague",
+    "title": "MoleSwap",
+    "tagline": "Cross-chain swap from TON to Ethereum using 1inch Fusion+ & BlockScout tracking",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf",
+      "if0ri"
+    ],
+    "detail": {
+      "title": "MoleSwap",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        },
+        {
+          "sponsor": "1inch",
+          "prizeName": "Extensions for 1inch Cross-chain Swap (Fusion+)",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "1inch - Extensions for 1inch Cross-chain Swap (Fusion+)"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "ndcru",
+    "slug": "wallet-migrator",
+    "url": "https://ethglobal.com/showcase/wallet-migrator-ndcru",
+    "eventSlug": "prague",
+    "title": "wallet-migrator",
+    "tagline": "Migrate your assets from wallet to wallet or chain to chain with one click",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "wallet-migrator",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "o531j",
+    "slug": "degreevault",
+    "url": "https://ethglobal.com/showcase/degreevault-o531j",
+    "eventSlug": "prague",
+    "title": "DegreeVault",
+    "tagline": "A decentralized credential vault for students and institutions.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DegreeVault",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "ysfmh",
+    "slug": "cryptosumo",
+    "url": "https://ethglobal.com/showcase/cryptosumo-ysfmh",
+    "eventSlug": "prague",
+    "title": "CryptoSumo",
+    "tagline": "CryptoSumo is a game widget with on-chain actions right from your social feed",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "CryptoSumo",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "v2183",
+    "slug": "wstack3",
+    "url": "https://ethglobal.com/showcase/wstack3-v2183",
+    "eventSlug": "prague",
+    "title": "WStack3",
+    "tagline": "DeFi app with PHP, JS, Web3, 1inch, Server-Side API Proxy Architecture, and API calls aggregator.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "WStack3",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "32u9m",
+    "slug": "ded0",
+    "url": "https://ethglobal.com/showcase/ded0-32u9m",
+    "eventSlug": "prague",
+    "title": "DED0",
+    "tagline": "Decentralized Event-Driven Oracles to fuse onchain and offchain signals with AI for automated DeFi",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DED0",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "86wyi",
+    "slug": "chainchat",
+    "url": "https://ethglobal.com/showcase/chainchat-86wyi",
+    "eventSlug": "prague",
+    "title": "ChainChat",
+    "tagline": "AI chatbot for querying Ethereum blockchain data using natural language",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "ChainChat",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "krg94",
+    "slug": "yellowscout-explorer",
+    "url": "https://ethglobal.com/showcase/yellowscout-explorer-krg94",
+    "eventSlug": "prague",
+    "title": "YellowScout Explorer",
+    "tagline": "Blockscout Explorer for Yellow with a backend in go to fetch data.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf",
+      "5wcw4"
+    ],
+    "detail": {
+      "title": "YellowScout Explorer",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        },
+        {
+          "sponsor": "Yellow",
+          "prizeName": "Best Use of ERC-7824 and Nitro Protocol Best protocol contribution",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Yellow - Best Use of ERC-7824 and Nitro Protocol Best protocol contribution"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "tv801",
+    "slug": "prompt-genius",
+    "url": "https://ethglobal.com/showcase/prompt-genius-tv801",
+    "eventSlug": "prague",
+    "title": "Prompt Genius",
+    "tagline": "A platform where creators generate AI images using prompts and players try to guess the prompt",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "Prompt Genius",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Best Blockscout SDK Integration",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Blockscout - Best Blockscout SDK Integration 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "p70wp",
+    "slug": "rsm-perpetuals",
+    "url": "https://ethglobal.com/showcase/rsm-perpetuals-p70wp",
+    "eventSlug": "prague",
+    "title": "RSM Perpetuals",
+    "tagline": "Trade dominance with perpetuals. Zero-sum P&L, Pyth oracles, live on Arbitrum. Built at ETH Prague.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "g7h9m"
+    ],
+    "detail": {
+      "title": "RSM Perpetuals",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Pyth Network",
+          "prizeName": "Most Innovative use of Pyth pull oracle (Price Feeds)",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Pyth Network - Most Innovative use of Pyth pull oracle (Price Feeds) 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "m5eu9",
+    "slug": "omnibet",
+    "url": "https://ethglobal.com/showcase/omnibet-m5eu9",
+    "eventSlug": "prague",
+    "title": "OmniBet",
+    "tagline": "Omnichain prediction markets + AI-generated NBA bets. Swipe to win NFTs tied to real merch!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "dkzkp"
+    ],
+    "detail": {
+      "title": "OmniBet",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "LayerZero",
+          "prizeName": "Composability Track",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "LayerZero - Composability Track 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "p8qg3",
+    "slug": "vectorplus",
+    "url": "https://ethglobal.com/showcase/vectorplus-p8qg3",
+    "eventSlug": "prague",
+    "title": "VectorPlus",
+    "tagline": "Options on order execution rights + volatility-aware TWAP execution for 1inch limit orders",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "if0ri"
+    ],
+    "detail": {
+      "title": "VectorPlus",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "1inch",
+          "prizeName": "Extend Limit Order Protocol",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "1inch - Extend Limit Order Protocol 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "wc4iq",
+    "slug": "0xcollateral",
+    "url": "https://ethglobal.com/showcase/0xcollateral-wc4iq",
+    "eventSlug": "prague",
+    "title": "0xCollateral",
+    "tagline": "Anonymous and permissionless use of your Web2 creditworthiness to borrow Web3 assets.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "92qx9",
+      "8kguf",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "0xCollateral",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "vlayer",
+          "prizeName": "Most inspiring use of vlayer superpowers",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "vlayer - Most inspiring use of vlayer superpowers"
+        },
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal Prague 2025 Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal Prague 2025 Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "qc59b",
+    "slug": "fidora",
+    "url": "https://ethglobal.com/showcase/fidora-qc59b",
+    "eventSlug": "prague",
+    "title": "Fidora",
+    "tagline": "Decentralised reputation system that tracks and scores the credibility of X users",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "Fidora",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "uff52",
+    "slug": "dafo",
+    "url": "https://ethglobal.com/showcase/dafo-uff52",
+    "eventSlug": "prague",
+    "title": "DAFO",
+    "tagline": "Decentralized Autonomous Financial Organization (DAO for Meme coins investment)",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DAFO",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "xiq8q",
+    "slug": "cyphershare3",
+    "url": "https://ethglobal.com/showcase/cyphershare3-xiq8q",
+    "eventSlug": "prague",
+    "title": "CypherShare3",
+    "tagline": "Secure, decentralized file exchange between wallets with identity proof via blockchain.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "CypherShare3",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "m2s4i",
+    "slug": "syntheos-atomic-swap",
+    "url": "https://ethglobal.com/showcase/syntheos-atomic-swap-m2s4i",
+    "eventSlug": "prague",
+    "title": "Syntheos Atomic Swap",
+    "tagline": "VaultOS with Atomic Swap with 1inch Fusion+. Breaking down the walls between EVM and Solana.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Syntheos Atomic Swap",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "g19jp",
+    "slug": "gasdash",
+    "url": "https://ethglobal.com/showcase/gasdash-g19jp",
+    "eventSlug": "prague",
+    "title": "GasDash",
+    "tagline": "GasDash—live Hedera fee report; paste account ID, click once, see costs in HBAR + USD",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "GasDash",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "x4rj5",
+    "slug": "easywallet",
+    "url": "https://ethglobal.com/showcase/easywallet-x4rj5",
+    "eventSlug": "prague",
+    "title": "EasyWallet",
+    "tagline": "A beginner-friendly MOBILE web app crypto wallet wrapper with insights, risk tools, and token swaps.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "EasyWallet",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "1wsbv",
+    "slug": "flarex",
+    "url": "https://ethglobal.com/showcase/flarex-1wsbv",
+    "eventSlug": "prague",
+    "title": "FlareX",
+    "tagline": "A sleek DeFi hub for FTSO, FAssets, and RNG with live metrics, staking, and real-world apps.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "FlareX",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "r31vu",
+    "slug": "quantumleap",
+    "url": "https://ethglobal.com/showcase/quantumleap-r31vu",
+    "eventSlug": "prague",
+    "title": "QuantumLeap  ❇️",
+    "tagline": "Automated multi-chain OHCLV data to optimized, risk-adjusted DeFi portfolio suggestions.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf",
+      "if0ri"
+    ],
+    "detail": {
+      "title": "QuantumLeap ❇️",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        },
+        {
+          "sponsor": "1inch",
+          "prizeName": "Utilize 1inch APIs",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "1inch - Utilize 1inch APIs"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "g5xxv",
+    "slug": "revertilo",
+    "url": "https://ethglobal.com/showcase/revertilo-g5xxv",
+    "eventSlug": "prague",
+    "title": "Revertilo",
+    "tagline": "Blockchain debugging tool to simplify the analysis and troubleshooting of transaction reverts",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "Revertilo",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Best use of Blockscout",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Blockscout - Best use of Blockscout 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "eznvs",
+    "slug": "flareenough",
+    "url": "https://ethglobal.com/showcase/flareenough-eznvs",
+    "eventSlug": "prague",
+    "title": "FlareEnough",
+    "tagline": "Event-Based Options Trading Platforme. Options are only traded if your event occurs",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "2ugg8",
+      "8kguf"
+    ],
+    "detail": {
+      "title": "FlareEnough",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Flare Network",
+          "prizeName": "MAIN TRACK: use protocols on Flare blockchain",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Flare Network - MAIN TRACK: use protocols on Flare blockchain 2nd place"
+        },
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "giozt",
+    "slug": "agricult",
+    "url": "https://ethglobal.com/showcase/agricult-giozt",
+    "eventSlug": "prague",
+    "title": "AgriCult",
+    "tagline": "On-chain Dutch auction platform for verified organic producers to sell their goods at fair prices",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AgriCult",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "ii6o8",
+    "slug": "uncle",
+    "url": "https://ethglobal.com/showcase/uncle-ii6o8",
+    "eventSlug": "prague",
+    "title": "Uncle",
+    "tagline": "Excluded from credit? Uncle helps you borrow and grow your score, one payment at a time.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "Uncle",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "mm73p",
+    "slug": "zappmint",
+    "url": "https://ethglobal.com/showcase/zappmint-mm73p",
+    "eventSlug": "prague",
+    "title": "Zappmint",
+    "tagline": "Turn any idea into a tokenized mini app using AI — built, deployed, and shared in seconds.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "Zappmint",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "m7whu",
+    "slug": "gas-analyser",
+    "url": "https://ethglobal.com/showcase/gas-analyser-m7whu",
+    "eventSlug": "prague",
+    "title": "Gas Analyser",
+    "tagline": "A web-app using Blockscout to analyze gas spending, tx patterns & estimate location from activity.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "Gas Analyser",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "rabar",
+    "slug": "tickets",
+    "url": "https://ethglobal.com/showcase/tickets-rabar",
+    "eventSlug": "prague",
+    "title": "Tickets",
+    "tagline": "The end of ticket fraud; event access, reimagined; simple, secure, seamless with World ID.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Tickets",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "25byf",
+    "slug": "ajna",
+    "url": "https://ethglobal.com/showcase/ajna-25byf",
+    "eventSlug": "prague",
+    "title": "Ajna 🧿",
+    "tagline": "Spiritual oracle app using World ID to unlock a unique AI-generated message of consciousness.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "Ajna 🧿",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "75wyr",
+    "slug": "kairos",
+    "url": "https://ethglobal.com/showcase/kairos-75wyr",
+    "eventSlug": "prague",
+    "title": "Kairos",
+    "tagline": "Cross-chain DeFi investing, simplified by AI. No hopping around chains, no missed opportunities.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "2ugg8"
+    ],
+    "detail": {
+      "title": "Kairos",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Flare Network",
+          "prizeName": "MAIN TRACK: use protocols on Flare blockchain",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Flare Network - MAIN TRACK: use protocols on Flare blockchain 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "e0rim",
+    "slug": "gm",
+    "url": "https://ethglobal.com/showcase/gm-e0rim",
+    "eventSlug": "prague",
+    "title": "gm",
+    "tagline": "Terminal based wallet written in Rust with features like smart address book",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf",
+      "if0ri"
+    ],
+    "detail": {
+      "title": "gm",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Best use of Blockscout",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "Blockscout - Best use of Blockscout 3rd place"
+        },
+        {
+          "sponsor": "1inch",
+          "prizeName": "Utilize 1inch APIs",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "1inch - Utilize 1inch APIs"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "gqs8u",
+    "slug": "d-and-ai",
+    "url": "https://ethglobal.com/showcase/d-and-ai-gqs8u",
+    "eventSlug": "prague",
+    "title": "D&AI",
+    "tagline": "A web3 in-chat game inspired by D&D and powered by Hedera blockchain and AI",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "D&AI",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "04v6e",
+    "slug": "proximity",
+    "url": "https://ethglobal.com/showcase/proximity-04v6e",
+    "eventSlug": "prague",
+    "title": "Proximity",
+    "tagline": "A proximity proof, protocol & native app that enables mobile device wireless contract interaction.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "ggpyp"
+    ],
+    "detail": {
+      "title": "Proximity",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Rootstock",
+          "prizeName": "Freestyle Track",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Rootstock - Freestyle Track 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "tz3p2",
+    "slug": "se-2-blockscout",
+    "url": "https://ethglobal.com/showcase/se-2-blockscout-tz3p2",
+    "eventSlug": "prague",
+    "title": "SE-2 + Blockscout",
+    "tagline": "Scaffold-ETH enhanced with Blockscout SDK, showcasing real-time blockchain transaction notification",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "SE-2 + Blockscout",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "2etcf",
+    "slug": "neuralend",
+    "url": "https://ethglobal.com/showcase/neuralend-2etcf",
+    "eventSlug": "prague",
+    "title": "NeuraLend",
+    "tagline": "NeuraLend: micro-lending on Rootstock. Use tRBTC as collateral, borrow wUSDC, keep your Bitcoin",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "NeuraLend",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "ptqmu",
+    "slug": "fundra",
+    "url": "https://ethglobal.com/showcase/fundra-ptqmu",
+    "eventSlug": "prague",
+    "title": "Fundra",
+    "tagline": "Fundra is a blockchain-based app for launching projects and receiving secure, transparent donations.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Fundra",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "pr2yi",
+    "slug": "smart-twaper",
+    "url": "https://ethglobal.com/showcase/smart-twaper-pr2yi",
+    "eventSlug": "prague",
+    "title": "Smart TWAPer",
+    "tagline": "Smart TWAPer splits big swaps into secure, automated trades using 1inch and EIP-7702 smart accounts.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "if0ri"
+    ],
+    "detail": {
+      "title": "Smart TWAPer",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "1inch",
+          "prizeName": "Extend Limit Order Protocol",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "1inch - Extend Limit Order Protocol 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "tu6n1",
+    "slug": "inspectifi",
+    "url": "https://ethglobal.com/showcase/inspectifi-tu6n1",
+    "eventSlug": "prague",
+    "title": "InspectiFI",
+    "tagline": "Ask blockchain questions in plain language and get clear, real-time answers easy to understand!!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf",
+      "if0ri"
+    ],
+    "detail": {
+      "title": "InspectiFI",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        },
+        {
+          "sponsor": "1inch",
+          "prizeName": "Utilize 1inch APIs",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "1inch - Utilize 1inch APIs"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "9kzz0",
+    "slug": "conduct-chat",
+    "url": "https://ethglobal.com/showcase/conduct-chat-9kzz0",
+    "eventSlug": "prague",
+    "title": "conduct.chat",
+    "tagline": "AI workflow orchestrator: natural language → multi-agent blockchain execution with smart contracts",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "8kguf",
+      "fjaae",
+      "bdi3h",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "conduct.chat",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        },
+        {
+          "sponsor": "Flow",
+          "prizeName": "Best Killer App on Flow",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Flow - Best Killer App on Flow 1st place"
+        },
+        {
+          "sponsor": "Hedera",
+          "prizeName": "AI, Agents & Hedera Services",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Hedera - AI, Agents & Hedera Services 2nd place"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal Prague 2025 Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal Prague 2025 Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "6z9qi",
+    "slug": "play-on",
+    "url": "https://ethglobal.com/showcase/play-on-6z9qi",
+    "eventSlug": "prague",
+    "title": "Play On",
+    "tagline": "Play ON is a decentralized app (DApp) that empowers street artists.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Play On",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "5pyj3",
+    "slug": "mind-your-data",
+    "url": "https://ethglobal.com/showcase/mind-your-data-5pyj3",
+    "eventSlug": "prague",
+    "title": "Mind Your Data",
+    "tagline": "AI models training while preserving biometric data ownership and privacy.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Mind Your Data",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "1s1u8",
+    "slug": "propchain",
+    "url": "https://ethglobal.com/showcase/propchain-1s1u8",
+    "eventSlug": "prague",
+    "title": "PropChain",
+    "tagline": "A comprehensive AI-powered rental management system with fractionalized real estate properties",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "PropChain",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "tgfhj",
+    "slug": "circles-subscriptz",
+    "url": "https://ethglobal.com/showcase/circles-subscriptz-tgfhj",
+    "eventSlug": "prague",
+    "title": "Circles Subscriptz",
+    "tagline": "Circles users can now securely, trustlesly & smoothly authorize recurring payments.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "Circles Subscriptz",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "86xvj",
+    "slug": "trudelnik",
+    "url": "https://ethglobal.com/showcase/trudelnik-86xvj",
+    "eventSlug": "prague",
+    "title": "TruDelnik",
+    "tagline": "TruDelník: stake crypto, face escalating odds, cash out anytime or lose all—provably fair on-chain.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "2ugg8",
+      "9zj01",
+      "8kguf"
+    ],
+    "detail": {
+      "title": "TruDelnik",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Flare Network",
+          "prizeName": "MAIN TRACK: use protocols on Flare blockchain",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "Flare Network - MAIN TRACK: use protocols on Flare blockchain 3rd place"
+        },
+        {
+          "sponsor": "Protocol Labs",
+          "prizeName": "Build Fair Data Economy with Filecoin x Akave",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "Protocol Labs - Build Fair Data Economy with Filecoin x Akave 3rd place"
+        },
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Best Blockscout Merits (points) Use Case",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Best Blockscout Merits (points) Use Case"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "g7x4r",
+    "slug": "beavii",
+    "url": "https://ethglobal.com/showcase/beavii-g7x4r",
+    "eventSlug": "prague",
+    "title": "BEAVII",
+    "tagline": "AI ETF Portfolio Management suite that’s target user is influencers, fund managers, & Investors.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf",
+      "fjaae"
+    ],
+    "detail": {
+      "title": "BEAVII",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        },
+        {
+          "sponsor": "Flow",
+          "prizeName": "Best Cross-Chain DeFi on Flow",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Flow - Best Cross-Chain DeFi on Flow 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "2d7ax",
+    "slug": "memedici",
+    "url": "https://ethglobal.com/showcase/memedici-2d7ax",
+    "eventSlug": "prague",
+    "title": "Memedici",
+    "tagline": "Memedici: a metaverse city of AI creators collaborating on art, videos, and digital culture.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "fjaae",
+      "bdi3h"
+    ],
+    "detail": {
+      "title": "Memedici",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Flow",
+          "prizeName": "Best Killer App on Flow",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Flow - Best Killer App on Flow 2nd place"
+        },
+        {
+          "sponsor": "Hedera",
+          "prizeName": "Hedera Overall Prize: AI & Agents or EVM Builder",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Hedera - Hedera Overall Prize: AI & Agents or EVM Builder"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "g8f8m",
+    "slug": "daoscape",
+    "url": "https://ethglobal.com/showcase/daoscape-g8f8m",
+    "eventSlug": "prague",
+    "title": "DAOScape",
+    "tagline": "Privacy-preserving DAO with reputation-based governance using ZKP. Bringing accountability to DAOs.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "DAOScape",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "913v9",
+    "slug": "remote",
+    "url": "https://ethglobal.com/showcase/remote-913v9",
+    "eventSlug": "prague",
+    "title": "Remote",
+    "tagline": "Access DeFi anywhere: Remote enables one-tx access to any protocol from any chain.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "dkzkp",
+      "fjaae"
+    ],
+    "detail": {
+      "title": "Remote",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "LayerZero",
+          "prizeName": "Composability Track",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "LayerZero - Composability Track 1st place"
+        },
+        {
+          "sponsor": "Flow",
+          "prizeName": "Best Cross-Chain DeFi on Flow",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Flow - Best Cross-Chain DeFi on Flow 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "mpzv7",
+    "slug": "bounties",
+    "url": "https://ethglobal.com/showcase/bounties-mpzv7",
+    "eventSlug": "prague",
+    "title": "bounties",
+    "tagline": "zkEmail-verified bug bounty proofs minted as NFT badges on-chain.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "bounties",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "ztc53",
+    "slug": "spqrfi",
+    "url": "https://ethglobal.com/showcase/spqrfi-ztc53",
+    "eventSlug": "prague",
+    "title": "SPQRFi",
+    "tagline": "SPQRFi: AI powered DeFi made easy just connect, deposit, and let smart agents grow your funds.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "SPQRFi",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "ipg12",
+    "slug": "flowfit",
+    "url": "https://ethglobal.com/showcase/flowfit-ipg12",
+    "eventSlug": "prague",
+    "title": "FlowFit",
+    "tagline": "FlowFit , A Healthy Habit Builder App on the Flow Blockchain",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FlowFit",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "9fywu",
+    "slug": "snakeduel",
+    "url": "https://ethglobal.com/showcase/snakeduel-9fywu",
+    "eventSlug": "prague",
+    "title": "SnakeDuel",
+    "tagline": "Real-time snake battles. Challenge your friends, stake money, and the winner takes the full prize!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "SnakeDuel",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "Best Mini App Honorable Mention",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "World - Best Mini App Honorable Mention"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "g7awq",
+    "slug": "mini-jackpot",
+    "url": "https://ethglobal.com/showcase/mini-jackpot-g7awq",
+    "eventSlug": "prague",
+    "title": "Mini Jackpot",
+    "tagline": "Decentralized MiniJackpot using Pyth Entropy for secure, verifiable random winner selection.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Mini Jackpot",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "1yd8i",
+    "slug": "chainomaly",
+    "url": "https://ethglobal.com/showcase/chainomaly-1yd8i",
+    "eventSlug": "prague",
+    "title": "chAInomaly",
+    "tagline": "AI-powered blockchain transaction analyzer and visualizations using Google Gemini and D3.js",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "chAInomaly",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "vpego",
+    "slug": "trustgiveaway",
+    "url": "https://ethglobal.com/showcase/trustgiveaway-vpego",
+    "eventSlug": "prague",
+    "title": "TrustGiveaway",
+    "tagline": "Enable fair and transparent Twitter contests powered by blockchain.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "TrustGiveaway",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "fk6vt",
+    "slug": "accountingone-a1",
+    "url": "https://ethglobal.com/showcase/accountingone-a1-fk6vt",
+    "eventSlug": "prague",
+    "title": "AccountingOne (A1)",
+    "tagline": "AI-powered accounting for freelancers: auto journal entries, crypto tracking, tax-ready reports",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "AccountingOne (A1)",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "nm473",
+    "slug": "streamaid",
+    "url": "https://ethglobal.com/showcase/streamaid-nm473",
+    "eventSlug": "prague",
+    "title": "StreamAid",
+    "tagline": "Make Crypto the First-class Citizen for Live-Stream Donations",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "dkzkp"
+    ],
+    "detail": {
+      "title": "StreamAid",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "LayerZero",
+          "prizeName": "General Prize Track",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "LayerZero - General Prize Track"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "rzpvb",
+    "slug": "panda-trade",
+    "url": "https://ethglobal.com/showcase/panda-trade-rzpvb",
+    "eventSlug": "prague",
+    "title": "Panda Trade",
+    "tagline": "AI-powered multi-token trading based on your risk and interests.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "Panda Trade",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "ipy5d",
+    "slug": "hackerpayoutsbuddy",
+    "url": "https://ethglobal.com/showcase/hackerpayoutsbuddy-ipy5d",
+    "eventSlug": "prague",
+    "title": "HackerPayoutsBuddy",
+    "tagline": "The future of hackathon accountability is here. report, track, and verify hackathon prize payouts.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "bdi3h"
+    ],
+    "detail": {
+      "title": "HackerPayoutsBuddy",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Hedera",
+          "prizeName": "Hedera EVM: Smart Contracts & Cross‑Chain Integrations",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Hedera - Hedera EVM: Smart Contracts & Cross‑Chain Integrations 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "4br4m",
+    "slug": "zktap",
+    "url": "https://ethglobal.com/showcase/zktap-4br4m",
+    "eventSlug": "prague",
+    "title": "ZKTap",
+    "tagline": "I'm building the ‘Apple Pay’ of verified truth — except you’re not paying, you’re proving something.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ZKTap",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "dgund",
+    "slug": "bloxtension",
+    "url": "https://ethglobal.com/showcase/bloxtension-dgund",
+    "eventSlug": "prague",
+    "title": "Bloxtension",
+    "tagline": "Easily navigate addresses, transaction hashes and more on the web using blockscout and 1inch.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "Bloxtension",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "ifqvg",
+    "slug": "coinlaunch",
+    "url": "https://ethglobal.com/showcase/coinlaunch-ifqvg",
+    "eventSlug": "prague",
+    "title": "Coinlaunch",
+    "tagline": "Coinlaunch: the first Tweet launcher for EVM tokens. Launch with a tweet, earn fees. No insiders.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "Coinlaunch",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "bzi3a",
+    "slug": "czechout",
+    "url": "https://ethglobal.com/showcase/czechout-bzi3a",
+    "eventSlug": "prague",
+    "title": "CzechOut",
+    "tagline": "Fastest wallet app where you use face to zkPay and pay without latency.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf",
+      "5wcw4"
+    ],
+    "detail": {
+      "title": "CzechOut",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        },
+        {
+          "sponsor": "Yellow",
+          "prizeName": "Best Use of ERC-7824 and Nitro Protocol Resolve Github Issue",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Yellow - Best Use of ERC-7824 and Nitro Protocol Resolve Github Issue"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "bee0o",
+    "slug": "pythora",
+    "url": "https://ethglobal.com/showcase/pythora-bee0o",
+    "eventSlug": "prague",
+    "title": "Pythora",
+    "tagline": "Pythora: Decentralized agents for secure entropy generation and on-chain Pyth price feed updates.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Pythora",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "qgojw",
+    "slug": "cosmos-rollup",
+    "url": "https://ethglobal.com/showcase/cosmos-rollup-qgojw",
+    "eventSlug": "prague",
+    "title": "Cosmos RollUp",
+    "tagline": "This project comes with an ambitious goal to extent Cosmos hub",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Cosmos RollUp",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "93t7w",
+    "slug": "persona",
+    "url": "https://ethglobal.com/showcase/persona-93t7w",
+    "eventSlug": "prague",
+    "title": "Persona",
+    "tagline": "Persona turns user's on-chain activity to verifiable badges on X, powered by Blockscout and vlayer.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "Persona",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "oeuxc",
+    "slug": "nomad-visa-app",
+    "url": "https://ethglobal.com/showcase/nomad-visa-app-oeuxc",
+    "eventSlug": "prague",
+    "title": "nomad visa app",
+    "tagline": "digital nomad visa application income verification using zkemail",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "nomad visa app",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "jovcz",
+    "slug": "nodistraction",
+    "url": "https://ethglobal.com/showcase/nodistraction-jovcz",
+    "eventSlug": "prague",
+    "title": "NoDistraction",
+    "tagline": "dApp for increasing your productivity which rewards' you as well. To stay motivated and progress.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NoDistraction",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "333a6",
+    "slug": "donnut",
+    "url": "https://ethglobal.com/showcase/donnut-333a6",
+    "eventSlug": "prague",
+    "title": "donnut",
+    "tagline": "Donnut: Send crypto donations across any chain, creators get USDC. Simple, transparent, and sweet!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf",
+      "if0ri"
+    ],
+    "detail": {
+      "title": "donnut",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        },
+        {
+          "sponsor": "1inch",
+          "prizeName": "Extensions for 1inch Cross-chain Swap (Fusion+)",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "1inch - Extensions for 1inch Cross-chain Swap (Fusion+)"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "mzovg",
+    "slug": "eth4estate",
+    "url": "https://ethglobal.com/showcase/eth4estate-mzovg",
+    "eventSlug": "prague",
+    "title": "eth4estate",
+    "tagline": "Eth4Estate is a Web3 real estate platform targeting the Czech market, built as a two-DApp system",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "eth4estate",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "4pwu2",
+    "slug": "average-message",
+    "url": "https://ethglobal.com/showcase/average-message-4pwu2",
+    "eventSlug": "prague",
+    "title": "Average Message",
+    "tagline": "What real people think: As individuals, and as collect groups!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "Average Message",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "wswgx",
+    "slug": "compass",
+    "url": "https://ethglobal.com/showcase/compass-wswgx",
+    "eventSlug": "prague",
+    "title": "Compass",
+    "tagline": "Compass connects verified (g)local issues with builders and bounties at global hackathons",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Compass",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "7q793",
+    "slug": "lexproof",
+    "url": "https://ethglobal.com/showcase/lexproof-7q793",
+    "eventSlug": "prague",
+    "title": "Lexproof",
+    "tagline": "Blockchain email notary - Private, safe and verifiable emails!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "Lexproof",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "d3h05",
+    "slug": "toxel",
+    "url": "https://ethglobal.com/showcase/toxel-d3h05",
+    "eventSlug": "prague",
+    "title": "Toxel",
+    "tagline": "Pixel Battle on Flow blockchain: Draw. Battle. Earn. Own pixels in the Web3 world!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Toxel",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "j3sh3",
+    "slug": "reviews-for-world",
+    "url": "https://ethglobal.com/showcase/reviews-for-world-j3sh3",
+    "eventSlug": "prague",
+    "title": "Reviews for World",
+    "tagline": "Human-only reviews: World ID-verified users can leave real, sybil-resistant business feedback.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Reviews for World",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "tgpfi",
+    "slug": "acrozz-optzkbridge",
+    "url": "https://ethglobal.com/showcase/acrozz-optzkbridge-tgpfi",
+    "eventSlug": "prague",
+    "title": "Acrozz: OptZKBridge",
+    "tagline": "Optimistic ZK Bridge: using a mix of features to achieve Fastest, Cheapest and Safest Bridging",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "92qx9",
+      "ggpyp"
+    ],
+    "detail": {
+      "title": "Acrozz: OptZKBridge",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "vlayer",
+          "prizeName": "Best use of Time Travel OR Teleport",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "vlayer - Best use of Time Travel OR Teleport"
+        },
+        {
+          "sponsor": "Rootstock",
+          "prizeName": "Freestyle Track",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Rootstock - Freestyle Track 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "r4s07",
+    "slug": "onlypass",
+    "url": "https://ethglobal.com/showcase/onlypass-r4s07",
+    "eventSlug": "prague",
+    "title": "OnlyPass",
+    "tagline": "A human-verified ticketing platform leveraging proof of personhood and blockchain-backed tickets.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "OnlyPass",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "ur2df",
+    "slug": "replay",
+    "url": "https://ethglobal.com/showcase/replay-ur2df",
+    "eventSlug": "prague",
+    "title": "Replay",
+    "tagline": "Composable provenance and attribution graph for AI agents—traceable, replayable, and rewardable.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "Replay",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "ksh7t",
+    "slug": "buildahead",
+    "url": "https://ethglobal.com/showcase/buildahead-ksh7t",
+    "eventSlug": "prague",
+    "title": "BuildAhead",
+    "tagline": "AI-powered construction delay predictor with on-chain transparency and cross-chain data oracles.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "BuildAhead",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "0qn4v",
+    "slug": "scorify",
+    "url": "https://ethglobal.com/showcase/scorify-0qn4v",
+    "eventSlug": "prague",
+    "title": "Scorify",
+    "tagline": "Scorify is a challenge app where users create, share, and complete real-world challenges",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Scorify",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "domu6",
+    "slug": "tradeflow",
+    "url": "https://ethglobal.com/showcase/tradeflow-domu6",
+    "eventSlug": "prague",
+    "title": "TradeFlow",
+    "tagline": "Decentralized order system with merit rewards, flash loans, and Pyth price feeds.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "TradeFlow",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "sfp75",
+    "slug": "omnisynth",
+    "url": "https://ethglobal.com/showcase/omnisynth-sfp75",
+    "eventSlug": "prague",
+    "title": "OmniSynth",
+    "tagline": "Cross-chain synth on/offramp using LayerZero + ZK proofs + state channels hub",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "OmniSynth",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "95u82",
+    "slug": "deepthought",
+    "url": "https://ethglobal.com/showcase/deepthought-95u82",
+    "eventSlug": "prague",
+    "title": "DeepThought",
+    "tagline": "DeepThought: AI-powered WhatsApp bot that makes Web3 interactions as easy as chatting with a friend.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "DeepThought",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "vn8bb",
+    "slug": "syndicates",
+    "url": "https://ethglobal.com/showcase/syndicates-vn8bb",
+    "eventSlug": "prague",
+    "title": "Syndicates",
+    "tagline": "Telegram bot for token-gated investing via group voting and automated execution",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "Syndicates",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "dryvi",
+    "slug": "reviews",
+    "url": "https://ethglobal.com/showcase/reviews-dryvi",
+    "eventSlug": "prague",
+    "title": "REVIEWs",
+    "tagline": "A World ID powered review platform for genuine reviews and ratings by authentic humans.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc",
+      "8kguf"
+    ],
+    "detail": {
+      "title": "REVIEWs",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "World",
+          "prizeName": "Best Mini App",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "World - Best Mini App 3rd place"
+        },
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "d4wpw",
+    "slug": "rsk-attestor",
+    "url": "https://ethglobal.com/showcase/rsk-attestor-d4wpw",
+    "eventSlug": "prague",
+    "title": "RSK Attestor",
+    "tagline": "RSK Attestor introduces a new financial primitive: decentralized credit scores",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "RSK Attestor",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "br8mx",
+    "slug": "change-wld",
+    "url": "https://ethglobal.com/showcase/change-wld-br8mx",
+    "eventSlug": "prague",
+    "title": "Change.WLD",
+    "tagline": "Share your petition and be sure that every signature is given by a real human being!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Change.WLD",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "c63vu",
+    "slug": "blumfi",
+    "url": "https://ethglobal.com/showcase/blumfi-c63vu",
+    "eventSlug": "prague",
+    "title": "BLUMFI",
+    "tagline": "A platform offering blockchain-based courses and credentials for lifelong skills.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "BLUMFI",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "3hcfg",
+    "slug": "memora",
+    "url": "https://ethglobal.com/showcase/memora-3hcfg",
+    "eventSlug": "prague",
+    "title": "Memora",
+    "tagline": "Memora transforms personal memories into permanent, immersive Memory NFTs",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "Memora",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "qoqv3",
+    "slug": "rockoffchain",
+    "url": "https://ethglobal.com/showcase/rockoffchain-qoqv3",
+    "eventSlug": "prague",
+    "title": "RockOffChain",
+    "tagline": "A whimsical musical duel judged by machine learning, with rewards handled via state channels.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "RockOffChain",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "mppeg",
+    "slug": "detox-hook",
+    "url": "https://ethglobal.com/showcase/detox-hook-mppeg",
+    "eventSlug": "prague",
+    "title": "Detox-Hook",
+    "tagline": "DetoxHook transforms MEV extraction into LP earnings via Uniswap V4 hooks and Pyth real-time oracles",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "8kguf",
+      "g7h9m",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Detox-Hook",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        },
+        {
+          "sponsor": "Pyth Network",
+          "prizeName": "Most Innovative use of Pyth pull oracle (Price Feeds)",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Pyth Network - Most Innovative use of Pyth pull oracle (Price Feeds) 1st place"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal Prague 2025 Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal Prague 2025 Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "y16d3",
+    "slug": "mcpay-fun",
+    "url": "https://ethglobal.com/showcase/mcpay-fun-y16d3",
+    "eventSlug": "prague",
+    "title": "MCPay.fun",
+    "tagline": "MCPay.fun: Pay-per-use APIs! Leveraging x402 and MCP for a new payment web.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "8kguf",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "MCPay.fun",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal Prague 2025 Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal Prague 2025 Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "haoer",
+    "slug": "verigreen",
+    "url": "https://ethglobal.com/showcase/verigreen-haoer",
+    "eventSlug": "prague",
+    "title": "VeriGreen",
+    "tagline": "Onchain Verification for Climate Truth: linking conservation success with modern technology!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "g7h9m"
+    ],
+    "detail": {
+      "title": "VeriGreen",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Pyth Network",
+          "prizeName": "Pyth Entropy Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Pyth Network - Pyth Entropy Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "5mmxh",
+    "slug": "dao-janny",
+    "url": "https://ethglobal.com/showcase/dao-janny-5mmxh",
+    "eventSlug": "prague",
+    "title": "DAO Janny",
+    "tagline": "DAO Janny is DAO Proposal Task Manager for Delegates to coordinate on proposal execution",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf",
+      "g7h9m"
+    ],
+    "detail": {
+      "title": "DAO Janny",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        },
+        {
+          "sponsor": "Pyth Network",
+          "prizeName": "Pyth Entropy Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Pyth Network - Pyth Entropy Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "1nrct",
+    "slug": "emailbasedvoting",
+    "url": "https://ethglobal.com/showcase/emailbasedvoting-1nrct",
+    "eventSlug": "prague",
+    "title": "emailBasedVoting",
+    "tagline": "Web3 DAO enabling domain-restricted, anonymous voting via ZK email proofs on Base Goerli.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "emailBasedVoting",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "khvzs",
+    "slug": "vank-cliff",
+    "url": "https://ethglobal.com/showcase/vank-cliff-khvzs",
+    "eventSlug": "prague",
+    "title": "Vank Cliff",
+    "tagline": "Vank Cliff - Liquidity Management and Payroll/Vesting System",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "Vank Cliff",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "dko1u",
+    "slug": "credit-swap",
+    "url": "https://ethglobal.com/showcase/credit-swap-dko1u",
+    "eventSlug": "prague",
+    "title": "Credit Swap",
+    "tagline": "Credit Swap helps people buy homes in crypto via peer to peer credit swaps!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "fjaae"
+    ],
+    "detail": {
+      "title": "Credit Swap",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Flow",
+          "prizeName": "Best Killer App on Flow",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "Flow - Best Killer App on Flow 3rd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "nt4bz",
+    "slug": "mailproof-net",
+    "url": "https://ethglobal.com/showcase/mailproof-net-nt4bz",
+    "eventSlug": "prague",
+    "title": "mailproof.net",
+    "tagline": "Anti phishing / blockchain proof. MAIL Proof – Verify with AI, Secured by Chain",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "mailproof.net",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "9qtx7",
+    "slug": "interact",
+    "url": "https://ethglobal.com/showcase/interact-9qtx7",
+    "eventSlug": "prague",
+    "title": "Interact",
+    "tagline": "Automated real-world actions that let you turn crypto into real-world things, through AI agents.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "2ugg8"
+    ],
+    "detail": {
+      "title": "Interact",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Flare Network",
+          "prizeName": "BONUS TRACK: external data source or cross chain application",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Flare Network - BONUS TRACK: external data source or cross chain application"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "ndiey",
+    "slug": "do-nothing",
+    "url": "https://ethglobal.com/showcase/do-nothing-ndiey",
+    "eventSlug": "prague",
+    "title": "Do Nothing",
+    "tagline": "How easy it is to do nothing? Let the AI judge your stillness and earn onchain rewards!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Do Nothing",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "oomhr",
+    "slug": "pomodoki",
+    "url": "https://ethglobal.com/showcase/pomodoki-oomhr",
+    "eventSlug": "prague",
+    "title": "Pomodoki",
+    "tagline": "Pomodoki combines the Pomodoro technique with gamification and a Tamagotchi-style virtual pet",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Pomodoki",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal Prague 2025 Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal Prague 2025 Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "6ukub",
+    "slug": "mivio",
+    "url": "https://ethglobal.com/showcase/mivio-6ukub",
+    "eventSlug": "prague",
+    "title": "mivio",
+    "tagline": "One wallet for instant rewards, cashless payments & real-time analytics at festivals.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "5wcw4"
+    ],
+    "detail": {
+      "title": "mivio",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Yellow",
+          "prizeName": "Best Use of ERC-7824 and Nitro Protocol",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Yellow - Best Use of ERC-7824 and Nitro Protocol 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "819mz",
+    "slug": "anystake",
+    "url": "https://ethglobal.com/showcase/anystake-819mz",
+    "eventSlug": "prague",
+    "title": "AnyStake",
+    "tagline": "🚀 AnyStake: Cross-chain staking dApp—stake any token on any chain, earn rewards everywhere!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AnyStake",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "2ymfv",
+    "slug": "enbanked",
+    "url": "https://ethglobal.com/showcase/enbanked-2ymfv",
+    "eventSlug": "prague",
+    "title": "ENBANKED",
+    "tagline": "A decentralized project where 1.4 billion unbanked can withdraw cash and anyone can become a bank.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "ENBANKED",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "ae3dp",
+    "slug": "zkmed",
+    "url": "https://ethglobal.com/showcase/zkmed-ae3dp",
+    "eventSlug": "prague",
+    "title": "zkMed",
+    "tagline": "Privacy-preserving healthcare claims using vlayer Proofs , ERC-7824 sponsored transactions & USDC",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "zkMed",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "jsbqa",
+    "slug": "wesplit",
+    "url": "https://ethglobal.com/showcase/wesplit-jsbqa",
+    "eventSlug": "prague",
+    "title": "WeSplit",
+    "tagline": "Cross-chain bill splitting app with a focus on user experience.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "if0ri"
+    ],
+    "detail": {
+      "title": "WeSplit",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "1inch",
+          "prizeName": "Utilize 1inch APIs",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "1inch - Utilize 1inch APIs"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "du1qh",
+    "slug": "sharknado-cash",
+    "url": "https://ethglobal.com/showcase/sharknado-cash-du1qh",
+    "eventSlug": "prague",
+    "title": "Sharknado Cash",
+    "tagline": "Like Tornado Cash but more Extreme. Brings Monero Privacy to Ethereum, Ethereum DeFi to Monero",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "zyaqr"
+    ],
+    "detail": {
+      "title": "Sharknado Cash",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Beraborrow",
+          "prizeName": "Best use of the LSP for stabilizing another protocol",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Beraborrow - Best use of the LSP for stabilizing another protocol"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "46g6a",
+    "slug": "propellant",
+    "url": "https://ethglobal.com/showcase/propellant-46g6a",
+    "eventSlug": "prague",
+    "title": "Propellant",
+    "tagline": "Launch tokens for fans via ZK-proofed engagement — boost loyalty, grow your creator economy.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Propellant",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "65n0g",
+    "slug": "no-privacy",
+    "url": "https://ethglobal.com/showcase/no-privacy-65n0g",
+    "eventSlug": "prague",
+    "title": "No Privacy",
+    "tagline": "Demonstrate the potential of leveraging even minimal on-chain data effectively",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "No Privacy",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Best use of Blockscout",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Blockscout - Best use of Blockscout 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "f1gdv",
+    "slug": "karma-proof",
+    "url": "https://ethglobal.com/showcase/karma-proof-f1gdv",
+    "eventSlug": "prague",
+    "title": "Karma Proof",
+    "tagline": "Turning real-world public good into onchain proof and rewards.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "92qx9",
+      "8kguf",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Karma Proof",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "vlayer",
+          "prizeName": "Best use of Email Proofs",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "vlayer - Best use of Email Proofs"
+        },
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Best Blockscout SDK Integration",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Blockscout - Best Blockscout SDK Integration 1st place"
+        },
+        {
+          "sponsor": "ETHGlobal",
+          "prizeName": "ETHGlobal Prague 2025 Finalist",
+          "placement": null,
+          "isFinalist": true,
+          "raw": "ETHGlobal - 🏆 ETHGlobal Prague 2025 Finalist"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "ntb6y",
+    "slug": "poly-block-reaction",
+    "url": "https://ethglobal.com/showcase/poly-block-reaction-ntb6y",
+    "eventSlug": "prague",
+    "title": "Poly-Block-Reaction",
+    "tagline": "Amplifying DNA, governance, and privacy. Bridging bioinformatics to the blockchain.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Poly-Block-Reaction",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "n0cg7",
+    "slug": "tightknit",
+    "url": "https://ethglobal.com/showcase/tightknit-n0cg7",
+    "eventSlug": "prague",
+    "title": "TightKnit",
+    "tagline": "Our goal is to weave meaningful relationships, so that a trace of them may endure forever.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "TightKnit",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "dypc4",
+    "slug": "subscrypt",
+    "url": "https://ethglobal.com/showcase/subscrypt-dypc4",
+    "eventSlug": "prague",
+    "title": "SubsCrypt",
+    "tagline": "SubsCrypt: Private, anonymous on-chain subscription payments via ZK-proofs and EIP-7702 automation.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "SubsCrypt",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "bh8qp",
+    "slug": "onevault",
+    "url": "https://ethglobal.com/showcase/onevault-bh8qp",
+    "eventSlug": "prague",
+    "title": "OneVault",
+    "tagline": "Enables Telegram’s 1 Billion users to earn EVM yields on USDT via a LayerZero-powered TON vault.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "dkzkp"
+    ],
+    "detail": {
+      "title": "OneVault",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "LayerZero",
+          "prizeName": "General Prize Track",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "LayerZero - General Prize Track"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "yfg50",
+    "slug": "cedefire-vault",
+    "url": "https://ethglobal.com/showcase/cedefire-vault-yfg50",
+    "eventSlug": "prague",
+    "title": "CeDeFire Vault",
+    "tagline": "CeDeFire Vault is a non-custodial smart contract help you stake stables, buys assets, earn yield.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CeDeFire Vault",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "7d5nc",
+    "slug": "press-f",
+    "url": "https://ethglobal.com/showcase/press-f-7d5nc",
+    "eventSlug": "prague",
+    "title": "Press F",
+    "tagline": "Tokenize attention. Pay respect to creators. Turn viral tweets into tokens that reward creators.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "Press F",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "dvve0",
+    "slug": "42-email-protocol",
+    "url": "https://ethglobal.com/showcase/42-email-protocol-dvve0",
+    "eventSlug": "prague",
+    "title": "42_Email_Protocol",
+    "tagline": "Verify email authenticity on-chain with vlayer's ZK Email Proofs, ensuring  private interactions",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "42\\_Email\\_Protocol",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "8o49h",
+    "slug": "rightclickexplorer",
+    "url": "https://ethglobal.com/showcase/rightclickexplorer-8o49h",
+    "eventSlug": "prague",
+    "title": "RightClickExplorer",
+    "tagline": "Right-click any wallet to reveal onchain identity, reputation & cross-chain actions.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "RightClickExplorer",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "r4qym",
+    "slug": "bear-market",
+    "url": "https://ethglobal.com/showcase/bear-market-r4qym",
+    "eventSlug": "prague",
+    "title": "Bear Market",
+    "tagline": "A protocol that uses oracles to create synthetic, yield-bearing stock options based on stablecoins",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "zyaqr"
+    ],
+    "detail": {
+      "title": "Bear Market",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Beraborrow",
+          "prizeName": "Best tokenized strategy on CDP positions",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Beraborrow - Best tokenized strategy on CDP positions"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "fey45",
+    "slug": "walletux",
+    "url": "https://ethglobal.com/showcase/walletux-fey45",
+    "eventSlug": "prague",
+    "title": "WalletUX",
+    "tagline": "Ever wondered what wallet has the best UX? I created a wallet rating dashboard for that",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "WalletUX",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "xyuzu",
+    "slug": "fiatnest",
+    "url": "https://ethglobal.com/showcase/fiatnest-xyuzu",
+    "eventSlug": "prague",
+    "title": "FiatNest",
+    "tagline": "A stablecoin-first wallet that feels like a banking app and is so simple, my grandmother can use it",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "FiatNest",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "km8jw",
+    "slug": "syde-fi",
+    "url": "https://ethglobal.com/showcase/syde-fi-km8jw",
+    "eventSlug": "prague",
+    "title": "syde.fi",
+    "tagline": "syde - EVM integration of synthtetic derivatives protocol on ton",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "syde.fi",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "2tfqj",
+    "slug": "tictactoe-on-world",
+    "url": "https://ethglobal.com/showcase/tictactoe-on-world-2tfqj",
+    "eventSlug": "prague",
+    "title": "TicTacToe on World",
+    "tagline": "Play verified-human Tic-Tac-Toe inside World App—powered by World ID in under a minute!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "TicTacToe on World",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "hjhfn",
+    "slug": "cucumber-moped-bot",
+    "url": "https://ethglobal.com/showcase/cucumber-moped-bot-hjhfn",
+    "eventSlug": "prague",
+    "title": "Cucumber Moped Bot",
+    "tagline": "Cross-chain Telegram trading bot you can trade any token across 9 EVM networks with",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf",
+      "if0ri"
+    ],
+    "detail": {
+      "title": "Cucumber Moped Bot",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        },
+        {
+          "sponsor": "1inch",
+          "prizeName": "Utilize 1inch APIs",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "1inch - Utilize 1inch APIs"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "svvf7",
+    "slug": "grass",
+    "url": "https://ethglobal.com/showcase/grass-svvf7",
+    "eventSlug": "prague",
+    "title": "Grass",
+    "tagline": "Grass is a fitness verification platform that uses zkTLS to combine health tracking with community",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "92qx9",
+      "8kguf"
+    ],
+    "detail": {
+      "title": "Grass",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "vlayer",
+          "prizeName": "Best use of Web Proofs",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "vlayer - Best use of Web Proofs"
+        },
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "r0n20",
+    "slug": "oracle-beat",
+    "url": "https://ethglobal.com/showcase/oracle-beat-r0n20",
+    "eventSlug": "prague",
+    "title": "Oracle Beat",
+    "tagline": "Compares oracle data quality & let social layer provide feedback.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf",
+      "g7h9m"
+    ],
+    "detail": {
+      "title": "Oracle Beat",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        },
+        {
+          "sponsor": "Pyth Network",
+          "prizeName": "Most Innovative use of Pyth pull oracle (Price Feeds)",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "Pyth Network - Most Innovative use of Pyth pull oracle (Price Feeds) 3rd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "wtp2s",
+    "slug": "dapp-analytics",
+    "url": "https://ethglobal.com/showcase/dapp-analytics-wtp2s",
+    "eventSlug": "prague",
+    "title": "DApp Analytics",
+    "tagline": "DApp Analytics tool that helps developers track how users interact with their smart contracts",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DApp Analytics",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "t8v71",
+    "slug": "brickfi",
+    "url": "https://ethglobal.com/showcase/brickfi-t8v71",
+    "eventSlug": "prague",
+    "title": "BrickFi",
+    "tagline": "Bricks Fi is a blockchain-based real estate investment platform that helps users grow capital",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "BrickFi",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "aaaef",
+    "slug": "proof-of-habitat",
+    "url": "https://ethglobal.com/showcase/proof-of-habitat-aaaef",
+    "eventSlug": "prague",
+    "title": "Proof of Habitat",
+    "tagline": "Local-first, private, proximity proofs: prove you’re nearby without sharing your location.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Proof of Habitat",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "tp73j",
+    "slug": "cofood",
+    "url": "https://ethglobal.com/showcase/cofood-tp73j",
+    "eventSlug": "prague",
+    "title": "CoFood",
+    "tagline": "CoFood: A community DAO funding food for IRL events with sustainable DeFi yields.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CoFood",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "ib53h",
+    "slug": "larisa-assistant",
+    "url": "https://ethglobal.com/showcase/larisa-assistant-ib53h",
+    "eventSlug": "prague",
+    "title": "Larisa Assistant",
+    "tagline": "AI tool that explains EVM transactions in any human language using onchain metadata and labels.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "Larisa Assistant",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "k30jj",
+    "slug": "mini-vote",
+    "url": "https://ethglobal.com/showcase/mini-vote-k30jj",
+    "eventSlug": "prague",
+    "title": "Mini Vote",
+    "tagline": "Next generation ranked-choice voting via World Mini App to support better democracy",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "Mini Vote",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "y251k",
+    "slug": "pq-kings",
+    "url": "https://ethglobal.com/showcase/pq-kings-y251k",
+    "eventSlug": "prague",
+    "title": "PQ KINGS",
+    "tagline": "Onboard user to AA with wristbands, secure them against Quantum computers with ZKNOX contracts",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PQ KINGS",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "8q4r7",
+    "slug": "trdelnik-ai",
+    "url": "https://ethglobal.com/showcase/trdelnik-ai-8q4r7",
+    "eventSlug": "prague",
+    "title": "trdelnik.ai",
+    "tagline": "Explore Prague with AI-crafted trips that preserve history and match your unique interests! 🏰✨",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "trdelnik.ai",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "2yhi4",
+    "slug": "rizzerve",
+    "url": "https://ethglobal.com/showcase/rizzerve-2yhi4",
+    "eventSlug": "prague",
+    "title": "rizzerve",
+    "tagline": "Treasure-backed token stabilizing market fluctuations impact on savings.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "rizzerve",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "oaaec",
+    "slug": "payworld",
+    "url": "https://ethglobal.com/showcase/payworld-oaaec",
+    "eventSlug": "prague",
+    "title": "Payworld",
+    "tagline": "A simple Ethereum marketplace I built as a Web3 rookie using Scaffold-ETH to learn the basics.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Payworld",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "ek83m",
+    "slug": "jailbreakmart",
+    "url": "https://ethglobal.com/showcase/jailbreakmart-ek83m",
+    "eventSlug": "prague",
+    "title": "Jailbreakmart",
+    "tagline": "LLM jailbreak marketplace - prove you know a jailbreak prompt for a given LLM and sell it.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Jailbreakmart",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "ar81v",
+    "slug": "lending-protocol",
+    "url": "https://ethglobal.com/showcase/lending-protocol-ar81v",
+    "eventSlug": "prague",
+    "title": "Lending Protocol",
+    "tagline": "Multi-purpose real estate tokenisation and trading website.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Lending Protocol",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "7xbri",
+    "slug": "nocena",
+    "url": "https://ethglobal.com/showcase/nocena-7xbri",
+    "eventSlug": "prague",
+    "title": "Nocena",
+    "tagline": "Hearth of my SocialFi #chalenge2earn app - human verification checking completed a challenges",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Nocena",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "s8h2k",
+    "slug": "buy-and-chill",
+    "url": "https://ethglobal.com/showcase/buy-and-chill-s8h2k",
+    "eventSlug": "prague",
+    "title": "Buy and Chill",
+    "tagline": "Innovative Always Up DeFi instrument! Reduces ETH and BTC volatility. Not financial advice. DYOR!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Buy and Chill",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "zu2zs",
+    "slug": "trustbuddy",
+    "url": "https://ethglobal.com/showcase/trustbuddy-zu2zs",
+    "eventSlug": "prague",
+    "title": "TrustBuddy",
+    "tagline": "Trustpilot but for People (Telegram/Twitter/LinkedIn) to reward trust and avoid scammers.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "2ugg8",
+      "8kguf"
+    ],
+    "detail": {
+      "title": "TrustBuddy",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Flare Network",
+          "prizeName": "BONUS TRACK: external data source or cross chain application",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Flare Network - BONUS TRACK: external data source or cross chain application"
+        },
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "7oo3z",
+    "slug": "coinscope",
+    "url": "https://ethglobal.com/showcase/coinscope-7oo3z",
+    "eventSlug": "prague",
+    "title": "coinscope",
+    "tagline": "Real-time onchain token prices, completely decentalized with RPC events",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "coinscope",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "tpwb3",
+    "slug": "chainflash-pro",
+    "url": "https://ethglobal.com/showcase/chainflash-pro-tpwb3",
+    "eventSlug": "prague",
+    "title": "ChainFlash Pro ⚡",
+    "tagline": "ChainFlash Pro is a revolutionary cross-chain high-frequency trading platform",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "5wcw4",
+      "if0ri"
+    ],
+    "detail": {
+      "title": "ChainFlash Pro ⚡",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Yellow",
+          "prizeName": "Best Use of ERC-7824 and Nitro Protocol Resolve Github Issue",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Yellow - Best Use of ERC-7824 and Nitro Protocol Resolve Github Issue"
+        },
+        {
+          "sponsor": "1inch",
+          "prizeName": "Extend Limit Order Protocol",
+          "placement": "3rd place",
+          "isFinalist": false,
+          "raw": "1inch - Extend Limit Order Protocol 3rd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "5bngg",
+    "slug": "cash-out",
+    "url": "https://ethglobal.com/showcase/cash-out-5bngg",
+    "eventSlug": "prague",
+    "title": "cash out",
+    "tagline": "unlocking instant liquidity for freelancers & SMEs using zk powered by vLayer",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "ggpyp"
+    ],
+    "detail": {
+      "title": "cash out",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Rootstock",
+          "prizeName": "Everyday DeFi",
+          "placement": "2nd place",
+          "isFinalist": false,
+          "raw": "Rootstock - Everyday DeFi 2nd place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "6rug4",
+    "slug": "proofs-of-inference",
+    "url": "https://ethglobal.com/showcase/proofs-of-inference-6rug4",
+    "eventSlug": "prague",
+    "title": "Proofs of Inference",
+    "tagline": "Zero-knowledge ML proofs marketplace: request, verify, and pay for private, auditable AI inference.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01",
+      "bdi3h"
+    ],
+    "detail": {
+      "title": "Proofs of Inference",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Protocol Labs",
+          "prizeName": "Build Fair Data Economy with Filecoin x Akave",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Protocol Labs - Build Fair Data Economy with Filecoin x Akave 1st place"
+        },
+        {
+          "sponsor": "Hedera",
+          "prizeName": "Hedera EVM: Smart Contracts & Cross‑Chain Integrations",
+          "placement": "1st place",
+          "isFinalist": false,
+          "raw": "Hedera - Hedera EVM: Smart Contracts & Cross‑Chain Integrations 1st place"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "9etbu",
+    "slug": "peerdos",
+    "url": "https://ethglobal.com/showcase/peerdos-9etbu",
+    "eventSlug": "prague",
+    "title": "PeerDOS",
+    "tagline": "MVP retro terminal inspired app with a unified ui/ux to perform all tasks web3 related",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "PeerDOS",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "pxx3y",
+    "slug": "swaplite",
+    "url": "https://ethglobal.com/showcase/swaplite-pxx3y",
+    "eventSlug": "prague",
+    "title": "SwapLite",
+    "tagline": "A Lite SDK/CLI for cross chain swaps between ethereum chains and solana",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SwapLite",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "m4vgw",
+    "slug": "yellow-fun",
+    "url": "https://ethglobal.com/showcase/yellow-fun-m4vgw",
+    "eventSlug": "prague",
+    "title": "yellow.fun",
+    "tagline": "Faster, cheaper, and EVM-secured alternative for pump.fun, built using ERC7824",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "yellow.fun",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "gnd6n",
+    "slug": "prorosca",
+    "url": "https://ethglobal.com/showcase/prorosca-gnd6n",
+    "eventSlug": "prague",
+    "title": "Prorosca",
+    "tagline": "Peer-to-Peer Lending Circles for Funding Your Next Startup Idea",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "Prorosca",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "8ndt1",
+    "slug": "buzzmint",
+    "url": "https://ethglobal.com/showcase/buzzmint-8ndt1",
+    "eventSlug": "prague",
+    "title": "BuzzMint",
+    "tagline": "AI-powered NFT minting platform with cross-chain swaps and decentralized Swarm storage integration",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "BuzzMint",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "ve6td",
+    "slug": "starkhero",
+    "url": "https://ethglobal.com/showcase/starkhero-ve6td",
+    "eventSlug": "prague",
+    "title": "Starkhero",
+    "tagline": "Gamified journey turning contributors into maintainers with StarkHero achievements!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "8kguf"
+    ],
+    "detail": {
+      "title": "Starkhero",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [
+        {
+          "sponsor": "Blockscout",
+          "prizeName": "Big Blockscout Explorer Pool Prize",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Blockscout - Big Blockscout Explorer Pool Prize"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  },
+  {
+    "id": "kx5an",
+    "slug": "who-do-u-think-ur",
+    "url": "https://ethglobal.com/showcase/who-do-u-think-ur-kx5an",
+    "eventSlug": "prague",
+    "title": "who do u think ur?",
+    "tagline": "Rust implementation of MAYO Signature Scheme (NIST-recommended Quantum Resistant Signature)",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "who do u think ur?",
+      "eventName": "ETHGlobal Prague",
+      "eventSlug": "prague",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:46:48.311Z"
+  }
+]

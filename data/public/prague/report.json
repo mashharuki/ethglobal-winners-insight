@@ -1,0 +1,18 @@
+{
+  "eventSlug": "prague",
+  "startedAt": "2026-12-20T04:46:48.262Z",
+  "finishedAt": "2026-12-20T04:46:48.311Z",
+  "listPages": 7,
+  "cards": 217,
+  "winnerCards": 115,
+  "finalistCards": 9,
+  "detailsRequested": 0,
+  "detailsFetched": 217,
+  "detailsFailed": 0,
+  "prizeLines": 162,
+  "prizeLinesParsed": 162,
+  "prizeParseRate": 1,
+  "creditsConsumed": 0,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}
