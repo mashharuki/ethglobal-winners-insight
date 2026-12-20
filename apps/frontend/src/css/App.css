@@ -315,7 +315,7 @@ small {
   overflow-wrap: anywhere;
   overflow-x: auto;
 }
-.markdown p {
+.markdown > p {
   color: inherit;
   font-size: inherit;
 }
@@ -344,7 +344,7 @@ small {
   text-align: left;
   border-bottom: 1px solid #dddfee;
 }
-.markdown th {
+.markdown :where(table:not(.chart-card table)) th {
   background: #eeedff;
 }
 
