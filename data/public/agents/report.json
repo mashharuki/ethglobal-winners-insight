@@ -1,0 +1,18 @@
+{
+  "eventSlug": "agents",
+  "startedAt": "2026-12-20T04:46:48.380Z",
+  "finishedAt": "2026-12-20T04:46:48.519Z",
+  "listPages": 17,
+  "cards": 517,
+  "winnerCards": 292,
+  "finalistCards": 10,
+  "detailsRequested": 0,
+  "detailsFetched": 517,
+  "detailsFailed": 0,
+  "prizeLines": 368,
+  "prizeLinesParsed": 368,
+  "prizeParseRate": 1,
+  "creditsConsumed": 0,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}
