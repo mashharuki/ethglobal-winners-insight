@@ -3,6 +3,7 @@ import { defineConfig } from "vite";
 
 // https://vite.dev/config/
 export default defineConfig({
+  server: { proxy: { "/v1": "http://127.0.0.1:3000" } },
   devtools: {
     // Remove this `apply` property to enable devtools for build as well
     apply: "serve",
