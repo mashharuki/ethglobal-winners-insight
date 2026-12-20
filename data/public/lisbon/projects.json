@@ -1,0 +1,4724 @@
+[
+  {
+    "id": "fb1zd",
+    "slug": "auto-trading-bot-for-gaming-and-metaverse",
+    "url": "https://ethglobal.com/showcase/auto-trading-bot-for-gaming-and-metaverse-fb1zd",
+    "eventSlug": "lisbon",
+    "title": "Auto trading bot for gaming and metaverse",
+    "tagline": "Introducing our Virtual Trading Assistant! 🎮📈Automate your in-game trading on Uniswap with real-time price analysis. Easy integration with Metamask for a seamless user experience. Earn returns while you play! Built with Kirobo, Uniswap, and Chainlink. #automatedtrading #gaming",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Auto trading bot for gaming and metaverse",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "1hkgr",
+    "slug": "attestations-echo",
+    "url": "https://ethglobal.com/showcase/attestations-echo-1hkgr",
+    "eventSlug": "lisbon",
+    "title": "Attestations Echo",
+    "tagline": "Framework to generate attestations based on cross-chain dataset.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Attestations Echo",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Optimism — Decentralize Our Identities 🗯️"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "ycwfe",
+    "slug": "borrowly",
+    "url": "https://ethglobal.com/showcase/borrowly-ycwfe",
+    "eventSlug": "lisbon",
+    "title": "Borrowly",
+    "tagline": "Borrowly is a fully uncollateralized debt protocol that allows people to borrow funds from their social network, effectively staking their reputation against the loan",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Borrowly",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "jtnwg",
+    "slug": "rabid-dao-casino",
+    "url": "https://ethglobal.com/showcase/rabid-dao-casino-jtnwg",
+    "eventSlug": "lisbon",
+    "title": "Rabid-DAO Casino",
+    "tagline": "Betting on extreme or radical sports has gained significant popularity in recent years.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Rabid-DAO Casino",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "5️⃣ Chainlink — Best Hack"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "vovx4",
+    "slug": "signed-rsvp-and-signature-ceo",
+    "url": "https://ethglobal.com/showcase/signed-rsvp-and-signature-ceo-vovx4",
+    "eventSlug": "lisbon",
+    "title": "Signed.RSVP & Signature.CEO",
+    "tagline": "✍️ Signature Collection & 🎟️ Event RSVP Tooling for all! 🧰",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Signed.RSVP & Signature.CEO",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Worldcoin — Honorable Mentions"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "xu2io",
+    "slug": "nouns-badge-service",
+    "url": "https://ethglobal.com/showcase/nouns-badge-service-xu2io",
+    "eventSlug": "lisbon",
+    "title": "nouns-badge-service",
+    "tagline": "Generate Nouns Avatar as SBT badge to express emotion, and also load Lens handle as a source for Nouns Avatar generation.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "nouns-badge-service",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "h5rs0",
+    "slug": "frenmo",
+    "url": "https://ethglobal.com/showcase/frenmo-h5rs0",
+    "eventSlug": "lisbon",
+    "title": "Frenmo",
+    "tagline": "Request and send any tokens to frens gasless on Polygon and Optimism",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Frenmo",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Polygon — Build on Polygon"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "fhkiy",
+    "slug": "skysafe",
+    "url": "https://ethglobal.com/showcase/skysafe-fhkiy",
+    "eventSlug": "lisbon",
+    "title": "SkySafe",
+    "tagline": "Safe SDK Bubble plugin for No-Code Platform, empowering users to build secure applications effortlessly.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SkySafe",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏃‍♂️ Safe — Runner Up"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "ukz0d",
+    "slug": "safe-stack",
+    "url": "https://ethglobal.com/showcase/safe-stack-ukz0d",
+    "eventSlug": "lisbon",
+    "title": "Safe Stack",
+    "tagline": "Developement of Dollars cost averaging methods (investissement protocol) on gnosis chain. Using Safe and Gelato we will allud to a costumer to invest on a longe periode of time the same amount in order to reduce looses.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Safe Stack",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "qmdmm",
+    "slug": "otherswipe-for-the-otherside",
+    "url": "https://ethglobal.com/showcase/otherswipe-for-the-otherside-qmdmm",
+    "eventSlug": "lisbon",
+    "title": "OtherSwipe for the Otherside",
+    "tagline": "Otherswipe is a fiat to Apecoin gift card store. Buy Apecoins easily without knowing the receiver's wallet address or even knowing what it is. Your purchase is wrapped into coupon code that the receiver can claim Apecoins against.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "OtherSwipe for the Otherside",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Polygon — Build on Polygon",
+        "🌍 Uniswap Foundation — Best Ecosystem Hack",
+        "🥇 ApeCoin DAO — Best Integration",
+        "🏊 Scroll — Deploy a Smart Contract",
+        "5️⃣ Chainlink — Best Hack"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "a8j9w",
+    "slug": "nft-ai-companion",
+    "url": "https://ethglobal.com/showcase/nft-ai-companion-a8j9w",
+    "eventSlug": "lisbon",
+    "title": "NFT AI Companion",
+    "tagline": "AI companion character which is distributed as a Unity package and stored on blockchain",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFT AI Companion",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "👾 MetaMask — Best Hack with Unity"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "gr8jp",
+    "slug": "harmonylens",
+    "url": "https://ethglobal.com/showcase/harmonylens-gr8jp",
+    "eventSlug": "lisbon",
+    "title": "HarmonyLens",
+    "tagline": "Our unique social media platform, built on Lens Protocol, uses AI to analyze emotions from users' posts and creates personalized music. Stored securely on Filecoin, this music enhances user engagement, offering an interactive experience.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "HarmonyLens",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 The Graph — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "taxdo",
+    "slug": "riptide",
+    "url": "https://ethglobal.com/showcase/riptide-taxdo",
+    "eventSlug": "lisbon",
+    "title": "RIPTIDE",
+    "tagline": "RIPTIDE is a protocol for managing the distribution and inflation of digital assets. It ensures that items (NFTs) can grow in value, while making sure that it remains possible for newcomers to acquire rare items.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "RIPTIDE",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 UMA — Best Use",
+        "🏊 Scroll — Deploy a Smart Contract"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "r8yvg",
+    "slug": "web3-game-dev-toolbox",
+    "url": "https://ethglobal.com/showcase/web3-game-dev-toolbox-r8yvg",
+    "eventSlug": "lisbon",
+    "title": "Web3 Game Dev Toolbox",
+    "tagline": "Web3 Game Dev Toolbox is a hassle-free platform and SDK designed specifically for web2 game developers.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Web3 Game Dev Toolbox",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Polygon — Build on Polygon",
+        "🏊 Scroll — Deploy a Smart Contract"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "ikvi9",
+    "slug": "kirei-carbon-credits",
+    "url": "https://ethglobal.com/showcase/kirei-carbon-credits-ikvi9",
+    "eventSlug": "lisbon",
+    "title": "Kirei Carbon Credits",
+    "tagline": "The aim was transfer the carbon credit system onto the blockchain in order to increase transparency, accessability, and market efficiency.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Kirei Carbon Credits",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "gpyyt",
+    "slug": "bribefi",
+    "url": "https://ethglobal.com/showcase/bribefi-gpyyt",
+    "eventSlug": "lisbon",
+    "title": "BribeFi",
+    "tagline": "BribeFi is Safe multisig module that allows governance participants to bribe holders for making votes on their behalf",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "BribeFi",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Polygon — Build on Polygon",
+        "🏆 Uniswap Foundation — Best Innovation"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "4sxe0",
+    "slug": "reco2",
+    "url": "https://ethglobal.com/showcase/reco2-4sxe0",
+    "eventSlug": "lisbon",
+    "title": "RECO2",
+    "tagline": "ReCO2 — your pathway to understand, measure, and offset daily carbon emissions using cryptocurrency using Telegram Web App",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "RECO2",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "ypxcr",
+    "slug": "openions",
+    "url": "https://ethglobal.com/showcase/openions-ypxcr",
+    "eventSlug": "lisbon",
+    "title": "Openions",
+    "tagline": "Openions is a decentralized proof of personhood platform that allows people to reveal their real ideas with the power of anonymity.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Openions",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Worldcoin — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "jej8r",
+    "slug": "openrpc",
+    "url": "https://ethglobal.com/showcase/openrpc-jej8r",
+    "eventSlug": "lisbon",
+    "title": "OpenRPC",
+    "tagline": "A set of open uncensored Ethereum RPCs funded as public goods. And methods to let anyone create more",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "OpenRPC",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 zkBob — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "fp4g3",
+    "slug": "coffin-finance",
+    "url": "https://ethglobal.com/showcase/coffin-finance-fp4g3",
+    "eventSlug": "lisbon",
+    "title": "Coffin Finance",
+    "tagline": "Cof.fin is a decentralized finance (DeFi) platform that enables users to maximize their yield from liquidity mining through automated leveraged yield farming on Uniswap V3 and Aave",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Coffin Finance",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🌍 Uniswap Foundation — Best Ecosystem Hack",
+        "🥈 Aave Grants DAO — Best Use of Aave/GHO",
+        "🏊 The Graph — Pool Prize",
+        "🏊 Scroll — Deploy a Smart Contract"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "aj4k7",
+    "slug": "solveth",
+    "url": "https://ethglobal.com/showcase/solveth-aj4k7",
+    "eventSlug": "lisbon",
+    "title": "SolvETH",
+    "tagline": "SolvETH is a platform where those who are eagered to learn may pose their questions and receive quick and reliable responses by rewarding quality answers with ethereum prizes.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SolvETH",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "jurqf",
+    "slug": "safegate-protocol",
+    "url": "https://ethglobal.com/showcase/safegate-protocol-jurqf",
+    "eventSlug": "lisbon",
+    "title": "SafeGate Protocol",
+    "tagline": "SafeGate is a decentralized parametric insurance protocol that secures users assets against smart contract risk. Users stake tokens for coverage in self-staking or sponsored pools. Valid claims trigger payouts via decentralized governance.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "fp1x1"
+    ],
+    "detail": {
+      "title": "SafeGate Protocol",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Polygon — Build on Polygon",
+        "🥉 UMA — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "sqju3",
+    "slug": "qsound",
+    "url": "https://ethglobal.com/showcase/qsound-sqju3",
+    "eventSlug": "lisbon",
+    "title": "Qsound",
+    "tagline": "A music streaming platform where anyone can sell their songs by token gating them on a flexible subscription basis implemented with on-chain APIs, Data Vaults and zkProofs.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "t3zyt",
+      "pfyco",
+      "yip67"
+    ],
+    "detail": {
+      "title": "Qsound",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 ApeCoin DAO — Best Integration",
+        "🏊 The Graph — Pool Prize",
+        "🏊 Scroll — Deploy a Smart Contract"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "k1dhb",
+    "slug": "filesonic",
+    "url": "https://ethglobal.com/showcase/filesonic-k1dhb",
+    "eventSlug": "lisbon",
+    "title": "Filesonic",
+    "tagline": "Data Marketplace in polygon , on top of IPFS, Lens Protocol and ChainLink1\\\\",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "f8ku2"
+    ],
+    "detail": {
+      "title": "Filesonic",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Polygon — Build on Polygon",
+        "5️⃣ Chainlink — Best Hack"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "84e0i",
+    "slug": "pepehappy-coin",
+    "url": "https://ethglobal.com/showcase/pepehappy-coin-84e0i",
+    "eventSlug": "lisbon",
+    "title": "PepeHappy Coin",
+    "tagline": "My first smart contract deploy. Using this oportunity to learn",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "yip67"
+    ],
+    "detail": {
+      "title": "PepeHappy Coin",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Polygon — Build on Polygon",
+        "🏊 Scroll — Deploy a Smart Contract"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "vcevd",
+    "slug": "solarnode",
+    "url": "https://ethglobal.com/showcase/solarnode-vcevd",
+    "eventSlug": "lisbon",
+    "title": "SolarNode",
+    "tagline": "SolarNode is revolutionizing blockchain operations with a solar-powered multi-chain node that operates sustainably on single-board computers.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "SolarNode",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔟 FVM — Built on Filecoin"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "327mp",
+    "slug": "dca-vault",
+    "url": "https://ethglobal.com/showcase/dca-vault-327mp",
+    "eventSlug": "lisbon",
+    "title": "DCA Vault",
+    "tagline": "Unidirectional permissionless dollar-cost-average (DCA) vault",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DCA Vault",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "9f0xu",
+    "slug": "mose-the-hose",
+    "url": "https://ethglobal.com/showcase/mose-the-hose-9f0xu",
+    "eventSlug": "lisbon",
+    "title": "Mose the Hose",
+    "tagline": "Enable NFT borrowers to self-liquidate if they can't repay their loan.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "2x9jd",
+      "pfyco",
+      "yip67"
+    ],
+    "detail": {
+      "title": "Mose the Hose",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Polygon — Build on Polygon",
+        "🏊 zkBob — Pool Prize",
+        "🥈 The Graph — Best New Subgraph",
+        "🏊 Scroll — Deploy a Smart Contract"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "0riub",
+    "slug": "desci-dao",
+    "url": "https://ethglobal.com/showcase/desci-dao-0riub",
+    "eventSlug": "lisbon",
+    "title": "DeSci DAO",
+    "tagline": "This is a modular stack for architecting DeSci DAOs and a base layer of DeSci DAOs.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "DeSci DAO",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔟 FVM — Built on Filecoin"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "om2n3",
+    "slug": "bacalaha-inheritance-wallet",
+    "url": "https://ethglobal.com/showcase/bacalaha-inheritance-wallet-om2n3",
+    "eventSlug": "lisbon",
+    "title": "Bacalaha - Inheritance Wallet",
+    "tagline": "Bacalaha - wallet that supporting secure and user-friendly feature like Inheritance and session key",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Bacalaha - Inheritance Wallet",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "t7gbs",
+    "slug": "buddy",
+    "url": "https://ethglobal.com/showcase/buddy-t7gbs",
+    "eventSlug": "lisbon",
+    "title": "buddy",
+    "tagline": "A Tinder-style app on Lens for developers to find hackathon partners, using Sismo Connect to prove knowledge and skillsof crypto",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "buddy",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 ETHGlobal Lisbon Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "k0d1e",
+    "slug": "catx",
+    "url": "https://ethglobal.com/showcase/catx-k0d1e",
+    "eventSlug": "lisbon",
+    "title": "CatX",
+    "tagline": "Instant, tradeable, automated catastrophe bonds to help protect the world from natural disasters",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "rmkrz",
+      "9zj01",
+      "4pn9u",
+      "oiv32",
+      "fp1x1",
+      "yip67",
+      "0p5er"
+    ],
+    "detail": {
+      "title": "CatX",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [
+        {
+          "sponsor": "🥇 Neon Foundation",
+          "prizeName": "Best Use",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🥇 Neon Foundation - Best Use"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🏊 Polygon — Build on Polygon",
+        "🏰 Optimism — Deploy on Mainnet",
+        "🔟 FVM — Built on Filecoin",
+        "🥷 MetaMask — 🥇 Built on Linea",
+        "5️⃣ Aave Grants DAO — Built with GHO",
+        "🥇 UMA — Best Use",
+        "🏊 Scroll — Deploy a Smart Contract"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "hv99y",
+    "slug": "designchain",
+    "url": "https://ethglobal.com/showcase/designchain-hv99y",
+    "eventSlug": "lisbon",
+    "title": "DesignChain",
+    "tagline": "DesignChain is a platform where users can share their UX/UI, receive valuable feedback and compete for rewards.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "9zj01",
+      "pfyco",
+      "yip67"
+    ],
+    "detail": {
+      "title": "DesignChain",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Polygon — Build on Polygon",
+        "🔟 FVM — Built on Filecoin",
+        "🏊 The Graph — Pool Prize",
+        "🏊 Scroll — Deploy a Smart Contract"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "u06q4",
+    "slug": "the-open-x-project-attestation",
+    "url": "https://ethglobal.com/showcase/the-open-x-project-attestation-u06q4",
+    "eventSlug": "lisbon",
+    "title": "The Open X Project Attestation",
+    "tagline": "text to fill space text to fill space text to fill space text to fill space",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "The Open X Project Attestation",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "5z044",
+    "slug": "vyper-learnings",
+    "url": "https://ethglobal.com/showcase/vyper-learnings-5z044",
+    "eventSlug": "lisbon",
+    "title": "Vyper Learnings",
+    "tagline": "I took time over the weekend explorering the vyper development cycle, including increasing my understanding of vyper contracts",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Vyper Learnings",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "mchy6",
+    "slug": "graph-navigation-ue5",
+    "url": "https://ethglobal.com/showcase/graph-navigation-ue5-mchy6",
+    "eventSlug": "lisbon",
+    "title": "Graph Navigation UE5",
+    "tagline": "Graph Navigation in Unreal Engine 5, on chains of derived artwork hosted on IPFS via ERC1155 tokens on slice.so",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "pfyco"
+    ],
+    "detail": {
+      "title": "Graph Navigation UE5",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 The Graph — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "nyhur",
+    "slug": "blockleaks",
+    "url": "https://ethglobal.com/showcase/blockleaks-nyhur",
+    "eventSlug": "lisbon",
+    "title": "BlockLeaks",
+    "tagline": "BlockLeaks: Speak the truth anonymously. Leak secrets, with anonymously-certified affiliation, without doxxing your identity. Built with Sismo ZK proofs, truth stored on censorship-resistant Filecoin & hosted on low-cost Gnosis. Truth without compromising whistleblowers' safety.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "BlockLeaks",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔟 FVM — Built on Filecoin"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "0251h",
+    "slug": "uniswap-risk-assessment",
+    "url": "https://ethglobal.com/showcase/uniswap-risk-assessment-0251h",
+    "eventSlug": "lisbon",
+    "title": "Uniswap Risk Assessment",
+    "tagline": "Explore the DeFi landscape with the Uniswap Risk Analysis Dashboard. Compare pools, analyze risk-return ratios, and get personalized recommendations based on your risk preference and timeframe. Dive into pool details with a click. Your DeFi decisions made easier!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "pfyco"
+    ],
+    "detail": {
+      "title": "Uniswap Risk Assessment",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 The Graph — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "n2onx",
+    "slug": "dalign-ai",
+    "url": "https://ethglobal.com/showcase/dalign-ai-n2onx",
+    "eventSlug": "lisbon",
+    "title": "dAlign.ai",
+    "tagline": "Democratizing aligment of superintelligent AI trough decentralized and permissionless Aligment (RLHF) datasets open and free to everyone to participate in making AI systems safe.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "weaax",
+      "pfyco"
+    ],
+    "detail": {
+      "title": "dAlign.ai",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥉 Safe — Best Use",
+        "🥈 The Graph — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "0o7rz",
+    "slug": "lenslend",
+    "url": "https://ethglobal.com/showcase/lenslend-0o7rz",
+    "eventSlug": "lisbon",
+    "title": "lensLend",
+    "tagline": "A protocol that allow creators to leverage their reputation and make it collaterizable.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "2x9jd",
+      "yip67"
+    ],
+    "detail": {
+      "title": "lensLend",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Polygon — Build on Polygon",
+        "🏊 zkBob — Pool Prize",
+        "🏊 Scroll — Deploy a Smart Contract"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "q4ivz",
+    "slug": "minimalens",
+    "url": "https://ethglobal.com/showcase/minimalens-q4ivz",
+    "eventSlug": "lisbon",
+    "title": "minimalens (✂️, ✂️)",
+    "tagline": "Overwhelmed by your cluttered social feed? Too many posts but not enough relevancy? Minimalens to the rescue! We prune your digital jungle with the precision of a bonsai master.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "minimalens (✂️, ✂️)",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "dt36e",
+    "slug": "ai-mechs",
+    "url": "https://ethglobal.com/showcase/ai-mechs-dt36e",
+    "eventSlug": "lisbon",
+    "title": "AI Mechs",
+    "tagline": "Crypto-native access to off-chain AI workers: request AI tasks on Gnosis Chain and get them delivered back to you in no time",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "pfyco"
+    ],
+    "detail": {
+      "title": "AI Mechs",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 The Graph — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "u1389",
+    "slug": "cryptobureau",
+    "url": "https://ethglobal.com/showcase/cryptobureau-u1389",
+    "eventSlug": "lisbon",
+    "title": "CryptoBureau",
+    "tagline": "CryptoBureau: Unlock under-collateralized lending with Zero-Knowledge Proofs. Say goodbye to excessive collateral and embrace a credit scoring system that goes beyond traditional measures. Trustworthy, secure, and inclusive lending for the crypto community.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "3zpxc",
+      "4i0qt",
+      "qy8m3",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "CryptoBureau",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Worldcoin — Pool Prize",
+        "🥇 Sismo — Best Use",
+        "🆔 Polygon — 🥈 Best use of Polygon ID",
+        "🏆 ETHGlobal Lisbon Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "5zvei",
+    "slug": "fuelet-pay",
+    "url": "https://ethglobal.com/showcase/fuelet-pay-5zvei",
+    "eventSlug": "lisbon",
+    "title": "Fuelet Pay",
+    "tagline": "Transfer funds without knowing the recipient's wallet address by creating a unique QR code and sending it to the recipient",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "u7kt2"
+    ],
+    "detail": {
+      "title": "Fuelet Pay",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Fuel — Best on Sway"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "n64ya",
+    "slug": "erc-20-token-on-linea-and-scross",
+    "url": "https://ethglobal.com/showcase/erc-20-token-on-linea-and-scross-n64ya",
+    "eventSlug": "lisbon",
+    "title": "ERC-20 Token on Linea and Scross",
+    "tagline": "Scrollina is the epitome of Meme Coins - Deploying an ERC-20 token on Linea and Scroll - LFG!!!!!!!!!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "yip67"
+    ],
+    "detail": {
+      "title": "ERC-20 Token on Linea and Scross",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Scroll — Deploy a Smart Contract"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "e3ebb",
+    "slug": "ethgpt",
+    "url": "https://ethglobal.com/showcase/ethgpt-e3ebb",
+    "eventSlug": "lisbon",
+    "title": "ETHGPT",
+    "tagline": "A dev tool utilising LLM reasoning, offering a selection of tools and expert assistance for dev tasks. It enables access to real-time data, from search engine outcomes to etherscan smart contract code. It also employs vector embeddings and semantic search to scour documentation.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ETHGPT",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "6z8ub",
+    "slug": "missio-contributors",
+    "url": "https://ethglobal.com/showcase/missio-contributors-6z8ub",
+    "eventSlug": "lisbon",
+    "title": "Missio Contributors",
+    "tagline": "Missio.ai innovates DAO governance with qualitative contributor scores, employing zk proofs for on-chain transparency. The project enhances decentralized decision-making via validated merit.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc",
+      "t3zyt"
+    ],
+    "detail": {
+      "title": "Missio Contributors",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔑 Worldcoin — Best Sign in with App",
+        "🥇 ApeCoin DAO — Best Contribution"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "qppfm",
+    "slug": "guess-noun",
+    "url": "https://ethglobal.com/showcase/guess-noun-qppfm",
+    "eventSlug": "lisbon",
+    "title": "Guess Noun",
+    "tagline": "A \"Guess Who\" game but with Nouns & ELO on the Attestation Station!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Guess Noun",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "g09ok",
+    "slug": "donation-station",
+    "url": "https://ethglobal.com/showcase/donation-station-g09ok",
+    "eventSlug": "lisbon",
+    "title": "Donation Station",
+    "tagline": "Donation Station saves you from high gas fees in the next Gitcoin round by allowing you to donate on your favorite L2.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "qy8m3",
+      "rmkrz",
+      "yip67",
+      "jzpj5",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Donation Station",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Polygon — Build on Polygon",
+        "🏰 Optimism — Deploy on Mainnet",
+        "🏊 Scroll — Deploy a Smart Contract",
+        "🥉 Mantle — Best Use",
+        "🏆 ETHGlobal Lisbon Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "4e5s1",
+    "slug": "cobe-cartesi-order-book-exchange-app-rollup",
+    "url": "https://ethglobal.com/showcase/cobe-cartesi-order-book-exchange-app-rollup-4e5s1",
+    "eventSlug": "lisbon",
+    "title": "COBE - Cartesi Order Book Exchange App Rollup",
+    "tagline": "COBE - an Order Book Exchange that allows inputs from Ethereum but makes the computation off-chain trustlessly via Cartesi Rollups.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "buucz"
+    ],
+    "detail": {
+      "title": "COBE - Cartesi Order Book Exchange App Rollup",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Cartesi — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "q44rz",
+    "slug": "ms-demille",
+    "url": "https://ethglobal.com/showcase/ms-demille-q44rz",
+    "eventSlug": "lisbon",
+    "title": "Ms. Demille",
+    "tagline": "AI -powered assistants for professional creators. Get ready for your close-up",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "Ms. Demille",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Polygon — Build on Polygon"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "282rg",
+    "slug": "quorum-pay",
+    "url": "https://ethglobal.com/showcase/quorum-pay-282rg",
+    "eventSlug": "lisbon",
+    "title": "Quorum Pay",
+    "tagline": "A multisig wallet leveraging aggregated BLS signatures to verify the number of individuals endorsing a transaction.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Quorum Pay",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "y57kv",
+    "slug": "lens-usernames",
+    "url": "https://ethglobal.com/showcase/lens-usernames-y57kv",
+    "eventSlug": "lisbon",
+    "title": "lens-usernames",
+    "tagline": "NFT defining a world username for an account, earned in stake auction",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "lens-usernames",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "xckra",
+    "slug": "localpro",
+    "url": "https://ethglobal.com/showcase/localpro-xckra",
+    "eventSlug": "lisbon",
+    "title": "LocalPro",
+    "tagline": "The LocalPro infrastructure enables global organisations to collaborate with local independent workers, bringing on-chain verification & incentivisation to local offline work.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "qy8m3",
+      "qy8m3",
+      "2x9jd",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "LocalPro",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🆔 Polygon — 🥇 Best use of Polygon ID",
+        "🤝 Polygon — 🥇 Best Public Good with Account Abstraction",
+        "🥉 zkBob — Best Use",
+        "🏆 ETHGlobal Lisbon Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "hs0jk",
+    "slug": "fuel-predicate",
+    "url": "https://ethglobal.com/showcase/fuel-predicate-hs0jk",
+    "eventSlug": "lisbon",
+    "title": "Fuel Predicate",
+    "tagline": "The predicate function checks whether a given transaction meets certain conditions and returns a boolean value indicating whether the conditions are satisfied.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "u7kt2"
+    ],
+    "detail": {
+      "title": "Fuel Predicate",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Fuel — Best dapp"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "bd7is",
+    "slug": "monuments-men",
+    "url": "https://ethglobal.com/showcase/monuments-men-bd7is",
+    "eventSlug": "lisbon",
+    "title": "Monuments Men",
+    "tagline": "Cross-chain NFT ownership verification with identity verification with Worldcoin and Lens, commemorating all of our time together at ETH Global Lisbon by leaving our mark at Convento do Beato",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "Monuments Men",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Worldcoin — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "e9ct5",
+    "slug": "proto",
+    "url": "https://ethglobal.com/showcase/proto-e9ct5",
+    "eventSlug": "lisbon",
+    "title": "proto",
+    "tagline": "Protocol connecting strategists, node runners and LPs to enable decentralised market making.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "026zc",
+      "pfyco"
+    ],
+    "detail": {
+      "title": "proto",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🌍 Uniswap Foundation — Best Ecosystem Hack",
+        "🏊 The Graph — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "ahbut",
+    "slug": "lenschool",
+    "url": "https://ethglobal.com/showcase/lenschool-ahbut",
+    "eventSlug": "lisbon",
+    "title": "Lenschool",
+    "tagline": "Lenschool is a social learning platform built on top of Lens Protocol. Creators can monetize their knowledge by selling video courses. Students can enroll in courses, and connect and collaborate with fellow learners.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc",
+      "vxwti",
+      "fb98y"
+    ],
+    "detail": {
+      "title": "Lenschool",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Worldcoin — Best Use",
+        "🥉 Lens Protocol — Best Use",
+        "🎖 Airstack — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "24y25",
+    "slug": "ypt-your-private-token",
+    "url": "https://ethglobal.com/showcase/ypt-your-private-token-24y25",
+    "eventSlug": "lisbon",
+    "title": "YPT (your private token)",
+    "tagline": "YPT allows you to create a private token. The main reason for that is to create a ecosystem around your business or event with a token with full utility.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "YPT (your private token)",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "2vrwa",
+    "slug": "signaturi",
+    "url": "https://ethglobal.com/showcase/signaturi-2vrwa",
+    "eventSlug": "lisbon",
+    "title": "Signaturi",
+    "tagline": "Signaturi is an open-source protocol and library to create public immutable announcements that can be independently verified. The goal is to protect Web3 participants from malicious actors.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Signaturi",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "gy60f",
+    "slug": "shieldpass",
+    "url": "https://ethglobal.com/showcase/shieldpass-gy60f",
+    "eventSlug": "lisbon",
+    "title": "ShieldPass",
+    "tagline": "ShieldPass is a Blockchain based password manager. Credentials are cyphered and stored on Gnosis Chain. They can be stored, retrieved, modified and deleted from the Gnosis Chain very fast, at any time and with very low fees.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "pfyco"
+    ],
+    "detail": {
+      "title": "ShieldPass",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 The Graph — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "cs506",
+    "slug": "turtleshell",
+    "url": "https://ethglobal.com/showcase/turtleshell-cs506",
+    "eventSlug": "lisbon",
+    "title": "🐢 TurtleShell",
+    "tagline": "TurtleShell brings Smart Contract security on-chain, making it interoperable and setting new standards for security in web3",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "pfyco"
+    ],
+    "detail": {
+      "title": "🐢 TurtleShell",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏰 Optimism — Deploy on Mainnet",
+        "🏊 The Graph — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "r9s54",
+    "slug": "cryptowise-ai",
+    "url": "https://ethglobal.com/showcase/cryptowise-ai-r9s54",
+    "eventSlug": "lisbon",
+    "title": "CryptoWise.AI",
+    "tagline": "CryptoWise is an AI-powered crypto assistant helping you to invest smarter, better, faster, stronger.  It can help you learn about crypto and support you with research on tokens and projects before you invest. What’s more: it can even execute transactions on your behalf.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "pfyco"
+    ],
+    "detail": {
+      "title": "CryptoWise.AI",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Polygon — Build on Polygon",
+        "🥉 The Graph — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "doquk",
+    "slug": "chaingpt-and-accountability-for-ai-agents",
+    "url": "https://ethglobal.com/showcase/chaingpt-and-accountability-for-ai-agents-doquk",
+    "eventSlug": "lisbon",
+    "title": "ChainGPT & accountability for AI agents",
+    "tagline": "Decentralised & verifiable chat AI, backed by the blockchain: a port of Alpaca LLM model leveraging the Cartesi app-specific rollups",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "buucz",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "ChainGPT & accountability for AI agents",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Cartesi — Best Use",
+        "🏆 ETHGlobal Lisbon Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "ihuck",
+    "slug": "detecting-liquidity-pockets-in-uniswap-v3",
+    "url": "https://ethglobal.com/showcase/detecting-liquidity-pockets-in-uniswap-v3-ihuck",
+    "eventSlug": "lisbon",
+    "title": "Detecting Liquidity Pockets in Uniswap V3",
+    "tagline": "Concentrated Liquidity can be frustrating to many, our tool enables LPs to determine which ticks are worth concentrating on.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "026zc"
+    ],
+    "detail": {
+      "title": "Detecting Liquidity Pockets in Uniswap V3",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🛠️ Uniswap Foundation — Best Developer Tooling"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "bz06n",
+    "slug": "select-screen-social",
+    "url": "https://ethglobal.com/showcase/select-screen-social-bz06n",
+    "eventSlug": "lisbon",
+    "title": "Select Screen Social",
+    "tagline": "Dynamic event banner images for lens publications, that update with attendee profile pictures based on NFT claims",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Select Screen Social",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "wsh36",
+    "slug": "alice",
+    "url": "https://ethglobal.com/showcase/alice-wsh36",
+    "eventSlug": "lisbon",
+    "title": "Alice",
+    "tagline": "Alice is a web3 2D game where players guide a girl through societal pressures and inner conflicts. They collect coins for acceptance and mint ALC tokens using a voucher system",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9z8z1"
+    ],
+    "detail": {
+      "title": "Alice",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🤖 Gnosis Chain — Best AI"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "sddk1",
+    "slug": "transparenza",
+    "url": "https://ethglobal.com/showcase/transparenza-sddk1",
+    "eventSlug": "lisbon",
+    "title": "transparenza",
+    "tagline": "Reviews you can trust. Gasless reviews. Decentralized permissionless review registry for ERC20, ERC721 and ERC1155 tokens.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc",
+      "9zj01",
+      "pfyco",
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "transparenza",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Worldcoin — Pool Prize",
+        "🔟 FVM — Built on Filecoin",
+        "🏊 The Graph — Pool Prize",
+        "🤝 Polygon — 🥈 Best Public Good with Account Abstraction"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "26opw",
+    "slug": "cardme",
+    "url": "https://ethglobal.com/showcase/cardme-26opw",
+    "eventSlug": "lisbon",
+    "title": "CardMe",
+    "tagline": "By reading my ETH Global hackathon card with the camera, I can see my wallet id, my profile so far, my on-chain history, etc.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CardMe",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "tn9j2",
+    "slug": "snake3-xyz",
+    "url": "https://ethglobal.com/showcase/snake3-xyz-tn9j2",
+    "eventSlug": "lisbon",
+    "title": "snake3.xyz",
+    "tagline": "Combining several access gating technologies in one. A B2B solution that allows DAPPs to implement all kind of gating mechanisms easier.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "pfyco",
+      "yip67"
+    ],
+    "detail": {
+      "title": "snake3.xyz",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Polygon — Build on Polygon",
+        "🏊 The Graph — Pool Prize",
+        "🏊 Scroll — Deploy a Smart Contract"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "cqbku",
+    "slug": "lens-alfred",
+    "url": "https://ethglobal.com/showcase/lens-alfred-cqbku",
+    "eventSlug": "lisbon",
+    "title": "Lens Alfred",
+    "tagline": "Query all the LENS data in natural language! Discover content, find the accounts to follow, understand your followers!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "yip67"
+    ],
+    "detail": {
+      "title": "Lens Alfred",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Polygon — Build on Polygon",
+        "🏊 Scroll — Deploy a Smart Contract"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "er4sf",
+    "slug": "chainstate",
+    "url": "https://ethglobal.com/showcase/chainstate-er4sf",
+    "eventSlug": "lisbon",
+    "title": "ChainState",
+    "tagline": "ChainState is a no-code tool to help generate position reports for auditors.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "yip67"
+    ],
+    "detail": {
+      "title": "ChainState",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Scroll — Deploy a Smart Contract"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "7ddis",
+    "slug": "prepago",
+    "url": "https://ethglobal.com/showcase/prepago-7ddis",
+    "eventSlug": "lisbon",
+    "title": "Prepago",
+    "tagline": "Scratch-off, disposable prepaid crypto cards for bankless onboarding",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9z8z1",
+      "weaax",
+      "yip67",
+      "e3t1p"
+    ],
+    "detail": {
+      "title": "Prepago",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔐 Gnosis Chain — Best on Safe",
+        "🥈 Safe — Best Use",
+        "🏊 Scroll — Deploy a Smart Contract",
+        "🥇 Nouns DAO — Best Public Infrastructure"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "mcb74",
+    "slug": "tokenbyte",
+    "url": "https://ethglobal.com/showcase/tokenbyte-mcb74",
+    "eventSlug": "lisbon",
+    "title": "TokenByte",
+    "tagline": "Benchmarking of different stake-reward mechanism. Aim is to evaluate and compare the effectiveness of different systems for incentivizing participation and maintaining security in a blockchain network.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "TokenByte",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "y65i4",
+    "slug": "xenonscroll",
+    "url": "https://ethglobal.com/showcase/xenonscroll-y65i4",
+    "eventSlug": "lisbon",
+    "title": "XenOnScroll",
+    "tagline": "XEN is a fair crypto project which is currently deploying 12 blockchains. XEN is based on the ERC20 token standard with a minimum amount of code. There are no pre-minting, hidden doors, admin keys, or origin (OA) wallets.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "yip67"
+    ],
+    "detail": {
+      "title": "XenOnScroll",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Scroll — Deploy a Smart Contract"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "suxdo",
+    "slug": "web3telbot",
+    "url": "https://ethglobal.com/showcase/web3telbot-suxdo",
+    "eventSlug": "lisbon",
+    "title": "web3telbot",
+    "tagline": "Web3telbot is our Telegram bot that is integrated with the Metamask SDK and it allows us to send tokens between accounts within the same chat.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "4pn9u"
+    ],
+    "detail": {
+      "title": "web3telbot",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🦊 MetaMask — Best Use of SDK"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "g69z8",
+    "slug": "nounsmp3",
+    "url": "https://ethglobal.com/showcase/nounsmp3-g69z8",
+    "eventSlug": "lisbon",
+    "title": "NOUNSmp3",
+    "tagline": "Generate AI music - Vote via Lens collect - Nounish style auction of the NFT - use it to store all your music & royalty backed Music NFTs within a ERC-6551 Token bound account!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NOUNSmp3",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "8yozn",
+    "slug": "lenssion",
+    "url": "https://ethglobal.com/showcase/lenssion-8yozn",
+    "eventSlug": "lisbon",
+    "title": "LenSsion",
+    "tagline": "EIP/ERC Fiesta => 6551 x 4337 x 1271 x 712 all partying on Lens! NFTs can now have their own life, write their own history separate from their owner and share it to everyone on Lens with minimal friction.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "yip67"
+    ],
+    "detail": {
+      "title": "LenSsion",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Polygon — Build on Polygon",
+        "🏊 Scroll — Deploy a Smart Contract"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "hap9s",
+    "slug": "privacy-preserving-paymaster",
+    "url": "https://ethglobal.com/showcase/privacy-preserving-paymaster-hap9s",
+    "eventSlug": "lisbon",
+    "title": "Privacy-preserving Paymaster",
+    "tagline": "Paymaster that enables fully private withdrawals from mixers and roll-ups",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "4pn9u",
+      "362vt",
+      "yip67"
+    ],
+    "detail": {
+      "title": "Privacy-preserving Paymaster",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥷 MetaMask — 🥇 Built on Linea",
+        "2️⃣ Ethereum Foundation — Best AA Hack",
+        "🏊 Scroll — Deploy a Smart Contract"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "pfwfz",
+    "slug": "highlight",
+    "url": "https://ethglobal.com/showcase/highlight-pfwfz",
+    "eventSlug": "lisbon",
+    "title": "Highlight",
+    "tagline": "Shining light through the web3 mist! A minimalistic web3 user profile focusing on aggregated insights rather than assets.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "if0ri",
+      "vxwti",
+      "pfyco",
+      "fb98y"
+    ],
+    "detail": {
+      "title": "Highlight",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [
+        {
+          "sponsor": "🎖️ Lens Protocol",
+          "prizeName": "Runner Up",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🎖️ Lens Protocol - Runner Up"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🥉 1inch — Open track",
+        "🏊 The Graph — Pool Prize",
+        "🥈 Airstack — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "m0cr4",
+    "slug": "federated-learning-on-filecoin",
+    "url": "https://ethglobal.com/showcase/federated-learning-on-filecoin-m0cr4",
+    "eventSlug": "lisbon",
+    "title": "Federated Learning on Filecoin",
+    "tagline": "Orchestration tool for running federated learning on data stored on Filecoin",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "Federated Learning on Filecoin",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔟 FVM — Built on Filecoin"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "4od7n",
+    "slug": "almostgm",
+    "url": "https://ethglobal.com/showcase/almostgm-4od7n",
+    "eventSlug": "lisbon",
+    "title": "AlmostGM",
+    "tagline": "app which has a button for posting gm on Lens and that tracks gm count",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AlmostGM",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "yoi1s",
+    "slug": "geist",
+    "url": "https://ethglobal.com/showcase/geist-yoi1s",
+    "eventSlug": "lisbon",
+    "title": "Geist",
+    "tagline": "Send your normie friends some GHO Tokens via WhatsApp, Email or Telegram",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "oiv32",
+      "oiv32"
+    ],
+    "detail": {
+      "title": "Geist",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥉 Aave Grants DAO — Best Use of Aave/GHO",
+        "5️⃣ Aave Grants DAO — Built with GHO"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "svtk2",
+    "slug": "crypto-marketplace",
+    "url": "https://ethglobal.com/showcase/crypto-marketplace-svtk2",
+    "eventSlug": "lisbon",
+    "title": "Crypto MarketPlace",
+    "tagline": "MarketPlace to buy and sell items using web3. The project is a webpage that interacts with a smart contract to store items and sell or mark them as bought.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Crypto MarketPlace",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "cst1r",
+    "slug": "lenstarter",
+    "url": "https://ethglobal.com/showcase/lenstarter-cst1r",
+    "eventSlug": "lisbon",
+    "title": "Lenstarter",
+    "tagline": "A crowdfunded credit line for creators where their reputation is used as collateral on-chain.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "vxwti",
+      "weaax"
+    ],
+    "detail": {
+      "title": "Lenstarter",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [
+        {
+          "sponsor": "🎖️ Lens Protocol",
+          "prizeName": "Runner Up",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🎖️ Lens Protocol - Runner Up"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🏃‍♂️ Safe — Runner Up"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "dez80",
+    "slug": "afterwise",
+    "url": "https://ethglobal.com/showcase/afterwise-dez80",
+    "eventSlug": "lisbon",
+    "title": "Afterwise",
+    "tagline": "Trustless Inheritance Vaults for your loved ones and yourself",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Afterwise",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "xxw99",
+    "slug": "verifreelance",
+    "url": "https://ethglobal.com/showcase/verifreelance-xxw99",
+    "eventSlug": "lisbon",
+    "title": "VeriFreelance",
+    "tagline": "Crypto-Powered Talent Marketplace: Verifying Real Individuals on the Web3",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "VeriFreelance",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "7e8dq",
+    "slug": "eth-auth-levels",
+    "url": "https://ethglobal.com/showcase/eth-auth-levels-7e8dq",
+    "eventSlug": "lisbon",
+    "title": "eth auth levels",
+    "tagline": "Contract to skip \"confirm\" step on metamask. Allows for interactions that don't bother the user, if they're considered \"safe\" enough not to need authorization.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "eth auth levels",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Polygon — Build on Polygon"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "ko8x6",
+    "slug": "tokengpt",
+    "url": "https://ethglobal.com/showcase/tokengpt-ko8x6",
+    "eventSlug": "lisbon",
+    "title": "TokenGPT",
+    "tagline": "Effortlessly vet Web3 investments with our AI-powered web app. Simply input a project's smart contract, and our tool conducts comprehensive due diligence, compiling tokenomics, emission schedules, market analysis and more, in seconds. Ask questions, make informed decisions fast.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "TokenGPT",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "k7mx1",
+    "slug": "equality-token",
+    "url": "https://ethglobal.com/showcase/equality-token-k7mx1",
+    "eventSlug": "lisbon",
+    "title": "Equality Token",
+    "tagline": "Revolutionizing financial equality with Equality Token: The first-ever blockchain-based solution ensuring every individual is born equal in value. Empowering economic opportunities and promoting fairness.. Total supply == world population.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "Equality Token",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Polygon — Build on Polygon"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "d92y6",
+    "slug": "confido",
+    "url": "https://ethglobal.com/showcase/confido-d92y6",
+    "eventSlug": "lisbon",
+    "title": "Confido",
+    "tagline": "A trust marketplace where people can offer their services based on their reputation. Reputation being a lifetime score that cannot be changed and it's tied to a human.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "yip67"
+    ],
+    "detail": {
+      "title": "Confido",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Scroll — Deploy a Smart Contract"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "cahoi",
+    "slug": "fuel-predicate",
+    "url": "https://ethglobal.com/showcase/fuel-predicate-cahoi",
+    "eventSlug": "lisbon",
+    "title": "Fuel Predicate",
+    "tagline": "Fuel Network Predicate that runs limit orders in the order book",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Fuel Predicate",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "vx19x",
+    "slug": "asklens",
+    "url": "https://ethglobal.com/showcase/asklens-vx19x",
+    "eventSlug": "lisbon",
+    "title": "AskLens",
+    "tagline": "AskLens is a social media platform where users can ask questions (both in an identified and anonymous manner) and get answers from other users",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AskLens",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "vqbky",
+    "slug": "lens-tip-bot",
+    "url": "https://ethglobal.com/showcase/lens-tip-bot-vqbky",
+    "eventSlug": "lisbon",
+    "title": "Lens Tip Bot",
+    "tagline": "Lens tip bot is a tip bot built by chatgpt. I would like to state that borders are inhumane and visas should be abolished",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Lens Tip Bot",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "sbo0s",
+    "slug": "legit",
+    "url": "https://ethglobal.com/showcase/legit-sbo0s",
+    "eventSlug": "lisbon",
+    "title": "Legit",
+    "tagline": "Are you legit? Verified personal experiences - collect your work/events/education experiences and let them be verified.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "pfyco",
+      "yip67"
+    ],
+    "detail": {
+      "title": "Legit",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 The Graph — Pool Prize",
+        "🏊 Scroll — Deploy a Smart Contract"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "b4q45",
+    "slug": "communitygiver",
+    "url": "https://ethglobal.com/showcase/communitygiver-b4q45",
+    "eventSlug": "lisbon",
+    "title": "CommunityGiver",
+    "tagline": "Empowering individuals to make a positive impact through charitable contributions and voluntary engagement.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "pfyco"
+    ],
+    "detail": {
+      "title": "CommunityGiver",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 The Graph — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "00wm3",
+    "slug": "selfy",
+    "url": "https://ethglobal.com/showcase/selfy-00wm3",
+    "eventSlug": "lisbon",
+    "title": "Selfy",
+    "tagline": "Selfy is an all-in-one privacy-preserving solution allowing you to create your digital profile by fetching off-chain & on-chains data. This is similar to a passport represented by an evolutive SBT based on the actions performed.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "yip67",
+      "e3t1p"
+    ],
+    "detail": {
+      "title": "Selfy",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Scroll — Deploy a Smart Contract",
+        "🎨 Nouns DAO — Best Artwork Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "jdsrn",
+    "slug": "name-snap",
+    "url": "https://ethglobal.com/showcase/name-snap-jdsrn",
+    "eventSlug": "lisbon",
+    "title": "name-snap",
+    "tagline": "Name-snap is a metamask snap that utilizes an address abstraction protocol to resolve domain names and hex addresses across different chains. This integration serves as a pivotal step towards achieving comprehensive account abstraction and blockchain-based identity solutions.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "4pn9u"
+    ],
+    "detail": {
+      "title": "name-snap",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🫰 MetaMask — Best Snap Hack"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "m8ki4",
+    "slug": "tba-lens",
+    "url": "https://ethglobal.com/showcase/tba-lens-m8ki4",
+    "eventSlug": "lisbon",
+    "title": "TBA 🤝 Lens",
+    "tagline": "Using ERC-6551 to create token bound accounts that makes your Lens identity and history transferable",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "vxwti",
+      "pfyco"
+    ],
+    "detail": {
+      "title": "TBA 🤝 Lens",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [
+        {
+          "sponsor": "🎖️ Lens Protocol",
+          "prizeName": "Runner Up",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🎖️ Lens Protocol - Runner Up"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🏊 The Graph — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "hv2uo",
+    "slug": "reflectdao",
+    "url": "https://ethglobal.com/showcase/reflectdao-hv2uo",
+    "eventSlug": "lisbon",
+    "title": "reflectDAO",
+    "tagline": "Like a mirror shows a reflection of yourself, reflectDAO mirrors a reflection of tokens on each chain that live on the bitcoin blockchain, which acts as the single source of truth",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "4pn9u"
+    ],
+    "detail": {
+      "title": "reflectDAO",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥷 MetaMask — 🥇 Built on Linea"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "0g13u",
+    "slug": "dookies",
+    "url": "https://ethglobal.com/showcase/dookies-0g13u",
+    "eventSlug": "lisbon",
+    "title": "Dookies",
+    "tagline": "Take full control of your cookies with dookies - anonymous, ZKP-based and incentivized data analytics and tracking for all users with better ad personalization at the same time.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "oiv32",
+      "362vt",
+      "4i0qt",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Dookies",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "5️⃣ Aave Grants DAO — Built with GHO",
+        "2️⃣ Ethereum Foundation — Best Ethereum.org Hack",
+        "🏅 Sismo — Best Use for AA",
+        "🏆 ETHGlobal Lisbon Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "teo6u",
+    "slug": "deviouslinker",
+    "url": "https://ethglobal.com/showcase/deviouslinker-teo6u",
+    "eventSlug": "lisbon",
+    "title": "DeviousLinker",
+    "tagline": "DeviousLinker: AI-driven detection of web3 bots & multi-accounts in gaming on Polygon. Offers bot-scores, data subgraph, and cross-platform insights. #Web3Security #AI #PolygonGaming",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "pfyco"
+    ],
+    "detail": {
+      "title": "DeviousLinker",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 The Graph — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "kwu16",
+    "slug": "guvn000r",
+    "url": "https://ethglobal.com/showcase/guvn000r-kwu16",
+    "eventSlug": "lisbon",
+    "title": "Guvn000r",
+    "tagline": "It is a delegation frontend template with siwe, next and tailwind",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Guvn000r",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "c3r77",
+    "slug": "hectango",
+    "url": "https://ethglobal.com/showcase/hectango-c3r77",
+    "eventSlug": "lisbon",
+    "title": "Hectango",
+    "tagline": "A video streaming platform that allows content creators to monetize their content not with ads, but using real time streaming payments (SuperFluid)",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Hectango",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "xck6u",
+    "slug": "return-finance",
+    "url": "https://ethglobal.com/showcase/return-finance-xck6u",
+    "eventSlug": "lisbon",
+    "title": "Return Finance",
+    "tagline": "We enable mass adoption of DeFi by a user-friendly savings app that lets you generate APY on your fiat USD",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Return Finance",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "a7a0r",
+    "slug": "credential-corgi",
+    "url": "https://ethglobal.com/showcase/credential-corgi-a7a0r",
+    "eventSlug": "lisbon",
+    "title": "Credential Corgi",
+    "tagline": "Credential Corgi enables creation of certification standards, issuance of ZKP-compatible certificates, and a request-proof exchange between 3rd parties and credential holders",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "rmkrz",
+      "yip67",
+      "4pn9u",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Credential Corgi",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏰 Optimism — Deploy on Mainnet",
+        "🏊 Scroll — Deploy a Smart Contract",
+        "🥷 MetaMask — 🥈 Built on Linea",
+        "🏆 ETHGlobal Lisbon Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "9aaag",
+    "slug": "ecovote",
+    "url": "https://ethglobal.com/showcase/ecovote-9aaag",
+    "eventSlug": "lisbon",
+    "title": "EcoVote",
+    "tagline": "EcoVote is a decentralized voting platform to gather public consensus worldwide to fight against climate change issues.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "EcoVote",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🧑‍⚖️ Worldcoin — Best Governance App",
+        "🔟 FVM — Built on Filecoin"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "0pv7z",
+    "slug": "green-wallet",
+    "url": "https://ethglobal.com/showcase/green-wallet-0pv7z",
+    "eventSlug": "lisbon",
+    "title": "Green Wallet",
+    "tagline": "An eco-friendly wallet that automatically offsets your carbon footprint in a subscription model.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "rmkrz"
+    ],
+    "detail": {
+      "title": "Green Wallet",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🤝 Polygon — 🥇 Best Public Good with Account Abstraction",
+        "🏰 Optimism — Deploy on Mainnet"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "opaf9",
+    "slug": "1fx",
+    "url": "https://ethglobal.com/showcase/1fx-opaf9",
+    "eventSlug": "lisbon",
+    "title": "1fx",
+    "tagline": "Decentralized forex trading with up to 30x leveraging built with Aave and 1inch.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "if0ri",
+      "oiv32"
+    ],
+    "detail": {
+      "title": "1fx",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Polygon — Build on Polygon",
+        "🥇 1inch — Open Track",
+        "🥇 Aave Grants DAO — Best Use of Aave/GHO"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "scxtf",
+    "slug": "threshold",
+    "url": "https://ethglobal.com/showcase/threshold-scxtf",
+    "eventSlug": "lisbon",
+    "title": "Threshold",
+    "tagline": "Threshold-based grant lotteries for public goods funding with sybil resistance",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Threshold",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "z84fw",
+    "slug": "zero-sybilness-drop",
+    "url": "https://ethglobal.com/showcase/zero-sybilness-drop-z84fw",
+    "eventSlug": "lisbon",
+    "title": "Zero Sybilness Drop",
+    "tagline": "Zero Sybilness Drop: a token claim system ensuring privacy, fairness, and curbing Sybil attacks. Showcasing a gated airdrop to GHO holders, employing Sismo for multi-address, multi-chain ID. Improving airdrop effectiveness by ensuring fair distribution.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "4i0qt"
+    ],
+    "detail": {
+      "title": "Zero Sybilness Drop",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏅 Sismo — Best Use for Sybil resistance"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "g59s1",
+    "slug": "tiny-vault",
+    "url": "https://ethglobal.com/showcase/tiny-vault-g59s1",
+    "eventSlug": "lisbon",
+    "title": "Tiny Vault",
+    "tagline": "A decentralized platform where parents teach kids financial literacy. Load your child's wallet and monitor their progress, while kids learn about spending, saving, staking and earning tokens. Smart contracts incentivize learning, and blockchain tech ensures transparency.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Tiny Vault",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "mpnfr",
+    "slug": "rupper20",
+    "url": "https://ethglobal.com/showcase/rupper20-mpnfr",
+    "eventSlug": "lisbon",
+    "title": "RUPPER20",
+    "tagline": "An OP bedrock stack to create rollups for ONLY P2P transfers of an ERC20 token is used as the native asset as in the rollup.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz"
+    ],
+    "detail": {
+      "title": "RUPPER20",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Optimism — Hack the Stack ⛏️"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "59u08",
+    "slug": "quest-wallet",
+    "url": "https://ethglobal.com/showcase/quest-wallet-59u08",
+    "eventSlug": "lisbon",
+    "title": "Quest Wallet",
+    "tagline": "QuestWallet is a smart contract wallet (ERC4337) that provides gasless transactions in exchange for completing a quest. A quest can be completing a quiz,  watching a short video, reading a blog article, retweeting an article… Quests and gas are provided by sponsors.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "rmkrz",
+      "weaax",
+      "yip67"
+    ],
+    "detail": {
+      "title": "Quest Wallet",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Polygon — Build on Polygon",
+        "🏰 Optimism — Deploy on Mainnet",
+        "🎖️ Safe — Best Use 4th Place",
+        "🏊 Scroll — Deploy a Smart Contract"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "dcvrj",
+    "slug": "influlenser",
+    "url": "https://ethglobal.com/showcase/influlenser-dcvrj",
+    "eventSlug": "lisbon",
+    "title": "InfluLENSer",
+    "tagline": "InfluLenser is an all-in-one platform for hiring Lens influencers to promote your brand.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "vxwti",
+      "pfyco"
+    ],
+    "detail": {
+      "title": "InfluLENSer",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Lens Protocol — Best Use",
+        "🏊 The Graph — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "bn6hv",
+    "slug": "libree",
+    "url": "https://ethglobal.com/showcase/libree-bn6hv",
+    "eventSlug": "lisbon",
+    "title": "Libree",
+    "tagline": "DAO treasury as Credit Delegator in AAVE and Liquidity Provider in Uniswap",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Libree",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "cgnb3",
+    "slug": "prank-wallet",
+    "url": "https://ethglobal.com/showcase/prank-wallet-cgnb3",
+    "eventSlug": "lisbon",
+    "title": "Prank Wallet",
+    "tagline": "A crypto wallet for developers and power users: simulate anything, locally, instantly",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "if0ri",
+      "026zc",
+      "pfyco",
+      "fb98y"
+    ],
+    "detail": {
+      "title": "Prank Wallet",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 1inch — Open Track",
+        "🛠️ Uniswap Foundation — Best Developer Tooling",
+        "🏊 The Graph — Pool Prize",
+        "🥉 Airstack — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "dy3cx",
+    "slug": "desave",
+    "url": "https://ethglobal.com/showcase/desave-dy3cx",
+    "eventSlug": "lisbon",
+    "title": "DeSave",
+    "tagline": "DeSave - A Public Goods Funding Dapp for Local Area Development.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "pfyco",
+      "yip67"
+    ],
+    "detail": {
+      "title": "DeSave",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Polygon — Build on Polygon",
+        "🏊 The Graph — Pool Prize",
+        "🏊 Scroll — Deploy a Smart Contract"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "1m29v",
+    "slug": "abinitio",
+    "url": "https://ethglobal.com/showcase/abinitio-1m29v",
+    "eventSlug": "lisbon",
+    "title": "ABINITIO",
+    "tagline": "Platform that provides funding for developers to attend in person hackathons.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "pfyco",
+      "yip67"
+    ],
+    "detail": {
+      "title": "ABINITIO",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏰 Optimism — Deploy on Mainnet",
+        "🏊 The Graph — Pool Prize",
+        "🏊 Scroll — Deploy a Smart Contract"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "kk2y0",
+    "slug": "licensing-protocol",
+    "url": "https://ethglobal.com/showcase/licensing-protocol-kk2y0",
+    "eventSlug": "lisbon",
+    "title": "Licensing Protocol",
+    "tagline": "SoftLink is a software licensing solution that leverages the security and decentralization offered by Web3. By representing licenses as NFTs, we garantee full ownership and seamless integration with the existing blockchain ecosystem.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Licensing Protocol",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "ye28z",
+    "slug": "lens-filter",
+    "url": "https://ethglobal.com/showcase/lens-filter-ye28z",
+    "eventSlug": "lisbon",
+    "title": "Lens Filter",
+    "tagline": "Application to filter Lens profiles that are holders of ApeCoin or the Nouns NFT Collection.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Lens Filter",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "i177x",
+    "slug": "coinvest",
+    "url": "https://ethglobal.com/showcase/coinvest-i177x",
+    "eventSlug": "lisbon",
+    "title": "coinvest",
+    "tagline": "A decentralized platform to acquire fractional ownership of real estate with the goal of democratizing access to property investment for people of all incomes and directing more funds towards property construction.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "coinvest",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "p2ba2",
+    "slug": "bob-is-safe",
+    "url": "https://ethglobal.com/showcase/bob-is-safe-p2ba2",
+    "eventSlug": "lisbon",
+    "title": "Bob is Safe",
+    "tagline": "Safe smart account module to allow anonymous payments through zkBob protocol",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "2x9jd"
+    ],
+    "detail": {
+      "title": "Bob is Safe",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 zkBob — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "ze5mb",
+    "slug": "opti-mystic",
+    "url": "https://ethglobal.com/showcase/opti-mystic-ze5mb",
+    "eventSlug": "lisbon",
+    "title": "Opti-mystic",
+    "tagline": "A discovery service to find optimistic rollups and run their nodes in 4 steps",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz"
+    ],
+    "detail": {
+      "title": "Opti-mystic",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Optimism — Hack the Stack ⛏️"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "1d8ni",
+    "slug": "anoncard",
+    "url": "https://ethglobal.com/showcase/anoncard-1d8ni",
+    "eventSlug": "lisbon",
+    "title": "AnonCard",
+    "tagline": "AnonCard is a \"business card\" shape solution for the new emerging world of crypto and metaverse.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AnonCard",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "vqzxj",
+    "slug": "yubicastle",
+    "url": "https://ethglobal.com/showcase/yubicastle-vqzxj",
+    "eventSlug": "lisbon",
+    "title": "YubiCastle",
+    "tagline": "Secure your crypto assets with a tiny YubiKey using EdDSA/Ed25519",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "yip67"
+    ],
+    "detail": {
+      "title": "YubiCastle",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Scroll — Deploy a Smart Contract"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "c2iuh",
+    "slug": "lens-map",
+    "url": "https://ethglobal.com/showcase/lens-map-c2iuh",
+    "eventSlug": "lisbon",
+    "title": "Lens Map",
+    "tagline": "Collecting NFTs that are around the world by using Lens protocol.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Lens Map",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "rpcws",
+    "slug": "guardian-oracle-keeper-protocol",
+    "url": "https://ethglobal.com/showcase/guardian-oracle-keeper-protocol-rpcws",
+    "eventSlug": "lisbon",
+    "title": "Guardian Oracle-Keeper Protocol",
+    "tagline": "Novel on-chain Keeper protocol which reacts upon price actions immediately, within the same transaction.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "026zc",
+      "oiv32",
+      "yip67",
+      "0p5er",
+      "jzpj5"
+    ],
+    "detail": {
+      "title": "Guardian Oracle-Keeper Protocol",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [
+        {
+          "sponsor": "🥈 Neon Foundation",
+          "prizeName": "Best Use",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🥈 Neon Foundation - Best Use"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🏊 Polygon — Build on Polygon",
+        "🛠️ Uniswap Foundation — Best Developer Tooling",
+        "5️⃣ Aave Grants DAO — Built with GHO",
+        "🏊 Scroll — Deploy a Smart Contract",
+        "🥇 Mantle — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "rbutt",
+    "slug": "upstar",
+    "url": "https://ethglobal.com/showcase/upstar-rbutt",
+    "eventSlug": "lisbon",
+    "title": "upstar",
+    "tagline": "By holding membership NFTs, you're not just part of an exclusive club, but you're also building an emotional bond with content creators. You can enjoy monthly subscriptions, rewards, and task level-up mechanisms.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "yip67"
+    ],
+    "detail": {
+      "title": "upstar",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏰 Optimism — Deploy on Mainnet",
+        "🏊 Scroll — Deploy a Smart Contract"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "8fy2i",
+    "slug": "zap-network",
+    "url": "https://ethglobal.com/showcase/zap-network-8fy2i",
+    "eventSlug": "lisbon",
+    "title": "Zap Network",
+    "tagline": "The Zap Network is a decentralized market for electricity trading. Users can leverage the Zap network to get the best electricity prices.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "pfyco",
+      "yip67"
+    ],
+    "detail": {
+      "title": "Zap Network",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 The Graph — Pool Prize",
+        "🏊 Scroll — Deploy a Smart Contract"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "ksfb0",
+    "slug": "the-cashback-sdk",
+    "url": "https://ethglobal.com/showcase/the-cashback-sdk-ksfb0",
+    "eventSlug": "lisbon",
+    "title": "The Cashback SDK",
+    "tagline": "The Web3 Cashback SDK that allows developers to encode user journeys in their smart contract and reward the users who successfully execute them.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "The Cashback SDK",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Worldcoin — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "7xxe6",
+    "slug": "cartenix",
+    "url": "https://ethglobal.com/showcase/cartenix-7xxe6",
+    "eventSlug": "lisbon",
+    "title": "cartenix",
+    "tagline": "A Proof of concept allowing you to run Nix builds inside the Cartesi virtual machine leveraging the Nix reproducible build system",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "buucz"
+    ],
+    "detail": {
+      "title": "cartenix",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Cartesi — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "hku8p",
+    "slug": "lucky-fren",
+    "url": "https://ethglobal.com/showcase/lucky-fren-hku8p",
+    "eventSlug": "lisbon",
+    "title": "Lucky Fren",
+    "tagline": "A raffle module for the Follow and Collect actions of the Lens protocol",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "vxwti"
+    ],
+    "detail": {
+      "title": "Lucky Fren",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Lens Protocol — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "vj7yf",
+    "slug": "flow-of-funds",
+    "url": "https://ethglobal.com/showcase/flow-of-funds-vj7yf",
+    "eventSlug": "lisbon",
+    "title": "Flow of Funds",
+    "tagline": "We create an app to display how money flows on Ethereum. This makes it easier for everyone to understand how money moves.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Flow of Funds",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "6ywi8",
+    "slug": "peermatch",
+    "url": "https://ethglobal.com/showcase/peermatch-6ywi8",
+    "eventSlug": "lisbon",
+    "title": "Peermatch",
+    "tagline": "Tinder, but to find you a peer, co-founder, mentor or team to hack with",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc",
+      "rmkrz",
+      "pfyco"
+    ],
+    "detail": {
+      "title": "Peermatch",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Worldcoin — Pool Prize",
+        "🥈 Optimism — Decentralize Our Identities 🗯️",
+        "🏊 The Graph — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "fi4bo",
+    "slug": "lice",
+    "url": "https://ethglobal.com/showcase/lice-fi4bo",
+    "eventSlug": "lisbon",
+    "title": "$lice",
+    "tagline": "$lice is a fast, free and frictionless P2P crypto payments dapp. It leverages account abstraction to allow for gasless transactions. Pay, get paid, and split bills in crypto using just a phone number. Because day-to-day crypto payments should be a piece of cake! 🍰",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "weaax",
+      "yip67"
+    ],
+    "detail": {
+      "title": "$lice",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Polygon — Build on Polygon",
+        "🥇 Safe — Best Use",
+        "🏊 Scroll — Deploy a Smart Contract"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "bqr10",
+    "slug": "oculto",
+    "url": "https://ethglobal.com/showcase/oculto-bqr10",
+    "eventSlug": "lisbon",
+    "title": "Oculto",
+    "tagline": "Pay and unlock content, in a private way, directly with your Lens account. Pay back your friends, donate without censorship, and pay for private unlockable content, anonymously with ZkBob.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "2x9jd",
+      "yip67"
+    ],
+    "detail": {
+      "title": "Oculto",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Polygon — Build on Polygon",
+        "🥈 zkBob — Best Use",
+        "🏊 Scroll — Deploy a Smart Contract"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "o33gh",
+    "slug": "self-sovereign-individuals",
+    "url": "https://ethglobal.com/showcase/self-sovereign-individuals-o33gh",
+    "eventSlug": "lisbon",
+    "title": "Self Sovereign Individuals",
+    "tagline": "Improving ETH Global registration process, using Polygon ID credentials for verifiable on-chain POAP reputation score",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "Self Sovereign Individuals",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🆔 Polygon — 🥉 Best use of Polygon ID"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "auxsn",
+    "slug": "green-pluto",
+    "url": "https://ethglobal.com/showcase/green-pluto-auxsn",
+    "eventSlug": "lisbon",
+    "title": "Green-Pluto",
+    "tagline": "A social hybrid betting-trading game where AI trading algos compete for profit and users bet on algos",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "2x9jd",
+      "pfyco",
+      "yip67"
+    ],
+    "detail": {
+      "title": "Green-Pluto",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Polygon — Build on Polygon",
+        "🏊 zkBob — Pool Prize",
+        "🏊 The Graph — Pool Prize",
+        "🏊 Scroll — Deploy a Smart Contract"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "hf435",
+    "slug": "wingwallet-point-of-sale-crypto-payment",
+    "url": "https://ethglobal.com/showcase/wingwallet-point-of-sale-crypto-payment-hf435",
+    "eventSlug": "lisbon",
+    "title": "WingWallet - point-of-sale crypto payment",
+    "tagline": "Introducing our smart wallet - the ultimate solution for seamless crypto transactions! With our point-of-sale crypto payment app, users can easily make purchases using their crypto wallet.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "weaax",
+      "yip67"
+    ],
+    "detail": {
+      "title": "WingWallet - point-of-sale crypto payment",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Polygon — Build on Polygon",
+        "🏃‍♂️ Safe — Runner Up",
+        "🏊 Scroll — Deploy a Smart Contract"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "jkaja",
+    "slug": "web3-gpt4",
+    "url": "https://ethglobal.com/showcase/web3-gpt4-jkaja",
+    "eventSlug": "lisbon",
+    "title": "web3-gpt4",
+    "tagline": "Web3 GPT-4 simplifies smart contract deployment. Users input Solidity code into the Chat GPT interface, select an EVM-compatible blockchain, and the tool handles the rest. It's a user-friendly, interactive asset for blockchain development.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "yip67",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "web3-gpt4",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Scroll — Deploy a Smart Contract",
+        "🏆 ETHGlobal Lisbon Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "poof9",
+    "slug": "splashx",
+    "url": "https://ethglobal.com/showcase/splashx-poof9",
+    "eventSlug": "lisbon",
+    "title": "SplashX",
+    "tagline": "Do you love Anime?  Yes!   Do you make your own Anime?   No!  It takes too long.   Introducing SplashX.    Join a community of super-powered storytellers using AI to turn their ideas into Anime NFTs.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "yip67"
+    ],
+    "detail": {
+      "title": "SplashX",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Scroll — Deploy a Smart Contract"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "hjfj3",
+    "slug": "treasurydao",
+    "url": "https://ethglobal.com/showcase/treasurydao-hjfj3",
+    "eventSlug": "lisbon",
+    "title": "TreasuryDAO",
+    "tagline": "Treasury DAO is a foundational toolkit for on-chain treasury management in any existing DAO.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "026zc",
+      "oiv32",
+      "pfyco",
+      "f8ku2"
+    ],
+    "detail": {
+      "title": "TreasuryDAO",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🌍 Uniswap Foundation — Best Ecosystem Hack",
+        "5️⃣ Aave Grants DAO — Built with GHO",
+        "🥇 The Graph — Best New Subgraph",
+        "5️⃣ Chainlink — Best Hack"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "5v62r",
+    "slug": "omoide-for-your-beloved-ones",
+    "url": "https://ethglobal.com/showcase/omoide-for-your-beloved-ones-5v62r",
+    "eventSlug": "lisbon",
+    "title": "Omoide - for your beloved ones",
+    "tagline": "Send messages to loved ones, recorded on-chain for irrevocable access. Omoide boosts security with extra encryption, decoded via an NFC tag on their gift.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "rmkrz",
+      "2x9jd",
+      "yip67"
+    ],
+    "detail": {
+      "title": "Omoide - for your beloved ones",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Polygon — Build on Polygon",
+        "🏰 Optimism — Deploy on Mainnet",
+        "🏊 zkBob — Pool Prize",
+        "🏊 Scroll — Deploy a Smart Contract"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "4ygp5",
+    "slug": "teasr",
+    "url": "https://ethglobal.com/showcase/teasr-4ygp5",
+    "eventSlug": "lisbon",
+    "title": "Teasr",
+    "tagline": "Teasr is a web3 crowdfunding platform that lets video creators bootstrap financing and fans for their productions.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "vxwti"
+    ],
+    "detail": {
+      "title": "Teasr",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [
+        {
+          "sponsor": "🎖️ Lens Protocol",
+          "prizeName": "Runner Up",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🎖️ Lens Protocol - Runner Up"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "60vj1",
+    "slug": "grafan4w3b3",
+    "url": "https://ethglobal.com/showcase/grafan4w3b3-60vj1",
+    "eventSlug": "lisbon",
+    "title": "Grafan4W3b3",
+    "tagline": "Grafana plugin to ingest on/off-chain data from a dapp and displays it in a Grafana dashboard",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Grafan4W3b3",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "nmrp7",
+    "slug": "piggy-faucet",
+    "url": "https://ethglobal.com/showcase/piggy-faucet-nmrp7",
+    "eventSlug": "lisbon",
+    "title": "Piggy Faucet",
+    "tagline": "Developers may struggle to obtain test tokens from various networks. Piggy Faucet addresses this by providing a Chrome extension for devs & end-users to explore testnets. It enables claiming tokens from multiple networks via a unified interface, streamlining the process",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "yip67"
+    ],
+    "detail": {
+      "title": "Piggy Faucet",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Polygon — Build on Polygon",
+        "🏊 Scroll — Deploy a Smart Contract"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "ho5mq",
+    "slug": "natural-chain-ai-toolkit-for-the-blockchain",
+    "url": "https://ethglobal.com/showcase/natural-chain-ai-toolkit-for-the-blockchain-ho5mq",
+    "eventSlug": "lisbon",
+    "title": "Natural Chain - AI Toolkit for the Blockchain",
+    "tagline": "NaturalChain is an AI Toolkit that empowers users to interact with the EVM ecosystem using natural language, facilitating tasks such as the creation and deployment of Smart Contracts, querying subgraphs from The Graph, or using the JSON-RPC API.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "9z8z1",
+      "rmkrz",
+      "pfyco",
+      "yip67",
+      "0p5er",
+      "jzpj5",
+      "4pn9u"
+    ],
+    "detail": {
+      "title": "Natural Chain - AI Toolkit for the Blockchain",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [
+        {
+          "sponsor": "🥉 Neon Foundation",
+          "prizeName": "Best Use",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🥉 Neon Foundation - Best Use"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🏊 Polygon — Build on Polygon",
+        "🥇 Gnosis Chain — Best Use",
+        "🏰 Optimism — Deploy on Mainnet",
+        "🏊 The Graph — Pool Prize",
+        "🏊 Scroll — Deploy a Smart Contract",
+        "🥈 Mantle — Best Use",
+        "🥷 MetaMask — 🥈 Built on Linea"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "dpqnf",
+    "slug": "gspot",
+    "url": "https://ethglobal.com/showcase/gspot-dpqnf",
+    "eventSlug": "lisbon",
+    "title": "GSpot",
+    "tagline": "The Hotspot 4G/5G for telecom network, connect seamless to a new network and enjoy pay as you go data.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc",
+      "yip67"
+    ],
+    "detail": {
+      "title": "GSpot",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🧞 Worldcoin — Most Creative Use Case",
+        "🏊 Scroll — Deploy a Smart Contract"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "p3i2b",
+    "slug": "nftmatrix",
+    "url": "https://ethglobal.com/showcase/nftmatrix-p3i2b",
+    "eventSlug": "lisbon",
+    "title": "NFTMatrix",
+    "tagline": "NFT Matrix lets you create Matrix agents to perform tasks. These unique AI agents can sign and send transactions, primarily managing their assets. With permanent memory, they evolve autonomously. As the Architect, you control asset swapping and set permissions for agent control.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9zj01"
+    ],
+    "detail": {
+      "title": "NFTMatrix",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🔟 FVM — Built on Filecoin"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "402pp",
+    "slug": "ethereum-e-banking",
+    "url": "https://ethglobal.com/showcase/ethereum-e-banking-402pp",
+    "eventSlug": "lisbon",
+    "title": "Ethereum E-Banking",
+    "tagline": "Create a e-banking like experience with your ethereum account",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Ethereum E-Banking",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "w09cr",
+    "slug": "bug-pointer",
+    "url": "https://ethglobal.com/showcase/bug-pointer-w09cr",
+    "eventSlug": "lisbon",
+    "title": "Bug Pointer",
+    "tagline": "Bug Pointer: the Sybil attack resistant bug bounty platform. With proof of personhood, it ensures fair rewards, solving platform issues. Say goodbye to injustice, welcome fair hacker rewards.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc",
+      "f8ku2"
+    ],
+    "detail": {
+      "title": "Bug Pointer",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Worldcoin — Honorable Mentions",
+        "5️⃣ Chainlink — Best Hack"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "8z9qt",
+    "slug": "safe-junction",
+    "url": "https://ethglobal.com/showcase/safe-junction-8z9qt",
+    "eventSlug": "lisbon",
+    "title": "Safe Junction",
+    "tagline": "Safe Junction changes the perspective of bridges by positioning itself on a higher level, aiming to provide a universal cross-chain experience by using multiple oracles for compounded security and being faster than others thanks to its Fast Lane feature.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9z8z1"
+    ],
+    "detail": {
+      "title": "Safe Junction",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🌉 Gnosis Chain — Best on Hashi"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "ipswy",
+    "slug": "1up",
+    "url": "https://ethglobal.com/showcase/1up-ipswy",
+    "eventSlug": "lisbon",
+    "title": "1UP",
+    "tagline": "Unlock liquidity on your staked 1inch tokens while benefitting of full staking potential !",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "if0ri"
+    ],
+    "detail": {
+      "title": "1UP",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 1inch — Best Yield Optimization Protocol 🦄"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "sh96e",
+    "slug": "pda-public-delegation-announcement",
+    "url": "https://ethglobal.com/showcase/pda-public-delegation-announcement-sh96e",
+    "eventSlug": "lisbon",
+    "title": "PDA (Public Delegation Announcement)",
+    "tagline": "Streamlining delegate tracking. We provide real-time notifications on delegate changes, moving beyond Twitter to a more accessible platform. Stay informed on key ecosystem moves. Make governance more transparent/accessible.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "026zc",
+      "t3zyt"
+    ],
+    "detail": {
+      "title": "PDA (Public Delegation Announcement)",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🌍 Uniswap Foundation — Best Ecosystem Hack",
+        "🥈 ApeCoin DAO — Best Contribution"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "ihh7z",
+    "slug": "wingman",
+    "url": "https://ethglobal.com/showcase/wingman-ihh7z",
+    "eventSlug": "lisbon",
+    "title": "wingman",
+    "tagline": "Fusion orders are great - but they are public, and vulnerable to abuse. Such as frontruns, multi-order sandwiches, copy trading and censorship. Wingman encrypts Fusion orders, so that only Resolvers can decrypt them.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "if0ri"
+    ],
+    "detail": {
+      "title": "wingman",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 1inch — Best Use of Fusion API"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "k01jo",
+    "slug": "web3-company-house",
+    "url": "https://ethglobal.com/showcase/web3-company-house-k01jo",
+    "eventSlug": "lisbon",
+    "title": "Web3 Company House",
+    "tagline": "Web3CH is a power delegation solution for DAOs that uses the ERC-6551 standard. It offers a tokenized Proxy for delegating powers to members, including the ability to allocate funds and revoke Proxies. This enhances fund management flexibility within a DAO.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Web3 Company House",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "h9a6p",
+    "slug": "zkturk",
+    "url": "https://ethglobal.com/showcase/zkturk-h9a6p",
+    "eventSlug": "lisbon",
+    "title": "ZkTurk",
+    "tagline": "Distributed datasets labeling with strong identity verification",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "ZkTurk",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Polygon — Build on Polygon",
+        "🏊 Worldcoin — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "i6ad0",
+    "slug": "chainjet-ai-assistant",
+    "url": "https://ethglobal.com/showcase/chainjet-ai-assistant-i6ad0",
+    "eventSlug": "lisbon",
+    "title": "ChainJet AI Assistant",
+    "tagline": "Build web3 task automations with AI - Empowering no-coders to build on web3",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ChainJet AI Assistant",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "dtyme",
+    "slug": "myoptions",
+    "url": "https://ethglobal.com/showcase/myoptions-dtyme",
+    "eventSlug": "lisbon",
+    "title": "MyOptions",
+    "tagline": "A block visualizer that allows you to see how different rollups interact with the ethereum.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MyOptions",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "bk1xj",
+    "slug": "hybridhive",
+    "url": "https://ethglobal.com/showcase/hybridhive-bk1xj",
+    "eventSlug": "lisbon",
+    "title": "HybridHive",
+    "tagline": "New money which increase economic sovereignty of communities while eliminating any exchange fees",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "HybridHive",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "swxy0",
+    "slug": "moomaker",
+    "url": "https://ethglobal.com/showcase/moomaker-swxy0",
+    "eventSlug": "lisbon",
+    "title": "MooMaker",
+    "tagline": "MooMaker uses an LP-pool and an off-chain market maker auction to efficiently solve batches on the COW protocol, increasing capital efficiency for market makers and providing better pricing for COW users.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9z8z1"
+    ],
+    "detail": {
+      "title": "MooMaker",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥉 Gnosis Chain — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "a1c05",
+    "slug": "shortly",
+    "url": "https://ethglobal.com/showcase/shortly-a1c05",
+    "eventSlug": "lisbon",
+    "title": "Shortly",
+    "tagline": "A web3 affiliate marketing tool that converts clicks into crypto (bitly, but with a twist).",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "yip67"
+    ],
+    "detail": {
+      "title": "Shortly",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Polygon — Build on Polygon",
+        "🏊 Scroll — Deploy a Smart Contract"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "k3mxp",
+    "slug": "clarity",
+    "url": "https://ethglobal.com/showcase/clarity-k3mxp",
+    "eventSlug": "lisbon",
+    "title": "Clarity",
+    "tagline": "This project aims to provide AI-assisted user onboarding capabilities, leveraging the power of AI to enhance the user experience during the onboarding process. By incorporating OpenAI, the system aims to streamline and personalize the onboarding UX.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "Clarity",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Polygon — Build on Polygon"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "u9tuk",
+    "slug": "web3-plugin-for-chatgpt",
+    "url": "https://ethglobal.com/showcase/web3-plugin-for-chatgpt-u9tuk",
+    "eventSlug": "lisbon",
+    "title": "Web3 plugin for ChatGPT",
+    "tagline": "Unleashing the power of blockchain with ChatGPT's Web3 plugin! Now, create wallets, execute on-chain actions, and query directly from your AI prompts. It's like Metamask for AI bots!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Web3 plugin for ChatGPT",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "ai3xf",
+    "slug": "kangaroo-court",
+    "url": "https://ethglobal.com/showcase/kangaroo-court-ai3xf",
+    "eventSlug": "lisbon",
+    "title": "Kangaroo Court",
+    "tagline": "AI meets human wisdom. Resolve AI-Oracle conflicts fairly. Human judges, prosecutors, defenders, jurors, and bailiffs on Optimism, Linea, and Scroll blockchain. Incentivized prediction market. Empowering governance and dispute resolution. Leading AI conflict resolution on chain.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "rmkrz",
+      "pfyco",
+      "yip67"
+    ],
+    "detail": {
+      "title": "Kangaroo Court",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥉 Optimism — Decentralize Our Identities 🗯️",
+        "🏊 The Graph — Pool Prize",
+        "🏊 Scroll — Deploy a Smart Contract"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "h9xbv",
+    "slug": "crypto-pay",
+    "url": "https://ethglobal.com/showcase/crypto-pay-h9xbv",
+    "eventSlug": "lisbon",
+    "title": "Crypto Pay",
+    "tagline": "Crypto Pay is a crosschain cryptocurrency payment solution enabling online merchants to accept crypto payments in 9 lines of code",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "4pn9u"
+    ],
+    "detail": {
+      "title": "Crypto Pay",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "❌ Polygon — Best Cross-Chain Hack with zkEVM",
+        "🥷 MetaMask — 🥈 Built on Linea"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "0aeac",
+    "slug": "rainshower-poools",
+    "url": "https://ethglobal.com/showcase/rainshower-poools-0aeac",
+    "eventSlug": "lisbon",
+    "title": "rainshower poools",
+    "tagline": "Abstraction for an undercollateralized lending protocol designed to make usage seamless",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "026zc",
+      "yip67"
+    ],
+    "detail": {
+      "title": "rainshower poools",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Polygon — Build on Polygon",
+        "🌍 Uniswap Foundation — Best Ecosystem Hack",
+        "🏊 Scroll — Deploy a Smart Contract"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "fmz3u",
+    "slug": "tokentalk",
+    "url": "https://ethglobal.com/showcase/tokentalk-fmz3u",
+    "eventSlug": "lisbon",
+    "title": "TokenTalk",
+    "tagline": "AI meets NFTs, giving life to your tokens with unique personalities.  Stay updated, track portfolios, earn badges, and unlock on-chain rewards. Experience the future of NFT personalised interaction with token-bound and token-gated functionality.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "TokenTalk",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "84crk",
+    "slug": "lenspub",
+    "url": "https://ethglobal.com/showcase/lenspub-84crk",
+    "eventSlug": "lisbon",
+    "title": "LensPub",
+    "tagline": "Decentralised Academic Platform for permissionless science with verifiable reputation for public good.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "vxwti",
+      "pfyco"
+    ],
+    "detail": {
+      "title": "LensPub",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [
+        {
+          "sponsor": "🎖️ Lens Protocol",
+          "prizeName": "Runner Up",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "🎖️ Lens Protocol - Runner Up"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "🏊 Polygon — Build on Polygon",
+        "🥉 The Graph — Best New Subgraph"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "tx81a",
+    "slug": "degenmove",
+    "url": "https://ethglobal.com/showcase/degenmove-tx81a",
+    "eventSlug": "lisbon",
+    "title": "Degenmove",
+    "tagline": "Reproduce on-chain transactions of smart money wallets without any code",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "2x9jd"
+    ],
+    "detail": {
+      "title": "Degenmove",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Polygon — Build on Polygon",
+        "🏊 zkBob — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "ugznb",
+    "slug": "checkmarks-io",
+    "url": "https://ethglobal.com/showcase/checkmarks-io-ugznb",
+    "eventSlug": "lisbon",
+    "title": "checkmarks.io",
+    "tagline": "Link any of your social accounts with checkmarks and obtain proof that your account and data are yours across web2 and web3 platforms.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "pfyco",
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "checkmarks.io",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 The Graph — Pool Prize",
+        "🆔 Polygon — 🥉 Best use of Polygon ID"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "1uboo",
+    "slug": "op-kompressor",
+    "url": "https://ethglobal.com/showcase/op-kompressor-1uboo",
+    "eventSlug": "lisbon",
+    "title": "op-kompressor",
+    "tagline": "Decompress calldata at runtime to save L1 gas while transacting on L2s like Optimism where gas is an expensive resource.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "op-kompressor",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏆 ETHGlobal Lisbon Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "6o731",
+    "slug": "its-about-time",
+    "url": "https://ethglobal.com/showcase/its-about-time-6o731",
+    "eventSlug": "lisbon",
+    "title": "It's About Time!",
+    "tagline": "Utilizing Worldcioin & zkBob, We are a P2P Labor Marketplace. Users list their skills, set an hourly rate, and trade time securely via smart contracts, fostering activity, and driving value across the WorldCoin & ZKBob Ecosystems!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "3zpxc",
+      "2x9jd"
+    ],
+    "detail": {
+      "title": "It's About Time!",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Polygon — Build on Polygon",
+        "🥈 Worldcoin — Honorable Mentions",
+        "🏊 zkBob — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "xcs3i",
+    "slug": "musicmint",
+    "url": "https://ethglobal.com/showcase/musicmint-xcs3i",
+    "eventSlug": "lisbon",
+    "title": "MusicMint",
+    "tagline": "MusicMint enables musicians to earn from their art. It offers exclusive music streams, with listeners able to donate to their favorite artists. Top donors per streaming minute earn unique NFT rewards, with both - sound snapshoot and Nouns unique image.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3",
+      "9zj01"
+    ],
+    "detail": {
+      "title": "MusicMint",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Polygon — Build on Polygon",
+        "🔟 FVM — Built on Filecoin"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "zohc6",
+    "slug": "omnichain-amm-on-cila",
+    "url": "https://ethglobal.com/showcase/omnichain-amm-on-cila-zohc6",
+    "eventSlug": "lisbon",
+    "title": "Omnichain AMM on CILA",
+    "tagline": "During that hackathon we had been building an omnichain smart-contract for Automated Market Maker. This is an AMM that works",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "yip67"
+    ],
+    "detail": {
+      "title": "Omnichain AMM on CILA",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Scroll — Deploy a Smart Contract"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "9oug0",
+    "slug": "gasdrop",
+    "url": "https://ethglobal.com/showcase/gasdrop-9oug0",
+    "eventSlug": "lisbon",
+    "title": "GasDrop",
+    "tagline": "Gasdrop allows users to interact with DApps without paying gas fees. Instead, they are shown Ads provided by sponsors during the transaction.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "fb98y",
+      "weaax"
+    ],
+    "detail": {
+      "title": "GasDrop",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 Airstack — Best Use",
+        "🏃‍♂️ Safe — Runner Up"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "ui3sq",
+    "slug": "dedata",
+    "url": "https://ethglobal.com/showcase/dedata-ui3sq",
+    "eventSlug": "lisbon",
+    "title": "DeData",
+    "tagline": "DeData is a web3 analytics service that tracks, and reports data from the open web to help segment the quality of your audiences, prepare audience portraits, and understand where token/NFT holders, DAO members, and liquidity providers coming from.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DeData",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "2nv4k",
+    "slug": "legenpm",
+    "url": "https://ethglobal.com/showcase/legenpm-2nv4k",
+    "eventSlug": "lisbon",
+    "title": "LegeNPM",
+    "tagline": "Decentralized NPM built on top of Arweave for storage and with a name registry on Polygon.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "qy8m3"
+    ],
+    "detail": {
+      "title": "LegeNPM",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Polygon — Build on Polygon"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "7ei0y",
+    "slug": "execution-specs-rs",
+    "url": "https://ethglobal.com/showcase/execution-specs-rs-7ei0y",
+    "eventSlug": "lisbon",
+    "title": "execution-specs-rs",
+    "tagline": "Re-implementation of the Ethereum execution-specs in Rust for the purpose of learning Ethereum",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "execution-specs-rs",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "osgyb",
+    "slug": "nerif-bridge",
+    "url": "https://ethglobal.com/showcase/nerif-bridge-osgyb",
+    "eventSlug": "lisbon",
+    "title": "Nerif Bridge",
+    "tagline": "We  built a bridge interface that allows you to send messages across different EVM chains built on top of Nerif Network",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "4pn9u"
+    ],
+    "detail": {
+      "title": "Nerif Bridge",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥷 MetaMask — 🥈 Built on Linea"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "zh8vj",
+    "slug": "kinetex-flash-zk",
+    "url": "https://ethglobal.com/showcase/kinetex-flash-zk-zh8vj",
+    "eventSlug": "lisbon",
+    "title": "Kinetex Flash (zk)",
+    "tagline": "The Future of Cross-Chain Based on Zero-Knowledge Proofs. Peer-to-peer trading platform with instant order confirmation and low gas costs. Move liquidity safely and quickly with professional market makers.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "9z8z1",
+      "if0ri",
+      "yip67"
+    ],
+    "detail": {
+      "title": "Kinetex Flash (zk)",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥈 Gnosis Chain — Best Use",
+        "🥈 1inch — Best Use of Fusion API",
+        "🏊 Scroll — Deploy a Smart Contract"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "gj1xz",
+    "slug": "jacuzzi",
+    "url": "https://ethglobal.com/showcase/jacuzzi-gj1xz",
+    "eventSlug": "lisbon",
+    "title": "Jacuzzi",
+    "tagline": "Jacuzzi enables users to create intelligent self-custodial index funds via smart contract accounts. With Jacuzzi you can transform your fiat or existing tokens into a well-diversified collection of tokens that you personally own, and never have to maintain.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "yip67",
+      "fb98y"
+    ],
+    "detail": {
+      "title": "Jacuzzi",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Scroll — Deploy a Smart Contract",
+        "🎉 Airstack — Best Use"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "u15kp",
+    "slug": "lenscribe",
+    "url": "https://ethglobal.com/showcase/lenscribe-u15kp",
+    "eventSlug": "lisbon",
+    "title": "Lenscribe",
+    "tagline": "Blogging 3.0: Supercharged blogging on Lens with next generation features and security. More relevant content, safer readership.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "3zpxc"
+    ],
+    "detail": {
+      "title": "Lenscribe",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🏊 Worldcoin — Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  },
+  {
+    "id": "vsos2",
+    "slug": "pinky-protocol",
+    "url": "https://ethglobal.com/showcase/pinky-protocol-vsos2",
+    "eventSlug": "lisbon",
+    "title": "Pinky Protocol",
+    "tagline": "A peer-to-peer collateral-free NFT lending protocol that leverages account abstraction to allow true ownership of the rented NFT for the borrower while suppressing the liquidation risk for the lender.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "pfyco",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Pinky Protocol",
+      "eventName": "ETHGlobal Lisbon",
+      "eventSlug": "lisbon",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "🥇 The Graph — Best Use",
+        "🏆 ETHGlobal Lisbon Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:04.109Z"
+  }
+]
