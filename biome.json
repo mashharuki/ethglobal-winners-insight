@@ -11,7 +11,8 @@
       "!**/cdk.out",
       "!packages/openapi/generated",
       "!apps/frontend/dist",
-      "!**/package-lock.json"
+      "!**/package-lock.json",
+      "!apps/api/dist"
     ]
   },
   "formatter": {

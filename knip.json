@@ -13,6 +13,10 @@
     },
     "apps/frontend": {
       "entry": ["src/api/*.ts"]
+    },
+    "apps/api": {
+      "entry": ["src/handler.ts", "test/*.test.ts"],
+      "project": ["src/**/*.ts", "test/**/*.ts"]
     }
   }
 }

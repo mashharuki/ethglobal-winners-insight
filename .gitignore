@@ -18,3 +18,4 @@ coverage/
 
 # AWS CDK の合成結果
 apps/cdk/cdk.out/
+apps/api/dist/

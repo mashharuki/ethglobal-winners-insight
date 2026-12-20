@@ -22,7 +22,9 @@
     "check": "pnpm typecheck && pnpm format && pnpm lint && pnpm run jscpd && pnpm knip && pnpm test",
     "api:generate": "pnpm --filter @ewi/openapi generate",
     "api:test": "pnpm --filter @ewi/openapi test",
-    "cdk:synth": "pnpm --filter cdk exec cdk synth --no-lookups --quiet"
+    "cdk:synth": "pnpm --filter cdk exec cdk synth --no-lookups --quiet",
+    "api:dev": "pnpm --filter @ewi/api dev",
+    "api:build": "pnpm --filter @ewi/api build"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.11",
