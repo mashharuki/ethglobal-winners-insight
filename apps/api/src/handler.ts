@@ -1,7 +1,13 @@
 import type { ApiError } from "@ewi/openapi";
-import type { APIGatewayProxyEventV2 } from "aws-lambda";
-import { type Analyst, ask } from "./chat.js";
+import { type Analyst, ask } from "./chat/service.js";
 import { getSummary, queries } from "./db/queries.js";
+import {
+  type ApiEvent,
+  parseChat,
+  searchParams,
+  slugPattern,
+  sponsorPattern,
+} from "./http/validation.js";
 
 function json(statusCode: number, body: unknown) {
   return {
@@ -14,38 +20,14 @@ function error(status: number, code: string, message: string) {
   return json(status, { code, message } satisfies ApiError);
 }
 const invalid = () => error(400, "INVALID_PARAMETER", "パラメーターが不正です");
-const slugPattern = /^[a-z0-9][a-z0-9-]{0,99}$/;
-const sponsorPattern = /^[a-z0-9][a-z0-9-]{0,255}$/;
-type Event = Pick<
-  APIGatewayProxyEventV2,
-  "routeKey" | "pathParameters" | "queryStringParameters" | "body"
-> & { isBase64Encoded?: boolean };
-
-/** ページ指定と検索条件を検証してから、projects.sql の順番に並べる。 */
-function searchParams(query: NonNullable<Event["queryStringParameters"]>) {
-  const { eventSlug, sponsorId, tag, isWinner, isFinalist, q, limit = "20", offset = "0" } = query;
-  if (
-    (eventSlug !== undefined && !slugPattern.test(eventSlug)) ||
-    (sponsorId !== undefined && !sponsorPattern.test(sponsorId)) ||
-    [tag, q].some((v) => v !== undefined && (!v.trim() || v.length > 100 || v.includes("\0"))) ||
-    [isWinner, isFinalist].some((v) => v !== undefined && v !== "true" && v !== "false") ||
-    !/^\d+$/.test(limit) ||
-    Number(limit) < 1 ||
-    Number(limit) > 100 ||
-    !/^\d+$/.test(offset) ||
-    Number(offset) > 1000000
-  )
-    return;
-  return [eventSlug, sponsorId, tag, isWinner, isFinalist, q, Number(limit), Number(offset)];
-}
 
 /** API Gateway のルートキーで処理を選ぶ。SQL エラーや認証情報は公開しない。 */
-export async function handler(event: Event) {
+export async function handler(event: ApiEvent) {
   return handleRequest(event);
 }
 
 export async function handleRequest(
-  event: Event,
+  event: ApiEvent,
   analyst?: Analyst,
   progress?: Parameters<Analyst>[3],
 ) {
@@ -53,26 +35,10 @@ export async function handleRequest(
   try {
     switch (event.routeKey) {
       case "POST /v1/chat": {
-        if (!event.body || event.isBase64Encoded || Buffer.byteLength(event.body) > 4096)
-          return invalid();
-        // 履歴はクライアントから受け取るため、質問と別に件数と文字数を検証する。
-        let question: unknown, history: unknown, language: unknown;
-        try {
-          // 言語指定のない既存クライアントには、従来どおり日本語で回答する。
-          ({ question, history = [], language = "ja" } = JSON.parse(event.body));
-        } catch {
-          return invalid();
-        }
-        if (typeof question !== "string" || !question.trim() || question.length > 300)
-          return invalid();
-        if (
-          (language !== "en" && language !== "ja") ||
-          !Array.isArray(history) ||
-          history.length > 2 ||
-          history.some((x) => typeof x !== "string" || x.length > 400)
-        )
-          return invalid();
-        return json(200, await ask(question.trim(), history, analyst, progress, language));
+        const input = parseChat(event);
+        if (!input) return invalid();
+        const { question, history, language } = input;
+        return json(200, await ask(question, history, analyst, progress, language));
       }
       case "GET /v1/events/{eventSlug}/summary": {
         if (!eventSlug || !slugPattern.test(eventSlug))
