@@ -1,5 +1,5 @@
 import type { Research, research } from "@ewi/analysis/chat";
-import type { ChatAnswer, ChatRow } from "@ewi/openapi";
+import type { ChatAnswer, ChatChart, ChatRow } from "@ewi/openapi";
 import { getSummary, queries } from "./database.js";
 
 const fmt = (n: number) => n.toLocaleString("ja-JP");
@@ -109,9 +109,24 @@ export async function ask(
     }
     return { ...p, title: p.title.slice(0, 120), url: undefined };
   }
+  // Agent が同じ条件を再検索しても、同じグラフは一度だけ表示する。
+  const charts = new Map<string, ChatChart>();
+  function addChart(chart: ChatChart) {
+    charts.set(JSON.stringify([chart.title, chart.points]), chart);
+  }
   const db: Research = {
+    async rates({ eventSlug, terms, display }) {
+      const points = await queries.topicRates(eventSlug, terms);
+      if (!points[0]?.submissions)
+        return { message: "対象大会に受賞記録がありません。受賞率は不明です。" };
+      // グラフとモデルへの入力に同じ集計を使い、生成文から数値を抽出しない。
+      const title = `${eventSlug ?? "全対象大会"} · キーワード別受賞率`;
+      addChart({ title, display, points });
+      return { title, points: points.map((x) => ({ ...x, rate: pct(x.winners, x.submissions) })) };
+    },
     async statistics(topic) {
       const result = await statistics(topic);
+      result.charts?.forEach(addChart);
       evidence.add(result.answer);
       return result;
     },
@@ -167,11 +182,14 @@ export async function ask(
     },
   };
   const answer = await analyst(question, history, db, progress);
-  return reply(
-    answer,
-    ["AIによる分析です。取得時点のデータで、結果未反映の大会もあります。", ...evidence].join(" "),
-    [...sources.values()].slice(0, 10),
-  );
+  return {
+    ...reply(
+      answer,
+      ["AIによる分析です。取得時点のデータで、結果未反映の大会もあります。", ...evidence].join(" "),
+      [...sources.values()].slice(0, 10),
+    ),
+    charts: [...charts.values()],
+  };
 }
 
 async function statistics(topic: ReturnType<typeof intent>): Promise<ChatAnswer> {
@@ -191,17 +209,30 @@ async function statistics(topic: ReturnType<typeof intent>): Promise<ChatAnswer>
     }
     case "trends": {
       const years = await queries.trends();
-      return reply(
-        "開催年ごとの受賞率です。",
-        note,
-        years.map((x) =>
-          row(
-            x.year === null ? "開催年不明" : `${x.year}年`,
-            pct(x.winners, x.submissions),
-            `${fmt(x.winners)} / ${fmt(x.submissions)} 作品`,
+      return {
+        ...reply(
+          "開催年ごとの受賞率です。",
+          note,
+          years.map((x) =>
+            row(
+              x.year === null ? "開催年不明" : `${x.year}年`,
+              pct(x.winners, x.submissions),
+              `${fmt(x.winners)} / ${fmt(x.submissions)} 作品`,
+            ),
           ),
         ),
-      );
+        charts: [
+          {
+            title: "開催年別の受賞率",
+            display: "bar",
+            points: years.map((x) => ({
+              label: x.year === null ? "開催年不明" : `${x.year}年`,
+              submissions: x.submissions,
+              winners: x.winners,
+            })),
+          },
+        ],
+      };
     }
     case "events": {
       const events = (await queries.events()).sort((a, b) => b.winners - a.winners).slice(0, 5);

@@ -6,6 +6,7 @@ afterEach(() => {
   vi.restoreAllMocks();
 });
 const db = {
+  rates: vi.fn(),
   statistics: vi.fn(),
   lookup: vi.fn(),
   event: vi.fn(),
@@ -30,9 +31,11 @@ function simulate(names: string[]) {
             },
           };
           const args =
-            name === "lookup"
-              ? { kind: "events", keyword: "Tokyo" }
-              : { eventSlug: "tokyo", winner: true };
+            name === "compare_topics"
+              ? { terms: ["AI", "DeFi"], eventSlug: "tokyo", display: "table" }
+              : name === "lookup"
+                ? { kind: "events", keyword: "Tokyo" }
+                : { eventSlug: "tokyo", winner: true };
           yield {
             contentBlockDelta: {
               contentBlockIndex: 0,
@@ -74,4 +77,16 @@ it("追加質問で大会を調べ、作品検索結果をモデルに返す", a
 it("検索せずに生成した回答を表示しない", async () => {
   simulate([]);
   expect(await research("受賞作は？", [], db)).toContain("裏付け");
+});
+
+it("テーマ比較の条件と表の指定を渡し、全件集計を回答に使う", async () => {
+  const requests = simulate(["compare_topics"]);
+  db.rates.mockResolvedValue({ points: [{ label: "全体", submissions: 310, winners: 201 }] });
+  await research("東京のAIとDeFiを表で比較して", [], db);
+  expect(db.rates).toHaveBeenCalledWith({
+    terms: ["AI", "DeFi"],
+    eventSlug: "tokyo",
+    display: "table",
+  });
+  expect(requests[1]).toContain("310");
 });

@@ -120,11 +120,29 @@ it.skipIf(!url)(
           ).toMatchObject({ total: 1, items: [{ id: "api01" }] });
           expect(await db.project("api01")).toMatchObject({ id: "api01" });
           expect(await db.statistics("overall")).toHaveProperty("answer");
+          await db.rates({
+            eventSlug: "api2099",
+            terms: ["API01", "api01", "api"],
+            display: "bar",
+          });
+          expect(
+            await db.rates({ eventSlug: "empty2099", terms: ["api"], display: "table" }),
+          ).toHaveProperty("message");
           return "分析結果";
         },
       );
       expect(JSON.parse(response.body)).toMatchObject({
         answer: "分析結果",
+        charts: [
+          {
+            display: "bar",
+            points: [
+              { label: "全体", submissions: 3, winners: 2 },
+              { label: "api01", submissions: 1, winners: 1 },
+              { label: "api", submissions: 0, winners: 0 },
+            ],
+          },
+        ],
         rows: [{ url: "https://ethglobal.com/showcase/test-api01" }],
       });
       const seed = connect(url);
