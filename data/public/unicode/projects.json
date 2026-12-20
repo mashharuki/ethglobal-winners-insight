@@ -1,0 +1,1365 @@
+[
+  {
+    "id": "v9vy7",
+    "slug": "fluidswap",
+    "url": "https://ethglobal.com/showcase/fluidswap-v9vy7",
+    "eventSlug": "unicode",
+    "title": "FluidSwap",
+    "tagline": "An AMM to enable large orders to be executed over multiple blocks!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FluidSwap",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "hot8o",
+    "slug": "hacking-nft",
+    "url": "https://ethglobal.com/showcase/hacking-nft-hot8o",
+    "eventSlug": "unicode",
+    "title": "Hacking NFT",
+    "tagline": "Decentralized nft marketplace for buyer minting their own nfts",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Hacking NFT",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Skynet Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "25v8m",
+    "slug": "universe-finance-backtesting-for-uniswap-v3",
+    "url": "https://ethglobal.com/showcase/universe-finance-backtesting-for-uniswap-v3-25v8m",
+    "eventSlug": "unicode",
+    "title": "Universe Finance Backtesting for Uniswap V3",
+    "tagline": "Universe Finance Backtesting system is the first open source backtesting platform for Uniswap V3. Our comprehensive database allows all developers to test their strategy in a work smarter way!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Universe Finance Backtesting for Uniswap V3",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "dpha9",
+    "slug": "unisender",
+    "url": "https://ethglobal.com/showcase/unisender-dpha9",
+    "eventSlug": "unicode",
+    "title": "Unisender",
+    "tagline": "Unisender is tool is use to send asset to multiple  addresses use less gas fees and less time.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Unisender",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "scsan",
+    "slug": "uniflash",
+    "url": "https://ethglobal.com/showcase/uniflash-scsan",
+    "eventSlug": "unicode",
+    "title": "Uniflash",
+    "tagline": "Testing the uniswap flashloans. Deployed the flashloan contract with hardhat and tested with main net ethereum fork with hardhat",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Uniflash",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Skynet Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "gjrk4",
+    "slug": "flashswapper",
+    "url": "https://ethglobal.com/showcase/flashswapper-gjrk4",
+    "eventSlug": "unicode",
+    "title": "FlashSwapper",
+    "tagline": "A Uniswap v3 flashswap implementation. this works with at least three diffrent pools.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FlashSwapper",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "jjcqp",
+    "slug": "arbitrage-between-v2-and-v3",
+    "url": "https://ethglobal.com/showcase/arbitrage-between-v2-and-v3-jjcqp",
+    "eventSlug": "unicode",
+    "title": "Arbitrage between V2 and V3",
+    "tagline": "Finding the arbitrage opportunity between V2 and V3 protocol with flashswap execution",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Arbitrage between V2 and V3",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "iwz2g",
+    "slug": "braineumdex",
+    "url": "https://ethglobal.com/showcase/braineumdex-iwz2g",
+    "eventSlug": "unicode",
+    "title": "BraineumDEX",
+    "tagline": "Building a decentralized exchange for the Braineum Ecosystem.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "BraineumDEX",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "nfzs9",
+    "slug": "project-wumbo",
+    "url": "https://ethglobal.com/showcase/project-wumbo-nfzs9",
+    "eventSlug": "unicode",
+    "title": "Project Wumbo",
+    "tagline": "A trader-owned smart contract that enables advanced on-chain trades",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Project Wumbo",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "4zy3d",
+    "slug": "encodexor",
+    "url": "https://ethglobal.com/showcase/encodexor-4zy3d",
+    "eventSlug": "unicode",
+    "title": "ENCODEXOR",
+    "tagline": "Using Uniswap SDK and contracts  interface to present some DeFi options.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ENCODEXOR",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "bd7cd",
+    "slug": "accidentalswap",
+    "url": "https://ethglobal.com/showcase/accidentalswap-bd7cd",
+    "eventSlug": "unicode",
+    "title": "AccidentalSwap",
+    "tagline": "A simple dapp built on uniswap that preforms an exact input swap with a random output token.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AccidentalSwap",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "gwxz3",
+    "slug": "reed",
+    "url": "https://ethglobal.com/showcase/reed-gwxz3",
+    "eventSlug": "unicode",
+    "title": "reed",
+    "tagline": "verifiable tarot card pulls for private AZTEC & transparent Optimism uniswap trades in DAO governance and exit quits",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "reed",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Best use AZTEC Protocol",
+        "Uniswap Best Innovation Hack Runner Up"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "uoevz",
+    "slug": "caravan",
+    "url": "https://ethglobal.com/showcase/caravan-uoevz",
+    "eventSlug": "unicode",
+    "title": "Caravan",
+    "tagline": "A new market for liquidity positions.  Rent liquidity from liquidity providers. Rent out your liquidity to others. Buy, sell, and trade liquidity positions without pulling liquidity out of the pool.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Caravan",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "UniCode Finalists",
+        "Uniswap Best Caravan Hack Runner Up"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "zfb7e",
+    "slug": "anchorgate",
+    "url": "https://ethglobal.com/showcase/anchorgate-zfb7e",
+    "eventSlug": "unicode",
+    "title": "AnchorGate",
+    "tagline": "Get the best price on Mimatic (MAI) / DAI swaps by auto-anchoring via one swap contract interface which also improves pool liquidity",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AnchorGate",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "z4v39",
+    "slug": "swapgasfees",
+    "url": "https://ethglobal.com/showcase/swapgasfees-z4v39",
+    "eventSlug": "unicode",
+    "title": "SwapGasFees",
+    "tagline": "Design of an analytics dashboard for Uniswap gas fees, as well as charts that give analytical insights into Uniswap.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SwapGasFees",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "ken14",
+    "slug": "cargo-protocol",
+    "url": "https://ethglobal.com/showcase/cargo-protocol-ken14",
+    "eventSlug": "unicode",
+    "title": "Cargo Protocol",
+    "tagline": "Aggregator tool from Cargo Protocol helps users to overview, select and deploy their LP tokens to rebalancers operating on Uniswap V3.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Cargo Protocol",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Visor Best Novel Hack",
+        "Visor Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "bh0ze",
+    "slug": "real-token",
+    "url": "https://ethglobal.com/showcase/real-token-bh0ze",
+    "eventSlug": "unicode",
+    "title": "Real Token",
+    "tagline": "Tokenizing liquid ownership of real estate projects (or any illiquid asset)",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Real Token",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "rmbuk",
+    "slug": "polywrap-vs-vscode",
+    "url": "https://ethglobal.com/showcase/polywrap-vs-vscode-rmbuk",
+    "eventSlug": "unicode",
+    "title": "PolyWrap vs VSCode",
+    "tagline": "Polywrap VSCode extension focused on improving the in-IDE developer experience",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "PolyWrap vs VSCode",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [
+        {
+          "sponsor": "Polywrap",
+          "prizeName": "Best improvement of the toolchain",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Polywrap - Best improvement of the toolchain"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "6m6qo",
+    "slug": "unilearn",
+    "url": "https://ethglobal.com/showcase/unilearn-6m6qo",
+    "eventSlug": "unicode",
+    "title": "Unilearn",
+    "tagline": "Unilearn is a crowdsourced learning platform about everything relating to Uniswap. It rewards both the learner and quiz creators with Unilearn tokens and uniquely generated NFTs.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Unilearn",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Skynet Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "ezd2u",
+    "slug": "uniswapooor",
+    "url": "https://ethglobal.com/showcase/uniswapooor-ezd2u",
+    "eventSlug": "unicode",
+    "title": "UniSwapooor",
+    "tagline": "Playing with OmniAnalytics Uniswapper R library to see if it works nicely with KnitR",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "UniSwapooor",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "hdvtc",
+    "slug": "ourawesomeproject",
+    "url": "https://ethglobal.com/showcase/ourawesomeproject-hdvtc",
+    "eventSlug": "unicode",
+    "title": "OurAwesomeProject",
+    "tagline": "API that manages stop-limit orders on Uniswap V3. Users send a desired token-swap, price, and time limit and the swap happens if the price is hit during the limit.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "OurAwesomeProject",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "v2ga3",
+    "slug": "azuniswap",
+    "url": "https://ethglobal.com/showcase/azuniswap-v2ga3",
+    "eventSlug": "unicode",
+    "title": "AzUniswap",
+    "tagline": "Perform private and cheap swap on Uniswap through aztec bridge",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AzUniswap",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Best use AZTEC Protocol",
+        "Uniswap Best Trading Hack",
+        "Visor Best Strategy Hack Runner Up"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "6t8e1",
+    "slug": "heroswap-compliant-uniswap-with-molecule",
+    "url": "https://ethglobal.com/showcase/heroswap-compliant-uniswap-with-molecule-6t8e1",
+    "eventSlug": "unicode",
+    "title": "HeroSwap",
+    "tagline": "HeroSwap implements a compliant Uniswap using Molecule Protocol and Claimable",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "HeroSwap",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Skynet Pool Prize",
+        "UniCode Finalists"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "8867x",
+    "slug": "univertify",
+    "url": "https://ethglobal.com/showcase/univertify-8867x",
+    "eventSlug": "unicode",
+    "title": "Univertify",
+    "tagline": "Providing NFT Liquidity with fractionalize. It adjust liquidity based on the amount of fractionalize",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Univertify",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "afeq6",
+    "slug": "unicodediscordbot",
+    "url": "https://ethglobal.com/showcase/unicodediscordbot-afeq6",
+    "eventSlug": "unicode",
+    "title": "UniCodeDiscordBot",
+    "tagline": "Integrate @uniswap/v3-sdk , @uniswap/sdk-core Pool,   Trade,   Route,   Position,   NonfungiblePositionManager,   nearestUsableTick, with Discord.JS",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "2zqzn"
+    ],
+    "detail": {
+      "title": "UniCodeDiscordBot",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Skynet Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "vcus5",
+    "slug": "crosscash",
+    "url": "https://ethglobal.com/showcase/crosscash-vcus5",
+    "eventSlug": "unicode",
+    "title": "Crosscash",
+    "tagline": "A bridge for instant liquidity cross-chains and layers using azdet connect",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "nhs1x",
+      "xdat5",
+      "026zc"
+    ],
+    "detail": {
+      "title": "Crosscash",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Best use AZTEC Protocol",
+        "UniCode Finalists",
+        "Uniswap Best Innovation Hack"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "jkf0f",
+    "slug": "regulus",
+    "url": "https://ethglobal.com/showcase/regulus-jkf0f",
+    "eventSlug": "unicode",
+    "title": "Regulus",
+    "tagline": "Rewards distribution and tracking platform for Decentralized Autonomous Organizations.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "026zc"
+    ],
+    "detail": {
+      "title": "Regulus",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Uniswap Best Governance Hack Runner Up"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "e0j4w",
+    "slug": "incrediswap",
+    "url": "https://ethglobal.com/showcase/incrediswap-e0j4w",
+    "eventSlug": "unicode",
+    "title": "IncrediSwap",
+    "tagline": "TWAP : Deployment of an app via Aztec rollups in order to reduce slippage on uniswap v3 and have private swaps",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "nhs1x"
+    ],
+    "detail": {
+      "title": "IncrediSwap",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Best use AZTEC Protocol"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "ymrxp",
+    "slug": "uniswap-api-explorer",
+    "url": "https://ethglobal.com/showcase/uniswap-api-explorer-ymrxp",
+    "eventSlug": "unicode",
+    "title": "Uniswap API Explorer",
+    "tagline": "A guide to basic terminology and concepts of cryptocurrency as demonstrated by functionality of the Uniswap API.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "2zqzn",
+      "xdat5",
+      "w1xgi"
+    ],
+    "detail": {
+      "title": "Uniswap API Explorer",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [
+        {
+          "sponsor": "Polywrap",
+          "prizeName": "Best use of the Uniswap wrapper",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Polywrap - Best use of the Uniswap wrapper"
+        }
+      ],
+      "unparsedPrizeLines": [
+        "Skynet Pool Prize",
+        "UniCode Finalists"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "re612",
+    "slug": "rightoken",
+    "url": "https://ethglobal.com/showcase/rightoken-re612",
+    "eventSlug": "unicode",
+    "title": "Rightoken",
+    "tagline": "Rightoken is a stock market for music IP that allows musicians to keep control of their work and monetize it on their own terms",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Rightoken",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "x1ku8",
+    "slug": "easysend",
+    "url": "https://ethglobal.com/showcase/easysend-x1ku8",
+    "eventSlug": "unicode",
+    "title": "EasySend",
+    "tagline": "A web wallet to facilitate the sending of cryptocurrency, exchanging crypto to fiat, which then deposited into a mobile money account",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "2zqzn"
+    ],
+    "detail": {
+      "title": "EasySend",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Skynet Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "rczdm",
+    "slug": "airlift-finance",
+    "url": "https://ethglobal.com/showcase/airlift-finance-rczdm",
+    "eventSlug": "unicode",
+    "title": "Airlift Finance",
+    "tagline": "Increase your exposure to a token with automatic leverage via Aave and Uniswap.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "2zqzn",
+      "xdat5",
+      "026zc"
+    ],
+    "detail": {
+      "title": "Airlift Finance",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Skynet Pool Prize",
+        "UniCode Finalists",
+        "Uniswap Best Swapping Hack"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "n78zk",
+    "slug": "unibox",
+    "url": "https://ethglobal.com/showcase/unibox-n78zk",
+    "eventSlug": "unicode",
+    "title": "UniBox",
+    "tagline": "UniBox is a docker based terminal for Uniswap. It allows power uses to better utilize Uniswap with in-built data anlytics and trading strategies",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "7go1p",
+      "026zc"
+    ],
+    "detail": {
+      "title": "UniBox",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Most innovative use case of Omni",
+        "Uniswap Best Grantees Hack"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "3hq3e",
+    "slug": "betsmart",
+    "url": "https://ethglobal.com/showcase/betsmart-3hq3e",
+    "eventSlug": "unicode",
+    "title": "BetSmart",
+    "tagline": "Betting using ConditionalTokens (Gnosis) with LP Tokens (UNISWAP V3)",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "2zqzn"
+    ],
+    "detail": {
+      "title": "BetSmart",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Skynet Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "qfq70",
+    "slug": "tx-drip",
+    "url": "https://ethglobal.com/showcase/tx-drip-qfq70",
+    "eventSlug": "unicode",
+    "title": "Tx.Drip",
+    "tagline": "Tx.Drip is a 3D visualization and comparison of the swaps occurring across the three services on Uniswap.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "026zc",
+      "rmkrz"
+    ],
+    "detail": {
+      "title": "Tx.Drip",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Uniswap Best Trading Hack Runner Up",
+        "Best cross-chain application on Optimism"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "x2tw7",
+    "slug": "superfluidity",
+    "url": "https://ethglobal.com/showcase/superfluidity-x2tw7",
+    "eventSlug": "unicode",
+    "title": "Superfluidity",
+    "tagline": "A superfluidity pool automatically streams liquidity between concentrated liquidity pools based on price velocity in order to maximize profits.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Superfluidity",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "UniCode Finalists"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "ujxt8",
+    "slug": "storage-app-dao",
+    "url": "https://ethglobal.com/showcase/storage-app-dao-ujxt8",
+    "eventSlug": "unicode",
+    "title": "Storage App DAO",
+    "tagline": "Storage App DAO is a governance app for an existing video storage platform using IPFS/Filecoin for storage and retrieval of files.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Storage App DAO",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "0b04p",
+    "slug": "uniswap-diary",
+    "url": "https://ethglobal.com/showcase/uniswap-diary-0b04p",
+    "eventSlug": "unicode",
+    "title": "Uniswap Diary",
+    "tagline": "Keep track of all your Uniswap transactions in a easy to read journal that also allows you to leave notes",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Uniswap Diary",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "gvbxg",
+    "slug": "skyfire-dao-gamefi-kit-for-uni-lm-events",
+    "url": "https://ethglobal.com/showcase/skyfire-dao-gamefi-kit-for-uni-lm-events-gvbxg",
+    "eventSlug": "unicode",
+    "title": "Skyfire DAO",
+    "tagline": "Skyfire DAO improves the UX for generic users, by gamefying distribution events for eg. Liquidity Mining events. Our gamekit tooling contracts and game can be utilized for custom LM events. Skyfire DAO tokens are rewarded to all partner LM events.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Skyfire DAO",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "UniCode Finalists"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "gorhh",
+    "slug": "uniswaption",
+    "url": "https://ethglobal.com/showcase/uniswaption-gorhh",
+    "eventSlug": "unicode",
+    "title": "Uniswaption",
+    "tagline": "Optimize liquidity provision - identify best liquidity price range given the LP's risk tolerance",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "6g24q"
+    ],
+    "detail": {
+      "title": "Uniswaption",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Visor Best Novel Hack Runner Up"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "oy9dx",
+    "slug": "uniramp",
+    "url": "https://ethglobal.com/showcase/uniramp-oy9dx",
+    "eventSlug": "unicode",
+    "title": "Uniramp",
+    "tagline": "Uniramp is an onboarding and education platform helping users interact with their first Uniswap liquidity pools.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "2zqzn",
+      "xdat5",
+      "6g24q",
+      "6g24q"
+    ],
+    "detail": {
+      "title": "Uniramp",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Skynet Pool Prize",
+        "UniCode Finalists",
+        "Visor Best Tooling Hack",
+        "Visor Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "sr8z7",
+    "slug": "stable-coins-converter",
+    "url": "https://ethglobal.com/showcase/stable-coins-converter-sr8z7",
+    "eventSlug": "unicode",
+    "title": "Stable Coins Converter",
+    "tagline": "A dapp where users can swap ETH to DAI and send them to multiple addreses",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "2zqzn"
+    ],
+    "detail": {
+      "title": "Stable Coins Converter",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Skynet Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "0u07j",
+    "slug": "0xunicorgis",
+    "url": "https://ethglobal.com/showcase/0xunicorgis-0u07j",
+    "eventSlug": "unicode",
+    "title": "0xunicorgis",
+    "tagline": "Making code cute and informative by learning and earning using an unicorgi  to explore the web3 products by showing step by step quest  instead of tutorial",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "0xunicorgis",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "fxczm",
+    "slug": "gitvern",
+    "url": "https://ethglobal.com/showcase/gitvern-fxczm",
+    "eventSlug": "unicode",
+    "title": "Gitvern",
+    "tagline": "DAO Governance based on GitHub using Uniswap Liquidity Providers as Active Stackers",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "026zc"
+    ],
+    "detail": {
+      "title": "Gitvern",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Uniswap Best Governance Hack"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "vg9ju",
+    "slug": "focus",
+    "url": "https://ethglobal.com/showcase/focus-vg9ju",
+    "eventSlug": "unicode",
+    "title": "Focus",
+    "tagline": "A proxy exchange and set of wrapper tokens to improve liquidity efficiency of Uniswap V3.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "6g24q"
+    ],
+    "detail": {
+      "title": "Focus",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Visor Best Tooling Hack Runner Up"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "efxuc",
+    "slug": "project-vinland",
+    "url": "https://ethglobal.com/showcase/project-vinland-efxuc",
+    "eventSlug": "unicode",
+    "title": "Project Vinland",
+    "tagline": "A defi metaverse to onboard next wave of users into crypto and DeFi",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Project Vinland",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "yvwkg",
+    "slug": "unistrategy",
+    "url": "https://ethglobal.com/showcase/unistrategy-yvwkg",
+    "eventSlug": "unicode",
+    "title": "UniStrategy",
+    "tagline": "Strategy manager for UNI v3 positions that rebalance the positions with swaps periodically",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "rmkrz",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "UniStrategy",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Best use of Uniswap V3 on Optimism",
+        "UniCode Finalists"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "xqb6x",
+    "slug": "decentralized-banking-functions",
+    "url": "https://ethglobal.com/showcase/decentralized-banking-functions-xqb6x",
+    "eventSlug": "unicode",
+    "title": "decentralized-banking-functions",
+    "tagline": "create functionality of transfering funds and storing data of users like a decentralized bank",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "decentralized-banking-functions",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "jhg67",
+    "slug": "muffindex",
+    "url": "https://ethglobal.com/showcase/muffindex-jhg67",
+    "eventSlug": "unicode",
+    "title": "MuffinDeX",
+    "tagline": "MuffinDeX is a prototype for a decentralized exchange that works as a time-weighted average market maker.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MuffinDeX",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "3erwd",
+    "slug": "vialend-2",
+    "url": "https://ethglobal.com/showcase/vialend-2-3erwd",
+    "eventSlug": "unicode",
+    "title": "Vialend 2",
+    "tagline": "Customizable Uniswap V3 automated liquidity management tool that uses a unique vault design combining lending and V3 pools.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "026zc"
+    ],
+    "detail": {
+      "title": "Vialend 2",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Uniswap Best Grantees Hack Runner Up"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "jydsn",
+    "slug": "token-search-tool",
+    "url": "https://ethglobal.com/showcase/token-search-tool-jydsn",
+    "eventSlug": "unicode",
+    "title": "Token Search Tool",
+    "tagline": "The Token Search Tool provides a fast and easy to digest way of searching for popular cryptocurrency tokens and learning how the search tool works.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Token Search Tool",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "dy8ka",
+    "slug": "hoge-finance",
+    "url": "https://ethglobal.com/showcase/hoge-finance-dy8ka",
+    "eventSlug": "unicode",
+    "title": "Hoge Finance",
+    "tagline": "Hoge Finance explores ways to empower the DeFi space through utilities, education, and software development.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Hoge Finance",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "sqhaz",
+    "slug": "hideserv",
+    "url": "https://ethglobal.com/showcase/hideserv-sqhaz",
+    "eventSlug": "unicode",
+    "title": "hideServ",
+    "tagline": "The MintHunt:hideServ allows you to hide your most valuable treasures in the MintHunt world. MintHunt.io is a mobile platform where you can hunt for NFTs and Tokens in the real world.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "hideServ",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "9c1et",
+    "slug": "sandrone-s",
+    "url": "https://ethglobal.com/showcase/sandrone-s-9c1et",
+    "eventSlug": "unicode",
+    "title": "Sandrone's",
+    "tagline": "A fully on-chain view Uniswap V3 quoter comparable to the lens one",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Sandrone's",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "UniCode Finalists"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "ny7um",
+    "slug": "brrrrrr-finance",
+    "url": "https://ethglobal.com/showcase/brrrrrr-finance-ny7um",
+    "eventSlug": "unicode",
+    "title": "brrrrrr finance",
+    "tagline": "💸 Make it easy for non-crypto people to ape into meme tokens 💸",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "brrrrrr finance",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "swkb2",
+    "slug": "unicrop",
+    "url": "https://ethglobal.com/showcase/unicrop-swkb2",
+    "eventSlug": "unicode",
+    "title": "UniCrop",
+    "tagline": "Growing Crypto assets through yield Farming, Arbitrage, whether it is ERC20 or NFTs, through interchanging and cross-exchanging assets among themseleves.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "UniCrop",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "v45c6",
+    "slug": "robusta",
+    "url": "https://ethglobal.com/showcase/robusta-v45c6",
+    "eventSlug": "unicode",
+    "title": "Robusta",
+    "tagline": "Create the protocol to buy and sell the options with Uniswap v3",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "6g24q"
+    ],
+    "detail": {
+      "title": "Robusta",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Visor Best Strategy Hack"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  },
+  {
+    "id": "3ihw0",
+    "slug": "colorpixels",
+    "url": "https://ethglobal.com/showcase/colorpixels-3ihw0",
+    "eventSlug": "unicode",
+    "title": "ColorPixels",
+    "tagline": "ColorPixels is a marketplace for NFTs that are clips from livestreams",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ColorPixels",
+      "eventName": "UniCode",
+      "eventSlug": "unicode",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.437Z"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "eventSlug": "unicode",
+  "startedAt": "2026-12-20T04:47:05.420Z",
+  "finishedAt": "2026-12-20T04:47:05.437Z",
+  "listPages": 2,
+  "cards": 58,
+  "winnerCards": 21,
+  "finalistCards": 8,
+  "detailsRequested": 0,
+  "detailsFetched": 58,
+  "detailsFailed": 0,
+  "prizeLines": 48,
+  "prizeLinesParsed": 2,
+  "prizeParseRate": 0.041666666666666664,
+  "creditsConsumed": 0,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}
