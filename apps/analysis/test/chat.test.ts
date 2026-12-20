@@ -1,6 +1,6 @@
 import { BedrockRuntimeClient } from "@aws-sdk/client-bedrock-runtime";
 import { afterEach, expect, it, vi } from "vitest";
-import { research } from "../src/chat.js";
+import { research } from "../src/chat/agent.js";
 
 afterEach(() => {
   vi.restoreAllMocks();

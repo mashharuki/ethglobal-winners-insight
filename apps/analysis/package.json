@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "exports": {
-    "./chat": "./src/chat.ts"
+    "./chat": "./src/chat/agent.ts"
   },
   "type": "module",
   "scripts": {
