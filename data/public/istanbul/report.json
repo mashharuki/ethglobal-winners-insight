@@ -1,0 +1,18 @@
+{
+  "eventSlug": "istanbul",
+  "startedAt": "2026-12-20T04:47:03.316Z",
+  "finishedAt": "2026-12-20T04:47:03.429Z",
+  "listPages": 14,
+  "cards": 428,
+  "winnerCards": 278,
+  "finalistCards": 10,
+  "detailsRequested": 0,
+  "detailsFetched": 428,
+  "detailsFailed": 0,
+  "prizeLines": 720,
+  "prizeLinesParsed": 720,
+  "prizeParseRate": 1,
+  "creditsConsumed": 0,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}
