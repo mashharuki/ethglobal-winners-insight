@@ -1,7 +1,7 @@
 import { createServer } from "node:http";
 import type { Progress } from "@ewi/analysis/chat";
-import spec from "../../../packages/openapi/openapi.json" with { type: "json" };
-import type { handler } from "./handler.js";
+import spec from "../../../../packages/openapi/openapi.json" with { type: "json" };
+import type { handler } from "../handler.js";
 
 // ローカルでも OpenAPI のパスから API Gateway と同じイベントを組み立てる。
 const routes = Object.entries(spec.paths).map(([path, item]) => ({
@@ -25,6 +25,7 @@ export function createApiServer(
         }
         const chunks: Buffer[] = [];
         let bytes = 0;
+        // Content-Length がない場合も、本文全体をメモリに載せる前に受信量を制限する。
         for await (const chunk of req) {
           bytes += chunk.length;
           if (bytes > 4096) {

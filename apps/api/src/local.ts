@@ -1,5 +1,5 @@
 import { handleRequest } from "./handler.js";
-import { createApiServer } from "./server.js";
+import { createApiServer } from "./http/server.js";
 
 // ローカル開発用。外部から接続できないようにループバックアドレスでのみ待ち受ける。
 const port = Number(process.env.PORT || 3000);

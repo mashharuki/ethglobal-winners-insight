@@ -5,7 +5,7 @@ import { connect, migrate } from "@ewi/db";
 import { readQuery } from "@ewi/db/query";
 import { expect, it, vi } from "vitest";
 import { handleRequest } from "../src/handler.js";
-import { createApiServer } from "../src/server.js";
+import { createApiServer } from "../src/http/server.js";
 
 const url = process.env.DATABASE_URL_TEST;
 it.skipIf(!url)(

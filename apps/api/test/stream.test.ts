@@ -1,7 +1,7 @@
 import { once } from "node:events";
 import { expect, it } from "vitest";
 import { readAnswer } from "../../frontend/src/utils/stream.js";
-import { createApiServer } from "../src/server.js";
+import { createApiServer } from "../src/http/server.js";
 
 it("日本語を逐次表示し、配信後のエラーを確定回答にしない", async () => {
   const answer = { answer: "受賞作品", note: "テスト", rows: [] };
