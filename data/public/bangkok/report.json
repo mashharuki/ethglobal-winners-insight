@@ -1,0 +1,18 @@
+{
+  "eventSlug": "bangkok",
+  "startedAt": "2026-12-20T04:46:48.530Z",
+  "finishedAt": "2026-12-20T04:46:48.709Z",
+  "listPages": 23,
+  "cards": 713,
+  "winnerCards": 450,
+  "finalistCards": 9,
+  "detailsRequested": 0,
+  "detailsFetched": 713,
+  "detailsFailed": 0,
+  "prizeLines": 828,
+  "prizeLinesParsed": 824,
+  "prizeParseRate": 0.9951690821256038,
+  "creditsConsumed": 0,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}
