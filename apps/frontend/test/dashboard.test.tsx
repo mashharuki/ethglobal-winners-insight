@@ -46,3 +46,21 @@ it("取得失敗時に保存版とAPIの数値を混ぜない", async () => {
   );
   expect(await dashboard(new AbortController().signal)).toEqual({ data: saved, snapshot: true });
 });
+
+import { projectFilters } from "../src/utils/projectFilters";
+
+it("詳細画面とクエリ付き検索でも選択中のメニューを保つ", () => {
+  expect(currentPage("#hackathons/tokyo")).toBe("hackathons");
+  expect(currentPage("#projects?tag=ai")).toBe("projects");
+  expect(currentPage("#partners/ens?offset=12")).toBe("partners");
+  expect(currentPage("#insights")).toBe("insights");
+});
+it("空条件を除き、未受賞・ファイナリスト・技術タグをAPIの条件に変換する", () => {
+  const form = new FormData();
+  form.set("q", " ");
+  form.set("tag", "C++");
+  form.set("award", "false");
+  expect(projectFilters(form).toString()).toBe("tag=C%2B%2B&isWinner=false");
+  form.set("award", "finalist");
+  expect(projectFilters(form).toString()).toBe("tag=C%2B%2B&isFinalist=true");
+});
