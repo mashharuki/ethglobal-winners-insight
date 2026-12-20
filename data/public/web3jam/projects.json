@@ -1,0 +1,2596 @@
+[
+  {
+    "id": "exbqf",
+    "slug": "nft-camera",
+    "url": "https://ethglobal.com/showcase/nft-camera-exbqf",
+    "eventSlug": "web3jam",
+    "title": "NFT Camera",
+    "tagline": "NFT Camera is an invite only camera app that allows you to make NFT collections with your social network",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFT Camera",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "NFTPort Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "hddjz",
+    "slug": "snapnft",
+    "url": "https://ethglobal.com/showcase/snapnft-hddjz",
+    "eventSlug": "web3jam",
+    "title": "SnapNFT",
+    "tagline": "An easy way to use NFTs to represent sellable items outside of art",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SnapNFT",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "8zu3z",
+    "slug": "filedrive-datasets",
+    "url": "https://ethglobal.com/showcase/filedrive-datasets-8zu3z",
+    "eventSlug": "web3jam",
+    "title": "FileDrive Datasets",
+    "tagline": "FileDrive Datasets is a platform to effectively connect the huge storage market that Filecoin has built with publishers of public datasets.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "FileDrive Datasets",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "m7sty",
+    "slug": "de-ama-ask-me-anything",
+    "url": "https://ethglobal.com/showcase/de-ama-ask-me-anything-m7sty",
+    "eventSlug": "web3jam",
+    "title": "De-AMA (Ask me anything)",
+    "tagline": "Easy way to organiza AMA using web3, De-AMA, Ask me anything platform with web3",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "De-AMA (Ask me anything)",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool",
+        "Covalent Pool Prize",
+        "NFTPort Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "fxak3",
+    "slug": "space-art",
+    "url": "https://ethglobal.com/showcase/space-art-fxak3",
+    "eventSlug": "web3jam",
+    "title": "Space Art",
+    "tagline": "Space Art is marketplace and community where you can buy , sell and create NFT items through the usage of ethers and track the ownership of digital assets We’ll make the world where human creativity is fully respected",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Space Art",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "yx34w",
+    "slug": "nftport-dart-client",
+    "url": "https://ethglobal.com/showcase/nftport-dart-client-yx34w",
+    "eventSlug": "web3jam",
+    "title": "NFTPort Dart Client",
+    "tagline": "An package implementation of the NFTPort REST Api in Dart that allows existing Flutter/Dart applications to support NFTs",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFTPort Dart Client",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "NFTPort Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "6mh3m",
+    "slug": "interplanetary-invoice",
+    "url": "https://ethglobal.com/showcase/interplanetary-invoice-6mh3m",
+    "eventSlug": "web3jam",
+    "title": "Interplanetary Invoice",
+    "tagline": "Decentralised Invoice Publisher & Payment App for freelancer & by freelancers",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Interplanetary Invoice",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "7zt6e",
+    "slug": "the-museum-of-nft-art",
+    "url": "https://ethglobal.com/showcase/the-museum-of-nft-art-7zt6e",
+    "eventSlug": "web3jam",
+    "title": "The Museum of NFT Art",
+    "tagline": "On MoNA, everyone is an Artist. The Museum of NFT Art is an art platform where artists of ‘the future of the internet’ can make creative interventions on the ethereum ecosystem safely and easily. MoNA aims to onboard artists around the world to Web3.0.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "The Museum of NFT Art",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "01te5",
+    "slug": "unifolio",
+    "url": "https://ethglobal.com/showcase/unifolio-01te5",
+    "eventSlug": "web3jam",
+    "title": "Unifolio",
+    "tagline": "Unifolio lets you view all the coins you own across all your wallets.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Unifolio",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Covalent Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "qbc41",
+    "slug": "transdimensional-inventory-service",
+    "url": "https://ethglobal.com/showcase/transdimensional-inventory-service-qbc41",
+    "eventSlug": "web3jam",
+    "title": "Transdimensional Inventory Service",
+    "tagline": "Transdimensional Inventory Service (TIS) aims to bridge the gap between Web3 and the metaverse - or more accurately, the fractured web of metaverses.  TIS provides ways to share items across multiple metaverses.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Transdimensional Inventory Service",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool",
+        "Covalent Pool Prize",
+        "NFTPort Pool Prize",
+        "Web3 Jam Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "wq22a",
+    "slug": "risk-oracle",
+    "url": "https://ethglobal.com/showcase/risk-oracle-wq22a",
+    "eventSlug": "web3jam",
+    "title": "Risk Oracle",
+    "tagline": "Risk Oracle - Oracle Smart Contract to retrieve Risk Metrics",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Risk Oracle",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool",
+        "Covalent Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "ifhqw",
+    "slug": "mythos",
+    "url": "https://ethglobal.com/showcase/mythos-ifhqw",
+    "eventSlug": "web3jam",
+    "title": "mythOS",
+    "tagline": "An investigate into vortex math circuits, finding rhythm with practitioners performing new tarot rituals in order to measure cultural angular momentum in NFT time-weighted shifts aimed at joy-giving.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "mythOS",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "NFTPort Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "12i9d",
+    "slug": "compoundnchill",
+    "url": "https://ethglobal.com/showcase/compoundnchill-12i9d",
+    "eventSlug": "web3jam",
+    "title": "CompoundNChill",
+    "tagline": "Contingent convertibles (CoCo) powered yield aggregator using protocol owned liquidity (PoL) to drive emissions token liquidity & price  to attract and retain capital",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CompoundNChill",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [
+        {
+          "sponsor": "Most Creative Use of Ice Cream",
+          "prizeName": "Gelato",
+          "placement": null,
+          "isFinalist": false,
+          "raw": "Most Creative Use of Ice Cream - Gelato"
+        }
+      ],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "49v4w",
+    "slug": "braineumearth",
+    "url": "https://ethglobal.com/showcase/braineumearth-49v4w",
+    "eventSlug": "web3jam",
+    "title": "BraineumEarth",
+    "tagline": "Building out the realverse, the real world, within BraineumVerse.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "BraineumEarth",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "mj1n7",
+    "slug": "idmchat",
+    "url": "https://ethglobal.com/showcase/idmchat-mj1n7",
+    "eventSlug": "web3jam",
+    "title": "IDMChat",
+    "tagline": "A chat app allowing users to easily send, cheap censorship resistant messages via IDMS or  Input Data Messaging.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "IDMChat",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Covalent Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "f4gfc",
+    "slug": "nft-lander",
+    "url": "https://ethglobal.com/showcase/nft-lander-f4gfc",
+    "eventSlug": "web3jam",
+    "title": "NFT Lander",
+    "tagline": "NFT Lander is new way of NFT trading and collecting satble NFT.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFT Lander",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "n4jog",
+    "slug": "pranah-web3",
+    "url": "https://ethglobal.com/showcase/pranah-web3-n4jog",
+    "eventSlug": "web3jam",
+    "title": "Pranah-Web3",
+    "tagline": "We want to solve a problem and fulfill a desire: solve the problem of connecting the haves and have-nots when it comes to book access, while fulfilling the desire for book collectibles.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Pranah-Web3",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "cgn19",
+    "slug": "nft-cat-passport",
+    "url": "https://ethglobal.com/showcase/nft-cat-passport-cgn19",
+    "eventSlug": "web3jam",
+    "title": "NFT Cat Passport",
+    "tagline": "NFT Cat Passport it’s a platform that allows you to save important documents of your cat in a fun way.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NFT Cat Passport",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool",
+        "NFTPort Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "5rwut",
+    "slug": "legalnft",
+    "url": "https://ethglobal.com/showcase/legalnft-5rwut",
+    "eventSlug": "web3jam",
+    "title": "LegalNFT",
+    "tagline": "Encapsulate legal agreements into NFCs to create auctionable and tradable assets.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "LegalNFT",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Best use of IPFS/Filecoin 2nd Place"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "pahic",
+    "slug": "mosaicdao",
+    "url": "https://ethglobal.com/showcase/mosaicdao-pahic",
+    "eventSlug": "web3jam",
+    "title": "MosaicDAO",
+    "tagline": "MosaicDAO is an experimental take on collaborative art curation. Through ownership of governance tokens, user can vote on proposals to modify a gallery, which functions as a modifiable NFT.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "MosaicDAO",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Best Decentralized Media Hack 2nd Place"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "ctkgc",
+    "slug": "survey-dapp",
+    "url": "https://ethglobal.com/showcase/survey-dapp-ctkgc",
+    "eventSlug": "web3jam",
+    "title": "Survey DAPP",
+    "tagline": "Dapp using which users can fill up surveys as well as get their surveys filled. Kind of a decentralised version of google forms but more.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Survey DAPP",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "yfetj",
+    "slug": "dynachess",
+    "url": "https://ethglobal.com/showcase/dynachess-yfetj",
+    "eventSlug": "web3jam",
+    "title": "DynaChess",
+    "tagline": "Fluent Chess Dynamic NFT metadata updated every time a player makes a chess move, using Fluence and Ceramic",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DynaChess",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Ceramic Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "1cj64",
+    "slug": "yogi-nft",
+    "url": "https://ethglobal.com/showcase/yogi-nft-1cj64",
+    "eventSlug": "web3jam",
+    "title": "Yogi NFT",
+    "tagline": "Yogi NFTs is the platform which can be leveraged to produce NFTs that are a proof of some accomplishment and merit.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Yogi NFT",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool",
+        "Livepeer Pool Prize",
+        "Covalent Pool Prize",
+        "NFTPort Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "d58c2",
+    "slug": "customizeable-nfts",
+    "url": "https://ethglobal.com/showcase/customizeable-nfts-d58c2",
+    "eventSlug": "web3jam",
+    "title": "Customizeable NFTs",
+    "tagline": "This project brings customizability to any NFT project. I make use of IPNS to provide  gas-less NFT updates.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Customizeable NFTs",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "j1b89",
+    "slug": "myavatar",
+    "url": "https://ethglobal.com/showcase/myavatar-j1b89",
+    "eventSlug": "web3jam",
+    "title": "MyAvatar",
+    "tagline": "A fundamental web3 protocol that provides PFP NFTs utilization with ownership proven as an avatar in everywhere.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq",
+      "f7o0p"
+    ],
+    "detail": {
+      "title": "MyAvatar",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool",
+        "Covalent Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "wascw",
+    "slug": "backer",
+    "url": "https://ethglobal.com/showcase/backer-wascw",
+    "eventSlug": "web3jam",
+    "title": "Backer",
+    "tagline": "Backer is a Patreon for Web3. Build a community of backers.  Streaming crypto memberships with NFT badges for member benefits. Creators get their own token which streams to Backers as a reward.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "s0vuq",
+      "0k3eo",
+      "r9t85",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Backer",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool",
+        "Gelato Network best use cases",
+        "Unlock Top Prize",
+        "Web3 Jam Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "o72vq",
+    "slug": "plottery",
+    "url": "https://ethglobal.com/showcase/plottery-o72vq",
+    "eventSlug": "web3jam",
+    "title": "Plottery",
+    "tagline": "Perpetual decentralized lottery for any DAO to raise money selling/airdropping tickets and awarding prizes in their governance token",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq",
+      "0k3eo",
+      "i90pd"
+    ],
+    "detail": {
+      "title": "Plottery",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool",
+        "Gelato Network best use cases",
+        "NFTPort Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "uyzcj",
+    "slug": "safeview-ipfs-content-moderation",
+    "url": "https://ethglobal.com/showcase/safeview-ipfs-content-moderation-uyzcj",
+    "eventSlug": "web3jam",
+    "title": "SafeView- IPFS Content moderation",
+    "tagline": "Allows sites to add instant content moderation for IPFS links(cid)",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "SafeView- IPFS Content moderation",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "iq5tw",
+    "slug": "xauce",
+    "url": "https://ethglobal.com/showcase/xauce-iq5tw",
+    "eventSlug": "web3jam",
+    "title": "XAUCE",
+    "tagline": "Sauce for your web3 dapp to flavor your own creation to be stored on chain or ipfs.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "XAUCE",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "az4e4",
+    "slug": "firenze",
+    "url": "https://ethglobal.com/showcase/firenze-az4e4",
+    "eventSlug": "web3jam",
+    "title": "Firenze",
+    "tagline": "A market for commissioned NFT art using money stream payments",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq",
+      "i90pd"
+    ],
+    "detail": {
+      "title": "Firenze",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool",
+        "NFTPort Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "svs3q",
+    "slug": "bull-bear-whale",
+    "url": "https://ethglobal.com/showcase/bull-bear-whale-svs3q",
+    "eventSlug": "web3jam",
+    "title": "Bull Bear Whale",
+    "tagline": "Bull Bear Whale creates NFTs based on a tokens past performance in the last week.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq",
+      "f7o0p",
+      "i90pd"
+    ],
+    "detail": {
+      "title": "Bull Bear Whale",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool",
+        "Covalent Pool Prize",
+        "NFTPort Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "maaf7",
+    "slug": "ens-me-visualise-your-ens",
+    "url": "https://ethglobal.com/showcase/ens-me-visualise-your-ens-maaf7",
+    "eventSlug": "web3jam",
+    "title": "ENS.me - Visualise your ENS",
+    "tagline": "Generates dynamic profiles for a user's ENS domain; also allowing the owner to customise and persist layout choices",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "s0vuq",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "ENS.me - Visualise your ENS",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool",
+        "Web3 Jam Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "hkjbk",
+    "slug": "nftiz",
+    "url": "https://ethglobal.com/showcase/nftiz-hkjbk",
+    "eventSlug": "web3jam",
+    "title": "NFTIZ",
+    "tagline": "NFTIZ is a Figma plugin that allows designers to mine their work directly from Figma. They will be able to protect their work, share it or even exchange it on marketplaces.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "i90pd",
+      "xdat5",
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "NFTIZ",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "NFTPort Pool Prize",
+        "Web3 Jam Finalist",
+        "Best Decentralized Media Hack 3rd Place"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "3yob1",
+    "slug": "popp",
+    "url": "https://ethglobal.com/showcase/popp-3yob1",
+    "eventSlug": "web3jam",
+    "title": "POPP",
+    "tagline": "POPP unifies rewards and loyalty programs on the Blockchain.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "POPP",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "fjmun",
+    "slug": "bootes",
+    "url": "https://ethglobal.com/showcase/bootes-fjmun",
+    "eventSlug": "web3jam",
+    "title": "Boötes",
+    "tagline": "Transparent and simple bounty board with dashboarding and payment integration",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Boötes",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "jdg5t",
+    "slug": "dlive",
+    "url": "https://ethglobal.com/showcase/dlive-jdg5t",
+    "eventSlug": "web3jam",
+    "title": "Dlive",
+    "tagline": "Decentralized video and live streaming platform powered by IPFS and NFT",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq",
+      "mdb6w",
+      "i90pd"
+    ],
+    "detail": {
+      "title": "Dlive",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool",
+        "Livepeer Pool Prize",
+        "NFTPort Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "3vram",
+    "slug": "clinfts",
+    "url": "https://ethglobal.com/showcase/clinfts-3vram",
+    "eventSlug": "web3jam",
+    "title": "CliNFTs",
+    "tagline": "CliNFTs is a platform for pharma and biotech to mint NFTs for clinical trial participants. These NFTs serve as proof of participation, entitling wallet holders to royalty payments from drug sales.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "CliNFTs",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "msqg7",
+    "slug": "omnivision",
+    "url": "https://ethglobal.com/showcase/omnivision-msqg7",
+    "eventSlug": "web3jam",
+    "title": "Omnivision",
+    "tagline": "Decentralized video streams to create a 3D model of the battlefield.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "Omnivision",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Best use of IPFS/Filecoin 3rd Place"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "grxqr",
+    "slug": "braid",
+    "url": "https://ethglobal.com/showcase/braid-grxqr",
+    "eventSlug": "web3jam",
+    "title": "braid",
+    "tagline": "Archive science papers on IPFS , search for them, comment and collaborate",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "braid",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "u7sxb",
+    "slug": "equatorious",
+    "url": "https://ethglobal.com/showcase/equatorious-u7sxb",
+    "eventSlug": "web3jam",
+    "title": "Equatorious",
+    "tagline": "A simple dapp to manage ownership of offchain assets.   It allows users to mint ownership documents as NFTs, and view the assets they've minted.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq",
+      "i90pd"
+    ],
+    "detail": {
+      "title": "Equatorious",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool",
+        "NFTPort Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "7pgv6",
+    "slug": "bossa",
+    "url": "https://ethglobal.com/showcase/bossa-7pgv6",
+    "eventSlug": "web3jam",
+    "title": "Bossa",
+    "tagline": "Bossa invoices done differently and in a m ore exciting DeFi way",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq",
+      "oiv32"
+    ],
+    "detail": {
+      "title": "Bossa",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool",
+        "2nd Place Aave Grants DAO"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "fy1yn",
+    "slug": "toriysnft",
+    "url": "https://ethglobal.com/showcase/toriysnft-fy1yn",
+    "eventSlug": "web3jam",
+    "title": "ToriysNFT",
+    "tagline": "Randomly generated NFTs, pixelated avatars in the style of Akira Toriyama",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq",
+      "i90pd"
+    ],
+    "detail": {
+      "title": "ToriysNFT",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool",
+        "NFTPort Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "tuxfu",
+    "slug": "web3-agreements",
+    "url": "https://ethglobal.com/showcase/web3-agreements-tuxfu",
+    "eventSlug": "web3jam",
+    "title": "Web3 Agreements",
+    "tagline": "A tool for making decentralized trustless work agreements, that locks the money for employee while making profit for employer.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq",
+      "oiv32"
+    ],
+    "detail": {
+      "title": "Web3 Agreements",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool",
+        "3rd Place Aave Grants DAO"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "taax5",
+    "slug": "diamondlab",
+    "url": "https://ethglobal.com/showcase/diamondlab-taax5",
+    "eventSlug": "web3jam",
+    "title": "DiamondLab",
+    "tagline": "A social media app where users can post create & trade NFTs, subscribe to user content  and mint a member token. It includes subscription only content that creators can monetize.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq",
+      "96pd9",
+      "f7o0p",
+      "i90pd"
+    ],
+    "detail": {
+      "title": "DiamondLab",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool",
+        "Ceramic Pool Prize",
+        "Covalent Pool Prize",
+        "NFTPort Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "nv7qi",
+    "slug": "decentralgo",
+    "url": "https://ethglobal.com/showcase/decentralgo-nv7qi",
+    "eventSlug": "web3jam",
+    "title": "DecentralGo",
+    "tagline": "Game records of Go/Baduk/Weiqi stored on IPFS+ERC721 called Kifu",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "DecentralGo",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "pxs70",
+    "slug": "web3-images",
+    "url": "https://ethglobal.com/showcase/web3-images-pxs70",
+    "eventSlug": "web3jam",
+    "title": "Web3 Images",
+    "tagline": "A simple API to populate NFT and eth address profile pictures.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Web3 Images",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "jki2k",
+    "slug": "seashells-10b57e6-fa5h10n",
+    "url": "https://ethglobal.com/showcase/seashells-10b57e6-fa5h10n-jki2k",
+    "eventSlug": "web3jam",
+    "title": "Seashells",
+    "tagline": "Seashells is NFT visualiser built in Unity3D which showcases uses of IPFS as to store immutable properties for games, API's and systems to fetch NFTdata and wrapping 2D NFT's into a fully interactive 3D environment.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "f7o0p",
+      "i90pd",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Seashells",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Covalent Pool Prize",
+        "NFTPort Pool Prize",
+        "Web3 Jam Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "qxngy",
+    "slug": "decloud",
+    "url": "https://ethglobal.com/showcase/decloud-qxngy",
+    "eventSlug": "web3jam",
+    "title": "DeCloud",
+    "tagline": "A decentralised cloud storage built on top of web3 technologies",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq",
+      "96pd9"
+    ],
+    "detail": {
+      "title": "DeCloud",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool",
+        "Ceramic Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "fukyn",
+    "slug": "nfthour",
+    "url": "https://ethglobal.com/showcase/nfthour-fukyn",
+    "eventSlug": "web3jam",
+    "title": "NFTHour",
+    "tagline": "We're building NFTHour - an NFT happy hour. The site lets you mint drinks everyday at 5p (EST&PST) and use them in a multiplayer game WebGL environment.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq",
+      "i90pd"
+    ],
+    "detail": {
+      "title": "NFTHour",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool",
+        "NFTPort Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "dy5tt",
+    "slug": "prose",
+    "url": "https://ethglobal.com/showcase/prose-dy5tt",
+    "eventSlug": "web3jam",
+    "title": "Prose",
+    "tagline": "Prose is a NFT writing dapp for quickly jotting down thoughts and submitting them on chain.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq",
+      "i90pd"
+    ],
+    "detail": {
+      "title": "Prose",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool",
+        "NFTPort Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "5femv",
+    "slug": "photure",
+    "url": "https://ethglobal.com/showcase/photure-5femv",
+    "eventSlug": "web3jam",
+    "title": "Photure",
+    "tagline": "Social Marketplace that allows you to share photos and videos in a collaborative editing environment. Also everything is for sale/",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "s0vuq",
+      "i90pd",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "Photure",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool",
+        "NFTPort Pool Prize",
+        "Web3 Jam Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "ntiv3",
+    "slug": "homechain",
+    "url": "https://ethglobal.com/showcase/homechain-ntiv3",
+    "eventSlug": "web3jam",
+    "title": "HomeChain",
+    "tagline": "Issue collectible and fundraise-focused NFTs against your real estate property",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq",
+      "96pd9",
+      "f7o0p",
+      "i90pd"
+    ],
+    "detail": {
+      "title": "HomeChain",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool",
+        "Ceramic Pool Prize",
+        "Covalent Pool Prize",
+        "NFTPort Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "vzg7b",
+    "slug": "commitmint",
+    "url": "https://ethglobal.com/showcase/commitmint-vzg7b",
+    "eventSlug": "web3jam",
+    "title": "CommitMint",
+    "tagline": "Smart contracts for relationships built with love on ethereum for the web3jam",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "CommitMint",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "90czg",
+    "slug": "dynamicnfts",
+    "url": "https://ethglobal.com/showcase/dynamicnfts-90czg",
+    "eventSlug": "web3jam",
+    "title": "DynamicNFTs",
+    "tagline": "Dynamic NFTs is a code-pattern & tooling that enables web3 creators to have true ownership of assets and create upgradable NFTs in a trustless manner beyond just visual and audio files. We are Empowering the next-generation of GameFi. NFTs are compatible with all major marketpl",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq",
+      "96pd9",
+      "i90pd"
+    ],
+    "detail": {
+      "title": "DynamicNFTs",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool",
+        "Ceramic Pool Prize",
+        "NFTPort Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "00ho5",
+    "slug": "pass-the-parcel",
+    "url": "https://ethglobal.com/showcase/pass-the-parcel-00ho5",
+    "eventSlug": "web3jam",
+    "title": "Pass the Parcel",
+    "tagline": "Pass the Parcel is a gaming app where users can multiply their bets by risking the amount of time they 'pass' the parcel.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Pass the Parcel",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "gfro0",
+    "slug": "portals",
+    "url": "https://ethglobal.com/showcase/portals-gfro0",
+    "eventSlug": "web3jam",
+    "title": "Portals",
+    "tagline": "We are building a platform to enable creators to monetize through token-gated access to their content and community",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq",
+      "r9t85"
+    ],
+    "detail": {
+      "title": "Portals",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool",
+        "Unlock Runner Up"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "wm6fk",
+    "slug": "signature-collectable",
+    "url": "https://ethglobal.com/showcase/signature-collectable-wm6fk",
+    "eventSlug": "web3jam",
+    "title": "Signature Collectable",
+    "tagline": "A dapp where user can collect signatures and store them on IPFS",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq",
+      "f7o0p",
+      "i90pd"
+    ],
+    "detail": {
+      "title": "Signature Collectable",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool",
+        "Covalent Pool Prize",
+        "NFTPort Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "nrpov",
+    "slug": "youtube-download-to-ipfs",
+    "url": "https://ethglobal.com/showcase/youtube-download-to-ipfs-nrpov",
+    "eventSlug": "web3jam",
+    "title": "Youtube-download To IPFS",
+    "tagline": "Add a wrapper around youtube-dl/yt-dip so that you can preserve and share videos on a decentralized storage system",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "Youtube-download To IPFS",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "usow0",
+    "slug": "derivative-sessions-nft-streaming-royalties",
+    "url": "https://ethglobal.com/showcase/derivative-sessions-nft-streaming-royalties-usow0",
+    "eventSlug": "web3jam",
+    "title": "Derivative Sessions - NFT Streaming Royalties",
+    "tagline": "Derivative Sessions - NFT Streaming Royalties is a contract for keeping track of streams on any given digital artwork",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "Derivative Sessions - NFT Streaming Royalties",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "avqts",
+    "slug": "ytdl-ipfs-archiver",
+    "url": "https://ethglobal.com/showcase/ytdl-ipfs-archiver-avqts",
+    "eventSlug": "web3jam",
+    "title": "ytdl-ipfs-archiver",
+    "tagline": "Mirrors downloads from youtube-dl to ipfs if not already, and saves to a local or remote cache database",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "ytdl-ipfs-archiver",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "5aiss",
+    "slug": "decentralized-library",
+    "url": "https://ethglobal.com/showcase/decentralized-library-5aiss",
+    "eventSlug": "web3jam",
+    "title": "Decentralized Library",
+    "tagline": "A Fun way to Learn and Earn from a decentralized library system.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq",
+      "mdb6w",
+      "96pd9",
+      "i90pd"
+    ],
+    "detail": {
+      "title": "Decentralized Library",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool",
+        "Livepeer Pool Prize",
+        "Ceramic Pool Prize",
+        "NFTPort Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "7ykg2",
+    "slug": "hideserv",
+    "url": "https://ethglobal.com/showcase/hideserv-7ykg2",
+    "eventSlug": "web3jam",
+    "title": "hideServ",
+    "tagline": "The MintHunt:hideServ allows you to hide your most valuable treasures in the MintHunt world. MintHunt.io is a mobile platform where you can hunt for NFTs and Tokens in the real world.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "hideServ",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "v27ef",
+    "slug": "deputy-dao",
+    "url": "https://ethglobal.com/showcase/deputy-dao-v27ef",
+    "eventSlug": "web3jam",
+    "title": "Deputy DAO",
+    "tagline": "Don't get scammed! Deputy DAO will help keep you safe from scammers. Keep an eye out for the Crystal Alert that will warn you when a scam is happening. Help us keep everyone safe by sharing alerts!",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Deputy DAO",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "1y8eo",
+    "slug": "somemusix",
+    "url": "https://ethglobal.com/showcase/somemusix-1y8eo",
+    "eventSlug": "web3jam",
+    "title": "SomeMusix",
+    "tagline": "nft music player that store audio on the IPFS using moralis sdk.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "SomeMusix",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "zrxpn",
+    "slug": "player-2-player",
+    "url": "https://ethglobal.com/showcase/player-2-player-zrxpn",
+    "eventSlug": "web3jam",
+    "title": "Player-2-Player",
+    "tagline": "We are building a bartering system on chain where players can trade bundles of ERC20's, ERC721's and amounts of ETH",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Player-2-Player",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "az0ju",
+    "slug": "idea-market",
+    "url": "https://ethglobal.com/showcase/idea-market-az0ju",
+    "eventSlug": "web3jam",
+    "title": "Idea Market",
+    "tagline": "A decentralized collaboration network to Ideate - Build - Fund any idea.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "Idea Market",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "zi4by",
+    "slug": "metax",
+    "url": "https://ethglobal.com/showcase/metax-zi4by",
+    "eventSlug": "web3jam",
+    "title": "MetaX",
+    "tagline": "An Nft media streaming platform and market place for live streaming contents and creating digital assets",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq",
+      "mdb6w",
+      "f7o0p",
+      "i90pd"
+    ],
+    "detail": {
+      "title": "MetaX",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool",
+        "Livepeer Pool Prize",
+        "Covalent Pool Prize",
+        "NFTPort Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "wcpui",
+    "slug": "carbonized",
+    "url": "https://ethglobal.com/showcase/carbonized-wcpui",
+    "eventSlug": "web3jam",
+    "title": "Carbonized",
+    "tagline": "Carbonized NFTs are digital art that has been infused with tokenized carbon offsets, brought on-chain from the real world.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Carbonized",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "0r7hs",
+    "slug": "keebcolab",
+    "url": "https://ethglobal.com/showcase/keebcolab-0r7hs",
+    "eventSlug": "web3jam",
+    "title": "KeebColab",
+    "tagline": "NFTs that bring people together, that tell a story, your story, my story, our story.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq",
+      "i90pd"
+    ],
+    "detail": {
+      "title": "KeebColab",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool",
+        "NFTPort Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "d4nq5",
+    "slug": "crea",
+    "url": "https://ethglobal.com/showcase/crea-d4nq5",
+    "eventSlug": "web3jam",
+    "title": "CREA",
+    "tagline": "A decentralized application to allow communities to contribute to immutable documents together.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "CREA",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "igv52",
+    "slug": "decentralized-roulette",
+    "url": "https://ethglobal.com/showcase/decentralized-roulette-igv52",
+    "eventSlug": "web3jam",
+    "title": "Decentralized Roulette",
+    "tagline": "A decentralized roulette game that anyone can be the “casino” and allow players to play in his table.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq",
+      "0k3eo"
+    ],
+    "detail": {
+      "title": "Decentralized Roulette",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool",
+        "Gelato Network best use cases"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "8uxwe",
+    "slug": "shinystations",
+    "url": "https://ethglobal.com/showcase/shinystations-8uxwe",
+    "eventSlug": "web3jam",
+    "title": "ShinyStations",
+    "tagline": "Shiny Stations if a Space Stations in the Metaverse where everyone is welcome. There will be different pods in VR where people can roam around and each pod can be owned by some person through an NFT.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "ShinyStations",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "mz2i4",
+    "slug": "lorem-computer",
+    "url": "https://ethglobal.com/showcase/lorem-computer-mz2i4",
+    "eventSlug": "web3jam",
+    "title": "Lorem Computer",
+    "tagline": "Create web mementos that live forever with IPFS and Filecoin. Runs on Lorem Computer, a distributed CLI interface.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq",
+      "f7o0p",
+      "i90pd"
+    ],
+    "detail": {
+      "title": "Lorem Computer",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool",
+        "Covalent Pool Prize",
+        "NFTPort Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "8caby",
+    "slug": "loop",
+    "url": "https://ethglobal.com/showcase/loop-8caby",
+    "eventSlug": "web3jam",
+    "title": "Loop",
+    "tagline": "A platform where people can support their favourite creators. To support creators they stake some amount in the creator's pool, this complete amount can be withdrawn and creators get the interest generated!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq",
+      "mdb6w",
+      "oiv32",
+      "mdb6w"
+    ],
+    "detail": {
+      "title": "Loop",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool",
+        "Livepeer Pool Prize",
+        "1st Place Aave Grants DAO",
+        "Livepeer 3rd Place"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "asuz3",
+    "slug": "cryptomurals",
+    "url": "https://ethglobal.com/showcase/cryptomurals-asuz3",
+    "eventSlug": "web3jam",
+    "title": "CRYPTOMURALS",
+    "tagline": "Street art as public good. CRYPTOMURALS is a platform who allows people to collect murals and street art around the world while they support the creators to keep giving color to the cities!",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "s0vuq",
+      "i90pd",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "CRYPTOMURALS",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool",
+        "NFTPort Pool Prize",
+        "Web3 Jam Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "jiy42",
+    "slug": "hagoun-run",
+    "url": "https://ethglobal.com/showcase/hagoun-run-jiy42",
+    "eventSlug": "web3jam",
+    "title": "Hagoun Run",
+    "tagline": "An infinite runner game made in unity where you can use your NFTs which are characters and environments in the game",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq",
+      "i90pd"
+    ],
+    "detail": {
+      "title": "Hagoun Run",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool",
+        "NFTPort Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "owt65",
+    "slug": "token-gated-livestream",
+    "url": "https://ethglobal.com/showcase/token-gated-livestream-owt65",
+    "eventSlug": "web3jam",
+    "title": "Token Gated Livestream",
+    "tagline": "An application for gating livestreams to be exclusively accessed by people with the appropriate NFT.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "mdb6w"
+    ],
+    "detail": {
+      "title": "Token Gated Livestream",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Livepeer Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "gdwek",
+    "slug": "cointrack",
+    "url": "https://ethglobal.com/showcase/cointrack-gdwek",
+    "eventSlug": "web3jam",
+    "title": "CoinTrack",
+    "tagline": "Cointrack analyzes  the transaction history of a wallet and compares it with the public addresses of exchanges.  After doing this, Cointrack creates a report detailing which exchanges interacted with the wallet at what time in the past.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "CoinTrack",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "nqq7x",
+    "slug": "defest",
+    "url": "https://ethglobal.com/showcase/defest-nqq7x",
+    "eventSlug": "web3jam",
+    "title": "DeFest",
+    "tagline": "Provide NFT rewards at events, basically gamification of them",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "DeFest",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "wdhu8",
+    "slug": "oo",
+    "url": "https://ethglobal.com/showcase/oo-wdhu8",
+    "eventSlug": "web3jam",
+    "title": "OO",
+    "tagline": "Dynamic NFTs for music Artists. The new monetization channel in the music industry.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "OO",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "btt2t",
+    "slug": "nftransit",
+    "url": "https://ethglobal.com/showcase/nftransit-btt2t",
+    "eventSlug": "web3jam",
+    "title": "NFTransit",
+    "tagline": "A web2.0 interface for all games to enable web3.0 token integrations the right way",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "NFTransit",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "7vkcz",
+    "slug": "dyfactor",
+    "url": "https://ethglobal.com/showcase/dyfactor-7vkcz",
+    "eventSlug": "web3jam",
+    "title": "dyFactor",
+    "tagline": "Generate your wallet's score based on your past activities, and access advantages and bonuses in decentralized protocols",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "f7o0p",
+      "i90pd",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "dyFactor",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Covalent Pool Prize",
+        "NFTPort Pool Prize",
+        "Web3 Jam Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "5k8ht",
+    "slug": "inter-planetary-news",
+    "url": "https://ethglobal.com/showcase/inter-planetary-news-5k8ht",
+    "eventSlug": "web3jam",
+    "title": "Inter Planetary News",
+    "tagline": "Truly distributed news application using conent distribution of IPFS",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "Inter Planetary News",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "jutr9",
+    "slug": "-ideasfirerockets",
+    "url": "https://ethglobal.com/showcase/-ideasfirerockets-jutr9",
+    "eventSlug": "web3jam",
+    "title": "IdeasFireRockets",
+    "tagline": "Build a simple NFT artistic loop that takes IPFS stored artwork from concept, creation, launch, and profitability.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "IdeasFireRockets",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "sd2cz",
+    "slug": "agora",
+    "url": "https://ethglobal.com/showcase/agora-sd2cz",
+    "eventSlug": "web3jam",
+    "title": "Agora",
+    "tagline": "A global platform for film creators to showcase their work and fundraise to support marketing and distribution. Agora is a two-sided marketplace that allows creators to easily fractionalize their work and fans to easily invest in their favourite content and artists.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "Agora",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "dsycz",
+    "slug": "3feed",
+    "url": "https://ethglobal.com/showcase/3feed-dsycz",
+    "eventSlug": "web3jam",
+    "title": "3Feed",
+    "tagline": "Decentralized paid newsletter, based off RSS and other decentralized feed  systems.",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "s0vuq",
+      "96pd9",
+      "xdat5",
+      "96pd9"
+    ],
+    "detail": {
+      "title": "3Feed",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool",
+        "Ceramic Pool Prize",
+        "Web3 Jam Finalist",
+        "Best Use of Ceramic"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "ih5ze",
+    "slug": "dbeats-decentralized-beats",
+    "url": "https://ethglobal.com/showcase/dbeats-decentralized-beats-ih5ze",
+    "eventSlug": "web3jam",
+    "title": "DBeats",
+    "tagline": "DBeats: A Decentralized social media and NFT marketplace for music artists and content creators",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "mdb6w",
+      "f7o0p",
+      "i90pd",
+      "mdb6w"
+    ],
+    "detail": {
+      "title": "DBeats",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Livepeer Pool Prize",
+        "Covalent Pool Prize",
+        "NFTPort Pool Prize",
+        "Livepeer 2nd Place"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "vwakg",
+    "slug": "mashapp",
+    "url": "https://ethglobal.com/showcase/mashapp-vwakg",
+    "eventSlug": "web3jam",
+    "title": "MashApp",
+    "tagline": "Listen, change, share music in one App, where no one will restrict you.  MashApp enables Unstoppable creativity in music. Our app let you not only listen, but change any audio that you like, upload it in decentralized network where others can listen to it and change it as well!",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "96pd9",
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "MashApp",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Ceramic Pool Prize",
+        "Best Decentralized Media Hack 1st Place"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "frx2m",
+    "slug": "neurart",
+    "url": "https://ethglobal.com/showcase/neurart-frx2m",
+    "eventSlug": "web3jam",
+    "title": "NeurArt",
+    "tagline": "A Telegram bot for AI creation & auto-listing of NFTs on OpenSea",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "NeurArt",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "t8ssg",
+    "slug": "tweether",
+    "url": "https://ethglobal.com/showcase/tweether-t8ssg",
+    "eventSlug": "web3jam",
+    "title": "TweEther",
+    "tagline": "Decentralized Twitter-like feeds for the Eth network via IPFS",
+    "isWinner": true,
+    "isFinalist": true,
+    "prizeOrgIds": [
+      "96pd9",
+      "f7o0p",
+      "i90pd",
+      "xdat5"
+    ],
+    "detail": {
+      "title": "TweEther",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Ceramic Pool Prize",
+        "Covalent Pool Prize",
+        "NFTPort Pool Prize",
+        "Web3 Jam Finalist"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "s4vyc",
+    "slug": "automamint",
+    "url": "https://ethglobal.com/showcase/automamint-s4vyc",
+    "eventSlug": "web3jam",
+    "title": "Automamint",
+    "tagline": "Automamint :: Simple automatic mint NFT All-in-all Solution.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq",
+      "f7o0p",
+      "i90pd"
+    ],
+    "detail": {
+      "title": "Automamint",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool",
+        "Covalent Pool Prize",
+        "NFTPort Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "0ksu2",
+    "slug": "project-vinland",
+    "url": "https://ethglobal.com/showcase/project-vinland-0ksu2",
+    "eventSlug": "web3jam",
+    "title": "Project Vinland",
+    "tagline": "A metaverse to onboard next wave of users into crypto and DeFi",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "i90pd"
+    ],
+    "detail": {
+      "title": "Project Vinland",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "NFTPort Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "wozq0",
+    "slug": "morph-labs",
+    "url": "https://ethglobal.com/showcase/morph-labs-wozq0",
+    "eventSlug": "web3jam",
+    "title": "Morph Labs",
+    "tagline": "Pixly, a pixel editor to mint pixel art directly on-chain (no off-chain metadata!)",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Morph Labs",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "9rx8r",
+    "slug": "robusta",
+    "url": "https://ethglobal.com/showcase/robusta-9rx8r",
+    "eventSlug": "web3jam",
+    "title": "Robusta",
+    "tagline": "Create the protocol to buy and sell the options in Uniswap v3, using Gelato automation, NFT and Web3",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "0k3eo"
+    ],
+    "detail": {
+      "title": "Robusta",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Gelato Network best use cases"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "2nb66",
+    "slug": "kurious",
+    "url": "https://ethglobal.com/showcase/kurious-2nb66",
+    "eventSlug": "web3jam",
+    "title": "Kurious",
+    "tagline": "Gated Newsletter Service with full ownership of the content stored in IPFS and gated using Unlock.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq",
+      "96pd9"
+    ],
+    "detail": {
+      "title": "Kurious",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool",
+        "Ceramic Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "e0gce",
+    "slug": "momentape",
+    "url": "https://ethglobal.com/showcase/momentape-e0gce",
+    "eventSlug": "web3jam",
+    "title": "Momentape",
+    "tagline": "We want to build a NFT marketplace for content creators (Youtubers, Instagramers etc.), to offer them a new way to earn money",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq",
+      "mdb6w",
+      "96pd9",
+      "96pd9",
+      "mdb6w"
+    ],
+    "detail": {
+      "title": "Momentape",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool",
+        "Livepeer Pool Prize",
+        "Ceramic Pool Prize",
+        "Best implementation of datamodels on Ceramic",
+        "Livepeer 1st Place"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "4kqn6",
+    "slug": "nft-minter",
+    "url": "https://ethglobal.com/showcase/nft-minter-4kqn6",
+    "eventSlug": "web3jam",
+    "title": "nft-minter",
+    "tagline": "A dapp that allows users to stream video and create an nft of the recording of the stream",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq",
+      "mdb6w",
+      "f7o0p",
+      "i90pd"
+    ],
+    "detail": {
+      "title": "nft-minter",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool",
+        "Livepeer Pool Prize",
+        "Covalent Pool Prize",
+        "NFTPort Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "5khqr",
+    "slug": "huddle01",
+    "url": "https://ethglobal.com/showcase/huddle01-5khqr",
+    "eventSlug": "web3jam",
+    "title": "Huddle 01",
+    "tagline": "Huddle01 is a web3-powered video conferencing platform with focus on pseudo-anonymity, privacy and utility of digital assets.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq",
+      "f7o0p",
+      "i90pd"
+    ],
+    "detail": {
+      "title": "Huddle 01",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool",
+        "Covalent Pool Prize",
+        "NFTPort Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "m64z4",
+    "slug": "airweb3",
+    "url": "https://ethglobal.com/showcase/airweb3-m64z4",
+    "eventSlug": "web3jam",
+    "title": "AirWeb3",
+    "tagline": "Crypto version of Airbnb with tokenized rewards.  NFTs will be used as rewards for giving a review about the places you have been.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "AirWeb3",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "jjfox",
+    "slug": "marchant",
+    "url": "https://ethglobal.com/showcase/marchant-jjfox",
+    "eventSlug": "web3jam",
+    "title": "Marchant",
+    "tagline": "Decentralized Generative Art Contest. Generate art, put it up to vote and win the Vault.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "s0vuq",
+      "i90pd"
+    ],
+    "detail": {
+      "title": "Marchant",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "IPFS / Filecoin Prize Pool",
+        "NFTPort Pool Prize"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "ibs4p",
+    "slug": "equitable-equity",
+    "url": "https://ethglobal.com/showcase/equitable-equity-ibs4p",
+    "eventSlug": "web3jam",
+    "title": "Equitable Equity",
+    "tagline": "Our goal is to properly reward builders for their contributions to a project/business/dao. We think that distributing equity, fairly and transparently, is the best way for builders to grow their own wealth.",
+    "isWinner": false,
+    "isFinalist": false,
+    "prizeOrgIds": [],
+    "detail": {
+      "title": "Equitable Equity",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  },
+  {
+    "id": "jdjns",
+    "slug": "sytime",
+    "url": "https://ethglobal.com/showcase/sytime-jdjns",
+    "eventSlug": "web3jam",
+    "title": "Sytime",
+    "tagline": "Sytime is p2p chat Dapp which is built on IPFS pubsub, Web3.Storage and Ceramic to work with all data.",
+    "isWinner": true,
+    "isFinalist": false,
+    "prizeOrgIds": [
+      "96pd9",
+      "s0vuq"
+    ],
+    "detail": {
+      "title": "Sytime",
+      "eventName": "Web3Jam",
+      "eventSlug": "web3jam",
+      "prizes": [],
+      "unparsedPrizeLines": [
+        "Ceramic Pool Prize",
+        "Best use of IPFS/Filecoin 1st Place"
+      ],
+      "description": null,
+      "howItsMade": null
+    },
+    "scrapedAt": "2026-12-20T04:47:05.414Z"
+  }
+]

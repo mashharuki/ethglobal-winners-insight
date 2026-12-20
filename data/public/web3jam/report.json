@@ -1,0 +1,18 @@
+{
+  "eventSlug": "web3jam",
+  "startedAt": "2026-12-20T04:47:05.375Z",
+  "finishedAt": "2026-12-20T04:47:05.414Z",
+  "listPages": 4,
+  "cards": 102,
+  "winnerCards": 60,
+  "finalistCards": 9,
+  "detailsRequested": 0,
+  "detailsFetched": 102,
+  "detailsFailed": 0,
+  "prizeLines": 168,
+  "prizeLinesParsed": 1,
+  "prizeParseRate": 0.005952380952380952,
+  "creditsConsumed": 0,
+  "creditsRemaining": null,
+  "cacheHits": 0
+}
