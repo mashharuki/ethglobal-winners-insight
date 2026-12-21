@@ -1,0 +1,9 @@
+diff --git a/lib/run/options.js b/lib/run/options.js
+--- a/lib/run/options.js
++++ b/lib/run/options.js
+@@ -9,1 +9,1 @@
+-    parseCsv = require('csv-parse'),
++    parseCsv = require('csv-parse').parse,
+@@ -295,1 +295,1 @@
+-                            relax: true, // allow using quotes without escaping inside unquoted string
++                            relax_quotes: true, // allow using quotes without escaping inside unquoted string

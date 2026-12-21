@@ -1,3 +1,29 @@
 packages:
   - "packages/*"
   - "apps/*"
+
+# 新規解決時は公開直後のパッケージや、信頼性が下がったリリースを採用しない。
+minimumReleaseAge: 10080
+trustPolicy: no-downgrade
+blockExoticSubdeps: true
+
+# 上流が修正版を採用したら、該当する範囲の指定と互換パッチを外す。
+overrides:
+  "@faker-js/faker@5": 10.6.0
+  "csv-parse@4": 7.0.3
+  "flatted@<3.4.2": 3.6.1
+  "handlebars@<4.7.10": 4.7.10
+  "jose@4": 5.10.0
+  "lodash@<4.18.0": 4.18.1
+  "node-forge@<1.4.4": 1.4.5
+  "qs@<6.16.1": 6.17.2
+  "semver@>=7 <7.8.6": 7.8.6
+  "underscore@<1.13.8": 1.13.8
+  "uuid@<11.1.1": 11.1.1
+  "css-what@6": 8.1.0
+  "glob@<14.0.6": 14.0.9
+  "minimatch@<11.0.8": 11.0.13
+
+patchedDependencies:
+  newman@6.2.3: patches/newman@6.2.3.patch
+  postman-collection@4.4.0: patches/postman-collection@4.4.0.patch

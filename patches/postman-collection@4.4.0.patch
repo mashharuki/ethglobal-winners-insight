@@ -1,0 +1,38 @@
+diff --git a/lib/superstring/dynamic-variables.js b/lib/superstring/dynamic-variables.js
+--- a/lib/superstring/dynamic-variables.js
++++ b/lib/superstring/dynamic-variables.js
+@@ -1,1 +1,33 @@
+-var faker = require('@faker-js/faker/locale/en'),
++// Keep Postman's legacy variable names while using the maintained Faker API.
++var { faker: en } = require('@faker-js/faker/locale/en'),
++    faker = {
++        ...en,
++        address: { ...en.location, streetName: en.location.street },
++        name: { ...en.person, findName: en.person.fullName },
++        phone: { phoneNumberFormat: () => en.string.numeric(10) },
++        random: {
++            word: en.word.sample,
++            arrayElement: en.helpers.arrayElement,
++            alphaNumeric: () => en.string.alphanumeric(1)
++        },
++        datatype: { boolean: en.datatype.boolean, number: en.number.int, uuid: en.string.uuid },
++        commerce: { ...en.commerce, color: en.color.human },
++        company: {
++            ...en.company,
++            companyName: en.company.name,
++            companySuffix: () => en.helpers.arrayElement(['Inc', 'LLC', 'Group', 'Ltd']),
++            bs: en.company.buzzPhrase,
++            bsAdjective: en.company.buzzAdjective,
++            bsBuzz: en.company.buzzVerb,
++            bsNoun: en.company.buzzNoun
++        },
++        finance: { ...en.finance, account: en.finance.accountNumber, mask: () => '...' + en.string.numeric(4) },
++        internet: { ...en.internet, color: () => en.color.rgb(), userName: en.internet.username },
++        image: {
++            ...en.image,
++            imageUrl: en.image.url,
++            ...Object.fromEntries(['abstract', 'animals', 'business', 'cats', 'city', 'fashion',
++                'food', 'nature', 'nightlife', 'people', 'sports', 'transport'].map(category =>
++                [category, () => en.image.urlLoremFlickr({ category })]))
++        }
++    },
