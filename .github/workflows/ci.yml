@@ -5,7 +5,79 @@ on:
     branches: [main]
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
+  semgrep:
+    name: SAST (Semgrep)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Install Semgrep
+        run: |
+          python3 -m venv "$RUNNER_TEMP/semgrep"
+          "$RUNNER_TEMP/semgrep/bin/pip" install --quiet semgrep==1.190.0
+      - name: Scan source code
+        # --error は指定せず、検出は報告のみ。実行エラーは終了コードで判定する。
+        run: |
+          "$RUNNER_TEMP/semgrep/bin/semgrep" scan --config p/default \
+            --metrics=off --disable-version-check \
+            --exclude data --exclude docs \
+            --json-output="$RUNNER_TEMP/semgrep.json" .
+          jq -r '"### Semgrep (SAST)\nFiles: \(.paths.scanned | length) · Findings: \(.results | length) · Diagnostics: \(.errors | length)"' \
+            "$RUNNER_TEMP/semgrep.json" >> "$GITHUB_STEP_SUMMARY"
+      - name: Save Semgrep report
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: semgrep-report
+          path: ${{ runner.temp }}/semgrep.json
+          if-no-files-found: error
+          retention-days: 14
+
+  trivy:
+    name: SCA (Trivy)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Install Trivy
+        # Linux x64 版の公式リリースを検証してから展開する。更新時は SHA256 も差し替える。
+        env:
+          VERSION: "0.77.0"
+          SHA256: c9504e6ff8184b91e8e7266c84ad8538f76347f1e5488e07cb083855883cd9a6
+        working-directory: ${{ runner.temp }}
+        run: |
+          curl -fsSL --retry 3 "https://github.com/aquasecurity/trivy/releases/download/v${VERSION}/trivy_${VERSION}_Linux-64bit.tar.gz" -o trivy.tar.gz
+          echo "$SHA256  trivy.tar.gz" | sha256sum --check -
+          tar -xzf trivy.tar.gz trivy
+      - name: Scan dependencies
+        # pnpm の開発用依存も含める。検出時は成功とし、DB 取得失敗などの終了コードは維持する。
+        run: |
+          "$RUNNER_TEMP/trivy" fs --scanners vuln --pkg-types library --include-dev-deps \
+            --disable-telemetry --skip-version-check --no-progress --exit-code 0 \
+            --format json --output "$RUNNER_TEMP/trivy.json" .
+          # 依存を検査できなかった場合と、検査して検出がなかった場合を区別する。
+          jq -e 'any(.Results[]?; .Target == "pnpm-lock.yaml" and (.Packages | length) > 0)' "$RUNNER_TEMP/trivy.json"
+          if jq -e 'any(.Results[]?; (.Vulnerabilities | length) > 0)' "$RUNNER_TEMP/trivy.json"; then
+            "$RUNNER_TEMP/trivy" convert --format table "$RUNNER_TEMP/trivy.json"
+          fi
+          jq -r '"### Trivy (SCA)\nFindings: \([.Results[]?.Vulnerabilities[]?] | length)",
+            ([.Results[]?.Vulnerabilities[]?.Severity] | group_by(.)[] | "- \(.[0]): \(length)")' \
+            "$RUNNER_TEMP/trivy.json" >> "$GITHUB_STEP_SUMMARY"
+      - name: Save Trivy report
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: trivy-report
+          path: ${{ runner.temp }}/trivy.json
+          if-no-files-found: error
+          retention-days: 14
+
   check:
     runs-on: ubuntu-latest
     services:
@@ -18,14 +90,14 @@ jobs:
         options: >-
           --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
     steps:
-      - uses: actions/checkout@v4
-      - uses: pnpm/action-setup@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: pnpm/action-setup@b906affcce14559ad1aafd4ab0e942779e9f58b1 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version-file: .nvmrc
           cache: pnpm
       - run: pnpm install --frozen-lockfile
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@cf277c60eb25467037889841efdb72551f06f6c3 # v4
         with:
           distribution: temurin
           java-version: "17"
