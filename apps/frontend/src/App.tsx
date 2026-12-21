@@ -54,7 +54,15 @@ export default function App() {
           <main className={turns.length ? "conversation" : "welcome"}>
             {turns.length ? (
               <>
-                <Thread turns={turns} partial={partial} agent={agent} pending={pending} ask={ask} />
+                <div className="thread-pane">
+                  <Thread
+                    turns={turns}
+                    partial={partial}
+                    agent={agent}
+                    pending={pending}
+                    ask={ask}
+                  />
+                </div>
                 <div className="bottom">{composer}</div>
               </>
             ) : (

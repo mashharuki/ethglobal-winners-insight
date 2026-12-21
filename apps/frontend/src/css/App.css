@@ -18,7 +18,6 @@
   width: 17px;
   height: 17px;
 }
-.conversation,
 .welcome {
   width: min(760px, 92%);
   margin: auto;
@@ -132,25 +131,17 @@ textarea::placeholder {
   color: #7b8097;
 }
 .conversation {
+  min-height: 0;
   display: flex;
   flex-direction: column;
   flex: 1;
-}
-.thread {
-  flex: 1;
-  padding-top: 45px;
-  line-height: 1.85;
-}
-article {
-  margin-bottom: 35px;
-  scroll-margin-bottom: 180px;
 }
 .question {
   padding: 12px 19px;
   border-radius: 19px 19px 4px 19px;
   max-width: 88%;
   width: fit-content;
-  margin: 0 0 26px auto;
+  margin: 0 0 18px auto;
   background: #eae9ff;
   color: #2f2b77;
   white-space: pre-wrap;
@@ -209,12 +200,6 @@ small {
   font-weight: 400;
   margin-left: 13px;
 }
-.bottom {
-  position: sticky;
-  bottom: 0;
-  padding: 14px 0 24px;
-  background: #f8f9fd;
-}
 @media (max-width: 760px) {
   .new {
     padding: 7px;
@@ -248,9 +233,6 @@ small {
     padding: 13px;
     font-size: 13px;
   }
-  .conversation {
-    flex: 1;
-  }
   .answer {
     gap: 7px;
   }
@@ -258,15 +240,11 @@ small {
     width: 23px;
   }
   .thread {
-    padding-top: 22px;
     font-size: 15px;
   }
   small {
     display: block;
     margin: 0;
-  }
-  .bottom {
-    padding-bottom: 12px;
   }
 }
 .markdown {
@@ -402,4 +380,124 @@ footer a {
 .intro {
   text-wrap: balance;
   line-break: strict;
+}
+
+/* 会話だけをスクロールさせ、質問欄とヘッダーは常に操作できるようにする。 */
+.workspace:has(.conversation) {
+  height: 100dvh;
+}
+.workspace:has(.conversation) header {
+  flex-shrink: 0;
+}
+.workspace:has(.conversation) footer {
+  padding: 6px var(--space) max(12px, env(safe-area-inset-bottom));
+}
+.thread-pane {
+  flex: 1;
+  min-height: 0;
+  position: relative;
+}
+.thread {
+  line-height: 1.85;
+  height: 100%;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 24px max(var(--space), calc((100% - 760px) / 2)) 4px;
+}
+.thread article {
+  margin-bottom: 24px;
+}
+.thread a {
+  color: var(--accent);
+}
+.thread .answer button.copy-answer {
+  font-size: 13px;
+  color: var(--muted);
+  font-weight: 500;
+  padding: 6px 0;
+}
+.copy-answer svg {
+  width: 16px;
+  height: 16px;
+}
+.thread .answer button:hover {
+  color: var(--accent);
+}
+.thread .answer button:disabled {
+  opacity: 0.55;
+}
+.jump {
+  position: absolute;
+  bottom: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 40px;
+  height: 40px;
+  background: white;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  justify-content: center;
+  box-shadow: 0 3px 12px #19134020;
+}
+.conversation .bottom {
+  width: min(760px, calc(100% - 2 * var(--space)));
+  margin: 0 auto;
+  padding: 8px 0;
+}
+.composer textarea {
+  field-sizing: content;
+  min-height: 3.2em;
+  max-height: min(25dvh, 10em);
+  overflow-y: auto;
+}
+.conversation textarea {
+  min-height: 1.6em;
+}
+.composer .actions {
+  gap: 10px;
+}
+.composer .actions span:first-child {
+  margin-right: auto;
+  text-align: left;
+}
+.composer .actions svg,
+.composer .send {
+  flex: none;
+}
+.composer .stop svg {
+  fill: currentColor;
+}
+.remaining {
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 600px) {
+  .composer .actions span {
+    font-size: 11px;
+  }
+  .composer .actions span:first-child svg {
+    display: none;
+  }
+  .thread .answer img {
+    height: 23px;
+  }
+  .composer {
+    padding: 14px;
+  }
+  .thread {
+    padding-top: 16px;
+  }
+  .workspace:has(.conversation) footer {
+    font-size: 11px;
+  }
+}
+@media (max-height: 560px) {
+  .workspace:has(.conversation) footer {
+    display: none;
+  }
+  .conversation .composer {
+    padding: 8px 12px;
+  }
+  .conversation .actions {
+    margin-top: 0;
+  }
 }
