@@ -263,6 +263,20 @@ API_BASE_URL=http://127.0.0.1:3000 API_EVENT_SLUG=lisbon2026 pnpm api:test
 - 初回はスタック出力 `ImportFunctionName` の投入用 Lambda を管理者が空のイベント `{}` で実行します。自動実行や HTTP 公開はしません。スキーマ作成、閲覧ロール設定、全大会の一括投入を行います。再投入は同じ作品 ID を更新します。
 - 投入完了後、出力 `ApiBaseUrl` を `API_BASE_URL` に指定して Newman で疎通確認します。GET とチャットの POST は認証不要で全オリジンから利用できます。API は閲覧用シークレットだけを参照し、管理用接続情報は投入用 Lambda に限定しています。
 
+### Amplify Hosting でのフロントエンド配信
+
+[amplify.yml](amplify.yml) は [Amplify のモノレポ設定](https://docs.aws.amazon.com/amplify/hosting/userguide/monorepo-configuration.html) に合わせ、リポジトリのルートでビルドし、`apps/frontend/dist` のみを配信します。Node.js は `.nvmrc`、pnpm はルートの `package.json` の指定に従います。生成済みの OpenAPI 型を利用するため、フロントエンドのビルドに Java や AWS 認証情報は不要です。
+
+1. Amplify Hosting で GitHub リポジトリと対象ブランチを選び、モノレポのアプリルートを `apps/frontend` にします。`AMPLIFY_MONOREPO_APP_ROOT` が同じ値になっていることを確認します。
+2. ブランチの環境変数 `VITE_API_BASE_URL` に CDK 出力の `ApiBaseUrl` を設定します。`/v1` は画面側で付けます。`VITE_` の値は公開されるため、鍵や DB 接続情報は設定しません。変更後は再ビルドしてください。
+3. 公開後はトップと `/#projects` を開き、API のリクエスト先と検索結果を確認します。画面遷移には URL ハッシュを使います。公開 Lambda のチャットは定型集計に限定されます。
+
+ローカルでは以下のコマンドで公開用ビルドを検証できます。例の URL はビルド確認用のダミーです。通常の開発では従来どおり `pnpm --filter frontend dev` を使います。
+
+```bash
+VITE_API_BASE_URL=https://api.example.invalid pnpm --filter frontend build:amplify
+```
+
 ### API の型生成とテスト
 
 [OpenAPI 仕様](packages/openapi/openapi.json) を変更したら、リポジトリ直下で次のコマンドを実行します。型の生成には Java 17 を使います。初回は Maven Central からジェネレーターを取得します。
