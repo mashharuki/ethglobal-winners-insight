@@ -1,0 +1,26 @@
+version: 1
+applications:
+  - appRoot: apps/frontend
+    frontend:
+      # ルートのロックファイルと packages/openapi の生成済み型を共有する。
+      buildPath: /
+      phases:
+        preBuild:
+          commands:
+            # Node.js は .nvmrc、pnpm はルートの package.json に合わせる。
+            - nvm install
+            - nvm use
+            - npm install -g "$(node -p 'require("./package.json").packageManager')"
+            # Amplify の作業環境だけで依存関係をルートにまとめる。
+            - echo 'node-linker=hoisted' >> .npmrc
+            - pnpm --filter frontend... install --frozen-lockfile --store-dir .pnpm-store
+        build:
+          commands:
+            - pnpm --filter frontend build:amplify
+      artifacts:
+        baseDirectory: apps/frontend/dist
+        files:
+          - "**/*"
+      cache:
+        paths:
+          - .pnpm-store/**/*
