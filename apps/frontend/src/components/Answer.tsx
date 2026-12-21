@@ -1,8 +1,25 @@
 import type { ChatAnswer } from "@ewi/openapi";
+import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
+import { Icon } from "./Icon";
 import { AnswerText } from "./Markdown";
 export function Answer({ result }: { result: ChatAnswer }) {
   const { t } = useTranslation();
+  const [copy, setCopy] = useState<"copyText" | "copied" | "copyFailed">("copyText");
+  useEffect(() => {
+    if (copy === "copyText") return;
+    const timer = setTimeout(() => setCopy("copyText"), 2500);
+    return () => clearTimeout(timer);
+  }, [copy]);
+  async function copyText() {
+    try {
+      // 見出しや箇条書きを貼り付け先でも使えるよう、回答本文の Markdown をそのままコピーする。
+      await navigator.clipboard.writeText(result.answer);
+      setCopy("copied");
+    } catch {
+      setCopy("copyFailed");
+    }
+  }
   // 年別集計の行はグラフと重複するため省き、作品リンクを含む検索結果はグラフと併記する。
   return (
     <>
@@ -30,6 +47,10 @@ export function Answer({ result }: { result: ChatAnswer }) {
         </dl>
       )}
       <p>{result.note}</p>
+      <button className="copy-answer" type="button" onClick={copyText}>
+        <Icon path={copy === "copied" ? "M5 12l4 4L19 6" : "M9 9h11v12H9zM5 16H3V3h12v2"} />
+        <span aria-live="polite">{t(copy)}</span>
+      </button>
     </>
   );
 }
