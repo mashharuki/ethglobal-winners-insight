@@ -11,7 +11,7 @@
   },
   "scripts": {
     "generate": "node scripts/generate.mjs",
-    "test": "node scripts/test-api.mjs",
+    "test": "node scripts/test-newman.mjs && node scripts/test-api.mjs",
     "typecheck": "tsc -p tsconfig.json"
   },
   "devDependencies": {
