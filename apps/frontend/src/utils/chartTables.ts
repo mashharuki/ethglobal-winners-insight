@@ -44,7 +44,7 @@ function sameValue(key: ReturnType<typeof column>, cell: string, point: ChatPoin
   if (key === "rate") {
     if (!point.submissions) return ["—", "-", "n/a", "集計対象なし", "nodata"].includes(value);
     const rate = Number(((100 * point.winners) / point.submissions).toFixed(1));
-    return /^\d+(\.\d+)?%?$/.test(value) && Number(value.replace("%", "")) === rate;
+    return /^\d+(\.\d+)?%?$/.test(value) && Number(value.replaceAll("%", "")) === rate;
   }
   if (key === "ratio") return value === `${point.winners}/${point.submissions}`;
   return key !== undefined && value === String(point[key]);
