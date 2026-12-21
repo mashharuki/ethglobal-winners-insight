@@ -324,6 +324,19 @@ pnpm db:down   # 停止（開発用のデータは残る。消すときは docke
 DATABASE_URL_TEST=postgres://localhost:5432/<使い捨てのDB名> pnpm test
 ```
 
+### CI のセキュリティスキャン
+
+[GitHub Actions](.github/workflows/ci.yml) はプルリクエストと `main` への push で、通常の検証と並行して次の2ジョブを実行します。
+
+| ジョブ | 対象 | 成果物 |
+|---|---|---|
+| SAST (Semgrep) | `p/default` でソースコードと設定を静的解析。`data` と `docs` を除外 | `semgrep-report` |
+| SCA (Trivy) | `pnpm-lock.yaml` の直接・間接依存を開発用も含めて検査。全重大度を報告 | `trivy-report` |
+
+検出件数は各実行の Summary に表示し、詳細は Artifacts の JSON に14日間保存します。検出だけでは CI を失敗させません。スキャナーの実行、ルールや脆弱性 DB の取得、レポート保存などの処理が失敗した場合はジョブも失敗します。Semgrep の解析警告は JSON の `errors` で確認できます。
+
+依存の新規解決には [pnpm の設定](pnpm-workspace.yaml) で公開後7日間の待機期間を設け、配布元の信頼性が下がる更新や間接依存の外部 URL 指定を制限します。Newman 6.2.3 と Postman Collection 4.4.0 は修正前の依存を固定しているため、修正版を指定し、[互換パッチ](patches/) で CSV 読み込みと動的変数を維持しています。更新時は上流で不要になった指定を外し、`pnpm api:test` とスキャンを再実行してください。
+
 ## 構成
 
 ```
