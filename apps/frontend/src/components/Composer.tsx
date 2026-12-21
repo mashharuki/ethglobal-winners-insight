@@ -8,10 +8,12 @@ export function Composer({
   setDraft,
   summary,
   pending,
-}: Pick<ChatState, "ask" | "input" | "draft" | "setDraft" | "summary" | "pending">) {
+  stop,
+}: Pick<ChatState, "ask" | "input" | "draft" | "setDraft" | "summary" | "pending" | "stop">) {
   const { t, i18n } = useTranslation();
   return (
     <form
+      className="composer"
       onSubmit={(e) => {
         e.preventDefault();
         void ask(draft);
@@ -20,7 +22,7 @@ export function Composer({
       <textarea
         ref={input}
         aria-label={t("question")}
-        rows={2}
+        rows={1}
         maxLength={300}
         placeholder={t(summary?.agentEnabled ? "agentPlaceholder" : "placeholder")}
         value={draft}
@@ -44,14 +46,29 @@ export function Composer({
               })
             : "ETHGlobal Showcase"}
         </span>
-        <button
-          className="send"
-          disabled={pending || !draft.trim()}
-          aria-label={t("send")}
-          type="submit"
-        >
-          <Icon path="M12 20V4m-7 7 7-7 7 7" />
-        </button>
+        {draft.length >= 250 && <span className="remaining">{draft.length}/300</span>}
+        {pending ? (
+          <button
+            key="stop"
+            type="button"
+            className="send stop"
+            onClick={stop}
+            aria-label={t("stop")}
+            title={t("stop")}
+          >
+            <Icon path="M6 6h12v12H6z" />
+          </button>
+        ) : (
+          <button
+            key="submit"
+            className="send"
+            disabled={!draft.trim()}
+            aria-label={t("send")}
+            type="submit"
+          >
+            <Icon path="M12 20V4m-7 7 7-7 7 7" />
+          </button>
+        )}
       </div>
     </form>
   );
