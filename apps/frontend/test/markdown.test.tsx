@@ -56,3 +56,11 @@ it("複数グラフと別の表を同じ回答内で保持する", () => {
   expect(html).toContain("Keep");
   expect(html).toContain("More");
 });
+
+it("年別の受賞記録がない場合だけ率を未確定とし、テーマ別の0%は残す", () => {
+  const points = [{ label: "2020", submissions: 421, winners: 0 }];
+  const annual = render("trend", [{ ...chart, kind: "years", points }]);
+  expect(annual).toContain("— / 421");
+  expect(annual).not.toContain("0.0%");
+  expect(render("topic", [{ ...chart, points }])).toContain("0.0%");
+});

@@ -26,12 +26,14 @@ export function Chart({ chart }: { chart: ChatChart }) {
         </thead>
         <tbody>
           {chart.points.map(({ label, winners, submissions }) => {
-            const rate = submissions ? (100 * winners) / submissions : null;
+            // 年全体の受賞記録がない場合は未確定。個別テーマの受賞ゼロとは区別する。
+            const missing = chart.kind === "years" && !winners;
+            const rate = submissions && !missing ? (100 * winners) / submissions : null;
             return (
               <tr key={label}>
                 <th scope="row">{label}</th>
                 <td>
-                  {fmt(winners)} / {fmt(submissions)}
+                  {missing ? "—" : fmt(winners)} / {fmt(submissions)}
                 </td>
                 <td>
                   {rate === null ? (
@@ -52,6 +54,7 @@ export function Chart({ chart }: { chart: ChatChart }) {
           })}
         </tbody>
       </table>
+      {chart.kind === "years" && chart.points.some((p) => !p.winners) && <p>{t("rateNote")}</p>}
       {chart.kind === "topics" && <p>{t("caveat")}</p>}
     </figure>
   );
