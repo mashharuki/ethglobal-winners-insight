@@ -263,6 +263,22 @@ API_BASE_URL=http://127.0.0.1:3000 API_EVENT_SLUG=lisbon2026 pnpm api:test
 - 初回はスタック出力 `ImportFunctionName` の投入用 Lambda を管理者が空のイベント `{}` で実行します。自動実行や HTTP 公開はしません。スキーマ作成、閲覧ロール設定、全大会の一括投入を行います。再投入は同じ作品 ID を更新します。
 - 投入完了後、出力 `ApiBaseUrl` を `API_BASE_URL` に指定して Newman で疎通確認します。GET とチャットの POST は認証不要で全オリジンから利用できます。API は閲覧用シークレットだけを参照し、管理用接続情報は投入用 Lambda に限定しています。
 
+### AWS に辞書タグと試験採点を追加する
+
+作品の初回投入後、管理者がリポジトリのルートで実行します。対象アカウントとリージョンを確認し、`IMPORT_FUNCTION` にスタック出力 `ImportFunctionName` を設定します。
+
+```bash
+work=$(mktemp -d)
+pnpm --filter @ewi/analysis export:pilot "$work/pilot.json" &&
+  aws lambda invoke --function-name "$IMPORT_FUNCTION" \
+    --payload "fileb://$work/pilot.json" "$work/result.json"
+cat "$work/result.json"
+```
+
+- `pilot-v1` の100作品を再抽出します。入力と採点設定が一致するローカルキャッシュが必要です。追加推論は行いません。説明文、要約、審査コメントを送信せず、未採点の項目は欠損のまま保存します。
+- Lambda は RDS の全作品の公開タイトルと紹介文を辞書分類します。タグと採点は既存レコードを上書きせず追加し、作品・大会や既存の採点が一致しない場合は全体を取り消します。
+- `FunctionError` がないことと、`addedScores` と `existingScores` の合計が100になることを確認します。再実行時は新しい一時ディレクトリを使います。
+
 ### Amplify Hosting でのフロントエンド配信
 
 [amplify.yml](amplify.yml) は [Amplify のモノレポ設定](https://docs.aws.amazon.com/amplify/hosting/userguide/monorepo-configuration.html) に合わせ、リポジトリのルートでビルドし、`apps/frontend/dist` のみを配信します。Node.js は `.nvmrc`、pnpm はルートの `package.json` の指定に従います。生成済みの OpenAPI 型を利用するため、フロントエンドのビルドに Java や AWS 認証情報は不要です。
