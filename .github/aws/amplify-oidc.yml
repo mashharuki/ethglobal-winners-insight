@@ -4,8 +4,16 @@ Parameters:
   AppId:
     Type: String
     AllowedPattern: "d[a-z0-9]+"
+  # 再構築時は前回のスタック削除で保持したプロバイダーを参照し、重複作成を防ぐ。
+  ReuseProvider:
+    Type: String
+    AllowedValues: ["true", "false"]
+    Default: "false"
+Conditions:
+  CreateProvider: !Equals [!Ref ReuseProvider, "false"]
 Resources:
   GitHubProvider:
+    Condition: CreateProvider
     Type: AWS::IAM::OIDCProvider
     # アカウントで共有されるため、このスタックを削除しても他の連携を切断しない。
     DeletionPolicy: Retain
@@ -23,7 +31,10 @@ Resources:
         Statement:
           - Effect: Allow
             Principal:
-              Federated: !Ref GitHubProvider
+              Federated: !If
+                - CreateProvider
+                - !Ref GitHubProvider
+                - !Sub arn:${AWS::Partition}:iam::${AWS::AccountId}:oidc-provider/token.actions.githubusercontent.com
             Action: sts:AssumeRoleWithWebIdentity
             Condition:
               StringEquals:
