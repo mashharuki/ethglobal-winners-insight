@@ -251,6 +251,42 @@ curl http://127.0.0.1:3000/v1/events/lisbon2026/summary
 API_BASE_URL=http://127.0.0.1:3000 API_EVENT_SLUG=lisbon2026 pnpm api:test
 ```
 
+### AWS 運用コマンド
+
+リポジトリのルートで Node.js 26、pnpm、AWS CLI v2 を使います。デプロイ・公開制御には GitHub CLI の認証、bash、jq も必要です。東京リージョンの検証環境が対象です。共有の CDKToolkit は作成済みのものを使います。
+
+| コマンド | 動作 |
+| --- | --- |
+| `pnpm aws:status` | スタック、主要リソース、RDS、公開 URL、Amplify の最新ジョブを照会 |
+| `pnpm aws:cost` | AWS Budgets からアカウント全体の当月実績・予測・予算を取得。アプリ単独の費用は区別できません |
+| `pnpm aws:deploy` | Amplify、CDK、OIDC 配信ロールを作成・更新し、GitHub の設定を同期 |
+| `pnpm aws:seed` | デプロイ済みの公開作品、辞書タグ、試験採点100件を反映し Newman で確認 |
+| `pnpm aws:destroy` | 削除対象と保持対象を表示して終了 |
+
+各コマンドに `--help` を付けると引数を確認できます。SSO 利用時は対象プロファイルを選んでログインしてください。`EWI_AWS_ACCOUNT_ID` を指定すると異なるアカウントでの実行を拒否します。
+
+```bash
+export AWS_PROFILE=利用するプロファイル名
+aws sso login --profile "$AWS_PROFILE"
+pnpm aws:status
+pnpm aws:cost
+pnpm aws:deploy --dry-run
+pnpm aws:seed --dry-run
+pnpm aws:destroy
+```
+
+**構築とデータ投入**
+
+初回は `EWI_BUDGET_EMAIL` を設定します。`EWI_BUDGET_USD` の既定値は10です。既存スタックの予算パラメーターは引き継ぎます。
+
+1. `pnpm aws:deploy` の確認後、必要なら Amplify を作成し、CDK 差分を表示します。`APPLY` で続行します。途中で中止しても作成済みのリソースは残ります。既存環境の更新時は GitHub Actions の main 公開を依頼します。
+2. 初回は `pnpm aws:seed --publish` でデータ投入後に main 公開を依頼します。配信完了は Actions で確認します。公開対象は GitHub の main です。未プッシュのフロント変更は含みません。
+3. `aws:seed --dry-run` はキャッシュを検証し、AWS への書き込みは行いません。キャッシュがない場合は `--public-only` で作品だけを投入できます。作品投入と分析投入は別の呼び出しで、後者の失敗時も前者は反映済みです。追加の Bedrock 推論はありません。
+
+**撤去**
+
+通常の `pnpm aws:destroy` では削除しません。実際の撤去には `--execute` と対話端末での確認文の入力が両方必要です。RDS の最終スナップショットは作りません。必要なデータは事前にバックアップしてください。GitHub の `EWI_PUBLISH_DISABLED` を true にして自動公開を止め、配信スタック、Amplify アプリ、アプリ用スタックの順に削除します。CI のテスト、CDKToolkit、共有 OIDC プロバイダー、ローカルファイルは残ります。再構築時にプロバイダーを再利用し、配信設定を同期します。Cognito ユーザーは再招待が必要です。
+
 ### AWS での実行
 
 [検証用 CDK 設定](apps/cdk/config/stack.ts) にスタック名、パラメーター、主要リソースの論理 ID と物理名、Lambda の実行設定、公開ルートをまとめています。Lambda は Node.js 26 で動作します。物理名の接頭辞は `ewi-dev` です。既存のスタックに適用する場合は、物理名の指定でリソースが置換される可能性があるため、事前に差分を確認してください。
