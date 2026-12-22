@@ -9,6 +9,11 @@
     "node": ">=22"
   },
   "scripts": {
+    "aws:deploy": "pnpm --dir apps/cdk exec node --import tsx bin/aws.ts deploy",
+    "aws:seed": "pnpm --dir apps/cdk exec node --import tsx bin/aws.ts seed",
+    "aws:status": "pnpm --dir apps/cdk exec node --import tsx bin/aws.ts status",
+    "aws:cost": "pnpm --dir apps/cdk exec node --import tsx bin/aws.ts cost",
+    "aws:destroy": "pnpm --dir apps/cdk exec node --import tsx bin/aws.ts destroy",
     "analyze": "pnpm --filter @ewi/analysis cli",
     "ingest": "pnpm --filter @ewi/ingest run cli",
     "test": "pnpm -r run test",
