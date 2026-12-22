@@ -15,7 +15,13 @@
       "entry": ["src/api/*.ts"]
     },
     "apps/api": {
-      "entry": ["src/handler.ts", "src/import.ts", "test/*.test.ts"],
+      "entry": [
+        "src/handler.ts",
+        "src/import.ts",
+        "src/chat/agent.ts",
+        "src/chat/tools.ts",
+        "test/*.test.ts"
+      ],
       "project": ["src/**/*.ts", "test/**/*.ts"]
     }
   }
