@@ -279,13 +279,29 @@ cat "$work/result.json"
 - Lambda は RDS の全作品の公開タイトルと紹介文を辞書分類します。タグと採点は既存レコードを上書きせず追加し、作品・大会や既存の採点が一致しない場合は全体を取り消します。
 - `FunctionError` がないことと、`addedScores` と `existingScores` の合計が100になることを確認します。再実行時は新しい一時ディレクトリを使います。
 
-### Amplify Hosting でのフロントエンド配信
+### GitHub Actions から Amplify Hosting へ公開する
 
-[amplify.yml](amplify.yml) は [Amplify のモノレポ設定](https://docs.aws.amazon.com/amplify/hosting/userguide/monorepo-configuration.html) に合わせ、リポジトリのルートでビルドし、`apps/frontend/dist` のみを配信します。Node.js は `.nvmrc`、pnpm はルートの `package.json` の指定に従います。生成済みの OpenAPI 型を利用するため、フロントエンドのビルドに Java や AWS 認証情報は不要です。
+東京の検証環境では [CI](.github/workflows/ci.yml) の `check`、Semgrep、Trivy がすべて成功すると、[公開ジョブ](.github/workflows/amplify.yml) が `main` のビルド成果物を Amplify の `main` に配信します。スキャンは従来どおり検出結果を報告し、実行エラーで失敗します。PR は検証のみです。CDK、DB 投入、Bedrock の実推論は自動化の対象外です。
 
-1. Amplify Hosting で GitHub リポジトリと対象ブランチを選び、モノレポのアプリルートを `apps/frontend` にします。`AMPLIFY_MONOREPO_APP_ROOT` が同じ値になっていることを確認します。
-2. ブランチの環境変数 `VITE_API_BASE_URL` に CDK 出力の `ApiBaseUrl` を設定します。`/v1` は画面側で付けます。`VITE_` の値は公開されるため、鍵や DB 接続情報は設定しません。変更後は再ビルドしてください。
-3. 公開後はトップと `/#projects` を開き、API のリクエスト先と検索結果を確認します。画面遷移には URL ハッシュを使います。ログインしていないときは既存 API の定型集計を使います。
+- 本番用の接続先はリポジトリ変数から取得します。認証情報はビルド成果物に入れません。OIDC を使うのは公開ジョブだけです。
+- 配信を直列化し、開始時点で `main` の先頭から外れたコミットをスキップします。公開後に HTML・JS・CSS がビルド結果と一致するか、集計 API がデータを返すかを確認します。
+- 再公開する場合は GitHub Actions の `ci` で `Run workflow` を選び、`main` を指定します。確認失敗時に自動で巻き戻す処理はありません。問題のある変更は revert して CI を再実行します。
+- バックエンドの変更はローカルから CDK で反映します。接続先が変わった場合は下記の変数同期後に再公開してください。GitHub 連携型の Amplify 自動ビルドを重ねて有効にしないでください。
+
+#### OIDC と公開設定の管理
+
+[専用の CloudFormation テンプレート](.github/aws/amplify-oidc.yml) で GitHub の OIDC プロバイダーと公開ロールを管理します。信頼条件はこのリポジトリの不変 ID を含む `sub`、`main`、再利用ワークフローのパス、STS の audience に限定しています。リポジトリの移転・改名時は `gh api repos/{owner}/{repo}/actions/oidc/customization/sub` で再確認してください。
+
+以下は管理者がローカルで実行します。対象アカウントと GitHub のログイン先を確認してください。現在のスタックは OIDC プロバイダーを所有し、スタック削除時にも保持します。別のスタックですでに同じプロバイダーを管理している場合は重複作成できません。
+
+```bash
+aws cloudformation deploy --region ap-northeast-1 \
+  --stack-name ewi-dev-github-amplify --template-file .github/aws/amplify-oidc.yml \
+  --parameter-overrides AppId=d30k7gpvkp0jho --capabilities CAPABILITY_NAMED_IAM
+bash .github/aws/sync-variables.sh
+```
+
+同期対象は `AMPLIFY_APP_ID`、`AMPLIFY_ROLE_ARN`、`VITE_API_BASE_URL` と下記のチャット用公開値3つです。`VITE_API_BASE_URL` は CDK の `ApiBaseUrl` を使い、末尾に `/v1` を付けません。[amplify.yml](amplify.yml) は Amplify 側でビルドする場合の設定で、現在の Actions はリポジトリのルートからビルドして `apps/frontend/dist` だけを配信します。
 
 ローカルでは以下のコマンドで公開用ビルドを検証できます。例の URL はビルド確認用のダミーです。通常の開発では従来どおり `pnpm --filter frontend dev` を使います。
 
