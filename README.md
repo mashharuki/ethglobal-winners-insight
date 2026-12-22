@@ -191,7 +191,7 @@ curl http://127.0.0.1:3000/v1/chat -H 'Content-Type: application/json' \
 
 ### Strands Agentで自由に質問する
 
-Bedrock を利用できる AWS 認証情報を用意し、ローカル API を次のコマンドで起動して画面を再読み込みします。公開 Lambda は定型集計のみです。
+Bedrock を利用できる AWS 認証情報を用意し、ローカル API を次のコマンドで起動して画面を再読み込みします。AWS での利用方法は下記「招待制の AI チャット」を参照してください。
 
 ```bash
 CHAT_BEDROCK=1 DATABASE_URL=postgres://postgres@127.0.0.1:55433/ethglobal_winners pnpm api:dev
@@ -258,7 +258,7 @@ API_BASE_URL=http://127.0.0.1:3000 API_EVENT_SLUG=lisbon2026 pnpm api:test
 **検証用の使い捨て構成です。** スタックを削除すると、管理対象の PostgreSQL、シークレット、ログも削除されます。自動バックアップと削除保護は無効、アプリのログ保持期間は 1 日です。永続データの保管には使わないでください。
 
 - VPC 内の 2 AZ に隔離サブネットを配置します。RDS PostgreSQL 16 はシングル AZ、db.t4g.micro、暗号化 gp3 20 GiB です。NAT Gateway は作成せず、Secrets Manager へはインターフェイスエンドポイント経由で接続します。
-- `pnpm cdk:synth` は 2 つの配布物をビルドし、テンプレートをローカルに生成します。`apps/api/dist/api` は公開用、`apps/api/dist/import` はマイグレーションと公開 JSON を含む管理用です。
+- `pnpm cdk:synth` は 4 つの配布物をビルドし、テンプレートをローカルに生成します。`apps/api/dist/api` は公開用、`apps/api/dist/import` はマイグレーションと公開 JSON を含む管理用です。
 - デプロイ時は予算額 `MonthlyBudgetUsd` と通知先 `BudgetEmail` が必要です。AWS Budgets はアカウント全体の月間実績が 80% を超えた時にメールで通知します。利用を停止する機能はありません。RDS・VPC エンドポイントなどには継続費用が発生します。
 - 初回はスタック出力 `ImportFunctionName` の投入用 Lambda を管理者が空のイベント `{}` で実行します。自動実行や HTTP 公開はしません。スキーマ作成、閲覧ロール設定、全大会の一括投入を行います。再投入は同じ作品 ID を更新します。
 - 投入完了後、出力 `ApiBaseUrl` を `API_BASE_URL` に指定して Newman で疎通確認します。GET とチャットの POST は認証不要で全オリジンから利用できます。API は閲覧用シークレットだけを参照し、管理用接続情報は投入用 Lambda に限定しています。
@@ -269,13 +269,30 @@ API_BASE_URL=http://127.0.0.1:3000 API_EVENT_SLUG=lisbon2026 pnpm api:test
 
 1. Amplify Hosting で GitHub リポジトリと対象ブランチを選び、モノレポのアプリルートを `apps/frontend` にします。`AMPLIFY_MONOREPO_APP_ROOT` が同じ値になっていることを確認します。
 2. ブランチの環境変数 `VITE_API_BASE_URL` に CDK 出力の `ApiBaseUrl` を設定します。`/v1` は画面側で付けます。`VITE_` の値は公開されるため、鍵や DB 接続情報は設定しません。変更後は再ビルドしてください。
-3. 公開後はトップと `/#projects` を開き、API のリクエスト先と検索結果を確認します。画面遷移には URL ハッシュを使います。公開 Lambda のチャットは定型集計に限定されます。
+3. 公開後はトップと `/#projects` を開き、API のリクエスト先と検索結果を確認します。画面遷移には URL ハッシュを使います。ログインしていないときは既存 API の定型集計を使います。
 
 ローカルでは以下のコマンドで公開用ビルドを検証できます。例の URL はビルド確認用のダミーです。通常の開発では従来どおり `pnpm --filter frontend dev` を使います。
 
 ```bash
 VITE_API_BASE_URL=https://api.example.invalid pnpm --filter frontend build:amplify
 ```
+
+### 招待制の AI チャット
+
+チャット画面の「招待者ログイン」から Cognito に進みます。管理者は CDK 出力 `ChatPoolId` のユーザープールでメールアドレスを指定して招待します。初回は仮パスワードを変更してください。ログイン後の質問は Bedrock の従量課金対象です。アクセストークンの有効期間は30分で、再読み込み時にも再ログインが必要です。
+
+Amplify の公開ビルドでは `VITE_API_BASE_URL` に加え、次の公開値を設定します。3つを省略するとログインボタンを表示しません。
+
+| 環境変数 | CDK 出力 |
+| --- | --- |
+| `VITE_CHAT_URL` | `ChatUrl` |
+| `VITE_CHAT_DOMAIN` | `ChatDomainUrl` |
+| `VITE_CHAT_CLIENT_ID` | `ChatClientId` |
+
+- `apps/cdk/config/stack.ts` の `chat.origin` にフロントのオリジンを指定します。Cognito のコールバック・ログアウト先と Function URL の CORS に使います。別環境では `domainPrefix` も変更します。
+- `dist/agent` は VPC 外で動きます。Function URL の `POST /v1/chat` で Bearer アクセストークンを Cognito に照会し、検証後に Strands Agent が Nova 2 Lite を呼びます。応答は NDJSON で逐次配信します。匿名アクセスでも関数の実行料が発生し得ます。
+- `dist/tools` は VPC 内の非公開 Lambda です。Agent は Lambda ランタイム同梱の AWS SDK でこの関数を呼び、読み取り専用の集計と出典を取得します。Agent には DB 認証情報を渡しません。
+- 同時実行数は各2です。質問数や月額費用の上限ではありません。ブラウザーで表示を停止しても、サーバー側の推論が続く場合があります。
 
 ### API の型生成とテスト
 
