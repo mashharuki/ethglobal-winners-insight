@@ -38,7 +38,10 @@ Resources:
             Statement:
               - Effect: Allow
                 Action: [amplify:CreateDeployment, amplify:StartDeployment]
-                Resource: !Sub arn:${AWS::Partition}:amplify:${AWS::Region}:${AWS::AccountId}:apps/${AppId}/branches/main
+                # 手動配信の CreateDeployment はブランチ配下の deployments/* でも権限を検査する。
+                Resource:
+                  - !Sub arn:${AWS::Partition}:amplify:${AWS::Region}:${AWS::AccountId}:apps/${AppId}/branches/main
+                  - !Sub arn:${AWS::Partition}:amplify:${AWS::Region}:${AWS::AccountId}:apps/${AppId}/branches/main/deployments/*
               - Effect: Allow
                 Action: [amplify:GetJob, amplify:StopJob]
                 Resource: !Sub arn:${AWS::Partition}:amplify:${AWS::Region}:${AWS::AccountId}:apps/${AppId}/branches/main/jobs/*
