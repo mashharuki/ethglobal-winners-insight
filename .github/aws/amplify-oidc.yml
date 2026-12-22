@@ -1,0 +1,49 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: GitHub Actions identity for the EWI Amplify main branch
+Parameters:
+  AppId:
+    Type: String
+    AllowedPattern: "d[a-z0-9]+"
+Resources:
+  GitHubProvider:
+    Type: AWS::IAM::OIDCProvider
+    # アカウントで共有されるため、このスタックを削除しても他の連携を切断しない。
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
+    Properties:
+      Url: https://token.actions.githubusercontent.com
+      ClientIdList:
+        - sts.amazonaws.com
+  Publisher:
+    Type: AWS::IAM::Role
+    Properties:
+      RoleName: ewi-dev-github-amplify
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal:
+              Federated: !Ref GitHubProvider
+            Action: sts:AssumeRoleWithWebIdentity
+            Condition:
+              StringEquals:
+                token.actions.githubusercontent.com:aud: sts.amazonaws.com
+                # このリポジトリの sub にはオーナーとリポジトリの不変 ID が含まれる。
+                token.actions.githubusercontent.com:sub: repo:mashharuki@44923695/ethglobal-winners-insight@1494427349:ref:refs/heads/main
+                token.actions.githubusercontent.com:job_workflow_ref: mashharuki/ethglobal-winners-insight/.github/workflows/amplify.yml@refs/heads/main
+      Policies:
+        - PolicyName: PublishDashboard
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Effect: Allow
+                Action: [amplify:CreateDeployment, amplify:StartDeployment]
+                Resource: !Sub arn:${AWS::Partition}:amplify:${AWS::Region}:${AWS::AccountId}:apps/${AppId}/branches/main
+              - Effect: Allow
+                Action: [amplify:GetJob, amplify:StopJob]
+                Resource: !Sub arn:${AWS::Partition}:amplify:${AWS::Region}:${AWS::AccountId}:apps/${AppId}/branches/main/jobs/*
+Outputs:
+  RoleArn:
+    Value: !GetAtt Publisher.Arn
+  AmplifyAppId:
+    Value: !Ref AppId
