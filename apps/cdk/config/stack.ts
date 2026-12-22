@@ -13,11 +13,24 @@ const spec = JSON.parse(
   readFileSync(resolve(__dirname, "../../../packages/openapi/openapi.json"), "utf8"),
 );
 const prefix = "ewi-dev";
+// Amplify を再作成すると ID が変わる。運用 CLI は実際の ID を CDK に渡す。
+const originalAppId = "d30k7gpvkp0jho";
+const appId = process.env.EWI_AMPLIFY_APP_ID || originalAppId;
+if (!/^d[a-z0-9]+$/.test(appId)) throw new Error("Amplify ID が不正です");
 const functionName = `${prefix}-event-summary`;
 
 /** 既存の CloudFormation 論理 ID を固定し、物理名の変更と分けて管理する。 */
 export const stackConfig = {
   stack: { id: "CdkStack", name: "CdkStack" },
+  operations: {
+    region: "ap-northeast-1",
+    originalAppId,
+    appName: `${prefix}-dashboard`,
+    publisher: `${prefix}-github-amplify`,
+    repo: "mashharuki/ethglobal-winners-insight",
+    branch: "main",
+    defaultBudget: 10,
+  },
   removalPolicy: RemovalPolicy.DESTROY,
   network: {
     id: "Network",
@@ -61,12 +74,12 @@ export const stackConfig = {
     concurrency: 1,
   },
   chat: {
-    origin: "https://main.d30k7gpvkp0jho.amplifyapp.com",
+    origin: `https://main.${appId}.amplifyapp.com`,
     poolId: "ChatUsers",
     poolName: `${prefix}-chat-users`,
     clientId: "ChatClient",
     domainId: "ChatDomain",
-    domainPrefix: "ewi-dev-d30k7gpvkp0jho",
+    domainPrefix: `${prefix}-${appId}`,
     agentId: "ChatAgent",
     agentName: `${prefix}-chat-agent`,
     toolsId: "ChatTools",
