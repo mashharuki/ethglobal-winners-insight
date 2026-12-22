@@ -58,7 +58,9 @@ export const Analysis = z
   .strict();
 
 /** 受賞情報や識別子、URL はモデルに渡さない。入力上限は作品単位。 */
-export function contextFor(p: ProjectRecord) {
+export function contextFor(
+  p: Pick<ProjectRecord, "title" | "tagline"> & Partial<Pick<ProjectRecord, "detail">>,
+) {
   const clip = (s: string | null | undefined, n: number) => s?.trim().slice(0, n) ?? "";
   return {
     title: clip(p.title, 180),
