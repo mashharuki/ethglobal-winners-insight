@@ -6,6 +6,8 @@ import { CdkStack } from "../lib/cdk-stack";
 
 const stack = new CdkStack(new App(), "TestStack", {
   importCode: Code.fromInline("exports.handler=async()=>({})"),
+  agentCode: Code.fromInline("exports.handler=async()=>({})"),
+  toolsCode: Code.fromInline("exports.handler=async()=>({})"),
   apiCode: Code.fromInline("exports.handler=async()=>({})"),
 });
 const template = Template.fromStack(stack);
@@ -71,7 +73,7 @@ test("検証用 Lambda は Node.js 26 で動作し、指定のロググループ
     FunctionName: summary.functionName,
     LoggingConfig: { LogGroup: { Ref: logs.logicalId } },
   });
-  template.resourceCountIs("AWS::Logs::LogGroup", 2);
+  template.resourceCountIs("AWS::Logs::LogGroup", 4);
   template.allResourcesProperties("AWS::Logs::LogGroup", { RetentionInDays: 1 });
   expect(resources[logs.logicalId].Properties).toMatchObject({
     LogGroupName: `/aws/lambda/${summary.functionName}`,
@@ -91,4 +93,26 @@ test("スタックの削除・置換時に検証用リソースを残さない",
   ]) {
     template.hasResource(type, { DeletionPolicy: "Delete", UpdateReplacePolicy: "Delete" });
   }
+});
+
+test("招待限定のストリーミング関数と DB 操作の権限を分離する", () => {
+  const { chat } = stackConfig;
+  template.hasResourceProperties("AWS::Cognito::UserPool", {
+    AdminCreateUserConfig: { AllowAdminCreateUserOnly: true },
+  });
+  template.hasResourceProperties("AWS::Cognito::UserPoolClient", {
+    AllowedOAuthFlows: ["code"],
+    GenerateSecret: false,
+  });
+  template.hasResourceProperties("AWS::Lambda::Url", {
+    InvokeMode: "RESPONSE_STREAM",
+    Cors: { AllowOrigins: [chat.origin] },
+  });
+  const policies = Object.entries(template.findResources("AWS::IAM::Policy"));
+  const policy = (name: string) => JSON.stringify(policies.filter(([id]) => id.startsWith(name)));
+  expect(policy(chat.agentId)).toContain("bedrock:InvokeModelWithResponseStream");
+  expect(policy(chat.agentId)).not.toContain("secretsmanager:");
+  expect(policy(chat.toolsId)).toContain("ReaderSecret");
+  expect(policy(chat.toolsId)).not.toMatch(/bedrock:|PostgresSecret/);
+  expect(policy(stackConfig.summary.id)).not.toContain("bedrock:");
 });

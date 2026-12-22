@@ -6,9 +6,12 @@ import * as cdk from "aws-cdk-lib/core";
 import type { Construct } from "constructs";
 import { stackConfig } from "../config/stack";
 import { createBudget } from "./budget";
+import { createChat } from "./chat";
 import { createDataLayer } from "./data";
 
 interface Props extends cdk.StackProps {
+  agentCode: lambda.Code;
+  toolsCode: lambda.Code;
   apiCode: lambda.Code;
   importCode: lambda.Code;
 }
@@ -71,6 +74,7 @@ export class CdkStack extends cdk.Stack {
     const integration = new HttpLambdaIntegration(api.integrationId, fn);
     for (const path of api.paths) dashboard.addRoutes({ path, methods: [api.method], integration });
     dashboard.addRoutes({ path: api.chatPath, methods: [api.chatMethod], integration });
+    createChat(this, props, options, environment, reader);
     createBudget(this);
     new cdk.CfnOutput(this, api.outputId, { value: dashboard.apiEndpoint });
     new cdk.CfnOutput(this, importer.outputId, { value: loader.functionName });
