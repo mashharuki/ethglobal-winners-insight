@@ -111,8 +111,8 @@ export async function statistics(topic: ReturnType<typeof intent>, m: Copy): Pro
           years.map((x) =>
             row(
               m.year(x.year),
-              pct(x.winners, x.submissions),
-              `${fmt(x.winners)} / ${fmt(x.submissions)} ${m.projects}`,
+              x.winners ? pct(x.winners, x.submissions) : m.missingRate,
+              `${x.winners ? fmt(x.winners) : "—"} / ${fmt(x.submissions)} ${m.projects}`,
             ),
           ),
         ),

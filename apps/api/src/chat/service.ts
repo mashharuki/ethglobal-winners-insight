@@ -66,6 +66,9 @@ export function createResearch(language: Language) {
       const result = await statistics(topic, m);
       result.charts?.forEach(addChart);
       evidence.add(result.answer);
+      // グラフの未反映年は描画用に 0 を持つ。モデルには未反映を明記した行だけを渡す。
+      if (topic === "trends")
+        return { answer: result.answer, note: result.note, rows: result.rows };
       return result;
     },
     async lookup(kind, keyword) {

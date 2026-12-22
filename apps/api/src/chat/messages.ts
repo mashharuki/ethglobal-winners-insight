@@ -70,6 +70,9 @@ export function messages(language: Language) {
     winners: en ? "Winners" : "受賞作品",
     finalists: en ? "Finalists" : "ファイナリスト",
     projects: en ? "projects" : "作品",
+    missingRate: en
+      ? "Results unavailable. Exclude from rate comparisons."
+      : "結果未反映。受賞率の比較対象外です。",
     yearly: en ? "Win rates by event year." : "開催年ごとの受賞率です。",
     year: (year: number | null) =>
       year === null ? (en ? "Unknown year" : "開催年不明") : en ? String(year) : `${year}年`,
