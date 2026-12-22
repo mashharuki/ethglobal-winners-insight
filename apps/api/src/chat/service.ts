@@ -14,9 +14,19 @@ export async function ask(
   language: Language = "ja",
 ): Promise<ChatAnswer> {
   const m = messages(language);
-  const { fmt, pct } = m;
+
   // 公開 Lambda には Agent を渡さず、定型集計だけで回答して有料推論を防ぐ。
   if (!analyst) return statistics(intent(question), m);
+  const { db, artifacts } = createResearch(language);
+  const answer = await analyst(question, history, db, progress, language);
+  const { evidence, rows, charts } = artifacts();
+  return { answer, note: [m.ai, ...evidence].join(" "), rows, charts };
+}
+
+// ローカルでは質問ごと、AWS の非公開関数ではツール呼び出しごとに集計結果を分離する。
+export function createResearch(language: Language) {
+  const m = messages(language);
+  const { fmt, pct } = m;
   // 出典はリクエストごとに分離し、モデルが生成したリンクを使わない。
   const sources = new Map<string, ChatRow>();
   const evidence = new Set<string>();
@@ -107,11 +117,12 @@ export async function ask(
       };
     },
   };
-  const answer = await analyst(question, history, db, progress, language);
   return {
-    answer,
-    note: [m.ai, ...evidence].join(" "),
-    rows: [...sources.values()].slice(0, 10),
-    charts: [...charts.values()],
+    db,
+    artifacts: () => ({
+      evidence: [...evidence],
+      rows: [...sources.values()].slice(0, 10),
+      charts: [...charts.values()],
+    }),
   };
 }
