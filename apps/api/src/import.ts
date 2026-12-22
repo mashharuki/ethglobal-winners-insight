@@ -1,12 +1,18 @@
 import { readdir, readFile } from "node:fs/promises";
+import { PublicAnalysis } from "@ewi/analysis/public";
 import { type EventDataset, loadEvents, migrate } from "@ewi/db";
 import { readQuery } from "@ewi/db/query";
 import { ProjectRecordSchema } from "@ewi/shared";
 import pg from "pg";
 import { connection, credentials } from "./db/connection.js";
+import { importAnalysis } from "./db/import-analysis.js";
 
 /** 公開用スナップショットを全件検証してから一括投入する。HTTP ルートには接続しない。 */
-export async function handler() {
+export async function handler(event: unknown = {}) {
+  // 空オブジェクトのみ従来の全件投入を許可。分析リクエストの誤記で再投入しない。
+  if (!event || typeof event !== "object" || Array.isArray(event) || Object.keys(event).length) {
+    return importAnalysis(PublicAnalysis.parse(event));
+  }
   const root = new URL("../data/", import.meta.url);
   const events: EventDataset[] = [];
   for (const file of (await readdir(root)).sort()) {
