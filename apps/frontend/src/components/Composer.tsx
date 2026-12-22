@@ -2,6 +2,7 @@ import { useTranslation } from "react-i18next";
 import type { ChatState } from "../hooks/useChat";
 import { Icon } from "./Icon";
 export function Composer({
+  auth,
   ask,
   input,
   draft,
@@ -9,7 +10,10 @@ export function Composer({
   summary,
   pending,
   stop,
-}: Pick<ChatState, "ask" | "input" | "draft" | "setDraft" | "summary" | "pending" | "stop">) {
+}: Pick<
+  ChatState,
+  "auth" | "ask" | "input" | "draft" | "setDraft" | "summary" | "pending" | "stop"
+>) {
   const { t, i18n } = useTranslation();
   return (
     <form
@@ -19,6 +23,14 @@ export function Composer({
         void ask(draft);
       }}
     >
+      {auth?.enabled && (
+        <div className="chat-login">
+          {auth.failed && <span role="alert">{t("loginError")}</span>}
+          <button type="button" disabled={pending} onClick={() => void auth.toggle()}>
+            {t(auth.token ? "logout" : "login")}
+          </button>
+        </div>
+      )}
       <textarea
         ref={input}
         aria-label={t("question")}
@@ -38,7 +50,7 @@ export function Composer({
       <div className="actions">
         <span>
           <Icon path="M4 6a8 3 0 1 0 16 0 8 3 0 1 0-16 0v12a8 3 0 0 0 16 0V6M4 12a8 3 0 0 0 16 0" />{" "}
-          {summary?.agentEnabled && t("paid") + " · "}
+          {summary?.agentEnabled && `${t("paid")} · `}
           {summary
             ? t("dataset", {
                 events: summary.events,

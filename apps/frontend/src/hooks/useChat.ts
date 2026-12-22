@@ -3,6 +3,7 @@ import { useRef, useState } from "react";
 import { base } from "../api/dashboard";
 import type { Language } from "../i18n";
 import { readAnswer } from "../utils/stream";
+import { chatUrl, useChatLogin } from "./useChatLogin";
 export type Turn = {
   id: number;
   question: string;
@@ -11,6 +12,8 @@ export type Turn = {
   stopped?: boolean;
 };
 export function useChat(language: Language, summary?: DashboardSummary) {
+  const auth = useChatLogin();
+  if (auth.token && summary) summary = { ...summary, agentEnabled: true };
   const [turns, setTurns] = useState<Turn[]>([]);
   const [partial, setPartial] = useState("");
   const [draft, setDraft] = useState("");
@@ -52,9 +55,11 @@ export function useChat(language: Language, summary?: DashboardSummary) {
     }
     let reply: Turn;
     try {
-      const res = await fetch(`${base}/v1/chat`, {
+      // ログイン時だけ専用の Function URL に送る。定型集計の公開 API にはトークンを渡さない。
+      const res = await fetch(`${auth.token ? chatUrl : base}/v1/chat`, {
         method: "POST",
         headers: {
+          ...(auth.token ? { Authorization: `Bearer ${auth.token}` } : {}),
           "Content-Type": "application/json",
           Accept: "application/x-ndjson, application/json",
         },
@@ -62,6 +67,7 @@ export function useChat(language: Language, summary?: DashboardSummary) {
         // 手動停止とタイムアウトを区別できるよう、停止ボタン専用のシグナルを残す。
         signal: AbortSignal.any([controller.signal, AbortSignal.timeout(55000)]),
       });
+      if (res.status === 401 && auth.token) auth.expire();
       const result = await readAnswer(res, (text) => {
         if (!controller.signal.aborted) setPartial(text);
       });
@@ -83,6 +89,7 @@ export function useChat(language: Language, summary?: DashboardSummary) {
     requestAnimationFrame(() => input.current?.focus());
   }
   return {
+    auth,
     summary,
     turns,
     partial,
