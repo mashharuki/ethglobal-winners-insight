@@ -3,10 +3,12 @@
   "version": "0.1.0",
   "private": true,
   "exports": {
+    "./public": "./src/projects/public.ts",
     "./chat": "./src/chat/agent.ts"
   },
   "type": "module",
   "scripts": {
+    "export:pilot": "node --import tsx src/export-pilot.ts",
     "cli": "node --env-file-if-exists=../../.env --import tsx src/cli.ts",
     "typecheck": "tsc -p tsconfig.json",
     "test": "vitest run"
