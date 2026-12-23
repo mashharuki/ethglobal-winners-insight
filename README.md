@@ -1,6 +1,6 @@
 # ETHGlobal Winners Insight
 
-[日本語版](README.ja.md) · [Try the data](#try-the-data) · [Context.dev integration](#how-contextdev-powers-the-collection) · [Run locally](#run-the-dashboard-locally) · [API](#query-the-api) · [AWS](#aws-operations)
+[日本語版](README.ja.md) · [Try the data](#try-the-data) · [Context.dev integration](#how-contextdev-powers-the-collection) · [Run locally](#run-the-dashboard-locally) · [API](#query-the-api) · [AWS architecture](#aws-architecture) · [Operations](#aws-operations)
 
 **Which projects win sponsor prizes at ETHGlobal?** Explore 20,142 submissions from 72 hackathons, compare sponsors across events, and follow the links back to the original projects.
 
@@ -209,9 +209,15 @@ The default inference profile is `jp.amazon.nova-2-lite-v1:0` in `ap-northeast-1
 
 </details>
 
-## AWS operations
+## AWS architecture
+
+[![AWS architecture showing Amplify, the API Gateway and Lambda path to RDS PostgreSQL, and the Cognito-authenticated Strands chat with Amazon Bedrock](docs/aws-architecture.png)](docs/aws-architecture.png)
+
+[Full-size PNG](docs/aws-architecture.png) · [Editable draw.io diagram](docs/aws-architecture.drawio)
 
 The [CDK stack](apps/cdk/lib/cdk-stack.ts) runs the API on Lambda with API Gateway and an isolated PostgreSQL database on RDS. Amplify hosts the dashboard. Cognito restricts paid chat to invited users. GitHub Actions can publish the frontend through OIDC. Infrastructure changes run separately.
+
+## AWS operations
 
 | Command | Purpose |
 | --- | --- |

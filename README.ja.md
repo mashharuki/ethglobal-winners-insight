@@ -1,6 +1,6 @@
 # ETHGlobal Winners Insight
 
-[English](README.md) · [Context.dev を使った収集の仕組み](README.md#how-contextdev-powers-the-collection)
+[English](README.md) · [Context.dev を使った収集の仕組み](README.md#how-contextdev-powers-the-collection) · [AWS 構成図](#aws-構成図) · [AWS 運用コマンド](#aws-運用コマンド)
 
 ![英語版ダッシュボード](docs/dashboard-en.png)
 
@@ -267,6 +267,12 @@ DATABASE_URL=postgres://postgres@127.0.0.1:55433/ethglobal_winners pnpm api:dev
 curl http://127.0.0.1:3000/v1/events/lisbon2026/summary
 API_BASE_URL=http://127.0.0.1:3000 API_EVENT_SLUG=lisbon2026 pnpm api:test
 ```
+
+### AWS 構成図
+
+[![Amplify で配信する画面から API Gateway と Lambda を経て RDS PostgreSQL を参照する経路と、Cognito 認証後に Strands と Amazon Bedrock を使うチャットの構成](docs/aws-architecture.png)](docs/aws-architecture.png)
+
+[原寸の PNG](docs/aws-architecture.png) · [編集用の draw.io ファイル](docs/aws-architecture.drawio)
 
 ### AWS 運用コマンド
 
