@@ -258,7 +258,7 @@ API_BASE_URL=http://127.0.0.1:3000 API_EVENT_SLUG=lisbon2026 pnpm api:test
 | コマンド | 動作 |
 | --- | --- |
 | `pnpm aws:status` | スタック、主要リソース、RDS、公開 URL、Amplify の最新ジョブを照会 |
-| `pnpm aws:cost` | AWS Budgets からアカウント全体の当月実績・予測・予算を取得。アプリ単独の費用は区別できません |
+| `pnpm aws:cost` | 当月のサービス別料金を表示。既定はプロジェクト、`--account` でアカウント全体 |
 | `pnpm aws:deploy` | Amplify、CDK、OIDC 配信ロールを作成・更新し、GitHub の設定を同期 |
 | `pnpm aws:seed` | デプロイ済みの公開作品、辞書タグ、試験採点100件を反映し Newman で確認 |
 | `pnpm aws:destroy` | 削除対象と保持対象を表示して終了 |
@@ -274,6 +274,21 @@ pnpm aws:deploy --dry-run
 pnpm aws:seed --dry-run
 pnpm aws:destroy
 ```
+
+**サービス別の料金確認**
+
+`pnpm aws:deploy` は CDK スタックのタグ対応リソースと Amplify アプリに `Project=ethglobal-winners-insight` を付けます。設定は `apps/cdk/config/stack.ts` の `costTag` で管理します。
+
+初回デプロイ後に、AWS Billing の[コスト配分タグ](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/activating-tags.html)でユーザー定義の `Project` を有効化してください。同じキーの他の値にも影響するため、CLI は請求設定を変更しません。キーの表示と有効化にはそれぞれ最大24時間かかります。
+
+```bash
+pnpm aws:cost            # Project タグに一致する明細のみ
+pnpm aws:cost --account  # 同じ AWS アカウントのタグなし明細も含める
+```
+
+- Cost Explorer の当月分（UTC、全リージョン、USD）をサービス別に集計します。`UnblendedCost` のうちクレジットと返金を別列に分け、差引額と合計を表示します。照会には `ce:GetCostAndUsage` が必要で、API 利用料が発生します。
+- タグのない料金やクレジットはプロジェクト集計から外れます。明細の反映には時間がかかります。該当データがない場合はゼロと判断せず、タグの有効化と `--account` の結果を確認してください。
+- AWS Budgets の実績・予測・予算はどちらの表示でもアカウント全体です。照会には `budgets:ViewBudget` を使用します。撤去後に予算がない場合もサービス別料金は確認できます。
 
 **構築とデータ投入**
 

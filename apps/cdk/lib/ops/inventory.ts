@@ -64,13 +64,15 @@ export function checkOwnership(state: Inventory, account: string) {
     throw new Error("投入関数が一致しないスタックです");
   if (publisher && output(publisher, "RoleArn") !== `arn:aws:iam::${account}:role/${cfg.publisher}`)
     throw new Error("配信ロールが一致しません");
+  // 旧 CLI が付けた Project=アプリ名は次の deploy まで有効。請求タグだけでは削除を許可しない。
+  const owned = app?.tags?.EwiApp === cfg.appName || app?.tags?.Project === cfg.appName;
   if (
     app &&
     (app.repository ||
       app.defaultDomain !== `${app.appId}.amplifyapp.com` ||
       (publisher
         ? output(publisher, "AmplifyAppId") !== app.appId
-        : app.tags?.Project !== cfg.appName && app.appId !== cfg.originalAppId))
+        : !owned && app.appId !== cfg.originalAppId))
   )
     throw new Error("Amplify の所有関係を確認できません");
   for (const s of [backend, publisher]) {

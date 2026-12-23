@@ -1,5 +1,6 @@
 import { writeFileSync } from "node:fs";
 import { main } from "../lib/ops/commands";
+import { checkOwnership } from "../lib/ops/inventory";
 import { cfg, type Runtime } from "../lib/ops/runtime";
 
 // 実コマンドを起動しない。特に削除の正常系も、記録した引数と順序だけを検証する。
@@ -108,7 +109,12 @@ function mockRuntime(
               ),
             );
             return { StatusCode: 200 };
+          case "get-cost-and-usage":
+            return { ResultsByTime: [] };
+          case "tag-resource":
+            return null;
           case "describe-budget":
+            if (options.fresh) throw new Error("An error occurred (NotFoundException)");
             return { Budget: { BudgetLimit: { Amount: "10", Unit: "USD" } } };
           case "create-branch":
           case "delete-stack":
@@ -183,6 +189,9 @@ test("再構築時に共有 OIDC を再利用し、CDK 差分を先に確認", a
   await main(rt, ["deploy"]);
   expect(calls.join("\n")).toMatch(/cdk diff.*\nconfirm APPLY\n.*cdk deploy/);
   expect(calls.join("\n")).toContain("ReuseProvider=true");
+  expect(calls.find((c) => c.startsWith("amplify create-app"))).toContain(
+    '"Project":"ethglobal-winners-insight"',
+  );
   expect(calls.join("\n")).not.toContain("workflow run");
 });
 test("プレビューではデプロイもデータ投入もしない", async () => {
@@ -206,4 +215,66 @@ test("予測額の欠損をゼロ扱いしない", async () => {
   const { rt, logs } = mockRuntime();
   await main(rt, ["cost"]);
   expect(logs.join(" ")).toContain("予測 未集計");
+});
+
+test("旧アプリの所有タグを移行し、請求タグだけでは所有を認めない", async () => {
+  const app = { appId: "dabc", name: cfg.appName, defaultDomain: "dabc.amplifyapp.com" };
+  const check = (tags: Record<string, string>) =>
+    checkOwnership({ app: { ...app, tags }, backend: undefined, publisher: undefined }, account);
+  expect(() => check({ Project: "ethglobal-winners-insight" })).toThrow("所有関係");
+  check({ Project: cfg.appName });
+  check({ EwiApp: cfg.appName });
+  const { rt, calls } = mockRuntime({ confirm: true });
+  await main(rt, ["deploy"]);
+  expect(calls.find((c) => c.startsWith("amplify tag-resource"))).toContain(
+    '"Project":"ethglobal-winners-insight"',
+  );
+});
+
+test("タグ付き明細なし・予算撤去後でも全体金額で代用しない", async () => {
+  const { rt, calls, logs } = mockRuntime({ fresh: true });
+  await main(rt, ["cost"]);
+  const ce = calls.filter((c) => c.startsWith("ce "));
+  expect(ce).toHaveLength(1);
+  expect(ce[0]).toContain('"Tags":{"Key":"Project","Values":["ethglobal-winners-insight"]}');
+  expect(logs.join(" ")).toMatch(/該当データなし.*未設定/);
+});
+
+test("月末 UTC の全体集計でページをまたぐ値引きと返金を含める", async () => {
+  jest.useFakeTimers().setSystemTime(new Date("2026-12-31T23:59:00Z"));
+  try {
+    const { rt, logs } = mockRuntime();
+    const aws = rt.aws;
+    const group = (name: string, type: string, amount: string) => ({
+      Keys: [name, type],
+      Metrics: { UnblendedCost: { Amount: amount, Unit: "USD" } },
+    });
+    const queries: string[][] = [];
+    rt.aws = <T>(...args: string[]) => {
+      if (args[0] !== "ce") return aws<T>(...args);
+      queries.push(args);
+      const more = args.includes("next");
+      return {
+        ResultsByTime: [
+          {
+            Estimated: true,
+            Groups: more
+              ? [group("RDS", "Credit", "-1"), group("VPC", "Refund", "-0.2")]
+              : [group("RDS", "Usage", "1"), group("VPC", "Usage", "2")],
+          },
+        ],
+        NextPageToken: more ? undefined : "next",
+      } as T;
+    };
+    await main(rt, ["cost", "--account"]);
+    expect(queries).toHaveLength(2);
+    expect(queries[1]).toContain("Start=2026-12-01,End=2027-01-01");
+    expect(queries[0].join(" ")).toContain(account);
+    expect(queries[0].join(" ")).not.toContain("Tags");
+    expect(logs.join("\n")).toMatch(
+      /暫定[\s\S]*VPC[\s\S]*RDS[\s\S]*3\.000000\s+-1\.200000\s+1\.800000\s+合計/,
+    );
+  } finally {
+    jest.useRealTimers();
+  }
 });

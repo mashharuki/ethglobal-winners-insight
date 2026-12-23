@@ -20,6 +20,8 @@ interface Props extends cdk.StackProps {
 export class CdkStack extends cdk.Stack {
   constructor(scope: Construct, id: string, props: Props) {
     super(scope, id, props);
+    // タグ対応の子リソースに一括付与し、今後追加するリソースも集計対象にする。
+    cdk.Tags.of(this).add(stackConfig.costTag.key, stackConfig.costTag.value);
     const { database, logs, summary, api, importer, removalPolicy, runtime, handler } = stackConfig;
     const { admin, reader, host, ...network } = createDataLayer(this);
     const options = { ...network, runtime, handler };

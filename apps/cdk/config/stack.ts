@@ -22,6 +22,8 @@ const functionName = `${prefix}-event-summary`;
 /** 既存の CloudFormation 論理 ID を固定し、物理名の変更と分けて管理する。 */
 export const stackConfig = {
   stack: { id: "CdkStack", name: "CdkStack" },
+  // CDK、Amplify、Cost Explorer で同じキーと値を使う。
+  costTag: { key: "Project", value: "ethglobal-winners-insight" },
   operations: {
     region: "ap-northeast-1",
     originalAppId,

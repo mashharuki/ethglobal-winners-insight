@@ -123,6 +123,8 @@ export async function deploy(rt: Runtime, state: Inventory, account: string, dry
       .StackResourceSummaries.some((r) => r.ResourceType === "AWS::IAM::OIDCProvider");
   // 削除後に残ったプロバイダーは再利用し、現スタックが管理中なら引き続き管理させる。
   const reuse = exists && !managed;
+  // 請求用の Project は複数環境で共有できるため、所有確認にはアプリ固有の識別子を残す。
+  const tags = JSON.stringify({ [c.costTag.key]: c.costTag.value, EwiApp: cfg.appName });
   const id =
     state.app?.appId ??
     rt.aws<string>(
@@ -134,10 +136,20 @@ export async function deploy(rt: Runtime, state: Inventory, account: string, dry
       "WEB",
       "--no-enable-branch-auto-build",
       "--tags",
-      `Project=${cfg.appName}`,
+      tags,
       "--query",
       "app.appId",
     );
+  if (state.app) {
+    rt.aws(
+      "amplify",
+      "tag-resource",
+      "--resource-arn",
+      `arn:aws:amplify:${cfg.region}:${account}:apps/${id}`,
+      "--tags",
+      tags,
+    );
+  }
   const { branches } = rt.aws<{ branches: { branchName: string }[] }>(
     "amplify",
     "list-branches",

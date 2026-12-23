@@ -116,3 +116,18 @@ test("招待限定のストリーミング関数と DB 操作の権限を分離�
   expect(policy(chat.toolsId)).not.toMatch(/bedrock:|PostgresSecret/);
   expect(policy(stackConfig.summary.id)).not.toContain("bedrock:");
 });
+
+test("料金の主要な集計対象すべてに Project を付与する", () => {
+  const tag = { Key: "Project", Value: "ethglobal-winners-insight" };
+  for (const type of [
+    "AWS::RDS::DBInstance",
+    "AWS::EC2::VPCEndpoint",
+    "AWS::Lambda::Function",
+    "AWS::SecretsManager::Secret",
+    "AWS::Logs::LogGroup",
+  ]) {
+    const resources = Object.values(template.findResources(type));
+    expect(resources.length).toBeGreaterThan(0);
+    for (const resource of resources) expect(resource.Properties.Tags).toContainEqual(tag);
+  }
+});
