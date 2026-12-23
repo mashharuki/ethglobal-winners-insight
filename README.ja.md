@@ -8,6 +8,9 @@ ETHGlobal の受賞作を大会ごとに集め、「どのスポンサーの賞�
 
 大会単位の取り込みに加えて、登録済みの大会の一括取得と中断後の再開に対応しています。辞書と Amazon Bedrock で作品を分類し、ダッシュボード API からタグを検索できます。分析チャットから大会・スポンサーごとの受賞傾向を質問できます。
 
+> **APIクレジットの提供について**<br>
+> 本プロジェクトは、[Context.dev のアンバサダープログラム](https://www.context.dev/ambassadors)を通じて、Context.dev から API クレジットの提供を受けています。
+
 データ出典: [ETHGlobal Showcase](https://ethglobal.com/showcase)
 
 <table>
@@ -501,3 +504,7 @@ pnpm ingest load --all-events --out data/public
 ローカルの72大会分の解析結果から公開版を更新するには `pnpm --filter @ewi/ingest export:public` を実行します。取得や再解析の出力先には `data/public` を指定しないでください。
 
 イラスト © みふねたかし（[いらすとや](https://www.irasutoya.com/)） · [チーム開発](https://www.irasutoya.com/2020/04/blog-post_53.html) · [データ分析](https://www.irasutoya.com/2019/09/blog-post_40.html) · [優勝カップ](https://www.irasutoya.com/2018/06/blog-post_90.html)
+
+## ライセンス
+
+本プロジェクト独自のコードとドキュメントには [MIT ライセンス](LICENSE) を適用します。ETHGlobal Showcase のデータや、いらすとやのイラストを含む第三者の素材は対象外です。審査スキルには[原作者のライセンス](apps/analysis/skills/ethglobal-judge/LICENSE)が適用されます。

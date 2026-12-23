@@ -6,6 +6,9 @@
 
 [Context.dev](https://context.dev) powers the collection. Its Scrape API retrieves the [ETHGlobal Showcase](https://ethglobal.com/showcase) pages, and its Batch API can fetch project details in bulk. The included [public dataset](data/public/) lets you reproduce the analysis without an API key or an AWS account.
 
+> **Disclosure**<br>
+> Context.dev provides API credits for this project through its [Ambassador Program](https://www.context.dev/ambassadors).
+
 [![English dashboard showing submissions and winners by year, top sponsors and recent hackathons](docs/dashboard-en.png)](docs/dashboard-en.png)
 
 | Hackathons | Submissions | Winning projects | Finalists | Sponsors |
@@ -250,3 +253,7 @@ Project titles, taglines, award records and source links come from [ETHGlobal Sh
 Keep `raw/`, local analysis caches and `.env` private. Never point a collection or replay at `data/public`. To regenerate the sanitized snapshot from all local event records, run `pnpm --filter @ewi/ingest export:public` and review the diff before sharing.
 
 Illustrations © Takashi Mifune ([Irasutoya](https://www.irasutoya.com/)) · [Team programming](https://www.irasutoya.com/2020/04/blog-post_53.html) · [Data analysis](https://www.irasutoya.com/2019/09/blog-post_40.html) · [Trophy](https://www.irasutoya.com/2018/06/blog-post_90.html)
+
+## License
+
+The original code and documentation are available under the [MIT License](LICENSE). This grant excludes the ETHGlobal Showcase data and third-party assets, including the Irasutoya illustrations. The adapted judging skill retains its [upstream license](apps/analysis/skills/ethglobal-judge/LICENSE).
