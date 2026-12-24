@@ -355,7 +355,7 @@ cat "$work/result.json"
 
 ### GitHub Actions から Amplify Hosting へ公開する
 
-東京の検証環境では [CI](.github/workflows/ci.yml) の `check`、Semgrep、Trivy がすべて成功すると、[公開ジョブ](.github/workflows/amplify.yml) が `main` のビルド成果物を Amplify の `main` に配信します。スキャンは従来どおり検出結果を報告し、実行エラーで失敗します。PR は検証のみです。CDK、DB 投入、Bedrock の実推論は自動化の対象外です。
+東京の検証環境では [CI](.github/workflows/ci.yml) の `lockfile`、`check`、Semgrep、Trivy がすべて成功すると、[公開ジョブ](.github/workflows/amplify.yml) が `main` のビルド成果物を Amplify の `main` に配信します。スキャンは従来どおり検出結果を報告し、実行エラーで失敗します。PR は検証のみです。CDK、DB 投入、Bedrock の実推論は自動化の対象外です。
 
 - 本番用の接続先はリポジトリ変数から取得します。認証情報はビルド成果物に入れません。OIDC を使うのは公開ジョブだけです。
 - 配信を直列化し、開始時点で `main` の先頭から外れたコミットをスキップします。公開後に HTML・JS・CSS がビルド結果と一致するか、集計 API がデータを返すかを確認します。
@@ -446,6 +446,20 @@ pnpm db:down   # 停止（開発用のデータは残る。消すときは docke
 ```bash
 DATABASE_URL_TEST=postgres://localhost:5432/<使い捨てのDB名> pnpm test
 ```
+
+### GitHub Actions の依存固定
+
+使うアクションのコミット SHA は [actions.lock](.github/workflows/actions.lock) に固定し、ワークフローの `uses:` には完全なバージョンタグを書きます。CI の `lockfile` ジョブは、記録漏れや固定先とのずれがあると失敗します。
+
+`uses:` を追加・変更したら、ロックファイルを更新して差分を確認し、ワークフローと一緒にコミットしてください。`actions.lock` は手で編集しません。
+
+```bash
+gh extension install github/gh-actions-lock   # 初回だけ
+gh actions-lock                               # 更新
+gh actions-lock --verify                      # 確認
+```
+
+固定されるのはアクションだけです。`services` のコンテナイメージ（`postgres:16`）は対象外です。詳しくは[公式ドキュメント](https://docs.github.com/en/actions/concepts/security/workflow-dependency-lockfiles)を参照してください。
 
 ### CI のセキュリティスキャン
 

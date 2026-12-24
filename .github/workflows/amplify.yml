@@ -22,7 +22,7 @@ jobs:
       REGION: ap-northeast-1
     steps:
       # このジョブはチェックアウトも依存パッケージの実行も行わない。
-      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+      - uses: actions/download-artifact@v8.0.2
         with:
           name: dashboard-${{ github.sha }}
           path: site
@@ -46,7 +46,7 @@ jobs:
 
       - name: Assume Amplify publisher with OIDC
         if: steps.prepare.outputs.current == 'true'
-        uses: aws-actions/configure-aws-credentials@789683517d297d8e6dae7a179e3ab5483a61a739 # v6.3.3
+        uses: aws-actions/configure-aws-credentials@v6.3.3
         with:
           aws-region: ${{ env.REGION }}
           role-to-assume: ${{ vars.AMPLIFY_ROLE_ARN }}
