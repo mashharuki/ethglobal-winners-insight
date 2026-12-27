@@ -9,7 +9,7 @@
 > **Disclosure**<br>
 > Context.dev provides API credits for this project through its [Ambassador Program](https://www.context.dev/ambassadors).
 
-[![English dashboard showing submissions and winners by year, top sponsors and recent hackathons](docs/dashboard-en.png)](docs/dashboard-en.png)
+[![English dashboard showing submissions and winners by year, top sponsors and recent hackathons](docs/img/dashboard-en.png)](docs/img/dashboard-en.png)
 
 | Hackathons | Submissions | Winning projects | Finalists | Sponsors |
 | ---: | ---: | ---: | ---: | ---: |
@@ -20,13 +20,13 @@ Figures come from the [December 2026 snapshot](apps/frontend/public/dashboard.js
 <table>
   <tr>
     <td align="center" width="33%">
-      <a href="#how-contextdev-powers-the-collection"><img src="docs/irasutoya/team.png" height="112" alt="Developers working together"><br><strong>Collect with Context.dev</strong></a>
+      <a href="#how-contextdev-powers-the-collection"><img src="docs/img/irasutoya/team.png" height="112" alt="Developers working together"><br><strong>Collect with Context.dev</strong></a>
     </td>
     <td align="center" width="33%">
-      <a href="#run-the-dashboard-locally"><img src="docs/irasutoya/analysis.png" height="112" alt="A magnifying glass over charts"><br><strong>Explore the dashboard</strong></a>
+      <a href="#run-the-dashboard-locally"><img src="docs/img/irasutoya/analysis.png" height="112" alt="A magnifying glass over charts"><br><strong>Explore the dashboard</strong></a>
     </td>
     <td align="center" width="33%">
-      <a href="#try-the-data"><img src="docs/irasutoya/award.png" height="112" alt="A winner holding up a trophy"><br><strong>Count winning projects</strong></a>
+      <a href="#try-the-data"><img src="docs/img/irasutoya/award.png" height="112" alt="A winner holding up a trophy"><br><strong>Count winning projects</strong></a>
     </td>
   </tr>
 </table>
@@ -211,9 +211,9 @@ The default inference profile is `jp.amazon.nova-2-lite-v1:0` in `ap-northeast-1
 
 ## AWS architecture
 
-[![AWS architecture showing Amplify, the API Gateway and Lambda path to RDS PostgreSQL, and the Cognito-authenticated Strands chat with Amazon Bedrock](docs/aws-architecture.png)](docs/aws-architecture.png)
+[![AWS architecture showing Amplify, the API Gateway and Lambda path to RDS PostgreSQL, and the Cognito-authenticated Strands chat with Amazon Bedrock](docs/img/aws-architecture.png)](docs/img/aws-architecture.png)
 
-[Full-size PNG](docs/aws-architecture.png) · [Editable draw.io diagram](docs/aws-architecture.drawio)
+[Full-size PNG](docs/img/aws-architecture.png) · [Editable draw.io diagram](docs/drawio/aws-architecture.drawio)
 
 The [CDK stack](apps/cdk/lib/cdk-stack.ts) runs the API on Lambda with API Gateway and an isolated PostgreSQL database on RDS. Amplify hosts the dashboard. Cognito restricts paid chat to invited users. GitHub Actions can publish the frontend through OIDC. Infrastructure changes run separately.
 

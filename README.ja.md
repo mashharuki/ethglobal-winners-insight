@@ -2,7 +2,7 @@
 
 [English](README.md) · [Context.dev を使った収集の仕組み](README.md#how-contextdev-powers-the-collection) · [AWS 構成図](#aws-構成図) · [AWS 運用コマンド](#aws-運用コマンド)
 
-![英語版ダッシュボード](docs/dashboard-en.png)
+![英語版ダッシュボード](docs/img/dashboard-en.png)
 
 ETHGlobal の受賞作を大会ごとに集め、「どのスポンサーの賞を、どんな作品が取っているか」を分析するためのリポジトリです。
 
@@ -16,20 +16,20 @@ ETHGlobal の受賞作を大会ごとに集め、「どのスポンサーの賞�
 <table>
   <tr>
     <td align="center" width="33%">
-      <a href="#取得のルール"><img src="docs/irasutoya/team.png" height="112" alt="チームでプログラミングをする人たち"><br><strong>Context.dev で収集</strong></a>
+      <a href="#取得のルール"><img src="docs/img/irasutoya/team.png" height="112" alt="チームでプログラミングをする人たち"><br><strong>Context.dev で収集</strong></a>
     </td>
     <td align="center" width="33%">
-      <a href="#ダッシュボードと分析チャット"><img src="docs/irasutoya/analysis.png" height="112" alt="グラフを虫眼鏡で調べる様子"><br><strong>ダッシュボードで分析</strong></a>
+      <a href="#ダッシュボードと分析チャット"><img src="docs/img/irasutoya/analysis.png" height="112" alt="グラフを虫眼鏡で調べる様子"><br><strong>ダッシュボードで分析</strong></a>
     </td>
     <td align="center" width="33%">
-      <a href="#使い方"><img src="docs/irasutoya/award.png" height="112" alt="優勝カップを掲げる女性"><br><strong>受賞作を集計</strong></a>
+      <a href="#使い方"><img src="docs/img/irasutoya/award.png" height="112" alt="優勝カップを掲げる女性"><br><strong>受賞作を集計</strong></a>
     </td>
   </tr>
 </table>
 
 ## しくみ
 
-![](./docs/architecture-m3.png)
+![](./docs/img/architecture-m3.png)
 
 1. 大会の一覧ページ（`/showcase?events=<slug>&page=N`）を 1 ページ目から順に取り、作品カードを読みます。カードに賞ロゴ（`img[alt="prize"]`）が付いていれば受賞作です。
 2. 既定では受賞作の詳細ページを取り、「Winner of」の各行をスポンサー・賞名・順位に分けます。
@@ -270,9 +270,9 @@ API_BASE_URL=http://127.0.0.1:3000 API_EVENT_SLUG=lisbon2026 pnpm api:test
 
 ### AWS 構成図
 
-[![Amplify で配信する画面から API Gateway と Lambda を経て RDS PostgreSQL を参照する経路と、Cognito 認証後に Strands と Amazon Bedrock を使うチャットの構成](docs/aws-architecture.png)](docs/aws-architecture.png)
+[![Amplify で配信する画面から API Gateway と Lambda を経て RDS PostgreSQL を参照する経路と、Cognito 認証後に Strands と Amazon Bedrock を使うチャットの構成](docs/img/aws-architecture.png)](docs/img/aws-architecture.png)
 
-[原寸の PNG](docs/aws-architecture.png) · [編集用の draw.io ファイル](docs/aws-architecture.drawio)
+[原寸の PNG](docs/img/aws-architecture.png) · [編集用の draw.io ファイル](docs/drawio/aws-architecture.drawio)
 
 ### AWS 運用コマンド
 
