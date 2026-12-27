@@ -5,6 +5,8 @@
   "type": "module",
   "scripts": {
     "export:public": "node --import tsx src/storage/exportPublic.ts",
+    "news": "node --env-file-if-exists=../../.env --import tsx src/news/cli.ts",
+    "materials": "node --env-file-if-exists=../../.env --import tsx src/materials/cli.ts",
     "cli": "tsx src/cli.ts",
     "typecheck": "tsc -p tsconfig.json",
     "test": "vitest run"

@@ -15,6 +15,8 @@
     "aws:cost": "pnpm --dir apps/cdk exec node --import tsx bin/aws.ts cost",
     "aws:destroy": "pnpm --dir apps/cdk exec node --import tsx bin/aws.ts destroy",
     "analyze": "pnpm --filter @ewi/analysis cli",
+    "news:refresh": "pnpm --filter @ewi/ingest run news",
+    "materials:scan": "pnpm --filter @ewi/ingest run materials",
     "ingest": "pnpm --filter @ewi/ingest run cli",
     "test": "pnpm -r run test",
     "test:db": "DATABASE_URL_TEST=postgres://postgres@localhost:55432/ewi_test pnpm -r run test",

@@ -1,7 +1,9 @@
 import type { Research, research } from "@ewi/analysis/chat";
 import type { ChatAnswer, ChatChart, ChatRow } from "@ewi/openapi";
 import { getSummary, queries } from "../db/queries.js";
+import { reviewEvidence } from "./evidence.js";
 import { type Language, messages } from "./messages.js";
+import { explain, requestEvidence } from "./request.js";
 import { intent, statistics } from "./statistics.js";
 
 export type Analyst = typeof research;
@@ -18,6 +20,10 @@ export async function ask(
   // 公開 Lambda には Agent を渡さず、定型集計だけで回答して有料推論を防ぐ。
   if (!analyst) return statistics(intent(question), m);
   const { db, artifacts } = createResearch(language);
+  const input = { question, history, language };
+  const request = requestEvidence(input);
+  if (request)
+    return explain(await reviewEvidence(request, language), input, analyst, db, progress);
   const answer = await analyst(question, history, db, progress, language);
   const { evidence, rows, charts } = artifacts();
   return { answer, note: [m.ai, ...evidence].join(" "), rows, charts };

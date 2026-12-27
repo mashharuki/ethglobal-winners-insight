@@ -189,9 +189,9 @@ The default chat answers predefined statistical questions from PostgreSQL. To as
 CHAT_BEDROCK=1 pnpm api:dev
 ```
 
-**Bedrock inference incurs charges.** In this mode, each question sends the prompt, excerpts from recent conversation and selected public records to the model. The [Strands agent](apps/analysis/src/) uses bounded search and aggregation tools. It can compare topics across all matching submissions and link to individual examples.
+**Bedrock inference incurs charges.** When inference runs, the model receives the question, recent conversation excerpts and selected records, including relevant announcement excerpts. The [Strands agent](apps/analysis/src/) uses bounded search and aggregation tools. It can compare topics across all matching submissions and link to individual examples.
 
-> Compare the win rates of projects mentioning AI, DeFi and wallets in Tokyo. Show the sample sizes and link to two winning projects.
+> Should I build an NFT project for the next hackathon? Compare the last two years.
 
 Charts and tables use database aggregates. Topic searches match words in titles and taglines, so a project can appear in several groups. A keyword match alone cannot establish what a team built or why it won.
 
@@ -208,6 +208,22 @@ pnpm analyze --all-events --bedrock --judge --score --eligible-only --limit 100 
 The default inference profile is `jp.amazon.nova-2-lite-v1:0` in `ap-northeast-1`. Review the estimate before removing `--dry-run`. Use `--save-db` to persist results for projects already loaded into PostgreSQL. Scores are experimental and do not represent ETHGlobal judging decisions.
 
 </details>
+
+### Check recent announcements and winner materials
+
+Run these commands against the same PostgreSQL database as chat, after loading events. Set `DATABASE_URL` with write access for ingestion. Refresh reader grants after migrations. The updated AWS import function applies those grants.
+
+```bash
+pnpm news:refresh
+pnpm materials:scan --event agenticmarkets
+pnpm materials:scan --event paris2023 --project n8b96
+```
+
+Use the [cron example](packages/ingest/scripts/news.crontab) to refresh the [Ethereum Foundation](https://blog.ethereum.org/en/feed.xml) and [Base](https://www.base.org/blog/rss.xml) feeds daily. Chat checks the stored articles when answering a strategy question. It compares two consecutive 12-month windows ending today in UTC. The [topic dictionary](apps/api/src/chat/request.ts) selects keywords and falls back to six examples plus up to two topics from recent headlines. A recommendation requires both feeds to have refreshed successfully within 48 hours and a matching headline in the past 90 days. Small samples and declining win rates also block recommendations. These sources cover two publishers, not the entire industry.
+
+Try “How do winners present their demos? event:paris2023”. Filter materials by `event:slug`, `sponsor:id`, `prize:"name"` or `project:id`. The answer reports coverage and links one example per detected pattern. Chat checks reference IDs before displaying the analysis.
+
+Scanning needs saved detail Markdown in `raw/`. The public export omits it. The scanner checks title matches, then inspects up to eight code files, three documents and two presentation files per repository, plus public Google Slides. It looks for patterns in code, headings, instructions and VTT or SRT captions. It does not execute code or transcribe videos. A linked commit or the HEAD at scan time may differ from the submitted version. Use `--project ID --refresh` to retry an unchanged input. Run ingestion separately for each database.
 
 ## AWS architecture
 

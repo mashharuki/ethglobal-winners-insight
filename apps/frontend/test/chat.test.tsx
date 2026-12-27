@@ -56,3 +56,25 @@ it("配信中は送信ボタンを停止に切り替え、上限近くで文字�
   expect(busy).toContain('aria-label="stop"');
   expect(busy).not.toContain('type="submit"');
 });
+
+it("公式記事の公開日を表示し、偽の出典をリンクにしない", () => {
+  const url = "https://www.base.org/blog/example";
+  const row = {
+    sourceType: "announcement" as const,
+    label: "[N1] Example",
+    value: "Example",
+    detail: "Test",
+    url,
+    publishedOn: "2026-01-01",
+  };
+  const html = renderTurn({
+    result: {
+      answer: "[N1]",
+      note: "test",
+      rows: [row, { ...row, url: "https://www.base.org.example.com/blog/example" }],
+    },
+  });
+  expect(html).toContain('href="' + url + '"');
+  expect(html).toContain("2026-01-01");
+  expect(html).not.toContain("base.org.example.com");
+});

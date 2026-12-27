@@ -48,6 +48,7 @@ export function useChat(language: Language, summary?: DashboardSummary) {
         .map(
           (t) =>
             `Q ${t.question.slice(0, 100)}\nA ${t.result?.answer.slice(0, 220)}\nIDs ${t.result?.rows
+              .filter((row) => row.url?.startsWith("https://ethglobal.com/showcase/"))
               .slice(0, 5)
               .map((r) => r.url?.slice(-5))
               .join(" ")}`,

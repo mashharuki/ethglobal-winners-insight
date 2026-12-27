@@ -30,7 +30,7 @@ const sql = {
 };
 let pool: pg.Pool | undefined;
 
-async function rows<T extends pg.QueryResultRow>(
+export async function rows<T extends pg.QueryResultRow>(
   query: string,
   params: unknown[] = [],
 ): Promise<T[]> {
@@ -68,9 +68,28 @@ export async function getSummary(eventSlug: string) {
   return summary;
 }
 
+async function rates(event: string | undefined, terms: string[], compare: boolean) {
+  const result = {
+    all: [] as ChatPoint[],
+    current: [] as ChatPoint[],
+    previous: [] as ChatPoint[],
+  };
+  const points = await rows<ChatPoint & { period: keyof typeof result }>(sql.topicRates, [
+    event,
+    terms,
+    compare,
+  ]);
+  for (const { period, ...point } of points) result[period].push(point);
+  return result;
+}
+
 export const queries = {
-  topicRates: (event: string | undefined, terms: string[]) =>
-    rows<ChatPoint>(sql.topicRates, [event, terms]),
+  topicRates: async (event: string | undefined, terms: string[]) =>
+    (await rates(event, terms, false)).all,
+  periodRates: async (terms: string[]) => {
+    const { current, previous } = await rates(undefined, terms, true);
+    return { current, previous };
+  },
   comparison: () =>
     rows<{ metric: string; label: string; sample: number; positive: number }>(sql.comparison),
   dashboard: async () => (await rows<DashboardSummary>(sql.dashboard))[0],
