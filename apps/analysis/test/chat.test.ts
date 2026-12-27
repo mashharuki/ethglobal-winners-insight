@@ -96,3 +96,11 @@ it("英語の指定をモデルに伝え、根拠がない場合も英語で案�
   expect(await research("Winners?", [], db, undefined, "en")).toContain("supporting data");
   expect(requests[0]).toContain("Always answer in English");
 });
+
+it("確認済みの根拠がある場合だけ追加検索なしで解釈する", async () => {
+  const requests = simulate([]);
+  const result = await research("発表の工夫は？", [], db, undefined, "ja", "[M1] Slide 3");
+  expect(requests[0]).toContain("[M1] Slide 3");
+  expect(requests[0]).not.toContain('"toolSpec"');
+  expect(result).toContain("Example");
+});

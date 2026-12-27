@@ -1121,6 +1121,14 @@
       "ChatRow": {
         "type": "object",
         "properties": {
+          "sourceType": {
+            "type": "string",
+            "enum": ["announcement", "code", "presentation", "docs"]
+          },
+          "publishedOn": {
+            "type": "string",
+            "format": "date"
+          },
           "url": {
             "type": "string",
             "format": "uri"

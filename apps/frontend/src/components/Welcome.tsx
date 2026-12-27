@@ -16,7 +16,12 @@ export function Welcome({
   children,
 }: Pick<ChatState, "agent" | "ask"> & { children: ReactNode }) {
   const { t } = useTranslation();
-  const examples = [t(agent ? "topics" : "difficulty"), t("originality"), t("trends"), t("events")];
+  const examples = [
+    t(agent ? "topics" : "difficulty"),
+    t(agent ? "materials" : "originality"),
+    t("trends"),
+    t("events"),
+  ];
   return (
     <>
       <Illustration />

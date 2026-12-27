@@ -2,6 +2,7 @@ import { createRequire } from "node:module";
 import { type Progress, type Research, research } from "@ewi/analysis/chat";
 import type { ChatAnswer, ChatChart, ChatQuestion, ChatRow } from "@ewi/openapi";
 import { messages } from "./messages.js";
+import { explain, requestEvidence } from "./request.js";
 import type { handler, ToolCall } from "./tools.js";
 
 type ToolResult = Awaited<ReturnType<typeof handler>>;
@@ -18,7 +19,7 @@ export async function analyze(
   const charts = new Map<string, ChatChart>();
   const rows = new Map<string, ChatRow>();
   const evidence = new Set<string>();
-  async function invoke(call: ToolCall) {
+  async function send(call: ToolCall): Promise<ToolResult> {
     const response = await client.send(
       new InvokeCommand({
         FunctionName: process.env.TOOLS_FUNCTION,
@@ -27,7 +28,11 @@ export async function analyze(
       { abortSignal: progress.signal },
     );
     if (response.FunctionError || !response.Payload) throw new Error("分析データ取得失敗");
-    const data: ToolResult = JSON.parse(Buffer.from(response.Payload).toString("utf8"));
+    return JSON.parse(Buffer.from(response.Payload).toString("utf8"));
+  }
+  async function invoke(call: Exclude<ToolCall, { name: "review" }>) {
+    const data = await send(call);
+    if (!("charts" in data)) throw new Error("分析データが不正です");
     // 集計値・出典はモデルの生成文を経由せず、ツールの実行結果から直接表示する。
     for (const chart of data.charts) charts.set(JSON.stringify([chart.title, chart.points]), chart);
     for (const row of data.rows) if (row.url) rows.set(row.url, row);
@@ -42,6 +47,13 @@ export async function analyze(
     projects: (...args) => invoke({ name: "projects", args }),
     project: (...args) => invoke({ name: "project", args }),
   };
+  const input = { question, history, language };
+  const request = requestEvidence(input);
+  if (request) {
+    const { review } = await send({ name: "review", request });
+    if (!review) throw new Error("根拠データがありません");
+    return explain(review, input, research, db, progress);
+  }
   const answer = await research(question, history, db, progress, language);
   return {
     answer,

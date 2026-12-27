@@ -9,7 +9,7 @@
 > **Disclosure**<br>
 > Context.dev provides API credits for this project through its [Ambassador Program](https://www.context.dev/ambassadors).
 
-[![English dashboard showing submissions and winners by year, top sponsors and recent hackathons](docs/dashboard-en.png)](docs/dashboard-en.png)
+[![English dashboard showing submissions and winners by year, top sponsors and recent hackathons](docs/img/dashboard-en.png)](docs/img/dashboard-en.png)
 
 | Hackathons | Submissions | Winning projects | Finalists | Sponsors |
 | ---: | ---: | ---: | ---: | ---: |
@@ -20,13 +20,13 @@ Figures come from the [December 2026 snapshot](apps/frontend/public/dashboard.js
 <table>
   <tr>
     <td align="center" width="33%">
-      <a href="#how-contextdev-powers-the-collection"><img src="docs/irasutoya/team.png" height="112" alt="Developers working together"><br><strong>Collect with Context.dev</strong></a>
+      <a href="#how-contextdev-powers-the-collection"><img src="docs/img/irasutoya/team.png" height="112" alt="Developers working together"><br><strong>Collect with Context.dev</strong></a>
     </td>
     <td align="center" width="33%">
-      <a href="#run-the-dashboard-locally"><img src="docs/irasutoya/analysis.png" height="112" alt="A magnifying glass over charts"><br><strong>Explore the dashboard</strong></a>
+      <a href="#run-the-dashboard-locally"><img src="docs/img/irasutoya/analysis.png" height="112" alt="A magnifying glass over charts"><br><strong>Explore the dashboard</strong></a>
     </td>
     <td align="center" width="33%">
-      <a href="#try-the-data"><img src="docs/irasutoya/award.png" height="112" alt="A winner holding up a trophy"><br><strong>Count winning projects</strong></a>
+      <a href="#try-the-data"><img src="docs/img/irasutoya/award.png" height="112" alt="A winner holding up a trophy"><br><strong>Count winning projects</strong></a>
     </td>
   </tr>
 </table>
@@ -189,9 +189,9 @@ The default chat answers predefined statistical questions from PostgreSQL. To as
 CHAT_BEDROCK=1 pnpm api:dev
 ```
 
-**Bedrock inference incurs charges.** In this mode, each question sends the prompt, excerpts from recent conversation and selected public records to the model. The [Strands agent](apps/analysis/src/) uses bounded search and aggregation tools. It can compare topics across all matching submissions and link to individual examples.
+**Bedrock inference incurs charges.** When inference runs, the model receives the question, recent conversation excerpts and selected records, including relevant announcement excerpts. The [Strands agent](apps/analysis/src/) uses bounded search and aggregation tools. It can compare topics across all matching submissions and link to individual examples.
 
-> Compare the win rates of projects mentioning AI, DeFi and wallets in Tokyo. Show the sample sizes and link to two winning projects.
+> Should I build an NFT project for the next hackathon? Compare the last two years.
 
 Charts and tables use database aggregates. Topic searches match words in titles and taglines, so a project can appear in several groups. A keyword match alone cannot establish what a team built or why it won.
 
@@ -209,11 +209,27 @@ The default inference profile is `jp.amazon.nova-2-lite-v1:0` in `ap-northeast-1
 
 </details>
 
+### Check recent announcements and winner materials
+
+Run these commands against the same PostgreSQL database as chat, after loading events. Set `DATABASE_URL` with write access for ingestion. Refresh reader grants after migrations. The updated AWS import function applies those grants.
+
+```bash
+pnpm news:refresh
+pnpm materials:scan --event agenticmarkets
+pnpm materials:scan --event paris2023 --project n8b96
+```
+
+Use the [cron example](packages/ingest/scripts/news.crontab) to refresh the [Ethereum Foundation](https://blog.ethereum.org/en/feed.xml) and [Base](https://www.base.org/blog/rss.xml) feeds daily. Chat checks the stored articles when answering a strategy question. It compares two consecutive 12-month windows ending today in UTC. The [topic dictionary](apps/api/src/chat/request.ts) selects keywords and falls back to six examples plus up to two topics from recent headlines. A recommendation requires both feeds to have refreshed successfully within 48 hours and a matching headline in the past 90 days. Small samples and declining win rates also block recommendations. These sources cover two publishers, not the entire industry.
+
+Try “How do winners present their demos? event:paris2023”. Filter materials by `event:slug`, `sponsor:id`, `prize:"name"` or `project:id`. The answer reports coverage and links one example per detected pattern. Chat checks reference IDs before displaying the analysis.
+
+Scanning needs saved detail Markdown in `raw/`. The public export omits it. The scanner checks title matches, then inspects up to eight code files, three documents and two presentation files per repository, plus public Google Slides. It looks for patterns in code, headings, instructions and VTT or SRT captions. It does not execute code or transcribe videos. A linked commit or the HEAD at scan time may differ from the submitted version. Use `--project ID --refresh` to retry an unchanged input. Run ingestion separately for each database.
+
 ## AWS architecture
 
-[![AWS architecture showing Amplify, the API Gateway and Lambda path to RDS PostgreSQL, and the Cognito-authenticated Strands chat with Amazon Bedrock](docs/aws-architecture.png)](docs/aws-architecture.png)
+[![AWS architecture showing Amplify, the API Gateway and Lambda path to RDS PostgreSQL, and the Cognito-authenticated Strands chat with Amazon Bedrock](docs/img/aws-architecture.png)](docs/img/aws-architecture.png)
 
-[Full-size PNG](docs/aws-architecture.png) · [Editable draw.io diagram](docs/aws-architecture.drawio)
+[Full-size PNG](docs/img/aws-architecture.png) · [Editable draw.io diagram](docs/drawio/aws-architecture.drawio)
 
 The [CDK stack](apps/cdk/lib/cdk-stack.ts) runs the API on Lambda with API Gateway and an isolated PostgreSQL database on RDS. Amplify hosts the dashboard. Cognito restricts paid chat to invited users. GitHub Actions can publish the frontend through OIDC. Infrastructure changes run separately.
 

@@ -25,6 +25,18 @@ export interface ChatRow {
      * @type {string}
      * @memberof ChatRow
      */
+    'sourceType'?: ChatRowSourceTypeEnum;
+    /**
+     *
+     * @type {string}
+     * @memberof ChatRow
+     */
+    'publishedOn'?: string;
+    /**
+     *
+     * @type {string}
+     * @memberof ChatRow
+     */
     'url'?: string;
     /**
      *
@@ -45,3 +57,12 @@ export interface ChatRow {
      */
     'detail': string;
 }
+
+export const ChatRowSourceTypeEnum = {
+    Announcement: 'announcement',
+    Code: 'code',
+    Presentation: 'presentation',
+    Docs: 'docs'
+} as const;
+
+export type ChatRowSourceTypeEnum = typeof ChatRowSourceTypeEnum[keyof typeof ChatRowSourceTypeEnum];

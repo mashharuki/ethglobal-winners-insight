@@ -4,6 +4,7 @@ import { promisify } from "node:util";
 import { connect, migrate } from "@ewi/db";
 import { readQuery } from "@ewi/db/query";
 import { expect, it, vi } from "vitest";
+import { queries } from "../src/db/queries.js";
 import { handleRequest } from "../src/handler.js";
 import { createApiServer } from "../src/http/server.js";
 
@@ -161,6 +162,8 @@ it.skipIf(!url)(
       await seed.connect();
       try {
         await seed.query(readQuery("test/compare"));
+        await seed.query(readQuery("test/periods"));
+        await seed.query(readQuery("test/evidence"));
       } finally {
         await seed.end();
       }
@@ -187,6 +190,45 @@ it.skipIf(!url)(
       await promisify(execFile)("pnpm", ["--filter", "@ewi/openapi", "test"], {
         env: { ...process.env, API_BASE_URL: baseUrl, API_EVENT_SLUG: "api2099" },
         timeout: 20000,
+      });
+
+      const toolsBundle = "../dist/tools/src/index.mjs";
+      const { handler: tool } = await import(/* @vite-ignore */ toolsBundle);
+      const { review } = await tool({
+        name: "review",
+        language: "ja",
+        request: { terms: ["NFT", "wallet"], kinds: ["presentation"], event: "api2099" },
+      });
+      expect(review.mode).toBe("hold");
+      expect(review.report.answer).toContain("受賞作 2 件中 1 件を確認");
+      expect(review.report.rows).toMatchObject([{ detail: "Slide 2" }, { value: "Base" }]);
+      expect(review.report.answer).toContain("90日以内の関連見出しなし");
+      const analyst = vi.fn(async () => "Demo [M1]");
+      const local = await handleRequest(
+        {
+          routeKey,
+          body: JSON.stringify({ question: "event:api2099 sponsor:api-lab のプレゼン" }),
+        },
+        analyst,
+      );
+      expect(JSON.parse(local.body).answer).toContain("受賞作 1 件中 1 件を確認");
+      expect(analyst).toHaveBeenCalledOnce();
+
+      const terms = ["PeriodToken", "periodtoken", "PeriodDemo"];
+      const { current, previous } = await queries.periodRates(terms);
+      expect(current[0]?.label).toBe("全体");
+      expect(current.slice(1)).toEqual([
+        { label: "periodtoken", submissions: 2, winners: 1 },
+        { label: "perioddemo", submissions: 1, winners: 1 },
+      ]);
+      expect(previous.slice(1)).toEqual([
+        { label: "periodtoken", submissions: 1, winners: 1 },
+        { label: "perioddemo", submissions: 1, winners: 1 },
+      ]);
+      expect((await queries.topicRates(undefined, terms))[1]).toEqual({
+        label: "periodtoken",
+        submissions: 6,
+        winners: 5,
       });
     } finally {
       server.close();

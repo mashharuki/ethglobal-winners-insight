@@ -1,0 +1,7 @@
+# crontab -e に追加する前に、通知先・作業ディレクトリ・Node.js と pnpm のパスを設定する。
+# DATABASE_URL はリポジトリ直下の .env に設定する。通知にはホストのメール配送設定が必要。
+MAILTO=ops@example.org
+EWI_HOME=/opt/ethglobal-winners-insight
+PATH=/usr/local/bin:/opt/homebrew/bin:/usr/bin:/bin
+# 毎日 03:15（ホストの現地時間）。成功時は出力せず、失敗時のみ標準エラーを通知する。
+15 3 * * * cd "$EWI_HOME" && pnpm news:refresh >/dev/null
