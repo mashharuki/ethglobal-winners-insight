@@ -1,10 +1,12 @@
 import { z } from "zod";
 
+// 記事のURLの正規表現パターンを定義
 const articles = {
   ef: /^https:\/\/blog\.ethereum\.org\/(?:en\/)?\d{4}\/\d{2}\/\d{2}\/[a-z0-9_-]+$/i,
   base: /^https:\/\/www\.base\.org\/blog\/[a-z0-9_-]+$/i,
 };
 
+// TrendNews Shcema
 export const TrendNewsSchema = z
   .object({
     publisher: z.enum(["ef", "base"]),
