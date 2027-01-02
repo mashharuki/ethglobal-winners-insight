@@ -32,6 +32,8 @@ export function tagsFor(record: ProjectRecord, report?: Report) {
   );
 }
 
+export class CacheMiss extends Error {}
+
 /** 入力、モデル、スキルのいずれかが変わった場合はキャッシュを共有しない。 */
 export async function analyze(
   record: ProjectRecord,
@@ -56,6 +58,9 @@ export async function analyze(
     if (
       saved.projectId === projectId &&
       saved.eventSlug === eventSlug &&
+      saved.modelId === modelId &&
+      saved.region === region &&
+      (!score || saved.insight.review?.scores) &&
       saved.fingerprint === fingerprint &&
       Boolean(saved.insight.review) === judge
     )
@@ -65,7 +70,8 @@ export async function analyze(
     if ((error as NodeJS.ErrnoException).code !== "ENOENT")
       throw new Error("保存済みの結果を読み取れません。再課金防止のため停止します");
   }
-  if (cacheOnly) throw new Error("一致する保存済みの分析がありません");
+  if (cacheOnly)
+    throw new CacheMiss(`一致する保存済みの分析がありません: ${eventSlug}/${projectId}`);
   await mkdir(folder, { recursive: true });
   const result = await run(context, judge, score);
   const report = Result.parse({

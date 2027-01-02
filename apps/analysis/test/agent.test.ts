@@ -10,7 +10,7 @@ import { instructions, parseOutput } from "../src/projects/agent.js";
 import { analyze, tagsFor } from "../src/projects/batch.js";
 import { contextFor } from "../src/projects/classify.js";
 import { scoreBatch, throttled } from "../src/projects/scoring.js";
-import { candidates, sample } from "../src/projects/selection.js";
+import { candidates, sample, sponsorSample } from "../src/projects/selection.js";
 import { checkProject, save } from "../src/projects/store.js";
 
 const record: ProjectRecord = {
@@ -237,4 +237,38 @@ it("並列数と予算を守り、再開時は成功分をキャッシュからD
   } finally {
     await rm(dir, { recursive: true, force: true });
   }
+});
+
+it("スポンサーごとの抽出枠は独立し、同じ作品の推論は1回だけ", () => {
+  const detail = record.detail;
+  if (!detail) throw new Error("テスト用詳細がありません");
+  const winner = (id: string, ...names: string[]): ProjectRecord => ({
+    ...record,
+    id,
+    detail: {
+      ...detail,
+      prizes: names.map((sponsor) => ({
+        sponsor,
+        prizeName: "Prize",
+        raw: "Prize",
+        placement: null,
+        isFinalist: sponsor === "Finalist",
+      })),
+    },
+  });
+  const pool = [
+    winner("aaaaa", "A", "a", "B", "Finalist"),
+    winner("bbbbb", "A", "Finalist"),
+    winner("ccccc", "B"),
+  ];
+  const plan = sponsorSample(pool, 2, 2);
+  expect(plan.sponsors.map((s) => [s.id, s.eligible, s.selected.length])).toEqual([
+    ["a", 2, 2],
+    ["b", 2, 2],
+  ]);
+  expect(plan.rows).toHaveLength(3);
+  expect(sponsorSample([...pool].reverse(), 2, 2)).toEqual(plan);
+  expect(() => sponsorSample(pool, 3, 1)).toThrow("2社");
+  expect(() => sponsorSample(pool, 1, 3)).toThrow("0社");
+  expect(() => sponsorSample(pool, 20, 51)).toThrow("1000");
 });

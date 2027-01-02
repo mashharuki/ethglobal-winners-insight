@@ -213,12 +213,17 @@ export async function seed(
   rt: Runtime,
   state: Inventory,
   account: string,
-  options: { dry: boolean; publicOnly: boolean; publish: boolean },
+  options: {
+    dry: boolean;
+    publicOnly: boolean;
+    publish: boolean;
+    sponsors?: { top: number; per: number };
+  },
 ) {
   const api = output(state.backend, c.api.outputId);
   if (!api) throw new Error("先に aws:deploy を実行してください");
   const dir = mkdtempSync(join(tmpdir(), "ewi-seed-"));
-  const pilot = join(dir, "pilot.json");
+  const payloadFile = join(dir, "scores.json");
   const result = join(dir, "result.json");
   function invoke(payload: string) {
     const reply = rt.aws<{ StatusCode: number; FunctionError?: string }>(
@@ -242,21 +247,36 @@ export async function seed(
     return counts;
   }
   try {
+    const { sponsors } = options;
+    let expected = 0;
+    if (!options.publicOnly) {
+      // 採点時と同じ条件を再現。未完了のキャッシュがあれば AWS 書き込み前に停止する。
+      const args = sponsors ? [String(sponsors.top), String(sponsors.per)] : [];
+      rt.run("pnpm", ["--filter", "@ewi/analysis", "export:pilot", payloadFile, ...args]);
+      const { scores } = JSON.parse(readFileSync(payloadFile, "utf8"));
+      if (
+        !Array.isArray(scores) ||
+        !scores.length ||
+        (sponsors ? scores.length > sponsors.top * sponsors.per : scores.length !== 100)
+      )
+        throw new Error("採点ファイルの件数が不正です");
+      expected = scores.length;
+    }
     rt.log(
-      "デプロイ済みの公開作品を更新します。" +
-        (options.publicOnly ? "作品のみです。" : "続けて辞書タグと試験採点100件を投入します。"),
+      (sponsors ? "作品本体は更新しません。" : "公開作品を更新します。") +
+        (expected ? `辞書タグと採点${expected}件を投入します。` : ""),
     );
-    // 非公開キャッシュの欠落・不一致は DB の更新前に検出する。
-    if (!options.publicOnly) rt.run("pnpm", ["--filter", "@ewi/analysis", "export:pilot", pilot]);
     if (options.dry) return;
     if (!(await rt.confirm(`SEED ${account}`))) throw new Error("データ投入を中止しました");
-    const data = invoke("{}");
-    if (!(data.events > 0 && data.projects > 0)) throw new Error("作品投入件数が不正です");
+    if (!sponsors) {
+      const data = invoke("{}");
+      if (!(data.events > 0 && data.projects > 0)) throw new Error("作品投入件数が不正です");
+    }
     if (!options.publicOnly) {
-      const stats = invoke(`fileb://${pilot}`);
-      // 再投入では登録済みの作品も数え、試験採点した全作品が揃ったことを確認する。
-      if (stats.addedScores + stats.existingScores !== 100)
-        throw new Error("試験採点件数が一致しません");
+      const stats = invoke(`fileb://${payloadFile}`);
+      // 再投入では登録済みの作品も数え、複数社受賞の重複を除いた全作品が揃ったことを確認する。
+      if (stats.addedScores + stats.existingScores !== expected)
+        throw new Error("採点件数が一致しません");
     }
     rt.run("pnpm", ["api:test"], { API_BASE_URL: api });
     if (options.publish) publish(rt);

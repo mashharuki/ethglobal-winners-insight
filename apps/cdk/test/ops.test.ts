@@ -13,6 +13,7 @@ function mockRuntime(
     yaml?: boolean;
     fresh?: boolean;
     failed?: boolean;
+    total?: number;
     extraBranch?: boolean;
   } = {},
 ) {
@@ -26,6 +27,11 @@ function mockRuntime(
     },
     run: (cmd, args) => {
       calls.push([cmd, ...args].join(" "));
+      if (args[2] === "export:pilot")
+        writeFileSync(
+          args[3],
+          JSON.stringify({ scores: Array(args.length === 4 ? 100 : 9).fill({}) }),
+        );
     },
     aws<T>(...args: string[]): T {
       calls.push(args.join(" "));
@@ -105,7 +111,7 @@ function mockRuntime(
               JSON.stringify(
                 args.includes("{}")
                   ? { events: 72, projects: 20142 }
-                  : { addedScores: 0, existingScores: 100 },
+                  : { addedScores: 0, existingScores: options.total ?? 100 },
               ),
             );
             return { StatusCode: 200 };
@@ -276,5 +282,27 @@ test("月末 UTC の全体集計でページをまたぐ値引きと返金を含
     );
   } finally {
     jest.useRealTimers();
+  }
+});
+
+test("スポンサー指定では公開作品の再投入を省き、重複を除いた実件数を照合する", async () => {
+  const args = ["seed", "--top-sponsors", "2", "--per-sponsor", "5"];
+  const { rt, calls } = mockRuntime({ confirm: true, total: 9 });
+  await main(rt, [...args, "--dry-run"]);
+  expect(calls.join(" ")).not.toMatch(/confirm |lambda invoke/);
+  await main(rt, args);
+  expect(calls.find((c) => c.includes("export:pilot"))).toMatch(/scores.json 2 5$/);
+  expect(calls.filter((c) => c.includes("lambda invoke"))).toEqual([
+    expect.stringContaining("fileb://"),
+  ]);
+  await expect(main(mockRuntime({ confirm: true }).rt, args)).rejects.toThrow("採点件数");
+  for (const bad of [
+    args.slice(0, 3),
+    [...args, "--public-only"],
+    [...args, "--per-sponsor", "3"],
+  ]) {
+    const mock = mockRuntime();
+    await expect(main(mock.rt, bad)).rejects.toThrow("aws:seed");
+    expect(mock.calls).toHaveLength(0);
   }
 });

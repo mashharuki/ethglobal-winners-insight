@@ -207,6 +207,23 @@ pnpm analyze --all-events --bedrock --judge --score --eligible-only --limit 100 
 
 The default inference profile is `jp.amazon.nova-2-lite-v1:0` in `ap-northeast-1`. Review the estimate before removing `--dry-run`. Use `--save-db` to persist results for projects already loaded into PostgreSQL. Scores are experimental and do not represent ETHGlobal judging decisions.
 
+#### Sample winners evenly by sponsor
+
+```bash
+pnpm analyze --all-events --bedrock --judge --score --top-sponsors 20 --per-sponsor 10 --dry-run
+```
+
+This selects ten distinct eligible winners for each of the top twenty sponsors by winner count. Finalist awards are excluded. The sample prioritizes the original pilot cohort and fills remaining slots with a fixed seed per sponsor. Shared winners are scored once. The product of the two counts cannot exceed 1,000.
+
+Check `newCalls` and `estimatedNewUsd` before replacing `--dry-run` with `--resume --max-cost-usd 0.50` for paid inference. Once scoring completes, use the same dataset and options to add dictionary tags and scores to an AWS deployment that already has the projects. Missing scores stop the import before any writes.
+
+```bash
+pnpm aws:seed --top-sponsors 20 --per-sponsor 10 --dry-run
+pnpm aws:seed --top-sponsors 20 --per-sponsor 10
+```
+
+The comparison requires at least two sponsors with five originality scores each. Shared awards, previous scores and missing ratings can change the displayed counts. Oversampling winners biases the overall win rates by difficulty.
+
 </details>
 
 ### Check recent announcements and winner materials

@@ -5,9 +5,9 @@ import { parseArgs } from "node:util";
 import { connect, migrate } from "@ewi/db";
 import { ProjectRecordSchema } from "@ewi/shared";
 import { modelId, region } from "./config/bedrock.js";
-import { analyze, tagsFor } from "./projects/batch.js";
+import { analyze, CacheMiss, tagsFor } from "./projects/batch.js";
 import { scoreBatch } from "./projects/scoring.js";
-import { candidates, sample } from "./projects/selection.js";
+import { candidates, sample, sponsorSample } from "./projects/selection.js";
 import { checkProject, save } from "./projects/store.js";
 
 const data = fileURLToPath(new URL("../../../data/", import.meta.url));
@@ -29,6 +29,8 @@ async function main() {
       "cache-only": flag,
       "eligible-only": flag,
       "sample-seed": str,
+      "top-sponsors": str,
+      "per-sponsor": str,
       "max-cost-usd": str,
       "dry-run": flag,
       concurrency: str,
@@ -39,7 +41,7 @@ async function main() {
   });
   if (v.help) {
     console.log(
-      "pnpm analyze (--event <slug> | --all-events) [--project <id>] [--limit <件数>] [--public] [--bedrock | --cache-only] [--judge [--score]] [--save-db]\n一括採点 (--bedrock --judge --score): [--eligible-only] [--sample-seed <文字列>] [--resume] [--concurrency 1..20] [--retries 0..5] [--max-cost-usd <USD>] [--dry-run]",
+      "pnpm analyze (--event <slug> | --all-events) [--project <id>] [--limit <件数>] [--public] [--bedrock | --cache-only] [--judge [--score]] [--save-db]\n一括採点 (--bedrock --judge --score): [--eligible-only] [--sample-seed <文字列>] [--resume] [--concurrency 1..20] [--retries 0..5] [--max-cost-usd <USD>] [--dry-run]\nスポンサー別採点: --all-events --bedrock --judge --score --top-sponsors <社数> --per-sponsor <作品数> (積は1000以下、--limit・--sample-seed 併用不可)",
     );
     return;
   }
@@ -78,7 +80,19 @@ async function main() {
   const retries = Number(v.retries ?? 0);
   const budget = v["max-cost-usd"] === undefined ? undefined : Number(v["max-cost-usd"]);
   const seed = v["sample-seed"];
+  const balanced = v["top-sponsors"] !== undefined || v["per-sponsor"] !== undefined;
+  if (
+    balanced &&
+    (!batch ||
+      !v["all-events"] ||
+      v.limit !== undefined ||
+      seed !== undefined ||
+      !/^[1-9][0-9]*$/.test(v["top-sponsors"] ?? "") ||
+      !/^[1-9][0-9]*$/.test(v["per-sponsor"] ?? ""))
+  )
+    throw new Error("スポンサー別採点の引数が不正です。--help を確認してください");
   const options = [
+    v["top-sponsors"],
     v.concurrency,
     v.retries,
     budget,
@@ -105,12 +119,43 @@ async function main() {
     const input = rates[0] === undefined && standard ? 0.396 : inputRate;
     const output = rates[1] === undefined && standard ? 3.311 : outputRate;
     if (!input || !output) throw new Error("一括採点には正の入力・出力単価を指定してください");
-    const pool = await candidates(data, events, Boolean(v["eligible-only"]));
+    const pool = await candidates(data, events, Boolean(balanced || v["eligible-only"]));
     // シード指定時は抽出した作品に対象を固定し、キャッシュの件数分だけ別の作品を追加しない。
-    const resume = Boolean(v.resume || seed);
-    const rows = seed ? sample(pool, limit, seed) : resume ? pool.slice(0, limit) : pool;
+    const plan = balanced
+      ? sponsorSample(pool, Number(v["top-sponsors"]), Number(v["per-sponsor"]))
+      : undefined;
+    const resume = Boolean(plan || v.resume || seed);
+    const rows =
+      plan?.rows ?? (seed ? sample(pool, limit, seed) : resume ? pool.slice(0, limit) : pool);
+    if (plan) {
+      // キャッシュ専用モードで見積もり、破損など単なる未採点以外のエラーは実行前に止める。
+      const cached = new Set<string>();
+      for (const row of rows) {
+        try {
+          await analyze(row, join(data, "analysis"), true, undefined, true, true);
+          cached.add(row.id);
+        } catch (error) {
+          if (!(error instanceof CacheMiss)) throw error;
+        }
+      }
+      console.table(
+        plan.sponsors.map(({ id, eligible, selected }) => ({
+          sponsor: id,
+          eligible,
+          selected: selected.length,
+          cached: selected.filter((key) => cached.has(key)).length,
+        })),
+      );
+      const newCalls = rows.length - cached.size;
+      console.log({
+        unique: rows.length,
+        cached: cached.size,
+        newCalls,
+        estimatedNewUsd: (newCalls * (1250 * input + 500 * output)) / 1e6,
+      });
+    }
     if (!rows.length) throw new Error("対象作品がありません");
-    const size = Math.min(rows.length, limit);
+    const size = plan ? rows.length : Math.min(rows.length, limit);
     const target = rows.slice(0, size);
     console.log({
       modelId,
@@ -139,7 +184,7 @@ async function main() {
       }
       await scoreBatch(rows, {
         dir: join(data, "analysis"),
-        limit,
+        limit: plan ? size : limit,
         concurrency,
         resume,
         retries,
