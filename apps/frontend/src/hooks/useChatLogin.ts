@@ -56,7 +56,13 @@ async function exchange() {
   if (!res.ok) throw new Error();
   const data = await res.json();
   if (!data.access_token || !data.expires_in) throw new Error();
+  // Cognito の sub は同じ利用者が再ログインしても変わらない。画面内の履歴の区別だけに使い、
+  // API の認可は引き続きサーバーで行う。トークンそのものは保存キーに含めない。
+  const payload = String(data.access_token).split(".")[1];
+  const { sub } = JSON.parse(atob(payload.replaceAll("-", "+").replaceAll("_", "/")));
+  if (typeof sub !== "string" || !sub) throw new Error();
   return {
+    owner: `cognito:${client}:${sub}`,
     token: String(data.access_token),
     refresh: String(data.refresh_token),
     expires: Date.now() + data.expires_in * 1000,
@@ -103,5 +109,12 @@ export function useChatLogin() {
       );
     }
   }
-  return { enabled, failed, token: session?.token, expire, toggle: session ? logout : login };
+  return {
+    enabled,
+    failed,
+    owner: session?.owner ?? "guest",
+    token: session?.token,
+    expire,
+    toggle: session ? logout : login,
+  };
 }
