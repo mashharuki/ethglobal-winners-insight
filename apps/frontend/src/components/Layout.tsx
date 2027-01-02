@@ -8,14 +8,12 @@ import { Sidebar } from "./Sidebar";
 export function Layout({
   page,
   agent,
-  pending,
-  reset,
+  chatActions,
   children,
 }: {
   page: Page;
   agent: boolean;
-  pending: boolean;
-  reset: () => void;
+  chatActions: ReactNode;
   children: ReactNode;
 }) {
   const { t } = useTranslation();
@@ -61,8 +59,7 @@ export function Layout({
       <div className="workspace">
         <Header
           page={page}
-          pending={pending}
-          onReset={reset}
+          chatActions={chatActions}
           expanded={small ? open : !compact}
           toggle={() => (small ? setOpen(true) : setCompact(!compact))}
         />

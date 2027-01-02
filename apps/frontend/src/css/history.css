@@ -1,0 +1,113 @@
+.chat-history {
+  inset: 0;
+  margin: auto;
+  width: min(500px, 92vw);
+  height: fit-content;
+  max-height: 80dvh;
+  border-radius: 20px;
+  padding: 22px;
+  color: var(--ink);
+  box-shadow: 0 20px 72px #17133526;
+}
+.chat-history[open] {
+  display: flex;
+  flex-direction: column;
+}
+.history-heading,
+.chat-history li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.history-heading h2 {
+  font-size: 20px;
+  margin: 0;
+}
+.chat-history p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.65;
+  margin: 8px 0 16px;
+}
+.chat-history p[role="alert"] {
+  color: #a32435;
+}
+.chat-history input {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  font: inherit;
+  font-size: 16px;
+  padding: 10px 13px;
+  width: 100%;
+}
+.chat-history ul {
+  overflow: auto;
+  padding: 0;
+  margin: 12px 0 0;
+}
+.chat-history li {
+  border-radius: 12px;
+  padding: 3px;
+}
+.chat-history li:hover {
+  background: var(--paper);
+}
+.chat-history li:has([aria-current="true"]) {
+  background: #f0eeff;
+  color: var(--accent);
+}
+.chat-history .history-entry {
+  display: grid;
+  justify-items: start;
+  flex: 1;
+  min-width: 0;
+  text-align: left;
+  gap: 5px;
+  padding: 10px;
+}
+.history-entry strong {
+  font-size: 14px;
+  max-width: 100%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.history-entry span {
+  font-size: 12px;
+  color: var(--muted);
+}
+.history-delete,
+.history-heading button {
+  padding: 10px;
+  color: var(--muted);
+  border-radius: 9px;
+}
+.history-delete:hover {
+  color: #ac2a40;
+  background: #ffe6ec;
+}
+.history-empty {
+  text-align: center;
+  padding: 22px;
+}
+@media (max-width: 680px) {
+  .history-trigger span,
+  .chat-start span {
+    display: none;
+  }
+  .controls .new svg {
+    display: block;
+    width: 19px;
+    height: 19px;
+  }
+  .controls .new {
+    padding: 9px;
+  }
+}
+
+.history-hint {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.6;
+  margin-top: 9px;
+}

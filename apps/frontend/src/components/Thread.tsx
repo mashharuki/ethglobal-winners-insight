@@ -10,7 +10,8 @@ export function Thread({
   agent,
   pending,
   ask,
-}: Pick<ChatState, "turns" | "partial" | "agent" | "pending" | "ask">) {
+  readOnly = false,
+}: Pick<ChatState, "turns" | "partial" | "agent" | "pending" | "ask"> & { readOnly?: boolean }) {
   const { t } = useTranslation();
   const thread = useRef<HTMLElement>(null);
   // どの質問で追従を止めたかを記録し、新しい質問を送ったときに自動で追従を再開する。
@@ -53,7 +54,11 @@ export function Thread({
                   <>
                     <strong>{t(stopped ? "stopped" : "failed")}</strong>
                     {error && <p>{agent ? t("agentError") : t("apiError")}</p>}
-                    <button type="button" disabled={pending} onClick={() => void ask(question, id)}>
+                    <button
+                      type="button"
+                      disabled={pending || readOnly}
+                      onClick={() => void ask(question, id)}
+                    >
                       {t("retry")}
                     </button>
                   </>

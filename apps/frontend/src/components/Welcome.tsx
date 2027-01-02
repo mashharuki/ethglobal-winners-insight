@@ -27,6 +27,7 @@ export function Welcome({
       <Illustration />
       <h1>{t("heading")}</h1>
       <p className="intro">{t(agent ? "agentIntro" : "intro")}</p>
+      <p className="history-hint">{t("saveHint")}</p>
       {children}
       <section className="suggestions">
         <h2>{t("examples")}</h2>

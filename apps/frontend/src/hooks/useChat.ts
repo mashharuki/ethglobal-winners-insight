@@ -1,19 +1,30 @@
-import type { ChatAnswer, ChatQuestion, DashboardSummary } from "@ewi/openapi";
-import { useRef, useState } from "react";
+import type { ChatQuestion, DashboardSummary } from "@ewi/openapi";
+import { useEffect, useRef, useState } from "react";
 import { base } from "../api/dashboard";
 import type { Language } from "../i18n";
+import { type Conversation, saveConversation, type Turn } from "../utils/chatHistory";
 import { readAnswer } from "../utils/stream";
-import { chatUrl, useChatLogin } from "./useChatLogin";
-export type Turn = {
-  id: number;
-  question: string;
-  result?: ChatAnswer;
-  error?: boolean;
-  stopped?: boolean;
-};
-export function useChat(language: Language, summary?: DashboardSummary) {
-  const auth = useChatLogin();
-  if (auth.token && summary) summary = { ...summary, agentEnabled: true };
+import { chatUrl, type useChatLogin } from "./useChatLogin";
+
+export type { Turn } from "../utils/chatHistory";
+export function useChat(
+  language: Language,
+  auth: ReturnType<typeof useChatLogin>,
+  data?: DashboardSummary,
+) {
+  const [threadId, setThreadId] = useState<string>();
+  const [unsaved, setUnsaved] = useState(false);
+  function update(id: string, next: Turn[]) {
+    setTurns(next);
+    try {
+      saveConversation(localStorage, auth.owner, id, next);
+      setUnsaved(false);
+    } catch {
+      // 容量超過やブラウザーの設定で保存できなくても会話は続けられる。
+      setUnsaved(true);
+    }
+  }
+  const summary = auth.token && data ? { ...data, agentEnabled: true } : data;
   const [turns, setTurns] = useState<Turn[]>([]);
   const [partial, setPartial] = useState("");
   const [draft, setDraft] = useState("");
@@ -32,9 +43,10 @@ export function useChat(language: Language, summary?: DashboardSummary) {
     const controller = new AbortController();
     active.current = controller;
     const turn: Turn = { id: retryId ?? turns.length + 1, question };
-    setTurns((prev) =>
-      previous < 0 ? [...prev, turn] : prev.map((t) => (t.id === retryId ? turn : t)),
-    );
+    const id = threadId ?? crypto.randomUUID();
+    setThreadId(id);
+    const next = previous < 0 ? [...turns, turn] : turns.map((t) => (t.id === retryId ? turn : t));
+    update(id, next);
     if (previous < 0) setDraft("");
     if (matchMedia("(pointer: fine)").matches)
       requestAnimationFrame(() => input.current?.focus({ preventScroll: true }));
@@ -81,11 +93,21 @@ export function useChat(language: Language, summary?: DashboardSummary) {
     active.current = null;
     // 配信中の断片は履歴に残さず、完了した回答かエラーで送信時の項目だけを置き換える。
     setPartial("");
-    setTurns((prev) => prev.map((t) => (t === turn ? reply : t)));
+    update(
+      id,
+      next.map((t) => (t === turn ? reply : t)),
+    );
   }
 
-  function reset() {
-    setTurns([]);
+  // ログアウト・セッション失効で画面が切り替わるときは古い通信を終了する。
+  useEffect(() => () => active.current?.abort(), []);
+  // 復元時は保存済みの回答を表示するだけ。次の質問を送ったときに初めて推論を呼ぶ。
+  function openThread(item?: Conversation) {
+    if (active.current) return;
+    setThreadId(item?.id);
+    setTurns(item?.turns ?? []);
+    setUnsaved(false);
+    setPartial("");
     setDraft("");
     requestAnimationFrame(() => input.current?.focus());
   }
@@ -100,7 +122,9 @@ export function useChat(language: Language, summary?: DashboardSummary) {
     pending,
     stop: () => active.current?.abort(),
     ask,
-    reset,
+    threadId,
+    unsaved,
+    openThread,
     agent: !!summary?.agentEnabled,
   };
 }
