@@ -183,9 +183,11 @@ Project search combines `eventSlug`, `sponsorId`, `tag`, `isWinner`, `isFinalist
 
 ## Optional AI analysis
 
-Chats are saved automatically in this browser’s local storage. Use **History** to search questions and answers, reopen a thread with its charts, or delete it. **New chat** starts a separate conversation. Reopening a chat does not invoke Bedrock. Only excerpts from the last two completed exchanges are included as context for follow-up questions.
+Use **History** to search questions and answers, resume a thread with charts and sources, or delete a conversation. Reopening history does not invoke Bedrock. Follow-up questions use excerpts from the last two completed exchanges.
 
-Guest and signed-in histories are shown separately. Sign back in with the same account in this browser to see your chats. Local storage is unencrypted and does not sync across devices. Delete chats on shared devices. Clearing site data permanently removes them.
+- **Signed in** — Conversations sync to DynamoDB when a response finishes, stops or fails. Wait for saving to finish before closing the tab. Sign in on another device with the same Cognito account to resume. Signing out or clearing browser data leaves cloud history intact.
+- **Guest** — Chats stay in this browser’s local storage. Delete them on shared devices. Older signed-in chats stored locally move to AWS only after you confirm when continuing them.
+- The chat Function URL handles `POST /v1/chat/history` using the sub verified by Cognito GetUser. Save requests are limited to 380 KiB per conversation. Reopen History after a version conflict. Destroying the development stack removes the history table.
 
 The default chat answers predefined statistical questions from PostgreSQL. To ask open-ended questions, restart the API in the terminal where you exported `DATABASE_URL` with AWS credentials that allow Bedrock inference.
 
