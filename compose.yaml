@@ -1,5 +1,5 @@
 # ローカル用の Postgres。どちらも手元のマシン（127.0.0.1）からだけつなげる。
-#   postgres       開発用（load の投入先）。DB 名 ethglobal_winners、ポート 55433。データは volume に残る
+#   postgres       開発用（load の投入先）。DB 名 ethglobal_winners、既定ポート 55433。データは volume に残る
 #   postgres-test  テスト用の使い捨て。DB 名 ewi_test、ポート 55432。テストがテーブルを作り直すので tmpfs
 #
 #   pnpm db:up     両方を起動（準備ができるまで待つ）
@@ -14,8 +14,8 @@ services:
       # 手元からだけつなぐローカル専用の DB なので、パスワードなしで受け付ける
       POSTGRES_HOST_AUTH_METHOD: trust
     ports:
-      # 手元で動いている Postgres（5432）とぶつからないよう 55433 で公開する
-      - "127.0.0.1:55433:5432"
+      # 競合時はホスト側だけ変更する。コンテナ内の接続とヘルスチェックは 5432 のまま。
+      - "127.0.0.1:${EWI_DB_PORT:-55433}:5432"
     volumes:
       - pgdata:/var/lib/postgresql/data
     healthcheck:
