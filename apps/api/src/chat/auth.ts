@@ -26,7 +26,10 @@ export async function authorized(header?: string) {
     });
     if (!res.ok) return false;
     const user = await res.json();
-    return !!user.Username && user.Username === claims.username;
+    if (!user.Username || user.Username !== claims.username) return false;
+    // クライアントが申告した識別子を使わず、GetUser が返した不変の sub に限定する。
+    const sub = user.UserAttributes?.find((attr: { Name: string }) => attr.Name === "sub")?.Value;
+    return typeof sub === "string" && sub.length > 0 && sub === claims.sub ? sub : false;
   } catch {
     return false;
   }

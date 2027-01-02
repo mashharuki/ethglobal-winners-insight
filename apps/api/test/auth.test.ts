@@ -11,6 +11,7 @@ test("クライアント・発行元・用途・期限を検証し、Cognito が
   vi.stubEnv("AWS_REGION", "ap-northeast-1");
   const claims = {
     username: "alice",
+    sub: "alice-id",
     client_id: "app",
     token_use: "access",
     exp: Date.now() / 1000 + 60,
@@ -26,7 +27,13 @@ test("クライアント・発行元・用途・期限を検証し、Cognito が
   expect(fetch).not.toHaveBeenCalled();
   fetch
     .mockResolvedValueOnce(new Response(null, { status: 400 }))
-    .mockResolvedValueOnce(Response.json({ Username: "alice" }));
+    .mockResolvedValueOnce(
+      Response.json({ Username: "alice", UserAttributes: [{ Name: "sub", Value: "alice-id" }] }),
+    );
   expect(await authorized(bearer({}))).toBe(false);
-  expect(await authorized(bearer({}))).toBe(true);
+  expect(await authorized(bearer({}))).toBe("alice-id");
+  fetch.mockResolvedValueOnce(
+    Response.json({ Username: "alice", UserAttributes: [{ Name: "sub", Value: "bob-id" }] }),
+  );
+  expect(await authorized(bearer({}))).toBe(false);
 });
