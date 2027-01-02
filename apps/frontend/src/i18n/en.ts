@@ -87,7 +87,17 @@ export const en: typeof ja = {
   saveHint: "Chats are saved in this browser. Open History to resume or delete a chat.",
   chatHistory: "History",
   guestHistory: "Chats are saved in this browser. Anyone using this browser can open guest chats.",
-  memberHistory: "Chats are saved in this browser. Sign in with the same account to resume them.",
+  memberHistory:
+    "Signed-in chats are saved on AWS. Sign in with the same account to resume on another device.",
+  cloudConflict:
+    "This chat was changed or deleted elsewhere. Reopen History to see the latest version.",
+  cloudFailed: "Unable to sync chat history. Check your connection and sign-in status.",
+  cloudFull: "This chat is too large to save. Start a new chat.",
+  savingChat: "Saving…",
+  retrySave: "Retry save",
+  confirmUpload:
+    "This chat is stored only on this device. Save the conversation to AWS and continue?",
+  onlyHere: "On this device · ",
   historyFailed: "Cannot access chat history. Check your browser storage settings.",
   historyUnsaved: "Could not save this chat. Check available space and browser settings.",
   discardUnsaved: "Unsaved changes will be lost. Continue?",

@@ -46,12 +46,20 @@ function Workspace({
   }, []);
   const { data, error, snapshot, retry } = dashboard;
   // 会話と入力中の下書きは、ダッシュボードを見に行っても保持する。
-  const { turns, partial, agent, ask, pending, threadId, openThread, unsaved, ...input } = useChat(
-    i18n.language === "en" ? "en" : "ja",
-    auth,
-    data?.summary,
-  );
-  const composer = <Composer {...input} ask={ask} pending={pending} />;
+  const {
+    turns,
+    partial,
+    agent,
+    ask,
+    pending,
+    threadId,
+    openThread,
+    saveError,
+    saving,
+    retrySave,
+    ...input
+  } = useChat(i18n.language === "en" ? "en" : "ja", auth, data?.summary);
+  const composer = <Composer saving={saving} {...input} ask={ask} pending={pending} />;
   const chat = page === "chat";
   // API 停止中も保存済みの会話は閲覧できるようにし、送信と再試行だけを制限する。
   const online = Boolean(data && !snapshot);
@@ -62,16 +70,22 @@ function Workspace({
       chatActions={
         <ChatHistory
           owner={auth.owner}
+          token={auth.token}
           pending={pending}
           threadId={threadId}
           openThread={openThread}
-          unsaved={unsaved}
+          unsaved={!!saveError}
         />
       }
     >
-      {chat && unsaved && (
+      {chat && saveError && (
         <div className="notice" role="alert">
-          {t("historyUnsaved")}
+          {t(saveError)}
+          {saveError === "cloudFailed" && (
+            <button type="button" disabled={pending} onClick={() => void retrySave()}>
+              {t("retrySave")}
+            </button>
+          )}
         </div>
       )}
       {error || snapshot ? (
@@ -108,7 +122,7 @@ function Workspace({
       ) : (
         online && (
           <main className="welcome">
-            <Welcome agent={agent} ask={ask}>
+            <Welcome signedIn={!!auth.token} agent={agent} ask={ask}>
               {composer}
             </Welcome>
           </main>

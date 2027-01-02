@@ -1,19 +1,26 @@
 import { useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
+import { listCloud, removeCloud } from "../api/history";
 import type { ChatState } from "../hooks/useChat";
 import { type Conversation, deleteConversation, readConversations } from "../utils/chatHistory";
 import { Icon } from "./Icon";
 
 export function ChatHistory({
   owner,
+  token,
   threadId,
   openThread,
   pending,
   unsaved,
-}: Pick<ChatState, "threadId" | "openThread" | "pending" | "unsaved"> & { owner: string }) {
+}: Pick<ChatState, "threadId" | "openThread" | "pending"> & {
+  unsaved: boolean;
+  owner: string;
+  token?: string;
+}) {
   const { t, i18n } = useTranslation();
   const dialog = useRef<HTMLDialogElement>(null);
   const [items, setItems] = useState<Conversation[]>([]);
+  const [busy, setBusy] = useState(false);
   const [failed, setFailed] = useState(false);
   const [query, setQuery] = useState("");
   const term = query.trim().toLowerCase();
@@ -27,32 +34,52 @@ export function ChatHistory({
       ),
   );
   // 一覧を開くたびに読み直し、別タブで保存・削除した会話も反映する。
-  function show() {
+  async function show() {
     setQuery("");
+    setBusy(true);
+    setFailed(false);
+    dialog.current?.showModal();
     try {
-      setItems(readConversations(localStorage, owner));
-      setFailed(false);
+      const cloud = token ? await listCloud(token) : [];
+      // 本文を勝手にアップロードせず、旧版でローカル保存した会話も選択可能にする。
+      let local: Conversation[] = [];
+      try {
+        local = readConversations(localStorage, owner);
+      } catch {
+        if (!token) setFailed(true);
+      }
+      const synced = new Set(cloud.map((item) => item.id));
+      setItems(
+        [...cloud, ...local.filter((item) => !synced.has(item.id))].sort(
+          (a, b) => b.updated - a.updated,
+        ),
+      );
     } catch {
       setItems([]);
       setFailed(true);
+    } finally {
+      setBusy(false);
     }
-    dialog.current?.showModal();
   }
   function select(item?: Conversation) {
-    if (item && item.id === threadId) return dialog.current?.close();
+    if (!token && item && item.id === threadId) return dialog.current?.close();
     if (unsaved && !window.confirm(t("discardUnsaved"))) return;
     dialog.current?.close();
     openThread(item);
   }
-  function remove(item: Conversation) {
+  async function remove(item: Conversation) {
     if (!window.confirm(t("confirmChatDelete", { title: item.turns[0].question }))) return;
     try {
-      deleteConversation(localStorage, owner, item.id);
+      setBusy(true);
+      if (token && item.version) await removeCloud(token, item.id, item.version);
+      else deleteConversation(localStorage, owner, item.id);
       setItems(items.filter((x) => x.id !== item.id));
       // 表示中の会話を削除したら、新しい質問で削除済みの履歴が復活しないようにする。
       if (threadId === item.id) openThread();
     } catch {
       setFailed(true);
+    } finally {
+      setBusy(false);
     }
   }
 
@@ -61,7 +88,7 @@ export function ChatHistory({
       <button
         className="new history-trigger"
         type="button"
-        disabled={pending}
+        disabled={pending || busy}
         onClick={show}
         aria-haspopup="dialog"
         aria-label={t("chatHistory")}
@@ -73,7 +100,7 @@ export function ChatHistory({
       <button
         className="new chat-start"
         type="button"
-        disabled={pending}
+        disabled={pending || busy}
         onClick={() => select()}
         aria-label={t("newChat")}
         title={t("newChat")}
@@ -94,7 +121,8 @@ export function ChatHistory({
           </button>
         </div>
         <p>{t(owner === "guest" ? "guestHistory" : "memberHistory")}</p>
-        {failed && <p role="alert">{t("historyFailed")}</p>}
+        {busy && <p role="status">{t("loading")}</p>}
+        {failed && <p role="alert">{t(token ? "cloudFailed" : "historyFailed")}</p>}
         {items.length > 0 && (
           <input
             type="search"
@@ -104,7 +132,7 @@ export function ChatHistory({
             aria-label={t("searchChats")}
           />
         )}
-        {!matches.length && !failed && (
+        {!busy && !matches.length && !failed && (
           <p className="history-empty">{t(term ? "noMatches" : "emptyHistory")}</p>
         )}
         <ul>
@@ -113,11 +141,13 @@ export function ChatHistory({
               <button
                 type="button"
                 className="history-entry"
+                disabled={busy}
                 aria-current={item.id === threadId}
                 onClick={() => select(item)}
               >
                 <strong>{item.turns[0].question}</strong>
                 <span>
+                  {token && !item.version && t("onlyHere")}{" "}
                   {new Date(item.updated).toLocaleString(i18n.language, {
                     dateStyle: "medium",
                     timeStyle: "short",
@@ -128,6 +158,7 @@ export function ChatHistory({
               <button
                 type="button"
                 className="history-delete"
+                disabled={busy}
                 aria-label={t("deleteChat", { title: item.turns[0].question })}
                 onClick={() => remove(item)}
               >

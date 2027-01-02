@@ -1,8 +1,15 @@
 import type { ChatQuestion, DashboardSummary } from "@ewi/openapi";
 import { useEffect, useRef, useState } from "react";
+import { useTranslation } from "react-i18next";
 import { base } from "../api/dashboard";
+import { HistoryError, saveCloud } from "../api/history";
 import type { Language } from "../i18n";
-import { type Conversation, saveConversation, type Turn } from "../utils/chatHistory";
+import {
+  type Conversation,
+  deleteConversation,
+  saveConversation,
+  type Turn,
+} from "../utils/chatHistory";
 import { readAnswer } from "../utils/stream";
 import { chatUrl, type useChatLogin } from "./useChatLogin";
 
@@ -13,29 +20,53 @@ export function useChat(
   data?: DashboardSummary,
 ) {
   const [threadId, setThreadId] = useState<string>();
-  const [unsaved, setUnsaved] = useState(false);
-  function update(id: string, next: Turn[]) {
-    setTurns(next);
+  const { t } = useTranslation();
+  const [saveError, setSaveError] = useState<
+    "historyUnsaved" | "cloudConflict" | "cloudFailed" | "cloudFull"
+  >();
+  const [saving, setSaving] = useState(false);
+  const version = useRef<number | undefined>(undefined);
+  const legacy = useRef(false);
+  async function persist(id: string, next: Turn[]) {
     try {
-      saveConversation(localStorage, auth.owner, id, next);
-      setUnsaved(false);
-    } catch {
-      // 容量超過やブラウザーの設定で保存できなくても会話は続けられる。
-      setUnsaved(true);
+      if (auth.token) {
+        setSaving(true);
+        version.current = await saveCloud(auth.token, id, next, version.current);
+        // 旧版のブラウザー履歴は明示的な移行が成功してから消す。
+        if (legacy.current) {
+          legacy.current = false;
+          deleteConversation(localStorage, auth.owner, id);
+        }
+      } else saveConversation(localStorage, auth.owner, id, next);
+      setSaveError(undefined);
+    } catch (error) {
+      const status = error instanceof HistoryError ? error.status : 0;
+      setSaveError(
+        !auth.token
+          ? "historyUnsaved"
+          : status === 409
+            ? "cloudConflict"
+            : status === 413
+              ? "cloudFull"
+              : "cloudFailed",
+      );
+    } finally {
+      setSaving(false);
     }
   }
   const summary = auth.token && data ? { ...data, agentEnabled: true } : data;
   const [turns, setTurns] = useState<Turn[]>([]);
   const [partial, setPartial] = useState("");
   const [draft, setDraft] = useState("");
-  const pending = turns.some((t) => !t.result && !t.error && !t.stopped);
+  const pending = saving || turns.some((t) => !t.result && !t.error && !t.stopped);
   // 再描画を待たずに送信中か判定し、Enter とボタンの連続操作による二重送信を防ぐ。
   const active = useRef<AbortController | null>(null);
   const input = useRef<HTMLTextAreaElement>(null);
 
   async function ask(value: string, retryId?: number) {
     const question = value.trim();
-    if (active.current || !question) return;
+    if (active.current || saving || !question) return;
+    if (legacy.current && !window.confirm(t("confirmUpload"))) return;
     // 再試行では元の質問を置き換え、書きかけの次の質問は消さない。
     const previous = turns.findIndex((t) => t.id === retryId);
     // 以前の質問を再試行するときは、その質問より後のやり取りを文脈に含めない。
@@ -46,7 +77,9 @@ export function useChat(
     const id = threadId ?? crypto.randomUUID();
     setThreadId(id);
     const next = previous < 0 ? [...turns, turn] : turns.map((t) => (t.id === retryId ? turn : t));
-    update(id, next);
+    setTurns(next);
+    // ゲストは即時保存。ログイン時は回答が確定してから会話を1回だけ同期する。
+    if (!auth.token) void persist(id, next);
     if (previous < 0) setDraft("");
     if (matchMedia("(pointer: fine)").matches)
       requestAnimationFrame(() => input.current?.focus({ preventScroll: true }));
@@ -93,10 +126,9 @@ export function useChat(
     active.current = null;
     // 配信中の断片は履歴に残さず、完了した回答かエラーで送信時の項目だけを置き換える。
     setPartial("");
-    update(
-      id,
-      next.map((t) => (t === turn ? reply : t)),
-    );
+    const completed = next.map((t) => (t === turn ? reply : t));
+    setTurns(completed);
+    await persist(id, completed);
   }
 
   // ログアウト・セッション失効で画面が切り替わるときは古い通信を終了する。
@@ -106,7 +138,9 @@ export function useChat(
     if (active.current) return;
     setThreadId(item?.id);
     setTurns(item?.turns ?? []);
-    setUnsaved(false);
+    version.current = item?.version;
+    legacy.current = Boolean(auth.token && item && !item.version);
+    setSaveError(undefined);
     setPartial("");
     setDraft("");
     requestAnimationFrame(() => input.current?.focus());
@@ -123,7 +157,9 @@ export function useChat(
     stop: () => active.current?.abort(),
     ask,
     threadId,
-    unsaved,
+    saveError,
+    saving,
+    retrySave: () => threadId && !pending && persist(threadId, turns),
     openThread,
     agent: !!summary?.agentEnabled,
   };

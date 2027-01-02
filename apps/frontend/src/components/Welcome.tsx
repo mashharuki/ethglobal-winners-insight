@@ -11,10 +11,11 @@ const icons = [
   "M8 4h8v5a4 4 0 0 1-8 0zM8 6H4q0 6 5 6m7-6h4q0 6-5 6m-3 1v6m-4 1h8",
 ];
 export function Welcome({
+  signedIn,
   agent,
   ask,
   children,
-}: Pick<ChatState, "agent" | "ask"> & { children: ReactNode }) {
+}: Pick<ChatState, "agent" | "ask"> & { children: ReactNode; signedIn?: boolean }) {
   const { t } = useTranslation();
   const examples = [
     t(agent ? "topics" : "difficulty"),
@@ -27,7 +28,7 @@ export function Welcome({
       <Illustration />
       <h1>{t("heading")}</h1>
       <p className="intro">{t(agent ? "agentIntro" : "intro")}</p>
-      <p className="history-hint">{t("saveHint")}</p>
+      <p className="history-hint">{t(signedIn ? "memberHistory" : "saveHint")}</p>
       {children}
       <section className="suggestions">
         <h2>{t("examples")}</h2>

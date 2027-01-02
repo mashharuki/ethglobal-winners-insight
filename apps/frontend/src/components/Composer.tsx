@@ -2,6 +2,7 @@ import { useTranslation } from "react-i18next";
 import type { ChatState } from "../hooks/useChat";
 import { Icon } from "./Icon";
 export function Composer({
+  saving = false,
   auth,
   ask,
   input,
@@ -13,7 +14,7 @@ export function Composer({
 }: Pick<
   ChatState,
   "auth" | "ask" | "input" | "draft" | "setDraft" | "summary" | "pending" | "stop"
->) {
+> & { saving?: boolean }) {
   const { t, i18n } = useTranslation();
   return (
     <form
@@ -59,7 +60,9 @@ export function Composer({
             : "ETHGlobal Showcase"}
         </span>
         {draft.length >= 250 && <span className="remaining">{draft.length}/300</span>}
-        {pending ? (
+        {saving ? (
+          <span role="status">{t("savingChat")}</span>
+        ) : pending ? (
           <button
             key="stop"
             type="button"
