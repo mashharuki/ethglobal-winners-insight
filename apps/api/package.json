@@ -10,10 +10,11 @@
     "test": "node build.mjs && vitest run"
   },
   "dependencies": {
-    "@ewi/db": "workspace:*",
-    "pg": "^8.13.0",
+    "@aws-sdk/client-dynamodb": "3.1194.0",
     "@aws-sdk/client-secrets-manager": "^3.900.0",
-    "@ewi/shared": "workspace:*"
+    "@ewi/db": "workspace:*",
+    "@ewi/shared": "workspace:*",
+    "pg": "^8.13.0"
   },
   "devDependencies": {
     "@ewi/analysis": "workspace:*",

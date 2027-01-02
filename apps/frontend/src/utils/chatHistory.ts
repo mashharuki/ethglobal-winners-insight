@@ -1,5 +1,5 @@
 import type { ChatAnswer } from "@ewi/openapi";
-import { z } from "zod";
+import { type Conversation, conversation } from "@ewi/shared/chat-history";
 
 export type Turn = {
   id: number;
@@ -9,51 +9,7 @@ export type Turn = {
   stopped?: boolean;
 };
 
-// ブラウザーに残った旧形式や壊れたデータをそのまま描画・再送しない。
-// 保存対象を明示し、認証情報や配信途中のテキストを含めない。
-const answer = z.object({
-  answer: z.string(),
-  note: z.string(),
-  rows: z.array(
-    z.object({
-      label: z.string(),
-      value: z.string(),
-      detail: z.string(),
-      url: z.string().optional(),
-      publishedOn: z.string().optional(),
-      sourceType: z.enum(["announcement", "code", "presentation", "docs"]).optional(),
-    }),
-  ),
-  charts: z
-    .array(
-      z.object({
-        title: z.string(),
-        display: z.enum(["bar", "table"]),
-        kind: z.enum(["years", "topics"]).optional(),
-        points: z.array(
-          z.object({ label: z.string(), winners: z.number(), submissions: z.number() }),
-        ),
-      }),
-    )
-    .optional(),
-});
-const conversation = z.object({
-  id: z.uuid(),
-  updated: z.number().int().positive().max(8640000000000000),
-  turns: z
-    .array(
-      z.object({
-        id: z.number().int(),
-        question: z.string().min(1),
-        result: answer.optional(),
-        error: z.boolean().optional(),
-        stopped: z.boolean().optional(),
-      }),
-    )
-    .min(1)
-    .refine((turns) => turns.every((turn, index) => turn.id === index + 1)),
-});
-export type Conversation = z.infer<typeof conversation>;
+export type { Conversation } from "@ewi/shared/chat-history";
 
 // 1会話1キーにして、別タブで作成した別の会話を一括上書きしない。
 function prefix(owner: string) {
