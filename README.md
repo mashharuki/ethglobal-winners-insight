@@ -183,6 +183,10 @@ Project search combines `eventSlug`, `sponsorId`, `tag`, `isWinner`, `isFinalist
 
 ## Optional AI analysis
 
+Chats are saved automatically in this browser’s local storage. Use **History** to search questions and answers, reopen a thread with its charts, or delete it. **New chat** starts a separate conversation. Reopening a chat does not invoke Bedrock. Only excerpts from the last two completed exchanges are included as context for follow-up questions.
+
+Guest and signed-in histories are shown separately. Sign back in with the same account in this browser to see your chats. Local storage is unencrypted and does not sync across devices. Delete chats on shared devices. Clearing site data permanently removes them.
+
 The default chat answers predefined statistical questions from PostgreSQL. To ask open-ended questions, restart the API in the terminal where you exported `DATABASE_URL` with AWS credentials that allow Bedrock inference.
 
 ```bash
