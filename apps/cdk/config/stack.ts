@@ -77,6 +77,8 @@ export const stackConfig = {
   },
   chat: {
     origin: `https://main.${appId}.amplifyapp.com`,
+    historyId: "ChatHistory",
+    historyName: `${prefix}-chat-history`,
     poolId: "ChatUsers",
     poolName: `${prefix}-chat-users`,
     clientId: "ChatClient",

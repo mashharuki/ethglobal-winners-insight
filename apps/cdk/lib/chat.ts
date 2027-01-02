@@ -1,4 +1,5 @@
 import * as cognito from "aws-cdk-lib/aws-cognito";
+import { AttributeType, BillingMode, Table } from "aws-cdk-lib/aws-dynamodb";
 import { PolicyStatement } from "aws-cdk-lib/aws-iam";
 import * as lambda from "aws-cdk-lib/aws-lambda";
 import { LogGroup } from "aws-cdk-lib/aws-logs";
@@ -52,6 +53,14 @@ export function createChat(
     environment: { ...environment, DATABASE_SECRET_ARN: reader.secretArn },
   });
   reader.grantRead(tools);
+  // 1会話を1項目で保存し、Cognito の sub を指定した Query だけで本人の履歴を取得する。
+  const history = new Table(scope, c.historyId, {
+    tableName: c.historyName,
+    partitionKey: { name: "owner", type: AttributeType.STRING },
+    sortKey: { name: "id", type: AttributeType.STRING },
+    billingMode: BillingMode.PAY_PER_REQUEST,
+    removalPolicy,
+  });
   const agent = new lambda.Function(scope, c.agentId, {
     runtime,
     handler,
@@ -62,12 +71,20 @@ export function createChat(
     reservedConcurrentExecutions: c.concurrency,
     logGroup: log(c.agentLogs, c.agentName),
     environment: {
+      CHAT_HISTORY_TABLE: history.tableName,
       CHAT_POOL_ID: pool.userPoolId,
       CHAT_CLIENT_ID: client.userPoolClientId,
       BEDROCK_MODEL_ID: c.model,
       TOOLS_FUNCTION: tools.functionName,
     },
   });
+  // 履歴にアクセスできるのは認証を行う関数だけ。全件走査やテーブル管理権限は付与しない。
+  agent.addToRolePolicy(
+    new PolicyStatement({
+      actions: ["dynamodb:Query", "dynamodb:PutItem", "dynamodb:DeleteItem"],
+      resources: [history.tableArn],
+    }),
+  );
   tools.grantInvoke(agent);
   const profile = `arn:${scope.partition}:bedrock:${scope.region}:${scope.account}:inference-profile/${c.model}`;
   // 日本の推論プロファイルと、その経由先の Nova 2 Lite に限定する。

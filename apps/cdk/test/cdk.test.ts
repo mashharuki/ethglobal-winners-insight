@@ -88,6 +88,7 @@ test("スタックの削除・置換時に検証用リソースを残さない",
     "AWS::Logs::LogGroup",
     "AWS::ApiGatewayV2::Api",
     "AWS::IAM::Role",
+    "AWS::DynamoDB::Table",
     "AWS::RDS::DBInstance",
     "AWS::SecretsManager::Secret",
   ]) {
@@ -110,6 +111,18 @@ test("招待限定のストリーミング関数と DB 操作の権限を分離�
   });
   const policies = Object.entries(template.findResources("AWS::IAM::Policy"));
   const policy = (name: string) => JSON.stringify(policies.filter(([id]) => id.startsWith(name)));
+  template.hasResourceProperties("AWS::DynamoDB::Table", {
+    TableName: chat.historyName,
+    BillingMode: "PAY_PER_REQUEST",
+    KeySchema: [
+      { AttributeName: "owner", KeyType: "HASH" },
+      { AttributeName: "id", KeyType: "RANGE" },
+    ],
+  });
+  expect(policy(chat.agentId)).toContain("dynamodb:Query");
+  expect(policy(chat.agentId)).not.toContain("dynamodb:Scan");
+  expect(policy(chat.toolsId)).not.toContain("dynamodb:");
+  expect(policy(stackConfig.summary.id)).not.toContain("dynamodb:");
   expect(policy(chat.agentId)).toContain("bedrock:InvokeModelWithResponseStream");
   expect(policy(chat.agentId)).not.toContain("secretsmanager:");
   expect(policy(chat.toolsId)).toContain("ReaderSecret");
@@ -120,6 +133,7 @@ test("招待限定のストリーミング関数と DB 操作の権限を分離�
 test("料金の主要な集計対象すべてに Project を付与する", () => {
   const tag = { Key: "Project", Value: "ethglobal-winners-insight" };
   for (const type of [
+    "AWS::DynamoDB::Table",
     "AWS::RDS::DBInstance",
     "AWS::EC2::VPCEndpoint",
     "AWS::Lambda::Function",
