@@ -27,7 +27,7 @@ export interface ListCrawlOptions {
   onPage?: (page: number, result: ScrapeResult) => Promise<void> | void;
 }
 
-/** 
+/**
  * 保存済みの連続したページだけを再利用。
  * 重複・空ページは一度だけキャッシュを避けて再試行する。
  */

@@ -33,9 +33,9 @@ export class ContextDevFetcher implements PageFetcher {
 
   /**
    * constructor
-   * @param apiKey 
-   * @param throttle 
-   * @param maxAgeMs 
+   * @param apiKey
+   * @param throttle
+   * @param maxAgeMs
    */
   constructor(
     apiKey: string,
@@ -47,14 +47,14 @@ export class ContextDevFetcher implements PageFetcher {
 
   /**
    * Scrape a page using Context.dev API with throttling.
-   * @param req 
-   * @returns 
+   * @param req
+   * @returns
    */
   async scrape(req: ScrapeRequest): Promise<ScrapeResult> {
     await this.throttle.wait();
     // Showcase はブラウザ描画時に page が消えることがある。元の HTTP 応答を使う。
     const list = req.format === "html";
-    // call scrape API 
+    // call scrape API
     const res = await this.client.web.scrape({
       url: req.url,
       formats: list ? { bytes: true } : { markdown: true },
