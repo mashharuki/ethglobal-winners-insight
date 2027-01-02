@@ -35,6 +35,10 @@ ${score ? guide.replace("点数付けは行わない", "公式の点数付けは
 提出文に根拠がない項目はnull。点数の理由は該当する既存の説明欄に書く。`;
 }
 
+// モデルの採点応答だけ、最上位の余分な項目を保存前に除く。
+// キャッシュや公開用データの検証、review と点数の厳密な形式は変えない。
+const scoredOutput = Analysis.strip();
+
 /** コードフェンスを外し、タグの語彙と審査モードを検証する。 */
 export function parseOutput(raw: string, judge: boolean, score = false) {
   const json = raw
@@ -53,7 +57,19 @@ export function parseOutput(raw: string, judge: boolean, score = false) {
         console.warn("辞書外タグを除外", key, tags.length - value[key].length);
     }
   }
-  const insight = Analysis.parse(value);
+  // scores が review の外に出た場合だけ位置を補正する。二重指定時は勝手に片方を選ばない。
+  if (
+    score &&
+    value?.review &&
+    typeof value.review === "object" &&
+    !Array.isArray(value.review) &&
+    Object.hasOwn(value, "scores")
+  ) {
+    if (Object.hasOwn(value.review, "scores")) throw new Error("評価点が二重に指定されています");
+    // 値は変換せず、直後のスキーマ検証で範囲外の点数や必須項目の欠落を検出する。
+    value.review.scores = value.scores;
+  }
+  const insight = (score ? scoredOutput : Analysis).parse(value);
   if (Boolean(insight.review) !== judge) throw new Error("レビュー形式が不正です");
   if (Boolean(insight.review?.scores) !== score) throw new Error("評価点の形式が不正です");
   return insight;
@@ -66,11 +82,14 @@ export class InvalidResponse extends Error {
     public outputTokens: number,
     cause: unknown,
   ) {
+    // 提出文やモデルの応答本文をログに残さず、最上位のエラー位置は $ で示す。
     super(
       "採点結果の形式が不正です " +
         (cause instanceof ZodError
-          ? cause.issues.map((i) => i.path.join(".") + " " + i.code).join(", ")
-          : "JSON"),
+          ? cause.issues.map((i) => `${i.path.join(".") || "$"} ${i.code}`).join(", ")
+          : cause instanceof SyntaxError
+            ? "JSON"
+            : "審査モードまたは評価点の指定"),
     );
   }
 }

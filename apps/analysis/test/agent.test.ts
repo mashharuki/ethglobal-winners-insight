@@ -272,3 +272,17 @@ it("スポンサーごとの抽出枠は独立し、同じ作品の推論は1回
   expect(() => sponsorSample(pool, 1, 3)).toThrow("0社");
   expect(() => sponsorSample(pool, 20, 51)).toThrow("1000");
 });
+
+it("採点時だけ最上位の追加項目を除き、外側の scores を review に戻す", () => {
+  const scores = trialInsight.review.scores;
+  const parse = (value: unknown) => parseOutput(JSON.stringify(value), true, true);
+  expect(parse({ ...trialInsight, extra: "保存しない" })).toEqual(trialInsight);
+  expect(parse({ ...output, scores })).toEqual(trialInsight);
+  expect(() => parse({ ...trialInsight, scores: { ...scores, originality: 1 } })).toThrow("二重");
+  // 位置を補正しても、欠損したキーを「評価不能」を表す null で埋めない。
+  expect(() => parse({ ...output, scores: { technicality: 4 } })).toThrow();
+  expect(() => parse({ ...output, scores: { ...scores, technicality: 6 } })).toThrow();
+  expect(() => parse({ ...output, scores: { ...scores, extra: 1 } })).toThrow();
+  expect(() => parse({ ...output, review: { ...review, extra: true }, scores })).toThrow();
+  expect(() => parseOutput(JSON.stringify({ ...output, extra: true }), true)).toThrow();
+});
